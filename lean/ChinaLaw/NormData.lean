@@ -1,0 +1,335 @@
+import ChinaLaw.NormData.AdministrativeCompulsionLaw2011
+import ChinaLaw.NormData.AdministrativeLicensingLaw2003
+import ChinaLaw.NormData.AdministrativeLicensingLaw2019
+import ChinaLaw.NormData.AdministrativePunishmentLaw2021
+import ChinaLaw.NormData.CivilCode2020
+import ChinaLaw.NormData.CivilProcedureLaw2017
+import ChinaLaw.NormData.CivilProcedureLaw2021
+import ChinaLaw.NormData.CivilProcedureLaw2023
+import ChinaLaw.NormData.CompanyLaw2013
+import ChinaLaw.NormData.CompanyLaw2018
+import ChinaLaw.NormData.CompanyLaw2023
+import ChinaLaw.NormData.Constitution1982
+import ChinaLaw.NormData.Constitution2018
+import ChinaLaw.NormData.CriminalLaw2009
+import ChinaLaw.NormData.CriminalLaw2020
+import ChinaLaw.NormData.CriminalProcedureLaw2012
+import ChinaLaw.NormData.CriminalProcedureLaw2018
+import ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf5c6680131
+import ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf5d0280195
+import ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf5d73701a9
+import ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf707d50569
+import ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf70e16059b
+import ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf736e30627
+import ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf78cff0785
+import ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf7bb6307f3
+import ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf7c4060811
+import ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf81e8c090b
+import ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf8382809ab
+import ChinaLaw.NormData.ExternalAudit6bae366fd9f94fbf9450c48a68bfc68a
+import ChinaLaw.NormData.ExternalAuditFf8080816f135f46016f1d0fc5761317
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f404be4af02ad
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4052ddb0031e
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f407ec5300375
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f409700e404e5
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40d5cf830663
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40d73bfc06b1
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40d9ff6b0741
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40dc6b7b07e0
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40dd0536080e
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40dd9c260826
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40dea19f087a
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40df32460884
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40e063d508c7
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40e3cfa70969
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40e7c6ac0a43
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40e829a20a56
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40edf1310bdd
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40ee9ee50c0f
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40f31d430d8b
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40f37ba30da7
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40f93dba0f16
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40fe730c106d
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41037d6c116b
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41099ee712ca
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f410ca6ab13a5
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41103e211490
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4115a6ee1622
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41168ef4165f
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41202fec18bf
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f412396fc1973
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f412a31091aaf
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f412c3e031b23
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41348bc71d01
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4136f7ed1d4f
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f414169611f09
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f414212f61f1c
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f414e564d2130
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f415620d42280
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41585aaa22a1
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4158ea5222c4
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4159694422d7
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f415d64e5236d
+import ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4635be1b2873
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f41d53efd00b7
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f41ea30ce0195
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f4237f6770351
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f4243e3530414
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f4243e3cb0416
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f424816c20464
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f424f1b4a04d9
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f424ff3ad04e9
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f4253f35d051a
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f420639130314
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f420698f00316
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f420808e70339
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f423fc6ee03e1
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f4241e4b20407
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f42477b640455
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f424cdc840494
+import ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f424db73c049c
+import ChinaLaw.NormData.ExternalAuditFf80808171e9e18101727e5543627f52
+import ChinaLaw.NormData.ExternalAuditFf808081777d07c50177b8d5366638be
+import ChinaLaw.NormData.ExternalAuditFf808081777d07c50177b8ffc4f43a66
+import ChinaLaw.NormData.ExternalAuditFf8081817ab22e0c017abd51fda1054a
+import ChinaLaw.NormData.ExternalAuditFf8081817d99a651017deb6fd24533af
+import ChinaLaw.NormData.ExternalAuditFf8081817f072a2e017f0ae1a7f600f0
+import ChinaLaw.NormData.ExternalAuditFf80818180e0a61301811e3e6c391f6f
+import ChinaLaw.NormData.ExternalAuditFf80818185567186018562ddd6a70690
+import ChinaLaw.NormData.ExternalAuditFf8081818f197cf0018f1a72b2c801e0
+import ChinaLaw.NormData.ExternalAuditFf8081819b697249019bc0b370d50de0
+import ChinaLaw.NormData.ExternalAuditFf8081819cf9f396019d89be423b53a2
+import ChinaLaw.NormData.ExternalAuditFf8081819e48b493019ef8abe4021c0c
+import ChinaLaw.NormData.ExternalAuditFf8081819ff541ea01a0ae8ea0603d55
+import ChinaLaw.NormData.IndividualIncomeTaxLaw2018
+import ChinaLaw.NormData.LaborContractLaw2012
+import ChinaLaw.NormData.LegislationLaw2015
+import ChinaLaw.NormData.LegislationLaw2023
+
+/-! Generated normative-rule audit data.  Do not edit by hand. -/
+
+namespace ChinaLaw.NormData
+open ChinaLaw ChinaLaw.Norms
+
+def norms : List Norm :=
+  ChinaLaw.NormData.AdministrativeCompulsionLaw2011.norms
+  ++ ChinaLaw.NormData.AdministrativeLicensingLaw2003.norms
+  ++ ChinaLaw.NormData.AdministrativeLicensingLaw2019.norms
+  ++ ChinaLaw.NormData.AdministrativePunishmentLaw2021.norms
+  ++ ChinaLaw.NormData.CivilCode2020.norms
+  ++ ChinaLaw.NormData.CivilProcedureLaw2017.norms
+  ++ ChinaLaw.NormData.CivilProcedureLaw2021.norms
+  ++ ChinaLaw.NormData.CivilProcedureLaw2023.norms
+  ++ ChinaLaw.NormData.CompanyLaw2013.norms
+  ++ ChinaLaw.NormData.CompanyLaw2018.norms
+  ++ ChinaLaw.NormData.CompanyLaw2023.norms
+  ++ ChinaLaw.NormData.Constitution1982.norms
+  ++ ChinaLaw.NormData.Constitution2018.norms
+  ++ ChinaLaw.NormData.CriminalLaw2009.norms
+  ++ ChinaLaw.NormData.CriminalLaw2020.norms
+  ++ ChinaLaw.NormData.CriminalProcedureLaw2012.norms
+  ++ ChinaLaw.NormData.CriminalProcedureLaw2018.norms
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf5c6680131.norms
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf5d0280195.norms
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf5d73701a9.norms
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf707d50569.norms
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf70e16059b.norms
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf736e30627.norms
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf78cff0785.norms
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf7bb6307f3.norms
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf7c4060811.norms
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf81e8c090b.norms
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf8382809ab.norms
+  ++ ChinaLaw.NormData.ExternalAudit6bae366fd9f94fbf9450c48a68bfc68a.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f135f46016f1d0fc5761317.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f404be4af02ad.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4052ddb0031e.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f407ec5300375.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f409700e404e5.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40d5cf830663.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40d73bfc06b1.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40d9ff6b0741.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40dc6b7b07e0.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40dd0536080e.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40dd9c260826.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40dea19f087a.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40df32460884.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40e063d508c7.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40e3cfa70969.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40e7c6ac0a43.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40e829a20a56.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40edf1310bdd.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40ee9ee50c0f.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40f31d430d8b.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40f37ba30da7.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40f93dba0f16.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40fe730c106d.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41037d6c116b.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41099ee712ca.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f410ca6ab13a5.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41103e211490.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4115a6ee1622.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41168ef4165f.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41202fec18bf.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f412396fc1973.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f412a31091aaf.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f412c3e031b23.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41348bc71d01.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4136f7ed1d4f.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f414169611f09.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f414212f61f1c.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f414e564d2130.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f415620d42280.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41585aaa22a1.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4158ea5222c4.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4159694422d7.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f415d64e5236d.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4635be1b2873.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f41d53efd00b7.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f41ea30ce0195.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f4237f6770351.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f4243e3530414.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f4243e3cb0416.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f424816c20464.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f424f1b4a04d9.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f424ff3ad04e9.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f4253f35d051a.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f420639130314.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f420698f00316.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f420808e70339.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f423fc6ee03e1.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f4241e4b20407.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f42477b640455.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f424cdc840494.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f424db73c049c.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf80808171e9e18101727e5543627f52.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf808081777d07c50177b8d5366638be.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf808081777d07c50177b8ffc4f43a66.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8081817ab22e0c017abd51fda1054a.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8081817d99a651017deb6fd24533af.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8081817f072a2e017f0ae1a7f600f0.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf80818180e0a61301811e3e6c391f6f.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf80818185567186018562ddd6a70690.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8081818f197cf0018f1a72b2c801e0.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8081819b697249019bc0b370d50de0.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8081819cf9f396019d89be423b53a2.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8081819e48b493019ef8abe4021c0c.norms
+  ++ ChinaLaw.NormData.ExternalAuditFf8081819ff541ea01a0ae8ea0603d55.norms
+  ++ ChinaLaw.NormData.IndividualIncomeTaxLaw2018.norms
+  ++ ChinaLaw.NormData.LaborContractLaw2012.norms
+  ++ ChinaLaw.NormData.LegislationLaw2015.norms
+  ++ ChinaLaw.NormData.LegislationLaw2023.norms
+
+def faults : List Fault :=
+  ChinaLaw.NormData.AdministrativeCompulsionLaw2011.faults
+  ++ ChinaLaw.NormData.AdministrativeLicensingLaw2003.faults
+  ++ ChinaLaw.NormData.AdministrativeLicensingLaw2019.faults
+  ++ ChinaLaw.NormData.AdministrativePunishmentLaw2021.faults
+  ++ ChinaLaw.NormData.CivilCode2020.faults
+  ++ ChinaLaw.NormData.CivilProcedureLaw2017.faults
+  ++ ChinaLaw.NormData.CivilProcedureLaw2021.faults
+  ++ ChinaLaw.NormData.CivilProcedureLaw2023.faults
+  ++ ChinaLaw.NormData.CompanyLaw2013.faults
+  ++ ChinaLaw.NormData.CompanyLaw2018.faults
+  ++ ChinaLaw.NormData.CompanyLaw2023.faults
+  ++ ChinaLaw.NormData.Constitution1982.faults
+  ++ ChinaLaw.NormData.Constitution2018.faults
+  ++ ChinaLaw.NormData.CriminalLaw2009.faults
+  ++ ChinaLaw.NormData.CriminalLaw2020.faults
+  ++ ChinaLaw.NormData.CriminalProcedureLaw2012.faults
+  ++ ChinaLaw.NormData.CriminalProcedureLaw2018.faults
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf5c6680131.faults
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf5d0280195.faults
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf5d73701a9.faults
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf707d50569.faults
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf70e16059b.faults
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf736e30627.faults
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf78cff0785.faults
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf7bb6307f3.faults
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf7c4060811.faults
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf81e8c090b.faults
+  ++ ChinaLaw.NormData.ExternalAudit2c909fdd678bf17901678bf8382809ab.faults
+  ++ ChinaLaw.NormData.ExternalAudit6bae366fd9f94fbf9450c48a68bfc68a.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f135f46016f1d0fc5761317.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f404be4af02ad.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4052ddb0031e.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f407ec5300375.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f409700e404e5.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40d5cf830663.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40d73bfc06b1.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40d9ff6b0741.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40dc6b7b07e0.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40dd0536080e.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40dd9c260826.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40dea19f087a.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40df32460884.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40e063d508c7.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40e3cfa70969.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40e7c6ac0a43.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40e829a20a56.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40edf1310bdd.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40ee9ee50c0f.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40f31d430d8b.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40f37ba30da7.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40f93dba0f16.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f40fe730c106d.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41037d6c116b.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41099ee712ca.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f410ca6ab13a5.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41103e211490.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4115a6ee1622.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41168ef4165f.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41202fec18bf.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f412396fc1973.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f412a31091aaf.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f412c3e031b23.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41348bc71d01.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4136f7ed1d4f.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f414169611f09.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f414212f61f1c.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f414e564d2130.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f415620d42280.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f41585aaa22a1.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4158ea5222c4.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4159694422d7.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f415d64e5236d.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4635be1b2873.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f41d53efd00b7.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f41ea30ce0195.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f4237f6770351.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f4243e3530414.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f4243e3cb0416.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f424816c20464.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f424f1b4a04d9.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f424ff3ad04e9.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e9784016f4253f35d051a.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f420639130314.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f420698f00316.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f420808e70339.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f423fc6ee03e1.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f4241e4b20407.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f42477b640455.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f424cdc840494.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8080816f3e98bd016f424db73c049c.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf80808171e9e18101727e5543627f52.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf808081777d07c50177b8d5366638be.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf808081777d07c50177b8ffc4f43a66.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8081817ab22e0c017abd51fda1054a.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8081817d99a651017deb6fd24533af.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8081817f072a2e017f0ae1a7f600f0.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf80818180e0a61301811e3e6c391f6f.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf80818185567186018562ddd6a70690.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8081818f197cf0018f1a72b2c801e0.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8081819b697249019bc0b370d50de0.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8081819cf9f396019d89be423b53a2.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8081819e48b493019ef8abe4021c0c.faults
+  ++ ChinaLaw.NormData.ExternalAuditFf8081819ff541ea01a0ae8ea0603d55.faults
+  ++ ChinaLaw.NormData.IndividualIncomeTaxLaw2018.faults
+  ++ ChinaLaw.NormData.LaborContractLaw2012.faults
+  ++ ChinaLaw.NormData.LegislationLaw2015.faults
+  ++ ChinaLaw.NormData.LegislationLaw2023.faults
+
+theorem all_faults_are_review : faults.all Fault.isReview = true := by decide +kernel
+theorem no_error_faults : faults.all (fun f => !Fault.isError f) = true := by decide +kernel
+
+end ChinaLaw.NormData

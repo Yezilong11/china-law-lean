@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "scope": {
+    "documents": 107,
+    "articles": 9069,
+    "norms": 18046,
+    "kinds": {
+      "definition": 425,
+      "duty": 6653,
+      "liability": 696,
+      "other": 2920,
+      "penalty": 538,
+      "permission": 2263,
+      "procedure": 2491,
+      "prohibition": 1502,
+      "purpose": 83,
+      "right": 475
+    }
+  },
+  "findings": 40,
+  "error_count": 0,
+  "review_count": 40,
+  "by_rule": {
+    "definition_conflict": 5,
+    "definition_cycle": 2,
+    "duplicate_norm": 22,
+    "duty_prohibition_conflict": 3,
+    "permission_prohibition_conflict": 8
+  },
+  "by_family": {
+    "logic": 18,
+    "numbering": 22
+  },
+  "by_severity": {
+    "review": 40
+  },
+  "items": [
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "civil-code-2020",
+      "article": 188,
+      "message": "civil-code-2020-a188-n4",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "criminal-law-2009",
+      "article": 397,
+      "message": "criminal-law-2009-a397-n3",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "criminal-law-2020",
+      "article": 120,
+      "message": "criminal-law-2020-a120之三-n2",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "criminal-law-2020",
+      "article": 133,
+      "message": "criminal-law-2020-a133之二-n3",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "criminal-law-2020",
+      "article": 287,
+      "message": "criminal-law-2020-a287之二-n2",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "criminal-law-2020",
+      "article": 287,
+      "message": "criminal-law-2020-a287之二-n3",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "criminal-law-2020",
+      "article": 397,
+      "message": "criminal-law-2020-a397-n3",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-2c909fdd678bf17901678bf5c6680131",
+      "article": 160,
+      "message": "external-audit-2c909fdd678bf17901678bf5c6680131-a160-n11",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-2c909fdd678bf17901678bf5c6680131",
+      "article": 160,
+      "message": "external-audit-2c909fdd678bf17901678bf5c6680131-a160-n14",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-2c909fdd678bf17901678bf5c6680131",
+      "article": 160,
+      "message": "external-audit-2c909fdd678bf17901678bf5c6680131-a160-n16",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-2c909fdd678bf17901678bf5d0280195",
+      "article": 145,
+      "message": "external-audit-2c909fdd678bf17901678bf5d0280195-a145-n10",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-2c909fdd678bf17901678bf5d0280195",
+      "article": 145,
+      "message": "external-audit-2c909fdd678bf17901678bf5d0280195-a145-n15",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-2c909fdd678bf17901678bf78cff0785",
+      "article": 63,
+      "message": "external-audit-2c909fdd678bf17901678bf78cff0785-a63-n5",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-2c909fdd678bf17901678bf78cff0785",
+      "article": 82,
+      "message": "external-audit-2c909fdd678bf17901678bf78cff0785-a82-n7",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-2c909fdd678bf17901678bf7c4060811",
+      "article": 16,
+      "message": "external-audit-2c909fdd678bf17901678bf7c4060811-a16-n8",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-ff8080816f3cbb3c016f40e063d508c7",
+      "article": 59,
+      "message": "external-audit-ff8080816f3cbb3c016f40e063d508c7-a59-n4",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-ff8080816f3cbb3c016f412c3e031b23",
+      "article": 55,
+      "message": "external-audit-ff8080816f3cbb3c016f412c3e031b23-a55-n5",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-ff8080816f3e98bd016f420808e70339",
+      "article": 13,
+      "message": "external-audit-ff8080816f3e98bd016f420808e70339-a13-n4",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-ff80818185567186018562ddd6a70690",
+      "article": 49,
+      "message": "external-audit-ff80818185567186018562ddd6a70690-a49-n9",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-ff80818185567186018562ddd6a70690",
+      "article": 50,
+      "message": "external-audit-ff80818185567186018562ddd6a70690-a50-n7",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-ff80818185567186018562ddd6a70690",
+      "article": 52,
+      "message": "external-audit-ff80818185567186018562ddd6a70690-a52-n4",
+      "evidence": ""
+    },
+    {
+      "rule": "duplicate_norm",
+      "family": "numbering",
+      "severity": "review",
+      "document": "external-audit-ff80818185567186018562ddd6a70690",
+      "article": 53,
+      "message": "external-audit-ff80818185567186018562ddd6a70690-a53-n6",
+      "evidence": ""
+    },
+    {
+      "rule": "permission_prohibition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "administrative-licensing-law-2003",
+      "article": 12,
+      "message": "same key in articles ['12', '14', '15', '17']",
+      "evidence": ""
+    },
+    {
+      "rule": "permission_prohibition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "administrative-licensing-law-2019",
+      "article": 12,
+      "message": "same key in articles ['12', '14', '15', '17']",
+      "evidence": ""
+    },
+    {
+      "rule": "duty_prohibition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "administrative-punishment-law-2021",
+      "article": 31,
+      "message": "same key in articles ['31', '40']",
+      "evidence": ""
+    },
+    {
+      "rule": "permission_prohibition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "civil-code-2020",
+      "article": 395,
+      "message": "same key in articles ['395', '399']",
+      "evidence": ""
+    },
+    {
+      "rule": "duty_prohibition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "criminal-law-2009",
+      "article": 78,
+      "message": "same key in articles ['78', '79']",
+      "evidence": ""
+    },
+    {
+      "rule": "permission_prohibition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "criminal-law-2009",
+      "article": 78,
+      "message": "same key in articles ['78', '79']",
+      "evidence": ""
+    },
+    {
+      "rule": "permission_prohibition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "criminal-law-2009",
+      "article": 81,
+      "message": "same key in articles ['81', '82']",
+      "evidence": ""
+    },
+    {
+      "rule": "duty_prohibition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "criminal-law-2020",
+      "article": 78,
+      "message": "same key in articles ['78', '79']",
+      "evidence": ""
+    },
+    {
+      "rule": "permission_prohibition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "criminal-law-2020",
+      "article": 78,
+      "message": "same key in articles ['78', '79']",
+      "evidence": ""
+    },
+    {
+      "rule": "permission_prohibition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "criminal-law-2020",
+      "article": 81,
+      "message": "same key in articles ['81', '82']",
+      "evidence": ""
+    },
+    {
+      "rule": "permission_prohibition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "external-audit-2c909fdd678bf17901678bf7c4060811",
+      "article": 15,
+      "message": "same key in articles ['15', '16', '37', '58']",
+      "evidence": ""
+    },
+    {
+      "rule": "definition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "civil-code-2020",
+      "article": 1259,
+      "message": "term 以上 has 2 definitions",
+      "evidence": ""
+    },
+    {
+      "rule": "definition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "criminal-procedure-law-2012",
+      "article": 106,
+      "message": "term 侦查 has 2 definitions",
+      "evidence": ""
+    },
+    {
+      "rule": "definition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "external-audit-2c909fdd678bf17901678bf7bb6307f3",
+      "article": 84,
+      "message": "term 信函 has 2 definitions",
+      "evidence": ""
+    },
+    {
+      "rule": "definition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "external-audit-ff8080816f3cbb3c016f40fe730c106d",
+      "article": 2,
+      "message": "term 倾倒 has 2 definitions",
+      "evidence": ""
+    },
+    {
+      "rule": "definition_conflict",
+      "family": "logic",
+      "severity": "review",
+      "document": "individual-income-tax-law-2018",
+      "article": 22,
+      "message": "term 全年应纳税所得额 has 2 definitions",
+      "evidence": ""
+    },
+    {
+      "rule": "definition_cycle",
+      "family": "logic",
+      "severity": "review",
+      "document": "external-audit-2c909fdd678bf17901678bf7c4060811",
+      "article": 10,
+      "message": "投保人: 投保人 -> 保险人 -> 投保人",
+      "evidence": ""
+    },
+    {
+      "rule": "definition_cycle",
+      "family": "logic",
+      "severity": "review",
+      "document": "external-audit-2c909fdd678bf17901678bf7c4060811",
+      "article": 10,
+      "message": "保险人: 保险人 -> 投保人 -> 保险人",
+      "evidence": ""
+    }
+  ],
+  "conclusion": "No mechanical normative-inventory errors were found."
+}

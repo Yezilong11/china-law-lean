@@ -42,6 +42,23 @@
 
 完整机器可读报告见 [`data/reports/report.json`](data/reports/report.json)。
 
+## 规范规则审计
+
+在现有 107 个版本、9,069 条条文上，项目已经建立全语料规范层：
+
+- 规范条目：**18,046**；
+- 规范类型：义务、禁止、许可、权力、权利、定义、处罚、效果、程序、责任、目的和其他；
+- 机械错误：**0**；
+- 复核候选：**40**；
+- 规范 Lean 模块：107；
+- 规范 Lean 定理：644。
+
+规范条目保留主体、行为、条件、例外、后果、引用、金额、期限、开放概念和原文哈希。自动抽取结果全部标记为 `pending`，不会被视为已确认法律解释。
+
+报告：[`data/reports/norm-audit.md`](data/reports/norm-audit.md)
+
+数据：[`data/norms/inventory.json`](data/norms/inventory.json)
+
 ## 完整法律研究：行政处罚法
 
 [`studies/administrative_punishment_2021/report.md`](studies/administrative_punishment_2021/report.md) 对《中华人民共和国行政处罚法》（2021）进行了单独深入检验：
@@ -63,7 +80,10 @@ Lean 证明的是：
 - 基础条号连续；
 - 公布日不晚于施行日；
 - 已解析引用的条号与附标号落在目标条文键空间内；
-- 未解析的内部引用确实缺少目标条文。
+- 未解析的内部引用确实缺少目标条文；
+- 规范序号连续、引用在文档条号范围内；
+- 规范覆盖条文数等于文档条文数；
+- 当前规范故障集合全部为 review 级。
 
 Lean **不证明**：
 
@@ -88,6 +108,7 @@ Lean **不证明**：
 
 ```bash
 python -m cnlaw.cli verify
+python -m cnlaw.cli norm-verify
 python -m unittest discover -s tests -v
 lake build
 ```
@@ -140,6 +161,18 @@ data/reports/report.json
           ↓
 lean/ChinaLaw/Data.lean
           ↓
+     cnlaw.norm_extract
+          ↓
+data/norms/inventory.json
+          ↓
+     cnlaw.norm_audit
+          ↓
+data/reports/norm-audit.json
+          ↓
+     cnlaw.norm_lean_gen
+          ↓
+lean/ChinaLaw/NormData.lean
+          ↓
     lake build + decide +kernel
 ```
 
@@ -150,11 +183,16 @@ lean/ChinaLaw/Data.lean
 - `data/manifest.json`：语料范围和官方 ID；
 - `data/raw/`：官方 DOCX 与详情响应；
 - `data/normalized/`：规范化条文和引用；
-- `data/reports/`：验证报告；
+- `data/norms/`：全语料规范条目；
+- `data/reports/`：结构验证与规范审计报告；
 - `lean/ChinaLaw/Basic.lean`：证明边界与核心谓词；
 - `lean/ChinaLaw/Data.lean`：汇总数据与全局定理；
 - `lean/ChinaLaw/Data/*.lean`：每部法律的独立数据与内核定理；
-- `lean/ChinaLaw/Tests.lean`：变异测试；
+- `lean/ChinaLaw/Norms.lean`：规范与故障证明边界；
+- `lean/ChinaLaw/NormData.lean`：规范审计汇总；
+- `lean/ChinaLaw/NormData/*.lean`：每部法律的规范证书；
+- `lean/ChinaLaw/Tests.lean`：结构变异测试；
+- `lean/ChinaLaw/NormTests.lean`：规范审计变异测试；
 - `tests/`：Python 单元测试；
 - `docs/`：方法、数据来源和路线图；
 - `ci/github-actions.yml`：可选的 GitHub Actions 模板；

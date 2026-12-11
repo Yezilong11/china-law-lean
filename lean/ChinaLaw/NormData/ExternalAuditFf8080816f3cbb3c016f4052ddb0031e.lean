@@ -1,0 +1,72 @@
+import ChinaLaw.Norms
+import ChinaLaw.Data.ExternalAuditFf8080816f3cbb3c016f4052ddb0031e
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+namespace ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4052ddb0031e
+open ChinaLaw ChinaLaw.Norms
+
+def norms : List Norm := [
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a1-n1", ordinal := 1, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 1, suffix := "", kind := .procedure, actor := "未标明", action := "第一条　为了规范现役军人、人民武装警察居民身份证的申领和发放，依照《中华人民共和国居民身份证法》的有关规定，制定本办法", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "5d98b41263a778592788740cdf72df5e403c0d69f7602f77a91f4913a67d1f3f", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a2-n1", ordinal := 2, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 2, suffix := "", kind := .procedure, actor := "未标明", action := "第二条　现役军人、人民武装警察居民身份证的申领和发放，适用本办法", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "08ed1bd0eb2d65eda76d79d5c2da735cf577d88edb49cd67b4e85a33907f7284", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a3-n1", ordinal := 3, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 3, suffix := "", kind := .definition, actor := "未标明", action := "姓名、性别、民族、出生日期、长期固定住址、公民身份号码、本人相片、证件的有效期和签发机关", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "37aa7fade9c301ca14b2c5eb9a8908abcf4d9951b97af3219359949185b7a757", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a4-n1", ordinal := 4, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 4, suffix := "", kind := .procedure, actor := "未标明", action := "第四条　现役军人、人民武装警察居民身份证登记项目内容，以本人档案记载内容和公安机关编制的公民身份号码为基础，由本人所在团级以上单位统一组织文字信息和人像信息的采集、录入、审核", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "9ee95b4a04cf993df8f9dcd2af6f32626c6115a8321fc57d590aff7e6b425eda", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a5-n1", ordinal := 5, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 5, suffix := "", kind := .duty, actor := "未标明", action := "填写《现役军人、人民武装警察居民身份证申领登记表》，由本人所在团级以上单位向本人长期固定住址所在地的县级人民政府公安机关代为申请", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "38846ac590ffa18ea9d49a3fe1df678e1ce80837776dde1170b090bdd6a3c1f8", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a6-n1", ordinal := 6, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 6, suffix := "", kind := .other, actor := "未标明", action := "第六条　现役军人、人民武装警察居民身份证由本人长期固定住址所在地的县级人民政府公安机关签发", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "0923532a73aa0884cb87d2e81f0b447e1cda85253bc1639fa45b9fd5ef1086df", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a7-n1", ordinal := 7, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 7, suffix := "", kind := .duty, actor := "公安机关", action := "依照《中华人民共和国居民身份证法》第十二条第一款的规定办理", conditions := ["第七条　现役军人、人民武装警察申请领取、换领、补领居民身份证的"], exceptions := [], consequence := "", refs := [], quoteHash := "6fb4cae4effad8fb214fbb827a52b33e419f55c1a6d3fa866906ea37a7194cba", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a8-n1", ordinal := 8, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 8, suffix := "", kind := .other, actor := "未标明", action := "第八条　现役军人、人民武装警察在服役前已经领取居民身份证，服役期间居民身份证仍在有效期内的，不再换领新证", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "94aa3744053b7efa47a47cabe6f4312c4a5e0c9eac34807465061b93c046cf4a", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a8-n2", ordinal := 9, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 8, suffix := "", kind := .duty, actor := "未标明", action := "向其所在团级以上单位登记备案", conditions := [], exceptions := ["但是，应当向其所在团级以上单位登记备案"], consequence := "", refs := [], quoteHash := "b977d659bc29be981ba6c0f660ae2c02c9be38a5802cbe65a47f1ab05eff5655", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a9-n1", ordinal := 10, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 9, suffix := "", kind := .other, actor := "未标明", action := "第九条　现役军人、人民武装警察申请领取临时居民身份证的，由本人所在团级以上单位代为申请", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "6053a32a98a4b0dd3300a62ff184d511e323619f6fd5f716abebc642913a4a6f", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a9-n2", ordinal := 11, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 9, suffix := "", kind := .duty, actor := "公安机关", action := "依照《中华人民共和国临时居民身份证管理办法》的规定办理", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "8a3dfb8f0f73486e5e6c5d0b479bbee100858ba65be723e015e365d9339dc848", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a10-n1", ordinal := 12, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 10, suffix := "", kind := .duty, actor := "未标明", action := "及时发给本人", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "80318daef14657ca56aa189fbf2a59a69a63a7c2a2a8e4c92c1047c70f7a80d5", amounts := [], periods := [], openConcepts := ["及时"] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a11-n1", ordinal := 13, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 11, suffix := "", kind := .duty, actor := "未标明", action := "证明公民身份的，凭居民身份证证明", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "feaeb1b6550ee711da4a80459f521003218b038d010c8cf20493aedc7234b560", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a11-n2", ordinal := 14, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 11, suffix := "", kind := .duty, actor := "未标明", action := "证明现役军人或者人民武装警察身份的，凭军队、武装警察部队制发的身份证件证明", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "3be3fd486550242dcc7572d9753ced8ef42a4f0db0c420d54244f266f8b299b5", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a12-n1", ordinal := 15, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 12, suffix := "", kind := .duty, actor := "未标明", action := "建立健全所属人员居民身份证的申领登记、备案等制度", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "116c782773f5fc9646e8b42df9727f9f0fd58d1d31c9a7c8745cc53f48875043", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a12-n2", ordinal := 16, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 12, suffix := "", kind := .duty, actor := "人员", action := "载明其公民身份号码", conditions := ["在所属"], exceptions := [], consequence := "", refs := [], quoteHash := "3c0c3f0a4785a5c8fa43104cf3ce1de706c90648e7b0f911a84afc56231ba765", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a13-n1", ordinal := 17, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 13, suffix := "", kind := .duty, actor := "国家", action := "予以保密", conditions := ["第十三条　公安机关、军队、武装警察部队及其有关人员，在现役军人、人民武装警察居民身份证申领和发放工作中，对所涉及的"], exceptions := [], consequence := "", refs := [], quoteHash := "ee6c8a782d10f3d000d7dccdb5e7dd71c715e8012d93d1ebd1e74464a23fd4ec", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a14-n1", ordinal := 18, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 14, suffix := "", kind := .liability, actor := "未标明", action := "第十四条　现役军人、人民武装警察有下列行为之一的，依照《中国人民解放军纪律条令》的有关规定，给予处分", conditions := [], exceptions := [], consequence := "第十四条　现役军人、人民武装警察有下列行为之一的，依照《中国人民解放军纪律条令》的有关规定，给予处分", refs := [], quoteHash := "2d91fec25d069d26f4e44d42c65f6e0893a63c9305311cf9c42cf6bbff840e90", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a15-n1", ordinal := 19, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 15, suffix := "", kind := .liability, actor := "未标明", action := "第十五条　现役军人、人民武装警察伪造、变造居民身份证的，依法追究刑事责任", conditions := [], exceptions := [], consequence := "第十五条　现役军人、人民武装警察伪造、变造居民身份证的，依法追究刑事责任", refs := [14], quoteHash := "70ddb43e5c57534bb385d2396750075081999b7c46fb2ff467c6fd86f24b4702", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a15-n2", ordinal := 20, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 15, suffix := "", kind := .liability, actor := "未标明", action := "现役军人、人民武装警察有本办法第十四条所列行为之一，从事犯罪活动的，依法追究刑事责任", conditions := [], exceptions := [], consequence := "现役军人、人民武装警察有本办法第十四条所列行为之一，从事犯罪活动的，依法追究刑事责任", refs := [14], quoteHash := "ecc958984a9d375f23c96c471216fba0755515ecbc4f173ef73b78c19d2f1179", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a16-n1", ordinal := 21, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 16, suffix := "", kind := .liability, actor := "未标明", action := "第十六条　军队、武装警察部队有关人员在现役军人、人民武装警察居民身份证申领和发放工作中有下列行为之一的，依照《中国人民解放军纪律条令》的有关规定，给予处分", conditions := [], exceptions := [], consequence := "第十六条　军队、武装警察部队有关人员在现役军人、人民武装警察居民身份证申领和发放工作中有下列行为之一的，依照《中国人民解放军纪律条令》的有关规定，给予处分", refs := [], quoteHash := "31284deaa5d5f35fb935929d1918b05f5829744439a8c4a90d7f514d3c087f55", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a16-n2", ordinal := 22, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 16, suffix := "", kind := .liability, actor := "未标明", action := "构成犯罪的，依法追究刑事责任", conditions := [], exceptions := [], consequence := "构成犯罪的，依法追究刑事责任", refs := [], quoteHash := "b23394c7d8e3d6519a8935479ea397966ba3e99f524e226075668214875fb73c", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a16-n3", ordinal := 23, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 16, suffix := "", kind := .procedure, actor := "未标明", action := "(一)对居民身份证登记项目审查不严，致使登记信息失实造成严重后果的", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "8abb1140aed12bf3b0c7e135f71eef09534e912887ad71c1309eec9dacc10c9e", amounts := [], periods := [], openConcepts := ["严重"] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a16-n4", ordinal := 24, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 16, suffix := "", kind := .procedure, actor := "未标明", action := "(三)故意提供居民身份证登记项目虚假信息的", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "a88f9f5b011b38fd976d0fd3745146758928b3f1bd92b295d66318cef0f9c482", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a16-n5", ordinal := 25, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 16, suffix := "", kind := .liability, actor := "未标明", action := "公安机关人民警察在现役军人、人民武装警察居民身份证申领和发放工作中有前款第(四)项行为的，依法给予处分", conditions := [], exceptions := [], consequence := "公安机关人民警察在现役军人、人民武装警察居民身份证申领和发放工作中有前款第(四)项行为的，依法给予处分", refs := [], quoteHash := "6d969fea86f1ff2571096f064d4e05b5a0ec119eedf0dd09d68a367a38755696", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a16-n6", ordinal := 26, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 16, suffix := "", kind := .liability, actor := "未标明", action := "构成犯罪的，依法追究刑事责任", conditions := [], exceptions := [], consequence := "构成犯罪的，依法追究刑事责任", refs := [], quoteHash := "fa748a638a4e1735171ae29d984027268a8a117240db18e1809b401ebb0f55cb", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a17-n1", ordinal := 27, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 17, suffix := "", kind := .procedure, actor := "未标明", action := "第十七条　军队、武装警察部队管理的离休退休干部和待移交人民政府安置的离休退休干部、退休士官居民身份证的申领和发放，依照本办法执行", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "f3e5cef472c496df83e69d37db35194466ad317cbdcd4dfae7b3f6992485f955", amounts := [], periods := [], openConcepts := [] },
+  { id := "external-audit-ff8080816f3cbb3c016f4052ddb0031e-a18-n1", ordinal := 28, docId := "external-audit-ff8080816f3cbb3c016f4052ddb0031e", article := 18, suffix := "", kind := .other, actor := "未标明", action := "第十八条　本办法自2008年1月1日起施行", conditions := [], exceptions := [], consequence := "", refs := [], quoteHash := "1ee9473f1371c36ab9a31d2ed4109212ff30151f3f9e5e348aff3b7622a6c432", amounts := ["1", "2008"], periods := ["1日", "1月", "2008年"], openConcepts := [] },
+]
+
+def faults : List Fault := [
+]
+
+def coveredArticles : List (Nat × String) := [
+  (1, ""),
+  (2, ""),
+  (3, ""),
+  (4, ""),
+  (5, ""),
+  (6, ""),
+  (7, ""),
+  (8, ""),
+  (9, ""),
+  (10, ""),
+  (11, ""),
+  (12, ""),
+  (13, ""),
+  (14, ""),
+  (15, ""),
+  (16, ""),
+  (17, ""),
+  (18, ""),
+]
+
+theorem norm_ordinals_contiguous : contiguousFromOne (norms.map Norm.ordinal) = true := by decide +kernel
+theorem norms_key_valid : norms.all Norm.keyValid = true := by decide +kernel
+theorem norm_refs_in_range : norms.all (fun n => n.refsInRange ChinaLaw.Data.ExternalAuditFf8080816f3cbb3c016f4052ddb0031e.document.articleCount) = true := by decide +kernel
+theorem covered_articles_count : coveredArticles.length = ChinaLaw.Data.ExternalAuditFf8080816f3cbb3c016f4052ddb0031e.document.articleCount := by decide +kernel
+theorem faults_valid : faults.all Fault.valid = true := by decide +kernel
+theorem faults_all_review : faults.all Fault.isReview = true := by decide +kernel
+
+end ChinaLaw.NormData.ExternalAuditFf8080816f3cbb3c016f4052ddb0031e

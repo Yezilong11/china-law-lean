@@ -144,6 +144,38 @@ def command_verify() -> None:
     print("offline verification and Lean generation completed")
 
 
+def command_norms() -> None:
+    from .norm_extract import build_inventory
+    inventory = build_inventory(NORMALIZED)
+    output = DATA / "norms" / "inventory.json"
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(inventory.to_dict(), ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"norms={sum(len(item.norms) for item in inventory.documents)} articles={len(inventory.documents)}")
+
+
+def command_norm_audit() -> None:
+    from .norm_audit import audit, write_markdown
+    report = audit()
+    output = REPORTS / "norm-audit.json"
+    output.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    write_markdown(report)
+    print(json.dumps({k: report[k] for k in ("error_count", "review_count", "by_rule")}, ensure_ascii=False))
+    if report["error_count"]:
+        raise SystemExit(1)
+
+
+def command_norm_generate() -> None:
+    from .norm_lean_gen import generate
+    generate()
+
+
+def command_norm_verify() -> None:
+    command_norms()
+    command_norm_audit()
+    command_norm_generate()
+    print("normative audit and Lean generation completed")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="China Law Lean verification pipeline")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -152,9 +184,15 @@ def main() -> None:
     sub.add_parser("check", help="run mechanical checks")
     sub.add_parser("generate", help="generate Lean data and theorems")
     sub.add_parser("verify", help="run offline checks and generate Lean")
+    sub.add_parser("norms", help="extract normative rules from all articles")
+    sub.add_parser("norm-audit", help="audit normative rules and faults")
+    sub.add_parser("norm-generate", help="generate Lean normative certificates")
+    sub.add_parser("norm-verify", help="extract, audit and generate normative certificates")
     args = parser.parse_args()
     {"fetch": command_fetch, "normalize": command_normalize, "check": command_check,
-     "generate": command_generate, "verify": command_verify}[args.command]()
+     "generate": command_generate, "verify": command_verify, "norms": command_norms,
+     "norm-audit": command_norm_audit, "norm-generate": command_norm_generate,
+     "norm-verify": command_norm_verify}[args.command]()
 
 
 if __name__ == "__main__":
