@@ -34,28 +34,6 @@ def articles : List Article := [
 ]
 
 def references : List Reference := [
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 1, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 1, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 2, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 2, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 3, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 3, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 4, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 4, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 5, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 5, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 6, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 6, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 7, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 7, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 8, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 8, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 9, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 9, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 10, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 10, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 11, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 11, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 12, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 12, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 13, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 13, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 14, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 14, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 15, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 15, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 16, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 16, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 17, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 17, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 18, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 18, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 19, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 19, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 20, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 20, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 21, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 21, targetSuffix := "", kind := "implicit_same_law", resolved := true },
-  { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 22, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 22, targetSuffix := "", kind := "implicit_same_law", resolved := true },
   { sourceDoc := "individual-income-tax-law-2018", sourceArticle := 22, sourceSuffix := "", targetDoc := "individual-income-tax-law-2018", targetArticle := 6, targetSuffix := "", kind := "explicit_same_law", resolved := true },
 ]
 

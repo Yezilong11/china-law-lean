@@ -59,6 +59,11 @@ class NumeralTests(unittest.TestCase):
             with self.subTest(number=number):
                 self.assertEqual(chinese_to_int(int_to_chinese(number)), number)
 
+    def test_legal_labels_for_ten_to_nineteen(self) -> None:
+        self.assertEqual(int_to_chinese(10), "十")
+        self.assertEqual(int_to_chinese(11), "十一")
+        self.assertEqual(int_to_chinese(19), "十九")
+
 
 class ParserTests(unittest.TestCase):
     def test_parse_articles_and_headings(self) -> None:

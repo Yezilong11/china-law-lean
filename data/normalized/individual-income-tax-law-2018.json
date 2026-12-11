@@ -119,7 +119,7 @@
     },
     {
       "number": 10,
-      "label": "第一十条",
+      "label": "第十条",
       "text": "第十条　有下列情形之一的，纳税人应当依法办理纳税申报：\n（一）取得综合所得需要办理汇算清缴；\n（二）取得应税所得没有扣缴义务人；\n（三）取得应税所得，扣缴义务人未扣缴税款；\n（四）取得境外所得；\n（五）因移居境外注销中国户籍；\n（六）非居民个人在中国境内从两处以上取得工资、薪金所得；\n（七）国务院规定的其他情形。\n扣缴义务人应当按照国家规定办理全员全额扣缴申报，并向纳税人提供其个人所得和已扣缴税款等信息。",
       "official_id": "79890000-3e3b-0016-871c-08dd7bf49d57",
       "path": [
@@ -130,7 +130,7 @@
     },
     {
       "number": 11,
-      "label": "第一十一条",
+      "label": "第十一条",
       "text": "第十一条　居民个人取得综合所得，按年计算个人所得税；有扣缴义务人的，由扣缴义务人按月或者按次预扣预缴税款；需要办理汇算清缴的，应当在取得所得的次年三月一日至六月三十日内办理汇算清缴。预扣预缴办法由国务院税务主管部门制定。\n居民个人向扣缴义务人提供专项附加扣除信息的，扣缴义务人按月预扣预缴税款时应当按照规定予以扣除，不得拒绝。\n非居民个人取得工资、薪金所得，劳务报酬所得，稿酬所得和特许权使用费所得，有扣缴义务人的，由扣缴义务人按月或者按次代扣代缴税款，不办理汇算清缴。",
       "official_id": "79890000-3e3b-0016-9700-08dd7bf49d57",
       "path": [
@@ -141,7 +141,7 @@
     },
     {
       "number": 12,
-      "label": "第一十二条",
+      "label": "第十二条",
       "text": "第十二条　纳税人取得经营所得，按年计算个人所得税，由纳税人在月度或者季度终了后十五日内向税务机关报送纳税申报表，并预缴税款；在取得所得的次年三月三十一日前办理汇算清缴。\n纳税人取得利息、股息、红利所得，财产租赁所得，财产转让所得和偶然所得，按月或者按次计算个人所得税，有扣缴义务人的，由扣缴义务人按月或者按次代扣代缴税款。",
       "official_id": "79890000-3e3b-0016-a49f-08dd7bf49d57",
       "path": [
@@ -152,7 +152,7 @@
     },
     {
       "number": 13,
-      "label": "第一十三条",
+      "label": "第十三条",
       "text": "第十三条　纳税人取得应税所得没有扣缴义务人的，应当在取得所得的次月十五日内向税务机关报送纳税申报表，并缴纳税款。\n纳税人取得应税所得，扣缴义务人未扣缴税款的，纳税人应当在取得所得的次年六月三十日前，缴纳税款；税务机关通知限期缴纳的，纳税人应当按照期限缴纳税款。\n居民个人从中国境外取得所得的，应当在取得所得的次年三月一日至六月三十日内申报纳税。\n非居民个人在中国境内从两处以上取得工资、薪金所得的，应当在取得所得的次月十五日内申报纳税。\n纳税人因移居境外注销中国户籍的，应当在注销中国户籍前办理税款清算。",
       "official_id": "79890000-3e3b-0016-b17e-08dd7bf49d57",
       "path": [
@@ -163,7 +163,7 @@
     },
     {
       "number": 14,
-      "label": "第一十四条",
+      "label": "第十四条",
       "text": "第十四条　扣缴义务人每月或者每次预扣、代扣的税款，应当在次月十五日内缴入国库，并向税务机关报送扣缴个人所得税申报表。\n纳税人办理汇算清缴退税或者扣缴义务人为纳税人办理汇算清缴退税的，税务机关审核后，按照国库管理的有关规定办理退税。",
       "official_id": "79890000-3e3b-0016-bf6b-08dd7bf49d57",
       "path": [
@@ -174,7 +174,7 @@
     },
     {
       "number": 15,
-      "label": "第一十五条",
+      "label": "第十五条",
       "text": "第十五条　公安、人民银行、金融监督管理等相关部门应当协助税务机关确认纳税人的身份、金融账户信息。教育、卫生、医疗保障、民政、人力资源社会保障、住房城乡建设、公安、人民银行、金融监督管理等相关部门应当向税务机关提供纳税人子女教育、继续教育、大病医疗、住房贷款利息、住房租金、赡养老人等专项附加扣除信息。\n个人转让不动产的，税务机关应当根据不动产登记等相关信息核验应缴的个人所得税，登记机构办理转移登记时，应当查验与该不动产转让相关的个人所得税的完税凭证。个人转让股权办理变更登记的，市场主体登记机关应当查验与该股权交易相关的个人所得税的完税凭证。\n有关部门依法将纳税人、扣缴义务人遵守本法的情况纳入信用信息系统，并实施联合激励或者惩戒。",
       "official_id": "79890000-3e3b-0016-cd0b-08dd7bf49d57",
       "path": [
@@ -185,7 +185,7 @@
     },
     {
       "number": 16,
-      "label": "第一十六条",
+      "label": "第十六条",
       "text": "第十六条　各项所得的计算，以人民币为单位。所得为人民币以外的货币的，按照人民币汇率中间价折合成人民币缴纳税款。",
       "official_id": "79890000-3e3b-0016-da92-08dd7bf49d57",
       "path": [
@@ -196,7 +196,7 @@
     },
     {
       "number": 17,
-      "label": "第一十七条",
+      "label": "第十七条",
       "text": "第十七条　对扣缴义务人按照所扣缴的税款，付给百分之二的手续费。",
       "official_id": "79890000-3e3b-0016-e829-08dd7bf49d57",
       "path": [
@@ -207,7 +207,7 @@
     },
     {
       "number": 18,
-      "label": "第一十八条",
+      "label": "第十八条",
       "text": "第十八条　对储蓄存款利息所得开征、减征、停征个人所得税及其具体办法，由国务院规定，并报全国人民代表大会常务委员会备案。",
       "official_id": "79890000-3e3b-0016-f5f6-08dd7bf49d57",
       "path": [
@@ -218,7 +218,7 @@
     },
     {
       "number": 19,
-      "label": "第一十九条",
+      "label": "第十九条",
       "text": "第十九条　纳税人、扣缴义务人和税务机关及其工作人员违反本法规定的，依照《中华人民共和国税收征收管理法》和有关法律法规的规定追究法律责任。",
       "official_id": "79890000-3e3b-0016-05d4-08dd7bf49d58",
       "path": [
@@ -262,248 +262,6 @@
     }
   ],
   "references": [
-    {
-      "source_article": 1,
-      "raw": "第一条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 1,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 2,
-      "raw": "第二条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 2,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 3,
-      "raw": "第三条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 3,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 4,
-      "raw": "第四条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 4,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 5,
-      "raw": "第五条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 5,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 6,
-      "raw": "第六条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 6,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 7,
-      "raw": "第七条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 7,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 8,
-      "raw": "第八条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 8,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 9,
-      "raw": "第九条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 9,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 10,
-      "raw": "第十条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 10,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 11,
-      "raw": "第十一条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 11,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 12,
-      "raw": "第十二条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 12,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 13,
-      "raw": "第十三条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 13,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 14,
-      "raw": "第十四条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 14,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 15,
-      "raw": "第十五条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 15,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 16,
-      "raw": "第十六条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 16,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 17,
-      "raw": "第十七条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 17,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 18,
-      "raw": "第十八条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 18,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 19,
-      "raw": "第十九条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 19,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 20,
-      "raw": "第二十条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 20,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 21,
-      "raw": "第二十一条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 21,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
-    {
-      "source_article": 22,
-      "raw": "第二十二条",
-      "target_law": "individual-income-tax-law-2018",
-      "target_article": 22,
-      "kind": "implicit_same_law",
-      "resolved": true,
-      "note": "",
-      "source_suffix": "",
-      "target_suffix": ""
-    },
     {
       "source_article": 22,
       "raw": "第六条",

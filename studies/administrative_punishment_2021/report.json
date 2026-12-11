@@ -1,0 +1,135 @@
+{
+  "document": "administrative-punishment-law-2021",
+  "coverage": {
+    "articles": 86,
+    "norms": 167,
+    "modeled_articles": 42,
+    "open_concept_articles": 65,
+    "kinds": {
+      "definition": 6,
+      "duty": 45,
+      "effect": 18,
+      "liability": 8,
+      "other": 1,
+      "permission": 5,
+      "power": 16,
+      "procedure": 38,
+      "prohibition": 18,
+      "right": 12
+    }
+  },
+  "findings": [],
+  "error_count": 0,
+  "review_candidates": [
+    {
+      "id": "R01",
+      "articles": "44,45,62",
+      "severity": "review",
+      "confidence": "high",
+      "message": "告知、陈述申辩与放弃例外的范围存在歧义：第62条的放弃是否也豁免第44条告知义务。"
+    },
+    {
+      "id": "R02",
+      "articles": "57,58,63,64,65",
+      "severity": "review",
+      "confidence": "high",
+      "message": "听证后重大权益案件应依次经过听证、法制审核、负责人决定；集体讨论与法制审核触发条件不同。"
+    },
+    {
+      "id": "R03",
+      "articles": "30,31,32,33,36,37,38,57",
+      "severity": "review",
+      "confidence": "high",
+      "message": "第57条四分支未显式列出年龄、精神、轻微、无主观过错、时效、新法更轻和无效规则，状态机需先做适用过滤。"
+    },
+    {
+      "id": "R04",
+      "articles": "27,35,57,82",
+      "severity": "review",
+      "confidence": "medium",
+      "message": "第27条与第57条第(四)项均规定涉罪移送，应合并为单一转移；第35条折抵发生在刑事判决后。"
+    },
+    {
+      "id": "R05",
+      "articles": "51,52,53,54,65",
+      "severity": "review",
+      "confidence": "high",
+      "message": "简易程序与普通程序必须分流；不能默认简易程序适用普通程序的全部告知和听证前置。"
+    },
+    {
+      "id": "R06",
+      "articles": "67,68,69,70,71",
+      "severity": "review",
+      "confidence": "medium",
+      "message": "罚缴分离是原则，第68、69条是例外；票据和上缴时限必须串成完整执行链。"
+    },
+    {
+      "id": "R07",
+      "articles": "51,68",
+      "severity": "review",
+      "confidence": "high",
+      "message": "第51条当场决定门槛为公民200元，第68条当场收缴门槛为公民100元，模型不得混用。"
+    },
+    {
+      "id": "R08",
+      "articles": "48,56,61,64,67,71,85",
+      "severity": "review",
+      "confidence": "medium",
+      "message": "第85条仅将2、3、5、7日定义为工作日；15日和90日通常应按日历日处理。"
+    },
+    {
+      "id": "R09",
+      "articles": "29,72",
+      "severity": "review",
+      "confidence": "high",
+      "message": "第29条禁止同一违法两次以上罚款；第72条日3%加处罚款应建模为强制执行措施，而非第二次行政处罚。"
+    },
+    {
+      "id": "R10",
+      "articles": "73",
+      "severity": "review",
+      "confidence": "high",
+      "message": "复议或诉讼原则上不停止执行；仅人身自由处罚可申请暂缓，加处罚款暂停计算，不能建成全局停止执行。"
+    },
+    {
+      "id": "R11",
+      "articles": "38,48",
+      "severity": "review",
+      "confidence": "medium",
+      "message": "第48条只规定已公开决定被变更、撤销或无效后撤回；第38条无效决定的一般通知和执行回转规则不足。"
+    },
+    {
+      "id": "R12",
+      "articles": "43,64",
+      "severity": "review",
+      "confidence": "medium",
+      "message": "第64条听证主持回避仅写直接利害关系，第43条还包括其他可能影响公正执法的关系，需明确是否并入。"
+    },
+    {
+      "id": "R13",
+      "articles": "72",
+      "severity": "review",
+      "confidence": "medium",
+      "message": "第72条偏罚款中心，非罚款义务的执行只概括为其他行政强制执行方式，需要外部《行政强制法》模型。"
+    },
+    {
+      "id": "R14",
+      "articles": "25,26,60",
+      "severity": "review",
+      "confidence": "medium",
+      "message": "管辖协商、协助和办案期限缺少中止、延长或听证占用规则，模型应显式标记未规定。"
+    },
+    {
+      "id": "R15",
+      "articles": "42,76",
+      "severity": "review",
+      "confidence": "medium",
+      "message": "第42条使用行政执法资格，第76条第(五)项使用执法证件，资格与证件不应自动等同。"
+    }
+  ],
+  "conclusion": {
+    "confirmed_mechanical_or_modal_errors": 0,
+    "unresolved_review_candidates": 15,
+    "note": "0 errors means the inventory and modelled rules are internally consistent under the implemented checks; it is not a legal opinion."
+  }
+}

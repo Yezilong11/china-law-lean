@@ -1,0 +1,4028 @@
+{
+  "document": "administrative-punishment-law-2021",
+  "articles": [
+    {
+      "number": 1,
+      "classification": "other",
+      "norms": [
+        {
+          "id": "apl2021-a1-other",
+          "kind": "other",
+          "actor": "立法者",
+          "action": "立法目的：规范设定和实施、保障监督、维护秩序、保护权益",
+          "conditions": [
+            "根据宪法"
+          ],
+          "exceptions": [],
+          "consequence": "",
+          "refs": [],
+          "quote": "第一条　为了规范行政处罚的设定和实施，保障和监督行政机关有效实施行政管理，维护公共利益和社会秩序，保护公民、法人或者其他组织的合法权益，根据宪法，制定本法。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "目的性条款"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 2,
+      "classification": "definition",
+      "norms": [
+        {
+          "id": "apl2021-a2-definition",
+          "kind": "definition",
+          "actor": "立法者",
+          "action": "定义行政处罚：行政机关依法惩戒违反行政管理秩序的主体",
+          "conditions": [
+            "行政机关",
+            "相对人",
+            "违反秩序"
+          ],
+          "exceptions": [],
+          "consequence": "",
+          "refs": [],
+          "quote": "第二条　行政处罚是指行政机关依法对违反行政管理秩序的公民、法人或者其他组织，以减损权益或者增加义务的方式予以惩戒的行为。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "惩戒",
+        "减损权益边界"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 3,
+      "classification": "effect",
+      "norms": [
+        {
+          "id": "apl2021-a3-effect",
+          "kind": "effect",
+          "actor": "立法者",
+          "action": "规定行政处罚设定和实施的适用范围",
+          "conditions": [],
+          "exceptions": [],
+          "consequence": "适用本法",
+          "refs": [],
+          "quote": "第三条　行政处罚的设定和实施，适用本法。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 4,
+      "classification": "duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a4-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "依据法律、法规、规章并按程序实施行政处罚",
+          "conditions": [
+            "违反秩序且应当处罚"
+          ],
+          "exceptions": [
+            "须有规范依据"
+          ],
+          "consequence": "无依据或程序违法可能导致无效或责任",
+          "refs": [
+            38,
+            76
+          ],
+          "quote": "第四条　公民、法人或者其他组织违反行政管理秩序的行为，应当给予行政处罚的，依照本法由法律、法规、规章规定，并由行政机关依照本法规定的程序实施。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a4-procedure",
+          "kind": "procedure",
+          "actor": "行政机关",
+          "action": "依据法律、法规、规章并按程序实施行政处罚",
+          "conditions": [
+            "违反秩序且应当处罚"
+          ],
+          "exceptions": [
+            "须有规范依据"
+          ],
+          "consequence": "无依据或程序违法可能导致无效或责任",
+          "refs": [
+            38,
+            76
+          ],
+          "quote": "第四条　公民、法人或者其他组织违反行政管理秩序的行为，应当给予行政处罚的，依照本法由法律、法规、规章规定，并由行政机关依照本法规定的程序实施。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "应当给予依赖其他规范"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 5,
+      "classification": "duty/prohibition/effect",
+      "norms": [
+        {
+          "id": "apl2021-a5-duty",
+          "kind": "duty",
+          "actor": "设定和实施机关",
+          "action": "公正公开、比例原则；公布处罚规定",
+          "conditions": [
+            "设定",
+            "实施",
+            "作为依据"
+          ],
+          "exceptions": [
+            "未公布不得作为依据"
+          ],
+          "consequence": "无效或责任",
+          "refs": [
+            38,
+            76
+          ],
+          "quote": "第五条　行政处罚遵循公正、公开的原则。\n设定和实施行政处罚必须以事实为依据，与违法行为的事实、性质、情节以及社会危害程度相当。\n对违法行为给予行政处罚的规定必须公布；未经公布的，不得作为行政处罚的依据。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a5-prohibition",
+          "kind": "prohibition",
+          "actor": "设定和实施机关",
+          "action": "公正公开、比例原则；公布处罚规定",
+          "conditions": [
+            "设定",
+            "实施",
+            "作为依据"
+          ],
+          "exceptions": [
+            "未公布不得作为依据"
+          ],
+          "consequence": "无效或责任",
+          "refs": [
+            38,
+            76
+          ],
+          "quote": "第五条　行政处罚遵循公正、公开的原则。\n设定和实施行政处罚必须以事实为依据，与违法行为的事实、性质、情节以及社会危害程度相当。\n对违法行为给予行政处罚的规定必须公布；未经公布的，不得作为行政处罚的依据。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a5-effect",
+          "kind": "effect",
+          "actor": "设定和实施机关",
+          "action": "公正公开、比例原则；公布处罚规定",
+          "conditions": [
+            "设定",
+            "实施",
+            "作为依据"
+          ],
+          "exceptions": [
+            "未公布不得作为依据"
+          ],
+          "consequence": "无效或责任",
+          "refs": [
+            38,
+            76
+          ],
+          "quote": "第五条　行政处罚遵循公正、公开的原则。\n设定和实施行政处罚必须以事实为依据，与违法行为的事实、性质、情节以及社会危害程度相当。\n对违法行为给予行政处罚的规定必须公布；未经公布的，不得作为行政处罚的依据。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "相当",
+        "公正公开"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 6,
+      "classification": "duty",
+      "norms": [
+        {
+          "id": "apl2021-a6-duty",
+          "kind": "duty",
+          "actor": "实施机关",
+          "action": "处罚与教育结合，教育自觉守法",
+          "conditions": [
+            "实施处罚",
+            "纠正违法"
+          ],
+          "exceptions": [],
+          "consequence": "教育",
+          "refs": [],
+          "quote": "第六条　实施行政处罚，纠正违法行为，应当坚持处罚与教育相结合，教育公民、法人或者其他组织自觉守法。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "原则性"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 7,
+      "classification": "right",
+      "norms": [
+        {
+          "id": "apl2021-a7-right",
+          "kind": "right",
+          "actor": "相对人",
+          "action": "陈述申辩、复议诉讼、赔偿请求",
+          "conditions": [
+            "受处罚",
+            "不服",
+            "受损害"
+          ],
+          "exceptions": [
+            "依法"
+          ],
+          "consequence": "救济",
+          "refs": [
+            45,
+            62,
+            73
+          ],
+          "quote": "第七条　公民、法人或者其他组织对行政机关所给予的行政处罚，享有陈述权、申辩权；对行政处罚不服的，有权依法申请行政复议或者提起行政诉讼。\n公民、法人或者其他组织因行政机关违法给予行政处罚受到损害的，有权依法提出赔偿要求。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "依赖外部救济法"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 8,
+      "classification": "duty/prohibition",
+      "norms": [
+        {
+          "id": "apl2021-a8-duty",
+          "kind": "duty",
+          "actor": "相对人、行政机关",
+          "action": "承担民事责任；不得以行政处罚代替刑事处罚",
+          "conditions": [
+            "损害他人",
+            "构成犯罪"
+          ],
+          "exceptions": [],
+          "consequence": "民责或刑责",
+          "refs": [
+            27,
+            35,
+            82
+          ],
+          "quote": "第八条　公民、法人或者其他组织因违法行为受到行政处罚，其违法行为对他人造成损害的，应当依法承担民事责任。\n违法行为构成犯罪，应当依法追究刑事责任的，不得以行政处罚代替刑事处罚。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a8-prohibition",
+          "kind": "prohibition",
+          "actor": "相对人、行政机关",
+          "action": "承担民事责任；不得以行政处罚代替刑事处罚",
+          "conditions": [
+            "损害他人",
+            "构成犯罪"
+          ],
+          "exceptions": [],
+          "consequence": "民责或刑责",
+          "refs": [
+            27,
+            35,
+            82
+          ],
+          "quote": "第八条　公民、法人或者其他组织因违法行为受到行政处罚，其违法行为对他人造成损害的，应当依法承担民事责任。\n违法行为构成犯罪，应当依法追究刑事责任的，不得以行政处罚代替刑事处罚。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "行刑衔接"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 9,
+      "classification": "definition",
+      "norms": [
+        {
+          "id": "apl2021-a9-definition",
+          "kind": "definition",
+          "actor": "立法者",
+          "action": "规定六类行政处罚",
+          "conditions": [],
+          "exceptions": [
+            "法律、行政法规可规定其他"
+          ],
+          "consequence": "",
+          "refs": [],
+          "quote": "第九条　行政处罚的种类：\n（一）警告、通报批评；\n（二）罚款、没收违法所得、没收非法财物；\n（三）暂扣许可证件、降低资质等级、吊销许可证件；\n（四）限制开展生产经营活动、责令停产停业、责令关闭、限制从业；\n（五）行政拘留；\n（六）法律、行政法规规定的其他行政处罚。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 10,
+      "classification": "power/prohibition",
+      "norms": [
+        {
+          "id": "apl2021-a10-power",
+          "kind": "power",
+          "actor": "法律",
+          "action": "设定各种处罚；限制人身自由只能由法律设定",
+          "conditions": [],
+          "exceptions": [],
+          "consequence": "限制人身自由",
+          "refs": [
+            18
+          ],
+          "quote": "第十条　法律可以设定各种行政处罚。\n限制人身自由的行政处罚，只能由法律设定。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a10-prohibition",
+          "kind": "prohibition",
+          "actor": "法律",
+          "action": "设定各种处罚；限制人身自由只能由法律设定",
+          "conditions": [],
+          "exceptions": [],
+          "consequence": "限制人身自由",
+          "refs": [
+            18
+          ],
+          "quote": "第十条　法律可以设定各种行政处罚。\n限制人身自由的行政处罚，只能由法律设定。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 11,
+      "classification": "power/duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a11-power",
+          "kind": "power",
+          "actor": "行政法规",
+          "action": "除人身自由外设定；具体或补充设定",
+          "conditions": [
+            "法律已规定须在行为、种类、幅度内",
+            "未规定可补充"
+          ],
+          "exceptions": [
+            "补充须听证论证、书面说明、备案说明"
+          ],
+          "consequence": "",
+          "refs": [
+            16
+          ],
+          "quote": "第十一条　行政法规可以设定除限制人身自由以外的行政处罚。\n法律对违法行为已经作出行政处罚规定，行政法规需要作出具体规定的，必须在法律规定的给予行政处罚的行为、种类和幅度的范围内规定。\n法律对违法行为未作出行政处罚规定，行政法规为实施法律，可以补充设定行政处罚。拟补充设定行政处罚的，应当通过听证会、论证会等形式广泛听取意见，并向制定机关作出书面说明。行政法规报送备案时，应当说明补充设定行政处罚的情况。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a11-duty",
+          "kind": "duty",
+          "actor": "行政法规",
+          "action": "除人身自由外设定；具体或补充设定",
+          "conditions": [
+            "法律已规定须在行为、种类、幅度内",
+            "未规定可补充"
+          ],
+          "exceptions": [
+            "补充须听证论证、书面说明、备案说明"
+          ],
+          "consequence": "",
+          "refs": [
+            16
+          ],
+          "quote": "第十一条　行政法规可以设定除限制人身自由以外的行政处罚。\n法律对违法行为已经作出行政处罚规定，行政法规需要作出具体规定的，必须在法律规定的给予行政处罚的行为、种类和幅度的范围内规定。\n法律对违法行为未作出行政处罚规定，行政法规为实施法律，可以补充设定行政处罚。拟补充设定行政处罚的，应当通过听证会、论证会等形式广泛听取意见，并向制定机关作出书面说明。行政法规报送备案时，应当说明补充设定行政处罚的情况。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a11-procedure",
+          "kind": "procedure",
+          "actor": "行政法规",
+          "action": "除人身自由外设定；具体或补充设定",
+          "conditions": [
+            "法律已规定须在行为、种类、幅度内",
+            "未规定可补充"
+          ],
+          "exceptions": [
+            "补充须听证论证、书面说明、备案说明"
+          ],
+          "consequence": "",
+          "refs": [
+            16
+          ],
+          "quote": "第十一条　行政法规可以设定除限制人身自由以外的行政处罚。\n法律对违法行为已经作出行政处罚规定，行政法规需要作出具体规定的，必须在法律规定的给予行政处罚的行为、种类和幅度的范围内规定。\n法律对违法行为未作出行政处罚规定，行政法规为实施法律，可以补充设定行政处罚。拟补充设定行政处罚的，应当通过听证会、论证会等形式广泛听取意见，并向制定机关作出书面说明。行政法规报送备案时，应当说明补充设定行政处罚的情况。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "实施法律",
+        "范围"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 12,
+      "classification": "power/duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a12-power",
+          "kind": "power",
+          "actor": "地方性法规",
+          "action": "除人身自由、吊销营业执照外设定；具体或补充设定",
+          "conditions": [
+            "法律或行政法规已规定须在范围内",
+            "未规定可补充"
+          ],
+          "exceptions": [
+            "补充须听证论证、书面说明、备案说明"
+          ],
+          "consequence": "",
+          "refs": [
+            16
+          ],
+          "quote": "第十二条　地方性法规可以设定除限制人身自由、吊销营业执照以外的行政处罚。\n法律、行政法规对违法行为已经作出行政处罚规定，地方性法规需要作出具体规定的，必须在法律、行政法规规定的给予行政处罚的行为、种类和幅度的范围内规定。\n法律、行政法规对违法行为未作出行政处罚规定，地方性法规为实施法律、行政法规，可以补充设定行政处罚。拟补充设定行政处罚的，应当通过听证会、论证会等形式广泛听取意见，并向制定机关作出书面说明。地方性法规报送备案时，应当说明补充设定行政处罚的情况。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a12-duty",
+          "kind": "duty",
+          "actor": "地方性法规",
+          "action": "除人身自由、吊销营业执照外设定；具体或补充设定",
+          "conditions": [
+            "法律或行政法规已规定须在范围内",
+            "未规定可补充"
+          ],
+          "exceptions": [
+            "补充须听证论证、书面说明、备案说明"
+          ],
+          "consequence": "",
+          "refs": [
+            16
+          ],
+          "quote": "第十二条　地方性法规可以设定除限制人身自由、吊销营业执照以外的行政处罚。\n法律、行政法规对违法行为已经作出行政处罚规定，地方性法规需要作出具体规定的，必须在法律、行政法规规定的给予行政处罚的行为、种类和幅度的范围内规定。\n法律、行政法规对违法行为未作出行政处罚规定，地方性法规为实施法律、行政法规，可以补充设定行政处罚。拟补充设定行政处罚的，应当通过听证会、论证会等形式广泛听取意见，并向制定机关作出书面说明。地方性法规报送备案时，应当说明补充设定行政处罚的情况。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a12-procedure",
+          "kind": "procedure",
+          "actor": "地方性法规",
+          "action": "除人身自由、吊销营业执照外设定；具体或补充设定",
+          "conditions": [
+            "法律或行政法规已规定须在范围内",
+            "未规定可补充"
+          ],
+          "exceptions": [
+            "补充须听证论证、书面说明、备案说明"
+          ],
+          "consequence": "",
+          "refs": [
+            16
+          ],
+          "quote": "第十二条　地方性法规可以设定除限制人身自由、吊销营业执照以外的行政处罚。\n法律、行政法规对违法行为已经作出行政处罚规定，地方性法规需要作出具体规定的，必须在法律、行政法规规定的给予行政处罚的行为、种类和幅度的范围内规定。\n法律、行政法规对违法行为未作出行政处罚规定，地方性法规为实施法律、行政法规，可以补充设定行政处罚。拟补充设定行政处罚的，应当通过听证会、论证会等形式广泛听取意见，并向制定机关作出书面说明。地方性法规报送备案时，应当说明补充设定行政处罚的情况。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "实施法律",
+        "范围"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 13,
+      "classification": "power",
+      "norms": [
+        {
+          "id": "apl2021-a13-power",
+          "kind": "power",
+          "actor": "部门规章",
+          "action": "具体规定；无法律或行政法规时设定警告、通报批评或一定罚款",
+          "conditions": [
+            "范围内",
+            "尚未制定法律或行政法规"
+          ],
+          "exceptions": [
+            "罚款限额由国务院规定"
+          ],
+          "consequence": "",
+          "refs": [
+            14,
+            16
+          ],
+          "quote": "第十三条　国务院部门规章可以在法律、行政法规规定的给予行政处罚的行为、种类和幅度的范围内作出具体规定。\n尚未制定法律、行政法规的，国务院部门规章对违反行政管理秩序的行为，可以设定警告、通报批评或者一定数额罚款的行政处罚。罚款的限额由国务院规定。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "一定数额"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 14,
+      "classification": "power",
+      "norms": [
+        {
+          "id": "apl2021-a14-power",
+          "kind": "power",
+          "actor": "地方政府规章",
+          "action": "具体规定；无法律或法规时设定警告、通报批评或一定罚款",
+          "conditions": [
+            "范围内",
+            "尚未制定法律或法规"
+          ],
+          "exceptions": [
+            "限额由省级人大常委会规定"
+          ],
+          "consequence": "",
+          "refs": [
+            13,
+            16
+          ],
+          "quote": "第十四条　地方政府规章可以在法律、法规规定的给予行政处罚的行为、种类和幅度的范围内作出具体规定。\n尚未制定法律、法规的，地方政府规章对违反行政管理秩序的行为，可以设定警告、通报批评或者一定数额罚款的行政处罚。罚款的限额由省、自治区、直辖市人民代表大会常务委员会规定。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "一定数额"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 15,
+      "classification": "duty",
+      "norms": [
+        {
+          "id": "apl2021-a15-duty",
+          "kind": "duty",
+          "actor": "国务院部门、省级政府及有关部门",
+          "action": "定期评估并提出修改或废止建议",
+          "conditions": [
+            "定期",
+            "处罚不适当"
+          ],
+          "exceptions": [],
+          "consequence": "建议",
+          "refs": [],
+          "quote": "第十五条　国务院部门和省、自治区、直辖市人民政府及其有关部门应当定期组织评估行政处罚的实施情况和必要性，对不适当的行政处罚事项及种类、罚款数额等，应当提出修改或者废止的建议。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "定期",
+        "不适当"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 16,
+      "classification": "prohibition",
+      "norms": [
+        {
+          "id": "apl2021-a16-prohibition",
+          "kind": "prohibition",
+          "actor": "其他规范性文件制定主体",
+          "action": "不得设定行政处罚",
+          "conditions": [
+            "非法律、法规、规章"
+          ],
+          "exceptions": [],
+          "consequence": "",
+          "refs": [
+            9,
+            14
+          ],
+          "quote": "第十六条　除法律、法规、规章外，其他规范性文件不得设定行政处罚。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 17,
+      "classification": "duty/power",
+      "norms": [
+        {
+          "id": "apl2021-a17-duty",
+          "kind": "duty",
+          "actor": "有处罚权行政机关",
+          "action": "在法定职权范围内实施行政处罚",
+          "conditions": [
+            "具有处罚权"
+          ],
+          "exceptions": [],
+          "consequence": "无主体资格可能导致无效",
+          "refs": [
+            38
+          ],
+          "quote": "第十七条　行政处罚由具有行政处罚权的行政机关在法定职权范围内实施。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a17-power",
+          "kind": "power",
+          "actor": "有处罚权行政机关",
+          "action": "在法定职权范围内实施行政处罚",
+          "conditions": [
+            "具有处罚权"
+          ],
+          "exceptions": [],
+          "consequence": "无主体资格可能导致无效",
+          "refs": [
+            38
+          ],
+          "quote": "第十七条　行政处罚由具有行政处罚权的行政机关在法定职权范围内实施。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 18,
+      "classification": "power/prohibition",
+      "norms": [
+        {
+          "id": "apl2021-a18-power",
+          "kind": "power",
+          "actor": "国务院、省级政府",
+          "action": "决定集中处罚权；人身自由权仅由公安机关和法定其他机关行使",
+          "conditions": [
+            "有权机关决定"
+          ],
+          "exceptions": [
+            "法律规定的其他机关"
+          ],
+          "consequence": "",
+          "refs": [
+            10,
+            17
+          ],
+          "quote": "第十八条　国家在城市管理、市场监管、生态环境、文化市场、交通运输、应急管理、农业等领域推行建立综合行政执法制度，相对集中行政处罚权。\n国务院或者省、自治区、直辖市人民政府可以决定一个行政机关行使有关行政机关的行政处罚权。\n限制人身自由的行政处罚权只能由公安机关和法律规定的其他机关行使。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a18-prohibition",
+          "kind": "prohibition",
+          "actor": "国务院、省级政府",
+          "action": "决定集中处罚权；人身自由权仅由公安机关和法定其他机关行使",
+          "conditions": [
+            "有权机关决定"
+          ],
+          "exceptions": [
+            "法律规定的其他机关"
+          ],
+          "consequence": "",
+          "refs": [
+            10,
+            17
+          ],
+          "quote": "第十八条　国家在城市管理、市场监管、生态环境、文化市场、交通运输、应急管理、农业等领域推行建立综合行政执法制度，相对集中行政处罚权。\n国务院或者省、自治区、直辖市人民政府可以决定一个行政机关行使有关行政机关的行政处罚权。\n限制人身自由的行政处罚权只能由公安机关和法律规定的其他机关行使。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "集中权限边界"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 19,
+      "classification": "power",
+      "norms": [
+        {
+          "id": "apl2021-a19-power",
+          "kind": "power",
+          "actor": "法律法规授权组织",
+          "action": "在法定授权范围内实施行政处罚",
+          "conditions": [
+            "授权",
+            "管理公共事务职能"
+          ],
+          "exceptions": [],
+          "consequence": "",
+          "refs": [
+            17
+          ],
+          "quote": "第十九条　法律、法规授权的具有管理公共事务职能的组织可以在法定授权范围内实施行政处罚。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "授权范围"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 20,
+      "classification": "power/duty/prohibition/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a20-power",
+          "kind": "power",
+          "actor": "行政机关、受委托组织",
+          "action": "书面委托；公布委托书；监督担责；以委托机关名义实施",
+          "conditions": [
+            "法律、法规、规章规定",
+            "法定权限",
+            "符合第21条"
+          ],
+          "exceptions": [
+            "不得委托个人或其他组织",
+            "不得再委托"
+          ],
+          "consequence": "委托机关承担法律责任",
+          "refs": [
+            21,
+            76
+          ],
+          "quote": "第二十条　行政机关依照法律、法规、规章的规定，可以在其法定权限内书面委托符合本法第二十一条规定条件的组织实施行政处罚。行政机关不得委托其他组织或者个人实施行政处罚。\n委托书应当载明委托的具体事项、权限、期限等内容。委托行政机关和受委托组织应当将委托书向社会公布。\n委托行政机关对受委托组织实施行政处罚的行为应当负责监督，并对该行为的后果承担法律责任。\n受委托组织在委托范围内，以委托行政机关名义实施行政处罚；不得再委托其他组织或者个人实施行政处罚。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a20-duty",
+          "kind": "duty",
+          "actor": "行政机关、受委托组织",
+          "action": "书面委托；公布委托书；监督担责；以委托机关名义实施",
+          "conditions": [
+            "法律、法规、规章规定",
+            "法定权限",
+            "符合第21条"
+          ],
+          "exceptions": [
+            "不得委托个人或其他组织",
+            "不得再委托"
+          ],
+          "consequence": "委托机关承担法律责任",
+          "refs": [
+            21,
+            76
+          ],
+          "quote": "第二十条　行政机关依照法律、法规、规章的规定，可以在其法定权限内书面委托符合本法第二十一条规定条件的组织实施行政处罚。行政机关不得委托其他组织或者个人实施行政处罚。\n委托书应当载明委托的具体事项、权限、期限等内容。委托行政机关和受委托组织应当将委托书向社会公布。\n委托行政机关对受委托组织实施行政处罚的行为应当负责监督，并对该行为的后果承担法律责任。\n受委托组织在委托范围内，以委托行政机关名义实施行政处罚；不得再委托其他组织或者个人实施行政处罚。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a20-prohibition",
+          "kind": "prohibition",
+          "actor": "行政机关、受委托组织",
+          "action": "书面委托；公布委托书；监督担责；以委托机关名义实施",
+          "conditions": [
+            "法律、法规、规章规定",
+            "法定权限",
+            "符合第21条"
+          ],
+          "exceptions": [
+            "不得委托个人或其他组织",
+            "不得再委托"
+          ],
+          "consequence": "委托机关承担法律责任",
+          "refs": [
+            21,
+            76
+          ],
+          "quote": "第二十条　行政机关依照法律、法规、规章的规定，可以在其法定权限内书面委托符合本法第二十一条规定条件的组织实施行政处罚。行政机关不得委托其他组织或者个人实施行政处罚。\n委托书应当载明委托的具体事项、权限、期限等内容。委托行政机关和受委托组织应当将委托书向社会公布。\n委托行政机关对受委托组织实施行政处罚的行为应当负责监督，并对该行为的后果承担法律责任。\n受委托组织在委托范围内，以委托行政机关名义实施行政处罚；不得再委托其他组织或者个人实施行政处罚。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a20-procedure",
+          "kind": "procedure",
+          "actor": "行政机关、受委托组织",
+          "action": "书面委托；公布委托书；监督担责；以委托机关名义实施",
+          "conditions": [
+            "法律、法规、规章规定",
+            "法定权限",
+            "符合第21条"
+          ],
+          "exceptions": [
+            "不得委托个人或其他组织",
+            "不得再委托"
+          ],
+          "consequence": "委托机关承担法律责任",
+          "refs": [
+            21,
+            76
+          ],
+          "quote": "第二十条　行政机关依照法律、法规、规章的规定，可以在其法定权限内书面委托符合本法第二十一条规定条件的组织实施行政处罚。行政机关不得委托其他组织或者个人实施行政处罚。\n委托书应当载明委托的具体事项、权限、期限等内容。委托行政机关和受委托组织应当将委托书向社会公布。\n委托行政机关对受委托组织实施行政处罚的行为应当负责监督，并对该行为的后果承担法律责任。\n受委托组织在委托范围内，以委托行政机关名义实施行政处罚；不得再委托其他组织或者个人实施行政处罚。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "负责监督"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 21,
+      "classification": "duty/definition",
+      "norms": [
+        {
+          "id": "apl2021-a21-duty",
+          "kind": "duty",
+          "actor": "受委托组织",
+          "action": "符合成立、职能、人员资格、技术能力条件",
+          "conditions": [
+            "接受委托"
+          ],
+          "exceptions": [
+            "需要技术检查或鉴定时须有条件"
+          ],
+          "consequence": "不符合则委托违法",
+          "refs": [
+            20
+          ],
+          "quote": "第二十一条　受委托组织必须符合以下条件：\n（一）依法成立并具有管理公共事务职能；\n（二）有熟悉有关法律、法规、规章和业务并取得行政执法资格的工作人员；\n（三）需要进行技术检查或者技术鉴定的，应当有条件组织进行相应的技术检查或者技术鉴定。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a21-definition",
+          "kind": "definition",
+          "actor": "受委托组织",
+          "action": "符合成立、职能、人员资格、技术能力条件",
+          "conditions": [
+            "接受委托"
+          ],
+          "exceptions": [
+            "需要技术检查或鉴定时须有条件"
+          ],
+          "consequence": "不符合则委托违法",
+          "refs": [
+            20
+          ],
+          "quote": "第二十一条　受委托组织必须符合以下条件：\n（一）依法成立并具有管理公共事务职能；\n（二）有熟悉有关法律、法规、规章和业务并取得行政执法资格的工作人员；\n（三）需要进行技术检查或者技术鉴定的，应当有条件组织进行相应的技术检查或者技术鉴定。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "有条件"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 22,
+      "classification": "procedure",
+      "norms": [
+        {
+          "id": "apl2021-a22-procedure",
+          "kind": "procedure",
+          "actor": "违法行为发生地行政机关",
+          "action": "管辖",
+          "conditions": [
+            "违法发生地"
+          ],
+          "exceptions": [
+            "法律、行政法规、部门规章另定"
+          ],
+          "consequence": "",
+          "refs": [
+            23,
+            25
+          ],
+          "quote": "第二十二条　行政处罚由违法行为发生地的行政机关管辖。法律、行政法规、部门规章另有规定的，从其规定。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 23,
+      "classification": "procedure",
+      "norms": [
+        {
+          "id": "apl2021-a23-procedure",
+          "kind": "procedure",
+          "actor": "县级以上地方有处罚权行政机关",
+          "action": "管辖",
+          "conditions": [
+            "县级以上"
+          ],
+          "exceptions": [
+            "法律、行政法规另定"
+          ],
+          "consequence": "",
+          "refs": [
+            22
+          ],
+          "quote": "第二十三条　行政处罚由县级以上地方人民政府具有行政处罚权的行政机关管辖。法律、行政法规另有规定的，从其规定。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 24,
+      "classification": "power/duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a24-power",
+          "kind": "power",
+          "actor": "省级政府、承接机关、有关政府",
+          "action": "决定县级权限交由乡镇或街道；承接机关按范围程序实施；监督协调",
+          "conditions": [
+            "基层迫切需要",
+            "能够有效承接"
+          ],
+          "exceptions": [
+            "决定公布",
+            "定期评估"
+          ],
+          "consequence": "",
+          "refs": [
+            17,
+            38,
+            76
+          ],
+          "quote": "第二十四条　省、自治区、直辖市根据当地实际情况，可以决定将基层管理迫切需要的县级人民政府部门的行政处罚权交由能够有效承接的乡镇人民政府、街道办事处行使，并定期组织评估。决定应当公布。\n承接行政处罚权的乡镇人民政府、街道办事处应当加强执法能力建设，按照规定范围、依照法定程序实施行政处罚。\n有关地方人民政府及其部门应当加强组织协调、业务指导、执法监督，建立健全行政处罚协调配合机制，完善评议、考核制度。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a24-duty",
+          "kind": "duty",
+          "actor": "省级政府、承接机关、有关政府",
+          "action": "决定县级权限交由乡镇或街道；承接机关按范围程序实施；监督协调",
+          "conditions": [
+            "基层迫切需要",
+            "能够有效承接"
+          ],
+          "exceptions": [
+            "决定公布",
+            "定期评估"
+          ],
+          "consequence": "",
+          "refs": [
+            17,
+            38,
+            76
+          ],
+          "quote": "第二十四条　省、自治区、直辖市根据当地实际情况，可以决定将基层管理迫切需要的县级人民政府部门的行政处罚权交由能够有效承接的乡镇人民政府、街道办事处行使，并定期组织评估。决定应当公布。\n承接行政处罚权的乡镇人民政府、街道办事处应当加强执法能力建设，按照规定范围、依照法定程序实施行政处罚。\n有关地方人民政府及其部门应当加强组织协调、业务指导、执法监督，建立健全行政处罚协调配合机制，完善评议、考核制度。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a24-procedure",
+          "kind": "procedure",
+          "actor": "省级政府、承接机关、有关政府",
+          "action": "决定县级权限交由乡镇或街道；承接机关按范围程序实施；监督协调",
+          "conditions": [
+            "基层迫切需要",
+            "能够有效承接"
+          ],
+          "exceptions": [
+            "决定公布",
+            "定期评估"
+          ],
+          "consequence": "",
+          "refs": [
+            17,
+            38,
+            76
+          ],
+          "quote": "第二十四条　省、自治区、直辖市根据当地实际情况，可以决定将基层管理迫切需要的县级人民政府部门的行政处罚权交由能够有效承接的乡镇人民政府、街道办事处行使，并定期组织评估。决定应当公布。\n承接行政处罚权的乡镇人民政府、街道办事处应当加强执法能力建设，按照规定范围、依照法定程序实施行政处罚。\n有关地方人民政府及其部门应当加强组织协调、业务指导、执法监督，建立健全行政处罚协调配合机制，完善评议、考核制度。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "迫切需要",
+        "有效承接",
+        "定期"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 25,
+      "classification": "procedure",
+      "norms": [
+        {
+          "id": "apl2021-a25-procedure",
+          "kind": "procedure",
+          "actor": "最先立案机关、共同上一级机关",
+          "action": "管辖；争议协商或指定",
+          "conditions": [
+            "多机关有管辖权",
+            "管辖争议"
+          ],
+          "exceptions": [
+            "可直接指定"
+          ],
+          "consequence": "",
+          "refs": [
+            22,
+            23
+          ],
+          "quote": "第二十五条　两个以上行政机关都有管辖权的，由最先立案的行政机关管辖。\n对管辖发生争议的，应当协商解决，协商不成的，报请共同的上一级行政机关指定管辖；也可以直接由共同的上一级行政机关指定管辖。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "无协商期限"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 26,
+      "classification": "power/duty",
+      "norms": [
+        {
+          "id": "apl2021-a26-power",
+          "kind": "power",
+          "actor": "行政机关、被请求机关",
+          "action": "请求协助；依法予以协助",
+          "conditions": [
+            "实施需要",
+            "属于被请求机关职权"
+          ],
+          "exceptions": [],
+          "consequence": "",
+          "refs": [],
+          "quote": "第二十六条　行政机关因实施行政处罚的需要，可以向有关机关提出协助请求。协助事项属于被请求机关职权范围内的，应当依法予以协助。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a26-duty",
+          "kind": "duty",
+          "actor": "行政机关、被请求机关",
+          "action": "请求协助；依法予以协助",
+          "conditions": [
+            "实施需要",
+            "属于被请求机关职权"
+          ],
+          "exceptions": [],
+          "consequence": "",
+          "refs": [],
+          "quote": "第二十六条　行政机关因实施行政处罚的需要，可以向有关机关提出协助请求。协助事项属于被请求机关职权范围内的，应当依法予以协助。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "无拒绝或期限规则"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 27,
+      "classification": "duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a27-duty",
+          "kind": "duty",
+          "actor": "行政机关、司法机关",
+          "action": "涉嫌犯罪移送；不追刑责或免刑但应处罚的回移；建立衔接机制",
+          "conditions": [
+            "涉嫌犯罪",
+            "依法不追刑责或免刑但应处罚"
+          ],
+          "exceptions": [],
+          "consequence": "第82条责任",
+          "refs": [
+            8,
+            35,
+            82
+          ],
+          "quote": "第二十七条　违法行为涉嫌犯罪的，行政机关应当及时将案件移送司法机关，依法追究刑事责任。对依法不需要追究刑事责任或者免予刑事处罚，但应当给予行政处罚的，司法机关应当及时将案件移送有关行政机关。\n行政处罚实施机关与司法机关之间应当加强协调配合，建立健全案件移送制度，加强证据材料移交、接收衔接，完善案件处理信息通报机制。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a27-procedure",
+          "kind": "procedure",
+          "actor": "行政机关、司法机关",
+          "action": "涉嫌犯罪移送；不追刑责或免刑但应处罚的回移；建立衔接机制",
+          "conditions": [
+            "涉嫌犯罪",
+            "依法不追刑责或免刑但应处罚"
+          ],
+          "exceptions": [],
+          "consequence": "第82条责任",
+          "refs": [
+            8,
+            35,
+            82
+          ],
+          "quote": "第二十七条　违法行为涉嫌犯罪的，行政机关应当及时将案件移送司法机关，依法追究刑事责任。对依法不需要追究刑事责任或者免予刑事处罚，但应当给予行政处罚的，司法机关应当及时将案件移送有关行政机关。\n行政处罚实施机关与司法机关之间应当加强协调配合，建立健全案件移送制度，加强证据材料移交、接收衔接，完善案件处理信息通报机制。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "及时"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 28,
+      "classification": "duty/definition/effect",
+      "norms": [
+        {
+          "id": "apl2021-a28-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "责令改正或限期改正；没收违法所得",
+          "conditions": [
+            "实施处罚",
+            "有违法所得"
+          ],
+          "exceptions": [
+            "依法退赔",
+            "计算另有规定"
+          ],
+          "consequence": "没收",
+          "refs": [],
+          "quote": "第二十八条　行政机关实施行政处罚时，应当责令当事人改正或者限期改正违法行为。\n当事人有违法所得，除依法应当退赔的外，应当予以没收。违法所得是指实施违法行为所取得的款项。法律、行政法规、部门规章对违法所得的计算另有规定的，从其规定。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a28-definition",
+          "kind": "definition",
+          "actor": "行政机关",
+          "action": "责令改正或限期改正；没收违法所得",
+          "conditions": [
+            "实施处罚",
+            "有违法所得"
+          ],
+          "exceptions": [
+            "依法退赔",
+            "计算另有规定"
+          ],
+          "consequence": "没收",
+          "refs": [],
+          "quote": "第二十八条　行政机关实施行政处罚时，应当责令当事人改正或者限期改正违法行为。\n当事人有违法所得，除依法应当退赔的外，应当予以没收。违法所得是指实施违法行为所取得的款项。法律、行政法规、部门规章对违法所得的计算另有规定的，从其规定。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a28-effect",
+          "kind": "effect",
+          "actor": "行政机关",
+          "action": "责令改正或限期改正；没收违法所得",
+          "conditions": [
+            "实施处罚",
+            "有违法所得"
+          ],
+          "exceptions": [
+            "依法退赔",
+            "计算另有规定"
+          ],
+          "consequence": "没收",
+          "refs": [],
+          "quote": "第二十八条　行政机关实施行政处罚时，应当责令当事人改正或者限期改正违法行为。\n当事人有违法所得，除依法应当退赔的外，应当予以没收。违法所得是指实施违法行为所取得的款项。法律、行政法规、部门规章对违法所得的计算另有规定的，从其规定。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "违法所得计算"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 29,
+      "classification": "prohibition/effect",
+      "norms": [
+        {
+          "id": "apl2021-a29-prohibition",
+          "kind": "prohibition",
+          "actor": "行政机关",
+          "action": "同一违法行为不得两次以上罚款；多规范按高额罚款",
+          "conditions": [
+            "同一违法行为"
+          ],
+          "exceptions": [],
+          "consequence": "按高者处罚",
+          "refs": [],
+          "quote": "第二十九条　对当事人的同一个违法行为，不得给予两次以上罚款的行政处罚。同一个违法行为违反多个法律规范应当给予罚款处罚的，按照罚款数额高的规定处罚。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a29-effect",
+          "kind": "effect",
+          "actor": "行政机关",
+          "action": "同一违法行为不得两次以上罚款；多规范按高额罚款",
+          "conditions": [
+            "同一违法行为"
+          ],
+          "exceptions": [],
+          "consequence": "按高者处罚",
+          "refs": [],
+          "quote": "第二十九条　对当事人的同一个违法行为，不得给予两次以上罚款的行政处罚。同一个违法行为违反多个法律规范应当给予罚款处罚的，按照罚款数额高的规定处罚。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "同一违法行为"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 30,
+      "classification": "effect",
+      "norms": [
+        {
+          "id": "apl2021-a30-effect",
+          "kind": "effect",
+          "actor": "行政机关",
+          "action": "不满14周岁不罚并责令监护人管教；14至18周岁从轻或减轻",
+          "conditions": [
+            "年龄"
+          ],
+          "exceptions": [],
+          "consequence": "不罚或从轻减轻",
+          "refs": [
+            33
+          ],
+          "quote": "第三十条　不满十四周岁的未成年人有违法行为的，不予行政处罚，责令监护人加以管教；已满十四周岁不满十八周岁的未成年人有违法行为的，应当从轻或者减轻行政处罚。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 31,
+      "classification": "effect",
+      "norms": [
+        {
+          "id": "apl2021-a31-effect",
+          "kind": "effect",
+          "actor": "行政机关",
+          "action": "不能辨认或控制时不罚并看管治疗；间歇性正常时罚；尚未完全丧失可从轻减轻",
+          "conditions": [
+            "行为时精神状态"
+          ],
+          "exceptions": [],
+          "consequence": "不罚或从轻减轻",
+          "refs": [],
+          "quote": "第三十一条　精神病人、智力残疾人在不能辨认或者不能控制自己行为时有违法行为的，不予行政处罚，但应当责令其监护人严加看管和治疗。间歇性精神病人在精神正常时有违法行为的，应当给予行政处罚。尚未完全丧失辨认或者控制自己行为能力的精神病人、智力残疾人有违法行为的，可以从轻或者减轻行政处罚。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "医学与辨认控制标准"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 32,
+      "classification": "effect",
+      "norms": [
+        {
+          "id": "apl2021-a32-effect",
+          "kind": "effect",
+          "actor": "行政机关",
+          "action": "五类情形应当从轻或减轻",
+          "conditions": [
+            "消除或减轻危害",
+            "被胁迫诱骗",
+            "主动供述",
+            "立功",
+            "其他规定"
+          ],
+          "exceptions": [
+            "其他法律、法规、规章"
+          ],
+          "consequence": "从轻或减轻",
+          "refs": [],
+          "quote": "第三十二条　当事人有下列情形之一，应当从轻或者减轻行政处罚：\n（一）主动消除或者减轻违法行为危害后果的；\n（二）受他人胁迫或者诱骗实施违法行为的；\n（三）主动供述行政机关尚未掌握的违法行为的；\n（四）配合行政机关查处违法行为有立功表现的；\n（五）法律、法规、规章规定其他应当从轻或者减轻行政处罚的。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "立功",
+        "尚未掌握"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 33,
+      "classification": "effect/permission/duty",
+      "norms": [
+        {
+          "id": "apl2021-a33-effect",
+          "kind": "effect",
+          "actor": "行政机关",
+          "action": "轻微及时改正无危害不罚；初次轻微可不予；无主观过错不罚；不予处罚时教育",
+          "conditions": [
+            "各款条件"
+          ],
+          "exceptions": [
+            "法律、行政法规另有规定"
+          ],
+          "consequence": "不罚并教育",
+          "refs": [
+            30,
+            57
+          ],
+          "quote": "第三十三条　违法行为轻微并及时改正，没有造成危害后果的，不予行政处罚。初次违法且危害后果轻微并及时改正的，可以不予行政处罚。\n当事人有证据足以证明没有主观过错的，不予行政处罚。法律、行政法规另有规定的，从其规定。\n对当事人的违法行为依法不予行政处罚的，行政机关应当对当事人进行教育。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a33-permission",
+          "kind": "permission",
+          "actor": "行政机关",
+          "action": "轻微及时改正无危害不罚；初次轻微可不予；无主观过错不罚；不予处罚时教育",
+          "conditions": [
+            "各款条件"
+          ],
+          "exceptions": [
+            "法律、行政法规另有规定"
+          ],
+          "consequence": "不罚并教育",
+          "refs": [
+            30,
+            57
+          ],
+          "quote": "第三十三条　违法行为轻微并及时改正，没有造成危害后果的，不予行政处罚。初次违法且危害后果轻微并及时改正的，可以不予行政处罚。\n当事人有证据足以证明没有主观过错的，不予行政处罚。法律、行政法规另有规定的，从其规定。\n对当事人的违法行为依法不予行政处罚的，行政机关应当对当事人进行教育。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a33-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "轻微及时改正无危害不罚；初次轻微可不予；无主观过错不罚；不予处罚时教育",
+          "conditions": [
+            "各款条件"
+          ],
+          "exceptions": [
+            "法律、行政法规另有规定"
+          ],
+          "consequence": "不罚并教育",
+          "refs": [
+            30,
+            57
+          ],
+          "quote": "第三十三条　违法行为轻微并及时改正，没有造成危害后果的，不予行政处罚。初次违法且危害后果轻微并及时改正的，可以不予行政处罚。\n当事人有证据足以证明没有主观过错的，不予行政处罚。法律、行政法规另有规定的，从其规定。\n对当事人的违法行为依法不予行政处罚的，行政机关应当对当事人进行教育。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "轻微",
+        "主观过错"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 34,
+      "classification": "power/duty",
+      "norms": [
+        {
+          "id": "apl2021-a34-power",
+          "kind": "power",
+          "actor": "行政机关",
+          "action": "依法制定裁量基准并公布",
+          "conditions": [
+            "依法"
+          ],
+          "exceptions": [],
+          "consequence": "公布",
+          "refs": [
+            5
+          ],
+          "quote": "第三十四条　行政机关可以依法制定行政处罚裁量基准，规范行使行政处罚裁量权。行政处罚裁量基准应当向社会公布。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a34-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "依法制定裁量基准并公布",
+          "conditions": [
+            "依法"
+          ],
+          "exceptions": [],
+          "consequence": "公布",
+          "refs": [
+            5
+          ],
+          "quote": "第三十四条　行政机关可以依法制定行政处罚裁量基准，规范行使行政处罚裁量权。行政处罚裁量基准应当向社会公布。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "裁量基准效力"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 35,
+      "classification": "effect",
+      "norms": [
+        {
+          "id": "apl2021-a35-effect",
+          "kind": "effect",
+          "actor": "行政机关",
+          "action": "拘留折抵刑期；罚款折抵罚金；尚未罚款不再罚",
+          "conditions": [
+            "构成犯罪并判拘役、有期徒刑或罚金"
+          ],
+          "exceptions": [],
+          "consequence": "折抵或不再罚",
+          "refs": [
+            8,
+            27
+          ],
+          "quote": "第三十五条　违法行为构成犯罪，人民法院判处拘役或者有期徒刑时，行政机关已经给予当事人行政拘留的，应当依法折抵相应刑期。\n违法行为构成犯罪，人民法院判处罚金时，行政机关已经给予当事人罚款的，应当折抵相应罚金；行政机关尚未给予当事人罚款的，不再给予罚款。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 36,
+      "classification": "effect",
+      "norms": [
+        {
+          "id": "apl2021-a36-effect",
+          "kind": "effect",
+          "actor": "行政机关",
+          "action": "二年或五年时效不再处罚；从发生或行为终了起算",
+          "conditions": [
+            "未被发现",
+            "生命健康或金融安全且有危害后果为五年"
+          ],
+          "exceptions": [
+            "法律另有规定"
+          ],
+          "consequence": "不再处罚",
+          "refs": [],
+          "quote": "第三十六条　违法行为在二年内未被发现的，不再给予行政处罚；涉及公民生命健康安全、金融安全且有危害后果的，上述期限延长至五年。法律另有规定的除外。\n前款规定的期限，从违法行为发生之日起计算；违法行为有连续或者继续状态的，从行为终了之日起计算。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "发现",
+        "连续或继续"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 37,
+      "classification": "effect",
+      "norms": [
+        {
+          "id": "apl2021-a37-effect",
+          "kind": "effect",
+          "actor": "行政机关",
+          "action": "适用行为时法；决定时新法更轻或认为不违法时适用新法",
+          "conditions": [
+            "法律修改或废止",
+            "新规更轻"
+          ],
+          "exceptions": [
+            "行为时法为原则"
+          ],
+          "consequence": "适用新法",
+          "refs": [],
+          "quote": "第三十七条　实施行政处罚，适用违法行为发生时的法律、法规、规章的规定。但是，作出行政处罚决定时，法律、法规、规章已被修改或者废止，且新的规定处罚较轻或者不认为是违法的，适用新的规定。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "处罚较轻"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 38,
+      "classification": "effect",
+      "norms": [
+        {
+          "id": "apl2021-a38-effect",
+          "kind": "effect",
+          "actor": "立法者",
+          "action": "无依据、无主体资格、重大且明显程序违法时处罚无效",
+          "conditions": [
+            "三类情形"
+          ],
+          "exceptions": [],
+          "consequence": "无效",
+          "refs": [
+            4,
+            5,
+            17,
+            44,
+            45
+          ],
+          "quote": "第三十八条　行政处罚没有依据或者实施主体不具有行政主体资格的，行政处罚无效。\n违反法定程序构成重大且明显违法的，行政处罚无效。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "重大且明显"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 39,
+      "classification": "duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a39-duty",
+          "kind": "duty",
+          "actor": "实施机关",
+          "action": "公示实施机关、立案依据、程序、救济渠道",
+          "conditions": [
+            "实施处罚信息"
+          ],
+          "exceptions": [],
+          "consequence": "公示",
+          "refs": [
+            5
+          ],
+          "quote": "第三十九条　行政处罚的实施机关、立案依据、实施程序和救济渠道等信息应当公示。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a39-procedure",
+          "kind": "procedure",
+          "actor": "实施机关",
+          "action": "公示实施机关、立案依据、程序、救济渠道",
+          "conditions": [
+            "实施处罚信息"
+          ],
+          "exceptions": [],
+          "consequence": "公示",
+          "refs": [
+            5
+          ],
+          "quote": "第三十九条　行政处罚的实施机关、立案依据、实施程序和救济渠道等信息应当公示。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "方式或时限"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 40,
+      "classification": "duty/prohibition",
+      "norms": [
+        {
+          "id": "apl2021-a40-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "必须查明事实；事实不清、证据不足不得处罚",
+          "conditions": [
+            "依法应处罚行为"
+          ],
+          "exceptions": [],
+          "consequence": "不得处罚",
+          "refs": [
+            46,
+            54,
+            57
+          ],
+          "quote": "第四十条　公民、法人或者其他组织违反行政管理秩序的行为，依法应当给予行政处罚的，行政机关必须查明事实；违法事实不清、证据不足的，不得给予行政处罚。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a40-prohibition",
+          "kind": "prohibition",
+          "actor": "行政机关",
+          "action": "必须查明事实；事实不清、证据不足不得处罚",
+          "conditions": [
+            "依法应处罚行为"
+          ],
+          "exceptions": [],
+          "consequence": "不得处罚",
+          "refs": [
+            46,
+            54,
+            57
+          ],
+          "quote": "第四十条　公民、法人或者其他组织违反行政管理秩序的行为，依法应当给予行政处罚的，行政机关必须查明事实；违法事实不清、证据不足的，不得给予行政处罚。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "查明标准"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 41,
+      "classification": "duty/prohibition/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a41-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "电子监控法制和技术审核；公布地点；审核记录；告知并提供便利",
+          "conditions": [
+            "依法利用电子技术监控"
+          ],
+          "exceptions": [
+            "未审核或不符合要求不得作证据"
+          ],
+          "consequence": "证据排除",
+          "refs": [
+            44,
+            45,
+            46
+          ],
+          "quote": "第四十一条　行政机关依照法律、行政法规规定利用电子技术监控设备收集、固定违法事实的，应当经过法制和技术审核，确保电子技术监控设备符合标准、设置合理、标志明显，设置地点应当向社会公布。\n电子技术监控设备记录违法事实应当真实、清晰、完整、准确。行政机关应当审核记录内容是否符合要求；未经审核或者经审核不符合要求的，不得作为行政处罚的证据。\n行政机关应当及时告知当事人违法事实，并采取信息化手段或者其他措施，为当事人查询、陈述和申辩提供便利。不得限制或者变相限制当事人享有的陈述权、申辩权。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a41-prohibition",
+          "kind": "prohibition",
+          "actor": "行政机关",
+          "action": "电子监控法制和技术审核；公布地点；审核记录；告知并提供便利",
+          "conditions": [
+            "依法利用电子技术监控"
+          ],
+          "exceptions": [
+            "未审核或不符合要求不得作证据"
+          ],
+          "consequence": "证据排除",
+          "refs": [
+            44,
+            45,
+            46
+          ],
+          "quote": "第四十一条　行政机关依照法律、行政法规规定利用电子技术监控设备收集、固定违法事实的，应当经过法制和技术审核，确保电子技术监控设备符合标准、设置合理、标志明显，设置地点应当向社会公布。\n电子技术监控设备记录违法事实应当真实、清晰、完整、准确。行政机关应当审核记录内容是否符合要求；未经审核或者经审核不符合要求的，不得作为行政处罚的证据。\n行政机关应当及时告知当事人违法事实，并采取信息化手段或者其他措施，为当事人查询、陈述和申辩提供便利。不得限制或者变相限制当事人享有的陈述权、申辩权。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a41-procedure",
+          "kind": "procedure",
+          "actor": "行政机关",
+          "action": "电子监控法制和技术审核；公布地点；审核记录；告知并提供便利",
+          "conditions": [
+            "依法利用电子技术监控"
+          ],
+          "exceptions": [
+            "未审核或不符合要求不得作证据"
+          ],
+          "consequence": "证据排除",
+          "refs": [
+            44,
+            45,
+            46
+          ],
+          "quote": "第四十一条　行政机关依照法律、行政法规规定利用电子技术监控设备收集、固定违法事实的，应当经过法制和技术审核，确保电子技术监控设备符合标准、设置合理、标志明显，设置地点应当向社会公布。\n电子技术监控设备记录违法事实应当真实、清晰、完整、准确。行政机关应当审核记录内容是否符合要求；未经审核或者经审核不符合要求的，不得作为行政处罚的证据。\n行政机关应当及时告知当事人违法事实，并采取信息化手段或者其他措施，为当事人查询、陈述和申辩提供便利。不得限制或者变相限制当事人享有的陈述权、申辩权。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "符合标准",
+        "清晰完整"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 42,
+      "classification": "duty/prohibition",
+      "norms": [
+        {
+          "id": "apl2021-a42-duty",
+          "kind": "duty",
+          "actor": "行政机关、执法人员",
+          "action": "有执法资格；不少于两人；文明执法",
+          "conditions": [
+            "实施处罚"
+          ],
+          "exceptions": [
+            "人数法律另有规定"
+          ],
+          "consequence": "第76条责任",
+          "refs": [
+            76
+          ],
+          "quote": "第四十二条　行政处罚应当由具有行政执法资格的执法人员实施。执法人员不得少于两人，法律另有规定的除外。\n执法人员应当文明执法，尊重和保护当事人合法权益。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a42-prohibition",
+          "kind": "prohibition",
+          "actor": "行政机关、执法人员",
+          "action": "有执法资格；不少于两人；文明执法",
+          "conditions": [
+            "实施处罚"
+          ],
+          "exceptions": [
+            "人数法律另有规定"
+          ],
+          "consequence": "第76条责任",
+          "refs": [
+            76
+          ],
+          "quote": "第四十二条　行政处罚应当由具有行政执法资格的执法人员实施。执法人员不得少于两人，法律另有规定的除外。\n执法人员应当文明执法，尊重和保护当事人合法权益。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "资格与证件关系"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 43,
+      "classification": "duty/right/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a43-duty",
+          "kind": "duty",
+          "actor": "执法人员、当事人、行政机关",
+          "action": "回避；申请回避；负责人决定；决定前不停止调查",
+          "conditions": [
+            "直接利害或其他可能影响公正的关系"
+          ],
+          "exceptions": [],
+          "consequence": "回避决定",
+          "refs": [
+            64
+          ],
+          "quote": "第四十三条　执法人员与案件有直接利害关系或者有其他关系可能影响公正执法的，应当回避。\n当事人认为执法人员与案件有直接利害关系或者有其他关系可能影响公正执法的，有权申请回避。\n当事人提出回避申请的，行政机关应当依法审查，由行政机关负责人决定。决定作出之前，不停止调查。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a43-right",
+          "kind": "right",
+          "actor": "执法人员、当事人、行政机关",
+          "action": "回避；申请回避；负责人决定；决定前不停止调查",
+          "conditions": [
+            "直接利害或其他可能影响公正的关系"
+          ],
+          "exceptions": [],
+          "consequence": "回避决定",
+          "refs": [
+            64
+          ],
+          "quote": "第四十三条　执法人员与案件有直接利害关系或者有其他关系可能影响公正执法的，应当回避。\n当事人认为执法人员与案件有直接利害关系或者有其他关系可能影响公正执法的，有权申请回避。\n当事人提出回避申请的，行政机关应当依法审查，由行政机关负责人决定。决定作出之前，不停止调查。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a43-procedure",
+          "kind": "procedure",
+          "actor": "执法人员、当事人、行政机关",
+          "action": "回避；申请回避；负责人决定；决定前不停止调查",
+          "conditions": [
+            "直接利害或其他可能影响公正的关系"
+          ],
+          "exceptions": [],
+          "consequence": "回避决定",
+          "refs": [
+            64
+          ],
+          "quote": "第四十三条　执法人员与案件有直接利害关系或者有其他关系可能影响公正执法的，应当回避。\n当事人认为执法人员与案件有直接利害关系或者有其他关系可能影响公正执法的，有权申请回避。\n当事人提出回避申请的，行政机关应当依法审查，由行政机关负责人决定。决定作出之前，不停止调查。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "其他关系"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 44,
+      "classification": "duty/right/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a44-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "决定前告知拟处罚内容、事实、理由、依据及陈述申辩听证权",
+          "conditions": [
+            "拟作出处罚决定"
+          ],
+          "exceptions": [
+            "第62条放弃情形"
+          ],
+          "consequence": "未告知则不得决定",
+          "refs": [
+            45,
+            62,
+            63
+          ],
+          "quote": "第四十四条　行政机关在作出行政处罚决定之前，应当告知当事人拟作出的行政处罚内容及事实、理由、依据，并告知当事人依法享有的陈述、申辩、要求听证等权利。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a44-right",
+          "kind": "right",
+          "actor": "行政机关",
+          "action": "决定前告知拟处罚内容、事实、理由、依据及陈述申辩听证权",
+          "conditions": [
+            "拟作出处罚决定"
+          ],
+          "exceptions": [
+            "第62条放弃情形"
+          ],
+          "consequence": "未告知则不得决定",
+          "refs": [
+            45,
+            62,
+            63
+          ],
+          "quote": "第四十四条　行政机关在作出行政处罚决定之前，应当告知当事人拟作出的行政处罚内容及事实、理由、依据，并告知当事人依法享有的陈述、申辩、要求听证等权利。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a44-procedure",
+          "kind": "procedure",
+          "actor": "行政机关",
+          "action": "决定前告知拟处罚内容、事实、理由、依据及陈述申辩听证权",
+          "conditions": [
+            "拟作出处罚决定"
+          ],
+          "exceptions": [
+            "第62条放弃情形"
+          ],
+          "consequence": "未告知则不得决定",
+          "refs": [
+            45,
+            62,
+            63
+          ],
+          "quote": "第四十四条　行政机关在作出行政处罚决定之前，应当告知当事人拟作出的行政处罚内容及事实、理由、依据，并告知当事人依法享有的陈述、申辩、要求听证等权利。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "告知方式"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 45,
+      "classification": "right/duty/prohibition",
+      "norms": [
+        {
+          "id": "apl2021-a45-right",
+          "kind": "right",
+          "actor": "当事人、行政机关",
+          "action": "陈述申辩；充分听取；复核；采纳成立理由；不得因陈述申辩给予更重处罚",
+          "conditions": [
+            "提出事实、理由或证据"
+          ],
+          "exceptions": [],
+          "consequence": "采纳成立理由",
+          "refs": [
+            44,
+            62
+          ],
+          "quote": "第四十五条　当事人有权进行陈述和申辩。行政机关必须充分听取当事人的意见，对当事人提出的事实、理由和证据，应当进行复核；当事人提出的事实、理由或者证据成立的，行政机关应当采纳。\n行政机关不得因当事人陈述、申辩而给予更重的处罚。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a45-duty",
+          "kind": "duty",
+          "actor": "当事人、行政机关",
+          "action": "陈述申辩；充分听取；复核；采纳成立理由；不得因陈述申辩给予更重处罚",
+          "conditions": [
+            "提出事实、理由或证据"
+          ],
+          "exceptions": [],
+          "consequence": "采纳成立理由",
+          "refs": [
+            44,
+            62
+          ],
+          "quote": "第四十五条　当事人有权进行陈述和申辩。行政机关必须充分听取当事人的意见，对当事人提出的事实、理由和证据，应当进行复核；当事人提出的事实、理由或者证据成立的，行政机关应当采纳。\n行政机关不得因当事人陈述、申辩而给予更重的处罚。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a45-prohibition",
+          "kind": "prohibition",
+          "actor": "当事人、行政机关",
+          "action": "陈述申辩；充分听取；复核；采纳成立理由；不得因陈述申辩给予更重处罚",
+          "conditions": [
+            "提出事实、理由或证据"
+          ],
+          "exceptions": [],
+          "consequence": "采纳成立理由",
+          "refs": [
+            44,
+            62
+          ],
+          "quote": "第四十五条　当事人有权进行陈述和申辩。行政机关必须充分听取当事人的意见，对当事人提出的事实、理由和证据，应当进行复核；当事人提出的事实、理由或者证据成立的，行政机关应当采纳。\n行政机关不得因当事人陈述、申辩而给予更重的处罚。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "因陈述申辩更重的因果边界"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 46,
+      "classification": "definition/duty/prohibition",
+      "norms": [
+        {
+          "id": "apl2021-a46-definition",
+          "kind": "definition",
+          "actor": "立法者、行政机关",
+          "action": "八类证据；查证属实；非法手段证据排除",
+          "conditions": [
+            "认定案件事实"
+          ],
+          "exceptions": [],
+          "consequence": "非法证据不得使用",
+          "refs": [
+            40,
+            41
+          ],
+          "quote": "第四十六条　证据包括：\n（一）书证；\n（二）物证；\n（三）视听资料；\n（四）电子数据；\n（五）证人证言；\n（六）当事人的陈述；\n（七）鉴定意见；\n（八）勘验笔录、现场笔录。\n证据必须经查证属实，方可作为认定案件事实的根据。\n以非法手段取得的证据，不得作为认定案件事实的根据。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a46-duty",
+          "kind": "duty",
+          "actor": "立法者、行政机关",
+          "action": "八类证据；查证属实；非法手段证据排除",
+          "conditions": [
+            "认定案件事实"
+          ],
+          "exceptions": [],
+          "consequence": "非法证据不得使用",
+          "refs": [
+            40,
+            41
+          ],
+          "quote": "第四十六条　证据包括：\n（一）书证；\n（二）物证；\n（三）视听资料；\n（四）电子数据；\n（五）证人证言；\n（六）当事人的陈述；\n（七）鉴定意见；\n（八）勘验笔录、现场笔录。\n证据必须经查证属实，方可作为认定案件事实的根据。\n以非法手段取得的证据，不得作为认定案件事实的根据。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a46-prohibition",
+          "kind": "prohibition",
+          "actor": "立法者、行政机关",
+          "action": "八类证据；查证属实；非法手段证据排除",
+          "conditions": [
+            "认定案件事实"
+          ],
+          "exceptions": [],
+          "consequence": "非法证据不得使用",
+          "refs": [
+            40,
+            41
+          ],
+          "quote": "第四十六条　证据包括：\n（一）书证；\n（二）物证；\n（三）视听资料；\n（四）电子数据；\n（五）证人证言；\n（六）当事人的陈述；\n（七）鉴定意见；\n（八）勘验笔录、现场笔录。\n证据必须经查证属实，方可作为认定案件事实的根据。\n以非法手段取得的证据，不得作为认定案件事实的根据。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "非法手段"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 47,
+      "classification": "duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a47-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "全过程记录并归档",
+          "conditions": [
+            "启动、调查取证、审核、决定、送达、执行"
+          ],
+          "exceptions": [],
+          "consequence": "归档",
+          "refs": [
+            39,
+            73
+          ],
+          "quote": "第四十七条　行政机关应当依法以文字、音像等形式，对行政处罚的启动、调查取证、审核、决定、送达、执行等进行全过程记录，归档保存。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a47-procedure",
+          "kind": "procedure",
+          "actor": "行政机关",
+          "action": "全过程记录并归档",
+          "conditions": [
+            "启动、调查取证、审核、决定、送达、执行"
+          ],
+          "exceptions": [],
+          "consequence": "归档",
+          "refs": [
+            39,
+            73
+          ],
+          "quote": "第四十七条　行政机关应当依法以文字、音像等形式，对行政处罚的启动、调查取证、审核、决定、送达、执行等进行全过程记录，归档保存。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "形式或保存期限"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 48,
+      "classification": "duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a48-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "公开有社会影响的决定；被变更、撤销、确认违法或无效后三日内撤回并说明理由",
+          "conditions": [
+            "有社会影响",
+            "被依法变更、撤销或确认"
+          ],
+          "exceptions": [],
+          "consequence": "撤回并说明",
+          "refs": [
+            73
+          ],
+          "quote": "第四十八条　具有一定社会影响的行政处罚决定应当依法公开。\n公开的行政处罚决定被依法变更、撤销、确认违法或者确认无效的，行政机关应当在三日内撤回行政处罚决定信息并公开说明理由。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a48-procedure",
+          "kind": "procedure",
+          "actor": "行政机关",
+          "action": "公开有社会影响的决定；被变更、撤销、确认违法或无效后三日内撤回并说明理由",
+          "conditions": [
+            "有社会影响",
+            "被依法变更、撤销或确认"
+          ],
+          "exceptions": [],
+          "consequence": "撤回并说明",
+          "refs": [
+            73
+          ],
+          "quote": "第四十八条　具有一定社会影响的行政处罚决定应当依法公开。\n公开的行政处罚决定被依法变更、撤销、确认违法或者确认无效的，行政机关应当在三日内撤回行政处罚决定信息并公开说明理由。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "社会影响"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 49,
+      "classification": "effect/power",
+      "norms": [
+        {
+          "id": "apl2021-a49-effect",
+          "kind": "effect",
+          "actor": "行政机关",
+          "action": "突发事件下依法快速、从重处罚",
+          "conditions": [
+            "重大传染病疫情等",
+            "违反应对措施"
+          ],
+          "exceptions": [
+            "依法"
+          ],
+          "consequence": "从重",
+          "refs": [
+            32
+          ],
+          "quote": "第四十九条　发生重大传染病疫情等突发事件，为了控制、减轻和消除突发事件引起的社会危害，行政机关对违反突发事件应对措施的行为，依法快速、从重处罚。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a49-power",
+          "kind": "power",
+          "actor": "行政机关",
+          "action": "突发事件下依法快速、从重处罚",
+          "conditions": [
+            "重大传染病疫情等",
+            "违反应对措施"
+          ],
+          "exceptions": [
+            "依法"
+          ],
+          "consequence": "从重",
+          "refs": [
+            32
+          ],
+          "quote": "第四十九条　发生重大传染病疫情等突发事件，为了控制、减轻和消除突发事件引起的社会危害，行政机关对违反突发事件应对措施的行为，依法快速、从重处罚。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "快速",
+        "从重"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 50,
+      "classification": "duty",
+      "norms": [
+        {
+          "id": "apl2021-a50-duty",
+          "kind": "duty",
+          "actor": "行政机关及工作人员",
+          "action": "对国家秘密、商业秘密、个人隐私保密",
+          "conditions": [
+            "实施中知悉"
+          ],
+          "exceptions": [
+            "依法"
+          ],
+          "consequence": "保密",
+          "refs": [],
+          "quote": "第五十条　行政机关及其工作人员对实施行政处罚过程中知悉的国家秘密、商业秘密或者个人隐私，应当依法予以保密。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "依法"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 51,
+      "classification": "permission/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a51-permission",
+          "kind": "permission",
+          "actor": "行政机关",
+          "action": "当场作出行政处罚决定",
+          "conditions": [
+            "事实确凿",
+            "法定依据",
+            "公民二百元以下、法人或其他组织三千元以下罚款或警告"
+          ],
+          "exceptions": [
+            "法律另有规定"
+          ],
+          "consequence": "进入简易程序",
+          "refs": [
+            52,
+            53,
+            68
+          ],
+          "quote": "第五十一条　违法事实确凿并有法定依据，对公民处以二百元以下、对法人或者其他组织处以三千元以下罚款或者警告的行政处罚的，可以当场作出行政处罚决定。法律另有规定的，从其规定。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a51-procedure",
+          "kind": "procedure",
+          "actor": "行政机关",
+          "action": "当场作出行政处罚决定",
+          "conditions": [
+            "事实确凿",
+            "法定依据",
+            "公民二百元以下、法人或其他组织三千元以下罚款或警告"
+          ],
+          "exceptions": [
+            "法律另有规定"
+          ],
+          "consequence": "进入简易程序",
+          "refs": [
+            52,
+            53,
+            68
+          ],
+          "quote": "第五十一条　违法事实确凿并有法定依据，对公民处以二百元以下、对法人或者其他组织处以三千元以下罚款或者警告的行政处罚的，可以当场作出行政处罚决定。法律另有规定的，从其规定。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "事实确凿"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 52,
+      "classification": "duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a52-duty",
+          "kind": "duty",
+          "actor": "执法人员",
+          "action": "出示证件；填写预定格式编号决定书；当场交付；载明事项；签名盖章；备案",
+          "conditions": [
+            "当场决定"
+          ],
+          "exceptions": [
+            "拒签应注明"
+          ],
+          "consequence": "决定书并备案",
+          "refs": [
+            42,
+            51,
+            59
+          ],
+          "quote": "第五十二条　执法人员当场作出行政处罚决定的，应当向当事人出示执法证件，填写预定格式、编有号码的行政处罚决定书，并当场交付当事人。当事人拒绝签收的，应当在行政处罚决定书上注明。\n前款规定的行政处罚决定书应当载明当事人的违法行为，行政处罚的种类和依据、罚款数额、时间、地点，申请行政复议、提起行政诉讼的途径和期限以及行政机关名称，并由执法人员签名或者盖章。\n执法人员当场作出的行政处罚决定，应当报所属行政机关备案。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a52-procedure",
+          "kind": "procedure",
+          "actor": "执法人员",
+          "action": "出示证件；填写预定格式编号决定书；当场交付；载明事项；签名盖章；备案",
+          "conditions": [
+            "当场决定"
+          ],
+          "exceptions": [
+            "拒签应注明"
+          ],
+          "consequence": "决定书并备案",
+          "refs": [
+            42,
+            51,
+            59
+          ],
+          "quote": "第五十二条　执法人员当场作出行政处罚决定的，应当向当事人出示执法证件，填写预定格式、编有号码的行政处罚决定书，并当场交付当事人。当事人拒绝签收的，应当在行政处罚决定书上注明。\n前款规定的行政处罚决定书应当载明当事人的违法行为，行政处罚的种类和依据、罚款数额、时间、地点，申请行政复议、提起行政诉讼的途径和期限以及行政机关名称，并由执法人员签名或者盖章。\n执法人员当场作出的行政处罚决定，应当报所属行政机关备案。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 53,
+      "classification": "duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a53-duty",
+          "kind": "duty",
+          "actor": "当事人",
+          "action": "依照第67至69条履行当场处罚决定",
+          "conditions": [
+            "当场决定"
+          ],
+          "exceptions": [],
+          "consequence": "履行",
+          "refs": [
+            67,
+            69
+          ],
+          "quote": "第五十三条　对当场作出的行政处罚决定，当事人应当依照本法第六十七条至第六十九条的规定履行。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a53-procedure",
+          "kind": "procedure",
+          "actor": "当事人",
+          "action": "依照第67至69条履行当场处罚决定",
+          "conditions": [
+            "当场决定"
+          ],
+          "exceptions": [],
+          "consequence": "履行",
+          "refs": [
+            67,
+            69
+          ],
+          "quote": "第五十三条　对当场作出的行政处罚决定，当事人应当依照本法第六十七条至第六十九条的规定履行。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 54,
+      "classification": "duty/power/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a54-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "全面客观公正调查；必要时依法检查；符合立案标准及时立案",
+          "conditions": [
+            "非简易程序",
+            "依法应处罚"
+          ],
+          "exceptions": [
+            "检查须法律或法规规定"
+          ],
+          "consequence": "立案并调查",
+          "refs": [
+            55,
+            60
+          ],
+          "quote": "第五十四条　除本法第五十一条规定的可以当场作出的行政处罚外，行政机关发现公民、法人或者其他组织有依法应当给予行政处罚的行为的，必须全面、客观、公正地调查，收集有关证据；必要时，依照法律、法规的规定，可以进行检查。\n符合立案标准的，行政机关应当及时立案。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a54-power",
+          "kind": "power",
+          "actor": "行政机关",
+          "action": "全面客观公正调查；必要时依法检查；符合立案标准及时立案",
+          "conditions": [
+            "非简易程序",
+            "依法应处罚"
+          ],
+          "exceptions": [
+            "检查须法律或法规规定"
+          ],
+          "consequence": "立案并调查",
+          "refs": [
+            55,
+            60
+          ],
+          "quote": "第五十四条　除本法第五十一条规定的可以当场作出的行政处罚外，行政机关发现公民、法人或者其他组织有依法应当给予行政处罚的行为的，必须全面、客观、公正地调查，收集有关证据；必要时，依照法律、法规的规定，可以进行检查。\n符合立案标准的，行政机关应当及时立案。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a54-procedure",
+          "kind": "procedure",
+          "actor": "行政机关",
+          "action": "全面客观公正调查；必要时依法检查；符合立案标准及时立案",
+          "conditions": [
+            "非简易程序",
+            "依法应处罚"
+          ],
+          "exceptions": [
+            "检查须法律或法规规定"
+          ],
+          "consequence": "立案并调查",
+          "refs": [
+            55,
+            60
+          ],
+          "quote": "第五十四条　除本法第五十一条规定的可以当场作出的行政处罚外，行政机关发现公民、法人或者其他组织有依法应当给予行政处罚的行为的，必须全面、客观、公正地调查，收集有关证据；必要时，依照法律、法规的规定，可以进行检查。\n符合立案标准的，行政机关应当及时立案。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "立案标准"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 55,
+      "classification": "duty/right/prohibition/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a55-duty",
+          "kind": "duty",
+          "actor": "执法人员、当事人或有关人员",
+          "action": "出示证件；有权要求出示；不出示可拒绝调查检查；如实回答协助；制作笔录",
+          "conditions": [
+            "调查或检查"
+          ],
+          "exceptions": [
+            "不出示证件"
+          ],
+          "consequence": "笔录",
+          "refs": [
+            42,
+            47
+          ],
+          "quote": "第五十五条　执法人员在调查或者进行检查时，应当主动向当事人或者有关人员出示执法证件。当事人或者有关人员有权要求执法人员出示执法证件。执法人员不出示执法证件的，当事人或者有关人员有权拒绝接受调查或者检查。\n当事人或者有关人员应当如实回答询问，并协助调查或者检查，不得拒绝或者阻挠。询问或者检查应当制作笔录。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a55-right",
+          "kind": "right",
+          "actor": "执法人员、当事人或有关人员",
+          "action": "出示证件；有权要求出示；不出示可拒绝调查检查；如实回答协助；制作笔录",
+          "conditions": [
+            "调查或检查"
+          ],
+          "exceptions": [
+            "不出示证件"
+          ],
+          "consequence": "笔录",
+          "refs": [
+            42,
+            47
+          ],
+          "quote": "第五十五条　执法人员在调查或者进行检查时，应当主动向当事人或者有关人员出示执法证件。当事人或者有关人员有权要求执法人员出示执法证件。执法人员不出示执法证件的，当事人或者有关人员有权拒绝接受调查或者检查。\n当事人或者有关人员应当如实回答询问，并协助调查或者检查，不得拒绝或者阻挠。询问或者检查应当制作笔录。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a55-prohibition",
+          "kind": "prohibition",
+          "actor": "执法人员、当事人或有关人员",
+          "action": "出示证件；有权要求出示；不出示可拒绝调查检查；如实回答协助；制作笔录",
+          "conditions": [
+            "调查或检查"
+          ],
+          "exceptions": [
+            "不出示证件"
+          ],
+          "consequence": "笔录",
+          "refs": [
+            42,
+            47
+          ],
+          "quote": "第五十五条　执法人员在调查或者进行检查时，应当主动向当事人或者有关人员出示执法证件。当事人或者有关人员有权要求执法人员出示执法证件。执法人员不出示执法证件的，当事人或者有关人员有权拒绝接受调查或者检查。\n当事人或者有关人员应当如实回答询问，并协助调查或者检查，不得拒绝或者阻挠。询问或者检查应当制作笔录。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a55-procedure",
+          "kind": "procedure",
+          "actor": "执法人员、当事人或有关人员",
+          "action": "出示证件；有权要求出示；不出示可拒绝调查检查；如实回答协助；制作笔录",
+          "conditions": [
+            "调查或检查"
+          ],
+          "exceptions": [
+            "不出示证件"
+          ],
+          "consequence": "笔录",
+          "refs": [
+            42,
+            47
+          ],
+          "quote": "第五十五条　执法人员在调查或者进行检查时，应当主动向当事人或者有关人员出示执法证件。当事人或者有关人员有权要求执法人员出示执法证件。执法人员不出示执法证件的，当事人或者有关人员有权拒绝接受调查或者检查。\n当事人或者有关人员应当如实回答询问，并协助调查或者检查，不得拒绝或者阻挠。询问或者检查应当制作笔录。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "有关人员"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 56,
+      "classification": "power/duty/prohibition/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a56-power",
+          "kind": "power",
+          "actor": "行政机关、当事人或有关人员",
+          "action": "抽样取证；负责人批准先行登记保存；七日内处理；不得销毁转移证据",
+          "conditions": [
+            "证据可能灭失或以后难以取得"
+          ],
+          "exceptions": [],
+          "consequence": "处理决定",
+          "refs": [
+            47,
+            85
+          ],
+          "quote": "第五十六条　行政机关在收集证据时，可以采取抽样取证的方法；在证据可能灭失或者以后难以取得的情况下，经行政机关负责人批准，可以先行登记保存，并应当在七日内及时作出处理决定，在此期间，当事人或者有关人员不得销毁或者转移证据。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a56-duty",
+          "kind": "duty",
+          "actor": "行政机关、当事人或有关人员",
+          "action": "抽样取证；负责人批准先行登记保存；七日内处理；不得销毁转移证据",
+          "conditions": [
+            "证据可能灭失或以后难以取得"
+          ],
+          "exceptions": [],
+          "consequence": "处理决定",
+          "refs": [
+            47,
+            85
+          ],
+          "quote": "第五十六条　行政机关在收集证据时，可以采取抽样取证的方法；在证据可能灭失或者以后难以取得的情况下，经行政机关负责人批准，可以先行登记保存，并应当在七日内及时作出处理决定，在此期间，当事人或者有关人员不得销毁或者转移证据。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a56-prohibition",
+          "kind": "prohibition",
+          "actor": "行政机关、当事人或有关人员",
+          "action": "抽样取证；负责人批准先行登记保存；七日内处理；不得销毁转移证据",
+          "conditions": [
+            "证据可能灭失或以后难以取得"
+          ],
+          "exceptions": [],
+          "consequence": "处理决定",
+          "refs": [
+            47,
+            85
+          ],
+          "quote": "第五十六条　行政机关在收集证据时，可以采取抽样取证的方法；在证据可能灭失或者以后难以取得的情况下，经行政机关负责人批准，可以先行登记保存，并应当在七日内及时作出处理决定，在此期间，当事人或者有关人员不得销毁或者转移证据。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a56-procedure",
+          "kind": "procedure",
+          "actor": "行政机关、当事人或有关人员",
+          "action": "抽样取证；负责人批准先行登记保存；七日内处理；不得销毁转移证据",
+          "conditions": [
+            "证据可能灭失或以后难以取得"
+          ],
+          "exceptions": [],
+          "consequence": "处理决定",
+          "refs": [
+            47,
+            85
+          ],
+          "quote": "第五十六条　行政机关在收集证据时，可以采取抽样取证的方法；在证据可能灭失或者以后难以取得的情况下，经行政机关负责人批准，可以先行登记保存，并应当在七日内及时作出处理决定，在此期间，当事人或者有关人员不得销毁或者转移证据。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "可能"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 57,
+      "classification": "procedure/effect",
+      "norms": [
+        {
+          "id": "apl2021-a57-procedure",
+          "kind": "procedure",
+          "actor": "行政机关负责人",
+          "action": "审查并四分支决定；复杂或重大案件集体讨论",
+          "conditions": [
+            "调查终结"
+          ],
+          "exceptions": [
+            "四分支"
+          ],
+          "consequence": "处罚、不罚或移送",
+          "refs": [
+            27,
+            30,
+            33,
+            58,
+            65
+          ],
+          "quote": "第五十七条　调查终结，行政机关负责人应当对调查结果进行审查，根据不同情况，分别作出如下决定：\n（一）确有应受行政处罚的违法行为的，根据情节轻重及具体情况，作出行政处罚决定；\n（二）违法行为轻微，依法可以不予行政处罚的，不予行政处罚；\n（三）违法事实不能成立的，不予行政处罚；\n（四）违法行为涉嫌犯罪的，移送司法机关。\n对情节复杂或者重大违法行为给予行政处罚，行政机关负责人应当集体讨论决定。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a57-effect",
+          "kind": "effect",
+          "actor": "行政机关负责人",
+          "action": "审查并四分支决定；复杂或重大案件集体讨论",
+          "conditions": [
+            "调查终结"
+          ],
+          "exceptions": [
+            "四分支"
+          ],
+          "consequence": "处罚、不罚或移送",
+          "refs": [
+            27,
+            30,
+            33,
+            58,
+            65
+          ],
+          "quote": "第五十七条　调查终结，行政机关负责人应当对调查结果进行审查，根据不同情况，分别作出如下决定：\n（一）确有应受行政处罚的违法行为的，根据情节轻重及具体情况，作出行政处罚决定；\n（二）违法行为轻微，依法可以不予行政处罚的，不予行政处罚；\n（三）违法事实不能成立的，不予行政处罚；\n（四）违法行为涉嫌犯罪的，移送司法机关。\n对情节复杂或者重大违法行为给予行政处罚，行政机关负责人应当集体讨论决定。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "情节复杂",
+        "重大"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 58,
+      "classification": "duty/prohibition/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a58-duty",
+          "kind": "duty",
+          "actor": "法制审核人员、行政机关",
+          "action": "四类情形决定前法制审核；未审核或未通过不得决定；初次审核人员须资格",
+          "conditions": [
+            "重大公益",
+            "听证后重大权益",
+            "疑难复杂或多法律关系",
+            "其他法定"
+          ],
+          "exceptions": [
+            "法律、法规其他情形"
+          ],
+          "consequence": "不得决定",
+          "refs": [
+            57,
+            63,
+            65
+          ],
+          "quote": "第五十八条　有下列情形之一，在行政机关负责人作出行政处罚的决定之前，应当由从事行政处罚决定法制审核的人员进行法制审核；未经法制审核或者审核未通过的，不得作出决定：\n（一）涉及重大公共利益的；\n（二）直接关系当事人或者第三人重大权益，经过听证程序的；\n（三）案件情况疑难复杂、涉及多个法律关系的；\n（四）法律、法规规定应当进行法制审核的其他情形。\n行政机关中初次从事行政处罚决定法制审核的人员，应当通过国家统一法律职业资格考试取得法律职业资格。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a58-prohibition",
+          "kind": "prohibition",
+          "actor": "法制审核人员、行政机关",
+          "action": "四类情形决定前法制审核；未审核或未通过不得决定；初次审核人员须资格",
+          "conditions": [
+            "重大公益",
+            "听证后重大权益",
+            "疑难复杂或多法律关系",
+            "其他法定"
+          ],
+          "exceptions": [
+            "法律、法规其他情形"
+          ],
+          "consequence": "不得决定",
+          "refs": [
+            57,
+            63,
+            65
+          ],
+          "quote": "第五十八条　有下列情形之一，在行政机关负责人作出行政处罚的决定之前，应当由从事行政处罚决定法制审核的人员进行法制审核；未经法制审核或者审核未通过的，不得作出决定：\n（一）涉及重大公共利益的；\n（二）直接关系当事人或者第三人重大权益，经过听证程序的；\n（三）案件情况疑难复杂、涉及多个法律关系的；\n（四）法律、法规规定应当进行法制审核的其他情形。\n行政机关中初次从事行政处罚决定法制审核的人员，应当通过国家统一法律职业资格考试取得法律职业资格。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a58-procedure",
+          "kind": "procedure",
+          "actor": "法制审核人员、行政机关",
+          "action": "四类情形决定前法制审核；未审核或未通过不得决定；初次审核人员须资格",
+          "conditions": [
+            "重大公益",
+            "听证后重大权益",
+            "疑难复杂或多法律关系",
+            "其他法定"
+          ],
+          "exceptions": [
+            "法律、法规其他情形"
+          ],
+          "consequence": "不得决定",
+          "refs": [
+            57,
+            63,
+            65
+          ],
+          "quote": "第五十八条　有下列情形之一，在行政机关负责人作出行政处罚的决定之前，应当由从事行政处罚决定法制审核的人员进行法制审核；未经法制审核或者审核未通过的，不得作出决定：\n（一）涉及重大公共利益的；\n（二）直接关系当事人或者第三人重大权益，经过听证程序的；\n（三）案件情况疑难复杂、涉及多个法律关系的；\n（四）法律、法规规定应当进行法制审核的其他情形。\n行政机关中初次从事行政处罚决定法制审核的人员，应当通过国家统一法律职业资格考试取得法律职业资格。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "触发情形"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 59,
+      "classification": "duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a59-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "制作处罚决定书；载明六项内容并盖章",
+          "conditions": [
+            "依第57条给予处罚"
+          ],
+          "exceptions": [],
+          "consequence": "决定书",
+          "refs": [
+            52,
+            61
+          ],
+          "quote": "第五十九条　行政机关依照本法第五十七条的规定给予行政处罚，应当制作行政处罚决定书。行政处罚决定书应当载明下列事项：\n（一）当事人的姓名或者名称、地址；\n（二）违反法律、法规、规章的事实和证据；\n（三）行政处罚的种类和依据；\n（四）行政处罚的履行方式和期限；\n（五）申请行政复议、提起行政诉讼的途径和期限；\n（六）作出行政处罚决定的行政机关名称和作出决定的日期。\n行政处罚决定书必须盖有作出行政处罚决定的行政机关的印章。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a59-procedure",
+          "kind": "procedure",
+          "actor": "行政机关",
+          "action": "制作处罚决定书；载明六项内容并盖章",
+          "conditions": [
+            "依第57条给予处罚"
+          ],
+          "exceptions": [],
+          "consequence": "决定书",
+          "refs": [
+            52,
+            61
+          ],
+          "quote": "第五十九条　行政机关依照本法第五十七条的规定给予行政处罚，应当制作行政处罚决定书。行政处罚决定书应当载明下列事项：\n（一）当事人的姓名或者名称、地址；\n（二）违反法律、法规、规章的事实和证据；\n（三）行政处罚的种类和依据；\n（四）行政处罚的履行方式和期限；\n（五）申请行政复议、提起行政诉讼的途径和期限；\n（六）作出行政处罚决定的行政机关名称和作出决定的日期。\n行政处罚决定书必须盖有作出行政处罚决定的行政机关的印章。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 60,
+      "classification": "duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a60-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "自立案之日起九十日内作出决定",
+          "conditions": [
+            "普通程序立案"
+          ],
+          "exceptions": [
+            "法律、法规、规章另定"
+          ],
+          "consequence": "",
+          "refs": [
+            54,
+            85
+          ],
+          "quote": "第六十条　行政机关应当自行政处罚案件立案之日起九十日内作出行政处罚决定。法律、法规、规章另有规定的，从其规定。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a60-procedure",
+          "kind": "procedure",
+          "actor": "行政机关",
+          "action": "自立案之日起九十日内作出决定",
+          "conditions": [
+            "普通程序立案"
+          ],
+          "exceptions": [
+            "法律、法规、规章另定"
+          ],
+          "consequence": "",
+          "refs": [
+            54,
+            85
+          ],
+          "quote": "第六十条　行政机关应当自行政处罚案件立案之日起九十日内作出行政处罚决定。法律、法规、规章另有规定的，从其规定。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "九十日通常为日历日"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 61,
+      "classification": "duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a61-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "宣告后当场交付；不在场七日内送达；同意并确认可电子送达",
+          "conditions": [
+            "作出决定书"
+          ],
+          "exceptions": [
+            "民事诉讼法送达规则"
+          ],
+          "consequence": "送达",
+          "refs": [
+            85
+          ],
+          "quote": "第六十一条　行政处罚决定书应当在宣告后当场交付当事人；当事人不在场的，行政机关应当在七日内依照《中华人民共和国民事诉讼法》的有关规定，将行政处罚决定书送达当事人。\n当事人同意并签订确认书的，行政机关可以采用传真、电子邮件等方式，将行政处罚决定书等送达当事人。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a61-procedure",
+          "kind": "procedure",
+          "actor": "行政机关",
+          "action": "宣告后当场交付；不在场七日内送达；同意并确认可电子送达",
+          "conditions": [
+            "作出决定书"
+          ],
+          "exceptions": [
+            "民事诉讼法送达规则"
+          ],
+          "consequence": "送达",
+          "refs": [
+            85
+          ],
+          "quote": "第六十一条　行政处罚决定书应当在宣告后当场交付当事人；当事人不在场的，行政机关应当在七日内依照《中华人民共和国民事诉讼法》的有关规定，将行政处罚决定书送达当事人。\n当事人同意并签订确认书的，行政机关可以采用传真、电子邮件等方式，将行政处罚决定书等送达当事人。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "同意并签订确认书"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 62,
+      "classification": "prohibition/right",
+      "norms": [
+        {
+          "id": "apl2021-a62-prohibition",
+          "kind": "prohibition",
+          "actor": "行政机关",
+          "action": "未告知或拒绝听取陈述申辩不得决定",
+          "conditions": [
+            "决定之前"
+          ],
+          "exceptions": [
+            "当事人明确放弃陈述或申辩权利"
+          ],
+          "consequence": "不得决定",
+          "refs": [
+            44,
+            45
+          ],
+          "quote": "第六十二条　行政机关及其执法人员在作出行政处罚决定之前，未依照本法第四十四条、第四十五条的规定向当事人告知拟作出的行政处罚内容及事实、理由、依据，或者拒绝听取当事人的陈述、申辩，不得作出行政处罚决定；当事人明确放弃陈述或者申辩权利的除外。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a62-right",
+          "kind": "right",
+          "actor": "行政机关",
+          "action": "未告知或拒绝听取陈述申辩不得决定",
+          "conditions": [
+            "决定之前"
+          ],
+          "exceptions": [
+            "当事人明确放弃陈述或申辩权利"
+          ],
+          "consequence": "不得决定",
+          "refs": [
+            44,
+            45
+          ],
+          "quote": "第六十二条　行政机关及其执法人员在作出行政处罚决定之前，未依照本法第四十四条、第四十五条的规定向当事人告知拟作出的行政处罚内容及事实、理由、依据，或者拒绝听取当事人的陈述、申辩，不得作出行政处罚决定；当事人明确放弃陈述或者申辩权利的除外。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "放弃范围是否及于告知义务"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 63,
+      "classification": "duty/right/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a63-duty",
+          "kind": "duty",
+          "actor": "行政机关、当事人",
+          "action": "告知听证权；当事人要求则组织；当事人不承担费用",
+          "conditions": [
+            "较大罚款",
+            "较大没收",
+            "降级或吊销",
+            "停产停业、关闭、限业",
+            "其他较重",
+            "其他法定"
+          ],
+          "exceptions": [
+            "其他法定情形"
+          ],
+          "consequence": "听证",
+          "refs": [
+            44,
+            64,
+            65
+          ],
+          "quote": "第六十三条　行政机关拟作出下列行政处罚决定，应当告知当事人有要求听证的权利，当事人要求听证的，行政机关应当组织听证：\n（一）较大数额罚款；\n（二）没收较大数额违法所得、没收较大价值非法财物；\n（三）降低资质等级、吊销许可证件；\n（四）责令停产停业、责令关闭、限制从业；\n（五）其他较重的行政处罚；\n（六）法律、法规、规章规定的其他情形。\n当事人不承担行政机关组织听证的费用。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a63-right",
+          "kind": "right",
+          "actor": "行政机关、当事人",
+          "action": "告知听证权；当事人要求则组织；当事人不承担费用",
+          "conditions": [
+            "较大罚款",
+            "较大没收",
+            "降级或吊销",
+            "停产停业、关闭、限业",
+            "其他较重",
+            "其他法定"
+          ],
+          "exceptions": [
+            "其他法定情形"
+          ],
+          "consequence": "听证",
+          "refs": [
+            44,
+            64,
+            65
+          ],
+          "quote": "第六十三条　行政机关拟作出下列行政处罚决定，应当告知当事人有要求听证的权利，当事人要求听证的，行政机关应当组织听证：\n（一）较大数额罚款；\n（二）没收较大数额违法所得、没收较大价值非法财物；\n（三）降低资质等级、吊销许可证件；\n（四）责令停产停业、责令关闭、限制从业；\n（五）其他较重的行政处罚；\n（六）法律、法规、规章规定的其他情形。\n当事人不承担行政机关组织听证的费用。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a63-procedure",
+          "kind": "procedure",
+          "actor": "行政机关、当事人",
+          "action": "告知听证权；当事人要求则组织；当事人不承担费用",
+          "conditions": [
+            "较大罚款",
+            "较大没收",
+            "降级或吊销",
+            "停产停业、关闭、限业",
+            "其他较重",
+            "其他法定"
+          ],
+          "exceptions": [
+            "其他法定情形"
+          ],
+          "consequence": "听证",
+          "refs": [
+            44,
+            64,
+            65
+          ],
+          "quote": "第六十三条　行政机关拟作出下列行政处罚决定，应当告知当事人有要求听证的权利，当事人要求听证的，行政机关应当组织听证：\n（一）较大数额罚款；\n（二）没收较大数额违法所得、没收较大价值非法财物；\n（三）降低资质等级、吊销许可证件；\n（四）责令停产停业、责令关闭、限制从业；\n（五）其他较重的行政处罚；\n（六）法律、法规、规章规定的其他情形。\n当事人不承担行政机关组织听证的费用。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "较大数额或价值",
+        "其他较重"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 64,
+      "classification": "procedure/right/duty",
+      "norms": [
+        {
+          "id": "apl2021-a64-procedure",
+          "kind": "procedure",
+          "actor": "行政机关、当事人",
+          "action": "听证八步程序",
+          "conditions": [
+            "要求听证"
+          ],
+          "exceptions": [
+            "秘密不公开",
+            "无正当理由不到或中途退出视为放弃"
+          ],
+          "consequence": "终止听证并制作笔录",
+          "refs": [
+            43,
+            63,
+            85
+          ],
+          "quote": "第六十四条　听证应当依照以下程序组织：\n（一）当事人要求听证的，应当在行政机关告知后五日内提出；\n（二）行政机关应当在举行听证的七日前，通知当事人及有关人员听证的时间、地点；\n（三）除涉及国家秘密、商业秘密或者个人隐私依法予以保密外，听证公开举行；\n（四）听证由行政机关指定的非本案调查人员主持；当事人认为主持人与本案有直接利害关系的，有权申请回避；\n（五）当事人可以亲自参加听证，也可以委托一至二人代理；\n（六）当事人及其代理人无正当理由拒不出席听证或者未经许可中途退出听证的，视为放弃听证权利，行政机关终止听证；\n（七）举行听证时，调查人员提出当事人违法的事实、证据和行政处罚建议，当事人进行申辩和质证；\n（八）听证应当制作笔录。笔录应当交当事人或者其代理人核对无误后签字或者盖章。当事人或者其代理人拒绝签字或者盖章的，由听证主持人在笔录中注明。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a64-right",
+          "kind": "right",
+          "actor": "行政机关、当事人",
+          "action": "听证八步程序",
+          "conditions": [
+            "要求听证"
+          ],
+          "exceptions": [
+            "秘密不公开",
+            "无正当理由不到或中途退出视为放弃"
+          ],
+          "consequence": "终止听证并制作笔录",
+          "refs": [
+            43,
+            63,
+            85
+          ],
+          "quote": "第六十四条　听证应当依照以下程序组织：\n（一）当事人要求听证的，应当在行政机关告知后五日内提出；\n（二）行政机关应当在举行听证的七日前，通知当事人及有关人员听证的时间、地点；\n（三）除涉及国家秘密、商业秘密或者个人隐私依法予以保密外，听证公开举行；\n（四）听证由行政机关指定的非本案调查人员主持；当事人认为主持人与本案有直接利害关系的，有权申请回避；\n（五）当事人可以亲自参加听证，也可以委托一至二人代理；\n（六）当事人及其代理人无正当理由拒不出席听证或者未经许可中途退出听证的，视为放弃听证权利，行政机关终止听证；\n（七）举行听证时，调查人员提出当事人违法的事实、证据和行政处罚建议，当事人进行申辩和质证；\n（八）听证应当制作笔录。笔录应当交当事人或者其代理人核对无误后签字或者盖章。当事人或者其代理人拒绝签字或者盖章的，由听证主持人在笔录中注明。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a64-duty",
+          "kind": "duty",
+          "actor": "行政机关、当事人",
+          "action": "听证八步程序",
+          "conditions": [
+            "要求听证"
+          ],
+          "exceptions": [
+            "秘密不公开",
+            "无正当理由不到或中途退出视为放弃"
+          ],
+          "consequence": "终止听证并制作笔录",
+          "refs": [
+            43,
+            63,
+            85
+          ],
+          "quote": "第六十四条　听证应当依照以下程序组织：\n（一）当事人要求听证的，应当在行政机关告知后五日内提出；\n（二）行政机关应当在举行听证的七日前，通知当事人及有关人员听证的时间、地点；\n（三）除涉及国家秘密、商业秘密或者个人隐私依法予以保密外，听证公开举行；\n（四）听证由行政机关指定的非本案调查人员主持；当事人认为主持人与本案有直接利害关系的，有权申请回避；\n（五）当事人可以亲自参加听证，也可以委托一至二人代理；\n（六）当事人及其代理人无正当理由拒不出席听证或者未经许可中途退出听证的，视为放弃听证权利，行政机关终止听证；\n（七）举行听证时，调查人员提出当事人违法的事实、证据和行政处罚建议，当事人进行申辩和质证；\n（八）听证应当制作笔录。笔录应当交当事人或者其代理人核对无误后签字或者盖章。当事人或者其代理人拒绝签字或者盖章的，由听证主持人在笔录中注明。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "主持回避范围窄于第43条"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 65,
+      "classification": "duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a65-duty",
+          "kind": "duty",
+          "actor": "行政机关",
+          "action": "听证后依听证笔录按第57条作出决定",
+          "conditions": [
+            "听证结束"
+          ],
+          "exceptions": [],
+          "consequence": "决定",
+          "refs": [
+            57,
+            58
+          ],
+          "quote": "第六十五条　听证结束后，行政机关应当根据听证笔录，依照本法第五十七条的规定，作出决定。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a65-procedure",
+          "kind": "procedure",
+          "actor": "行政机关",
+          "action": "听证后依听证笔录按第57条作出决定",
+          "conditions": [
+            "听证结束"
+          ],
+          "exceptions": [],
+          "consequence": "决定",
+          "refs": [
+            57,
+            58
+          ],
+          "quote": "第六十五条　听证结束后，行政机关应当根据听证笔录，依照本法第五十七条的规定，作出决定。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "笔录效力"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 66,
+      "classification": "duty/permission/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a66-duty",
+          "kind": "duty",
+          "actor": "当事人",
+          "action": "限期履行；经济困难可申请延期或分期；经批准可暂缓或分期",
+          "conditions": [
+            "决定依法作出",
+            "确有经济困难"
+          ],
+          "exceptions": [
+            "申请并批准"
+          ],
+          "consequence": "履行或暂缓分期",
+          "refs": [
+            72
+          ],
+          "quote": "第六十六条　行政处罚决定依法作出后，当事人应当在行政处罚决定书载明的期限内，予以履行。\n当事人确有经济困难，需要延期或者分期缴纳罚款的，经当事人申请和行政机关批准，可以暂缓或者分期缴纳。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a66-permission",
+          "kind": "permission",
+          "actor": "当事人",
+          "action": "限期履行；经济困难可申请延期或分期；经批准可暂缓或分期",
+          "conditions": [
+            "决定依法作出",
+            "确有经济困难"
+          ],
+          "exceptions": [
+            "申请并批准"
+          ],
+          "consequence": "履行或暂缓分期",
+          "refs": [
+            72
+          ],
+          "quote": "第六十六条　行政处罚决定依法作出后，当事人应当在行政处罚决定书载明的期限内，予以履行。\n当事人确有经济困难，需要延期或者分期缴纳罚款的，经当事人申请和行政机关批准，可以暂缓或者分期缴纳。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a66-procedure",
+          "kind": "procedure",
+          "actor": "当事人",
+          "action": "限期履行；经济困难可申请延期或分期；经批准可暂缓或分期",
+          "conditions": [
+            "决定依法作出",
+            "确有经济困难"
+          ],
+          "exceptions": [
+            "申请并批准"
+          ],
+          "consequence": "履行或暂缓分期",
+          "refs": [
+            72
+          ],
+          "quote": "第六十六条　行政处罚决定依法作出后，当事人应当在行政处罚决定书载明的期限内，予以履行。\n当事人确有经济困难，需要延期或者分期缴纳罚款的，经当事人申请和行政机关批准，可以暂缓或者分期缴纳。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "确有经济困难"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 67,
+      "classification": "duty/prohibition/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a67-duty",
+          "kind": "duty",
+          "actor": "行政机关、银行、当事人",
+          "action": "罚缴分离；十五日内缴纳；银行直接上缴国库",
+          "conditions": [
+            "罚款"
+          ],
+          "exceptions": [
+            "第68、69条当场收缴"
+          ],
+          "consequence": "缴款",
+          "refs": [
+            68,
+            71,
+            78
+          ],
+          "quote": "第六十七条　作出罚款决定的行政机关应当与收缴罚款的机构分离。\n除依照本法第六十八条、第六十九条的规定当场收缴的罚款外，作出行政处罚决定的行政机关及其执法人员不得自行收缴罚款。\n当事人应当自收到行政处罚决定书之日起十五日内，到指定的银行或者通过电子支付系统缴纳罚款。银行应当收受罚款，并将罚款直接上缴国库。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a67-prohibition",
+          "kind": "prohibition",
+          "actor": "行政机关、银行、当事人",
+          "action": "罚缴分离；十五日内缴纳；银行直接上缴国库",
+          "conditions": [
+            "罚款"
+          ],
+          "exceptions": [
+            "第68、69条当场收缴"
+          ],
+          "consequence": "缴款",
+          "refs": [
+            68,
+            71,
+            78
+          ],
+          "quote": "第六十七条　作出罚款决定的行政机关应当与收缴罚款的机构分离。\n除依照本法第六十八条、第六十九条的规定当场收缴的罚款外，作出行政处罚决定的行政机关及其执法人员不得自行收缴罚款。\n当事人应当自收到行政处罚决定书之日起十五日内，到指定的银行或者通过电子支付系统缴纳罚款。银行应当收受罚款，并将罚款直接上缴国库。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a67-procedure",
+          "kind": "procedure",
+          "actor": "行政机关、银行、当事人",
+          "action": "罚缴分离；十五日内缴纳；银行直接上缴国库",
+          "conditions": [
+            "罚款"
+          ],
+          "exceptions": [
+            "第68、69条当场收缴"
+          ],
+          "consequence": "缴款",
+          "refs": [
+            68,
+            71,
+            78
+          ],
+          "quote": "第六十七条　作出罚款决定的行政机关应当与收缴罚款的机构分离。\n除依照本法第六十八条、第六十九条的规定当场收缴的罚款外，作出行政处罚决定的行政机关及其执法人员不得自行收缴罚款。\n当事人应当自收到行政处罚决定书之日起十五日内，到指定的银行或者通过电子支付系统缴纳罚款。银行应当收受罚款，并将罚款直接上缴国库。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 68,
+      "classification": "permission/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a68-permission",
+          "kind": "permission",
+          "actor": "执法人员",
+          "action": "当场收缴罚款",
+          "conditions": [
+            "依第51条当场决定且一百元以下罚款，或不当场收缴事后难以执行"
+          ],
+          "exceptions": [
+            "第51条"
+          ],
+          "consequence": "当场收缴",
+          "refs": [
+            51,
+            70,
+            71
+          ],
+          "quote": "第六十八条　依照本法第五十一条的规定当场作出行政处罚决定，有下列情形之一，执法人员可以当场收缴罚款：\n（一）依法给予一百元以下罚款的；\n（二）不当场收缴事后难以执行的。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a68-procedure",
+          "kind": "procedure",
+          "actor": "执法人员",
+          "action": "当场收缴罚款",
+          "conditions": [
+            "依第51条当场决定且一百元以下罚款，或不当场收缴事后难以执行"
+          ],
+          "exceptions": [
+            "第51条"
+          ],
+          "consequence": "当场收缴",
+          "refs": [
+            51,
+            70,
+            71
+          ],
+          "quote": "第六十八条　依照本法第五十一条的规定当场作出行政处罚决定，有下列情形之一，执法人员可以当场收缴罚款：\n（一）依法给予一百元以下罚款的；\n（二）不当场收缴事后难以执行的。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "难以执行"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 69,
+      "classification": "permission/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a69-permission",
+          "kind": "permission",
+          "actor": "行政机关、执法人员",
+          "action": "当场收缴罚款",
+          "conditions": [
+            "边远、水上或交通不便",
+            "缴纳困难",
+            "当事人提出",
+            "依第51或57条罚款决定"
+          ],
+          "exceptions": [
+            "第51、57条"
+          ],
+          "consequence": "当场收缴",
+          "refs": [
+            70,
+            71
+          ],
+          "quote": "第六十九条　在边远、水上、交通不便地区，行政机关及其执法人员依照本法第五十一条、第五十七条的规定作出罚款决定后，当事人到指定的银行或者通过电子支付系统缴纳罚款确有困难，经当事人提出，行政机关及其执法人员可以当场收缴罚款。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a69-procedure",
+          "kind": "procedure",
+          "actor": "行政机关、执法人员",
+          "action": "当场收缴罚款",
+          "conditions": [
+            "边远、水上或交通不便",
+            "缴纳困难",
+            "当事人提出",
+            "依第51或57条罚款决定"
+          ],
+          "exceptions": [
+            "第51、57条"
+          ],
+          "consequence": "当场收缴",
+          "refs": [
+            70,
+            71
+          ],
+          "quote": "第六十九条　在边远、水上、交通不便地区，行政机关及其执法人员依照本法第五十一条、第五十七条的规定作出罚款决定后，当事人到指定的银行或者通过电子支付系统缴纳罚款确有困难，经当事人提出，行政机关及其执法人员可以当场收缴罚款。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "确有困难"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 70,
+      "classification": "duty/right",
+      "norms": [
+        {
+          "id": "apl2021-a70-duty",
+          "kind": "duty",
+          "actor": "行政机关、执法人员",
+          "action": "当场收缴出具统一票据；无票据当事人可拒缴",
+          "conditions": [
+            "当场收缴"
+          ],
+          "exceptions": [],
+          "consequence": "拒绝缴纳权",
+          "refs": [
+            77
+          ],
+          "quote": "第七十条　行政机关及其执法人员当场收缴罚款的，必须向当事人出具国务院财政部门或者省、自治区、直辖市人民政府财政部门统一制发的专用票据；不出具财政部门统一制发的专用票据的，当事人有权拒绝缴纳罚款。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a70-right",
+          "kind": "right",
+          "actor": "行政机关、执法人员",
+          "action": "当场收缴出具统一票据；无票据当事人可拒缴",
+          "conditions": [
+            "当场收缴"
+          ],
+          "exceptions": [],
+          "consequence": "拒绝缴纳权",
+          "refs": [
+            77
+          ],
+          "quote": "第七十条　行政机关及其执法人员当场收缴罚款的，必须向当事人出具国务院财政部门或者省、自治区、直辖市人民政府财政部门统一制发的专用票据；不出具财政部门统一制发的专用票据的，当事人有权拒绝缴纳罚款。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 71,
+      "classification": "duty/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a71-duty",
+          "kind": "duty",
+          "actor": "执法人员、行政机关",
+          "action": "当场罚款二日内交行政机关；水上抵岸起算；机关二日内缴银行",
+          "conditions": [
+            "当场收缴"
+          ],
+          "exceptions": [
+            "水上抵岸起算"
+          ],
+          "consequence": "缴款",
+          "refs": [
+            85
+          ],
+          "quote": "第七十一条　执法人员当场收缴的罚款，应当自收缴罚款之日起二日内，交至行政机关；在水上当场收缴的罚款，应当自抵岸之日起二日内交至行政机关；行政机关应当在二日内将罚款缴付指定的银行。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a71-procedure",
+          "kind": "procedure",
+          "actor": "执法人员、行政机关",
+          "action": "当场罚款二日内交行政机关；水上抵岸起算；机关二日内缴银行",
+          "conditions": [
+            "当场收缴"
+          ],
+          "exceptions": [
+            "水上抵岸起算"
+          ],
+          "consequence": "缴款",
+          "refs": [
+            85
+          ],
+          "quote": "第七十一条　执法人员当场收缴的罚款，应当自收缴罚款之日起二日内，交至行政机关；在水上当场收缴的罚款，应当自抵岸之日起二日内交至行政机关；行政机关应当在二日内将罚款缴付指定的银行。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 72,
+      "classification": "power/procedure/effect",
+      "norms": [
+        {
+          "id": "apl2021-a72-power",
+          "kind": "power",
+          "actor": "行政机关",
+          "action": "逾期强制执行：日百分之三加处不超本金；拍卖处理划拨；其他法定方式；申请法院执行",
+          "conditions": [
+            "逾期不履行"
+          ],
+          "exceptions": [
+            "法律规定",
+            "批准延期或分期"
+          ],
+          "consequence": "强制执行",
+          "refs": [
+            66,
+            73
+          ],
+          "quote": "第七十二条　当事人逾期不履行行政处罚决定的，作出行政处罚决定的行政机关可以采取下列措施：\n（一）到期不缴纳罚款的，每日按罚款数额的百分之三加处罚款，加处罚款的数额不得超出罚款的数额；\n（二）根据法律规定，将查封、扣押的财物拍卖、依法处理或者将冻结的存款、汇款划拨抵缴罚款；\n（三）根据法律规定，采取其他行政强制执行方式；\n（四）依照《中华人民共和国行政强制法》的规定申请人民法院强制执行。\n行政机关批准延期、分期缴纳罚款的，申请人民法院强制执行的期限，自暂缓或者分期缴纳罚款期限结束之日起计算。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a72-procedure",
+          "kind": "procedure",
+          "actor": "行政机关",
+          "action": "逾期强制执行：日百分之三加处不超本金；拍卖处理划拨；其他法定方式；申请法院执行",
+          "conditions": [
+            "逾期不履行"
+          ],
+          "exceptions": [
+            "法律规定",
+            "批准延期或分期"
+          ],
+          "consequence": "强制执行",
+          "refs": [
+            66,
+            73
+          ],
+          "quote": "第七十二条　当事人逾期不履行行政处罚决定的，作出行政处罚决定的行政机关可以采取下列措施：\n（一）到期不缴纳罚款的，每日按罚款数额的百分之三加处罚款，加处罚款的数额不得超出罚款的数额；\n（二）根据法律规定，将查封、扣押的财物拍卖、依法处理或者将冻结的存款、汇款划拨抵缴罚款；\n（三）根据法律规定，采取其他行政强制执行方式；\n（四）依照《中华人民共和国行政强制法》的规定申请人民法院强制执行。\n行政机关批准延期、分期缴纳罚款的，申请人民法院强制执行的期限，自暂缓或者分期缴纳罚款期限结束之日起计算。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a72-effect",
+          "kind": "effect",
+          "actor": "行政机关",
+          "action": "逾期强制执行：日百分之三加处不超本金；拍卖处理划拨；其他法定方式；申请法院执行",
+          "conditions": [
+            "逾期不履行"
+          ],
+          "exceptions": [
+            "法律规定",
+            "批准延期或分期"
+          ],
+          "consequence": "强制执行",
+          "refs": [
+            66,
+            73
+          ],
+          "quote": "第七十二条　当事人逾期不履行行政处罚决定的，作出行政处罚决定的行政机关可以采取下列措施：\n（一）到期不缴纳罚款的，每日按罚款数额的百分之三加处罚款，加处罚款的数额不得超出罚款的数额；\n（二）根据法律规定，将查封、扣押的财物拍卖、依法处理或者将冻结的存款、汇款划拨抵缴罚款；\n（三）根据法律规定，采取其他行政强制执行方式；\n（四）依照《中华人民共和国行政强制法》的规定申请人民法院强制执行。\n行政机关批准延期、分期缴纳罚款的，申请人民法院强制执行的期限，自暂缓或者分期缴纳罚款期限结束之日起计算。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "非罚款义务覆盖不足"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 73,
+      "classification": "effect/right/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a73-effect",
+          "kind": "effect",
+          "actor": "行政机关、当事人",
+          "action": "复议诉讼不停止执行；人身自由处罚可申请暂缓；复议诉讼期间不加处罚款",
+          "conditions": [
+            "不服处罚",
+            "限制人身自由"
+          ],
+          "exceptions": [
+            "法律另定",
+            "符合法定情形"
+          ],
+          "consequence": "不停止、暂缓或暂停加处",
+          "refs": [
+            7,
+            72
+          ],
+          "quote": "第七十三条　当事人对行政处罚决定不服，申请行政复议或者提起行政诉讼的，行政处罚不停止执行，法律另有规定的除外。\n当事人对限制人身自由的行政处罚决定不服，申请行政复议或者提起行政诉讼的，可以向作出决定的机关提出暂缓执行申请。符合法律规定情形的，应当暂缓执行。\n当事人申请行政复议或者提起行政诉讼的，加处罚款的数额在行政复议或者行政诉讼期间不予计算。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a73-right",
+          "kind": "right",
+          "actor": "行政机关、当事人",
+          "action": "复议诉讼不停止执行；人身自由处罚可申请暂缓；复议诉讼期间不加处罚款",
+          "conditions": [
+            "不服处罚",
+            "限制人身自由"
+          ],
+          "exceptions": [
+            "法律另定",
+            "符合法定情形"
+          ],
+          "consequence": "不停止、暂缓或暂停加处",
+          "refs": [
+            7,
+            72
+          ],
+          "quote": "第七十三条　当事人对行政处罚决定不服，申请行政复议或者提起行政诉讼的，行政处罚不停止执行，法律另有规定的除外。\n当事人对限制人身自由的行政处罚决定不服，申请行政复议或者提起行政诉讼的，可以向作出决定的机关提出暂缓执行申请。符合法律规定情形的，应当暂缓执行。\n当事人申请行政复议或者提起行政诉讼的，加处罚款的数额在行政复议或者行政诉讼期间不予计算。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a73-procedure",
+          "kind": "procedure",
+          "actor": "行政机关、当事人",
+          "action": "复议诉讼不停止执行；人身自由处罚可申请暂缓；复议诉讼期间不加处罚款",
+          "conditions": [
+            "不服处罚",
+            "限制人身自由"
+          ],
+          "exceptions": [
+            "法律另定",
+            "符合法定情形"
+          ],
+          "consequence": "不停止、暂缓或暂停加处",
+          "refs": [
+            7,
+            72
+          ],
+          "quote": "第七十三条　当事人对行政处罚决定不服，申请行政复议或者提起行政诉讼的，行政处罚不停止执行，法律另有规定的除外。\n当事人对限制人身自由的行政处罚决定不服，申请行政复议或者提起行政诉讼的，可以向作出决定的机关提出暂缓执行申请。符合法律规定情形的，应当暂缓执行。\n当事人申请行政复议或者提起行政诉讼的，加处罚款的数额在行政复议或者行政诉讼期间不予计算。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "暂缓情形依赖外部法"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 74,
+      "classification": "duty/prohibition/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a74-duty",
+          "kind": "duty",
+          "actor": "行政机关、财政部门",
+          "action": "没收物依法拍卖或处理；款项上缴国库；不得截留私分、与考核挂钩或返还",
+          "conditions": [
+            "没收或罚款"
+          ],
+          "exceptions": [
+            "依法销毁",
+            "依法退还或退赔"
+          ],
+          "consequence": "上缴并禁止",
+          "refs": [
+            78,
+            79
+          ],
+          "quote": "第七十四条　除依法应当予以销毁的物品外，依法没收的非法财物必须按照国家规定公开拍卖或者按照国家有关规定处理。\n罚款、没收的违法所得或者没收非法财物拍卖的款项，必须全部上缴国库，任何行政机关或者个人不得以任何形式截留、私分或者变相私分。\n罚款、没收的违法所得或者没收非法财物拍卖的款项，不得同作出行政处罚决定的行政机关及其工作人员的考核、考评直接或者变相挂钩。除依法应当退还、退赔的外，财政部门不得以任何形式向作出行政处罚决定的行政机关返还罚款、没收的违法所得或者没收非法财物拍卖的款项。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a74-prohibition",
+          "kind": "prohibition",
+          "actor": "行政机关、财政部门",
+          "action": "没收物依法拍卖或处理；款项上缴国库；不得截留私分、与考核挂钩或返还",
+          "conditions": [
+            "没收或罚款"
+          ],
+          "exceptions": [
+            "依法销毁",
+            "依法退还或退赔"
+          ],
+          "consequence": "上缴并禁止",
+          "refs": [
+            78,
+            79
+          ],
+          "quote": "第七十四条　除依法应当予以销毁的物品外，依法没收的非法财物必须按照国家规定公开拍卖或者按照国家有关规定处理。\n罚款、没收的违法所得或者没收非法财物拍卖的款项，必须全部上缴国库，任何行政机关或者个人不得以任何形式截留、私分或者变相私分。\n罚款、没收的违法所得或者没收非法财物拍卖的款项，不得同作出行政处罚决定的行政机关及其工作人员的考核、考评直接或者变相挂钩。除依法应当退还、退赔的外，财政部门不得以任何形式向作出行政处罚决定的行政机关返还罚款、没收的违法所得或者没收非法财物拍卖的款项。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a74-procedure",
+          "kind": "procedure",
+          "actor": "行政机关、财政部门",
+          "action": "没收物依法拍卖或处理；款项上缴国库；不得截留私分、与考核挂钩或返还",
+          "conditions": [
+            "没收或罚款"
+          ],
+          "exceptions": [
+            "依法销毁",
+            "依法退还或退赔"
+          ],
+          "consequence": "上缴并禁止",
+          "refs": [
+            78,
+            79
+          ],
+          "quote": "第七十四条　除依法应当予以销毁的物品外，依法没收的非法财物必须按照国家规定公开拍卖或者按照国家有关规定处理。\n罚款、没收的违法所得或者没收非法财物拍卖的款项，必须全部上缴国库，任何行政机关或者个人不得以任何形式截留、私分或者变相私分。\n罚款、没收的违法所得或者没收非法财物拍卖的款项，不得同作出行政处罚决定的行政机关及其工作人员的考核、考评直接或者变相挂钩。除依法应当退还、退赔的外，财政部门不得以任何形式向作出行政处罚决定的行政机关返还罚款、没收的违法所得或者没收非法财物拍卖的款项。",
+          "source": "manual"
+        }
+      ],
+      "modeled": true,
+      "open_concepts": [
+        "国家规定"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 75,
+      "classification": "duty/right/procedure",
+      "norms": [
+        {
+          "id": "apl2021-a75-duty",
+          "kind": "duty",
+          "actor": "行政机关、县级以上政府",
+          "action": "监督、评议考核；相对人申诉检举；审查并主动改正",
+          "conditions": [
+            "实施处罚",
+            "申诉检举"
+          ],
+          "exceptions": [],
+          "consequence": "改正",
+          "refs": [],
+          "quote": "第七十五条　行政机关应当建立健全对行政处罚的监督制度。县级以上人民政府应当定期组织开展行政执法评议、考核，加强对行政处罚的监督检查，规范和保障行政处罚的实施。\n行政机关实施行政处罚应当接受社会监督。公民、法人或者其他组织对行政机关实施行政处罚的行为，有权申诉或者检举；行政机关应当认真审查，发现有错误的，应当主动改正。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a75-right",
+          "kind": "right",
+          "actor": "行政机关、县级以上政府",
+          "action": "监督、评议考核；相对人申诉检举；审查并主动改正",
+          "conditions": [
+            "实施处罚",
+            "申诉检举"
+          ],
+          "exceptions": [],
+          "consequence": "改正",
+          "refs": [],
+          "quote": "第七十五条　行政机关应当建立健全对行政处罚的监督制度。县级以上人民政府应当定期组织开展行政执法评议、考核，加强对行政处罚的监督检查，规范和保障行政处罚的实施。\n行政机关实施行政处罚应当接受社会监督。公民、法人或者其他组织对行政机关实施行政处罚的行为，有权申诉或者检举；行政机关应当认真审查，发现有错误的，应当主动改正。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a75-procedure",
+          "kind": "procedure",
+          "actor": "行政机关、县级以上政府",
+          "action": "监督、评议考核；相对人申诉检举；审查并主动改正",
+          "conditions": [
+            "实施处罚",
+            "申诉检举"
+          ],
+          "exceptions": [],
+          "consequence": "改正",
+          "refs": [],
+          "quote": "第七十五条　行政机关应当建立健全对行政处罚的监督制度。县级以上人民政府应当定期组织开展行政执法评议、考核，加强对行政处罚的监督检查，规范和保障行政处罚的实施。\n行政机关实施行政处罚应当接受社会监督。公民、法人或者其他组织对行政机关实施行政处罚的行为，有权申诉或者检举；行政机关应当认真审查，发现有错误的，应当主动改正。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "监督程序"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 76,
+      "classification": "liability",
+      "norms": [
+        {
+          "id": "apl2021-a76-liability",
+          "kind": "liability",
+          "actor": "上级或有关机关",
+          "action": "责令改正并处分直接责任人员",
+          "conditions": [
+            "无法定依据",
+            "擅自改变种类幅度",
+            "违反程序",
+            "违反委托",
+            "无执法证件",
+            "不及时立案"
+          ],
+          "exceptions": [],
+          "consequence": "处分",
+          "refs": [
+            20,
+            42,
+            54
+          ],
+          "quote": "第七十六条　行政机关实施行政处罚，有下列情形之一，由上级行政机关或者有关机关责令改正，对直接负责的主管人员和其他直接责任人员依法给予处分：\n（一）没有法定的行政处罚依据的；\n（二）擅自改变行政处罚种类、幅度的；\n（三）违反法定的行政处罚程序的；\n（四）违反本法第二十条关于委托处罚的规定的；\n（五）执法人员未取得执法证件的。\n行政机关对符合立案标准的案件不及时立案的，依照前款规定予以处理。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "处分外部"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 77,
+      "classification": "liability/right",
+      "norms": [
+        {
+          "id": "apl2021-a77-liability",
+          "kind": "liability",
+          "actor": "行政机关、当事人、上级机关",
+          "action": "非法单据收缴销毁并处分；当事人拒绝并检举",
+          "conditions": [
+            "不用罚款或没收财物单据或使用非法定单据"
+          ],
+          "exceptions": [],
+          "consequence": "拒绝、检举、处分",
+          "refs": [
+            70
+          ],
+          "quote": "第七十七条　行政机关对当事人进行处罚不使用罚款、没收财物单据或者使用非法定部门制发的罚款、没收财物单据的，当事人有权拒绝，并有权予以检举，由上级行政机关或者有关机关对使用的非法单据予以收缴销毁，对直接负责的主管人员和其他直接责任人员依法给予处分。",
+          "source": "manual"
+        },
+        {
+          "id": "apl2021-a77-right",
+          "kind": "right",
+          "actor": "行政机关、当事人、上级机关",
+          "action": "非法单据收缴销毁并处分；当事人拒绝并检举",
+          "conditions": [
+            "不用罚款或没收财物单据或使用非法定单据"
+          ],
+          "exceptions": [],
+          "consequence": "拒绝、检举、处分",
+          "refs": [
+            70
+          ],
+          "quote": "第七十七条　行政机关对当事人进行处罚不使用罚款、没收财物单据或者使用非法定部门制发的罚款、没收财物单据的，当事人有权拒绝，并有权予以检举，由上级行政机关或者有关机关对使用的非法单据予以收缴销毁，对直接负责的主管人员和其他直接责任人员依法给予处分。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 78,
+      "classification": "liability",
+      "norms": [
+        {
+          "id": "apl2021-a78-liability",
+          "kind": "liability",
+          "actor": "上级或有关机关",
+          "action": "责令改正并处分",
+          "conditions": [
+            "违反第67条自行收缴",
+            "违反第74条返还款项"
+          ],
+          "exceptions": [],
+          "consequence": "处分",
+          "refs": [
+            67,
+            74
+          ],
+          "quote": "第七十八条　行政机关违反本法第六十七条的规定自行收缴罚款的，财政部门违反本法第七十四条的规定向行政机关返还罚款、没收的违法所得或者拍卖款项的，由上级行政机关或者有关机关责令改正，对直接负责的主管人员和其他直接责任人员依法给予处分。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 79,
+      "classification": "liability",
+      "norms": [
+        {
+          "id": "apl2021-a79-liability",
+          "kind": "liability",
+          "actor": "财政或有关机关",
+          "action": "追缴、处分；构成犯罪追刑责",
+          "conditions": [
+            "截留私分",
+            "索贿受贿",
+            "据罚款为己有"
+          ],
+          "exceptions": [
+            "情节轻微或构成犯罪"
+          ],
+          "consequence": "追缴、处分或刑责",
+          "refs": [
+            74
+          ],
+          "quote": "第七十九条　行政机关截留、私分或者变相私分罚款、没收的违法所得或者财物的，由财政部门或者有关机关予以追缴，对直接负责的主管人员和其他直接责任人员依法给予处分；情节严重构成犯罪的，依法追究刑事责任。\n执法人员利用职务上的便利，索取或者收受他人财物、将收缴罚款据为己有，构成犯罪的，依法追究刑事责任；情节轻微不构成犯罪的，依法给予处分。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "情节严重或轻微"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 80,
+      "classification": "liability",
+      "norms": [
+        {
+          "id": "apl2021-a80-liability",
+          "kind": "liability",
+          "actor": "行政机关",
+          "action": "使用或损毁查封扣押物造成损失，赔偿并处分",
+          "conditions": [
+            "使用或损毁",
+            "损失"
+          ],
+          "exceptions": [],
+          "consequence": "赔偿或处分",
+          "refs": [
+            56,
+            72
+          ],
+          "quote": "第八十条　行政机关使用或者损毁查封、扣押的财物，对当事人造成损失的，应当依法予以赔偿，对直接负责的主管人员和其他直接责任人员依法给予处分。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "损失认定"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 81,
+      "classification": "liability",
+      "norms": [
+        {
+          "id": "apl2021-a81-liability",
+          "kind": "liability",
+          "actor": "行政机关",
+          "action": "违法检查或执行造成损害，赔偿并处分；构成犯罪追刑责",
+          "conditions": [
+            "违法",
+            "损害"
+          ],
+          "exceptions": [
+            "情节严重构成犯罪"
+          ],
+          "consequence": "赔偿、处分或刑责",
+          "refs": [
+            55,
+            72
+          ],
+          "quote": "第八十一条　行政机关违法实施检查措施或者执行措施，给公民人身或者财产造成损害、给法人或者其他组织造成损失的，应当依法予以赔偿，对直接负责的主管人员和其他直接责任人员依法给予处分；情节严重构成犯罪的，依法追究刑事责任。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "违法",
+        "损害"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 82,
+      "classification": "liability",
+      "norms": [
+        {
+          "id": "apl2021-a82-liability",
+          "kind": "liability",
+          "actor": "上级或有关机关",
+          "action": "应移交不移交、以罚代刑，责令改正并处分；构成犯罪追刑责",
+          "conditions": [
+            "应移交刑事案件"
+          ],
+          "exceptions": [
+            "情节严重构成犯罪"
+          ],
+          "consequence": "处分或刑责",
+          "refs": [
+            8,
+            27
+          ],
+          "quote": "第八十二条　行政机关对应当依法移交司法机关追究刑事责任的案件不移交，以行政处罚代替刑事处罚，由上级行政机关或者有关机关责令改正，对直接负责的主管人员和其他直接责任人员依法给予处分；情节严重构成犯罪的，依法追究刑事责任。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 83,
+      "classification": "liability",
+      "norms": [
+        {
+          "id": "apl2021-a83-liability",
+          "kind": "liability",
+          "actor": "行政机关",
+          "action": "应制止处罚而不为并致损害，处分；构成犯罪追刑责",
+          "conditions": [
+            "应当制止或处罚",
+            "损害"
+          ],
+          "exceptions": [
+            "情节严重构成犯罪"
+          ],
+          "consequence": "处分或刑责",
+          "refs": [],
+          "quote": "第八十三条　行政机关对应当予以制止和处罚的违法行为不予制止、处罚，致使公民、法人或者其他组织的合法权益、公共利益和社会秩序遭受损害的，对直接负责的主管人员和其他直接责任人员依法给予处分；情节严重构成犯罪的，依法追究刑事责任。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [
+        "应当依赖其他法"
+      ],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 84,
+      "classification": "effect",
+      "norms": [
+        {
+          "id": "apl2021-a84-effect",
+          "kind": "effect",
+          "actor": "立法者",
+          "action": "外国人、无国籍人、外国组织在领域内违法应处罚的适用本法",
+          "conditions": [
+            "领域内",
+            "应处罚"
+          ],
+          "exceptions": [
+            "法律另有规定"
+          ],
+          "consequence": "适用",
+          "refs": [],
+          "quote": "第八十四条　外国人、无国籍人、外国组织在中华人民共和国领域内有违法行为，应当给予行政处罚的，适用本法，法律另有规定的除外。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 85,
+      "classification": "definition",
+      "norms": [
+        {
+          "id": "apl2021-a85-definition",
+          "kind": "definition",
+          "actor": "立法者",
+          "action": "二日、三日、五日、七日指工作日，不含法定节假日",
+          "conditions": [
+            "上述日数"
+          ],
+          "exceptions": [],
+          "consequence": "日期计算规则",
+          "refs": [
+            48,
+            56,
+            61,
+            64,
+            71
+          ],
+          "quote": "第八十五条　本法中“二日”“三日”“五日”“七日”的规定是指工作日，不含法定节假日。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    },
+    {
+      "number": 86,
+      "classification": "effect",
+      "norms": [
+        {
+          "id": "apl2021-a86-effect",
+          "kind": "effect",
+          "actor": "立法者",
+          "action": "本法自2021年7月15日起施行",
+          "conditions": [
+            "2021-07-15"
+          ],
+          "exceptions": [],
+          "consequence": "生效",
+          "refs": [],
+          "quote": "第八十六条　本法自2021年7月15日起施行。",
+          "source": "manual"
+        }
+      ],
+      "modeled": false,
+      "open_concepts": [],
+      "review_status": "ai_reviewed"
+    }
+  ]
+}

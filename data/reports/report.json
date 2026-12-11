@@ -3,8 +3,8 @@
   "snapshot_date": "2026-12-11",
   "documents": 21,
   "articles": 5347,
-  "references": 5921,
-  "resolved_references": 5921,
+  "references": 574,
+  "resolved_references": 574,
   "findings": 0,
   "findings_by_rule": {},
   "findings_by_severity": {},
@@ -1454,8 +1454,8 @@
       "effective": "2012-01-01",
       "official_status": "有效",
       "articles": 71,
-      "references": 80,
-      "resolved_references": 80,
+      "references": 9,
+      "resolved_references": 9,
       "source_sha256": "d81290cda422913aaa8d567590053bd9b3e32da9f5e74f94d8af884f3ad181de"
     },
     {
@@ -1466,8 +1466,8 @@
       "effective": "2004-07-01",
       "official_status": "已修改",
       "articles": 83,
-      "references": 97,
-      "resolved_references": 97,
+      "references": 14,
+      "resolved_references": 14,
       "source_sha256": "53ff7d818f3b37eb2da8858c27c9f2bd30d56b23b9348a1b4c9ed27b43983c7f"
     },
     {
@@ -1478,8 +1478,8 @@
       "effective": "2019-04-23",
       "official_status": "有效",
       "articles": 83,
-      "references": 97,
-      "resolved_references": 97,
+      "references": 14,
+      "resolved_references": 14,
       "source_sha256": "ce59b6f49a9e1f5e322d9c9fb75979bd0e6b80de2b72ab9a4c9803faff2d26e0"
     },
     {
@@ -1490,8 +1490,8 @@
       "effective": "2021-07-15",
       "official_status": "有效",
       "articles": 86,
-      "references": 102,
-      "resolved_references": 102,
+      "references": 16,
+      "resolved_references": 16,
       "source_sha256": "bb7696e614c35b21a6d4f9c962027fbe652ceae9d39b5104c3f07f254f444c68"
     },
     {
@@ -1502,8 +1502,8 @@
       "effective": "2021-01-01",
       "official_status": "有效",
       "articles": 1260,
-      "references": 1322,
-      "resolved_references": 1322,
+      "references": 62,
+      "resolved_references": 62,
       "source_sha256": "6926a597a66c5aad4803591ce9a51a8eebe847260f5ba2805210b608ded78353"
     },
     {
@@ -1514,8 +1514,8 @@
       "effective": "2017-07-01",
       "official_status": "已修改",
       "articles": 284,
-      "references": 298,
-      "resolved_references": 298,
+      "references": 14,
+      "resolved_references": 14,
       "source_sha256": "9e40d51b23f69cc28dd0b0da7761af59a10e85581bfdb002d0fc40b91cabbf99"
     },
     {
@@ -1526,8 +1526,8 @@
       "effective": "2022-01-01",
       "official_status": "已修改",
       "articles": 291,
-      "references": 304,
-      "resolved_references": 304,
+      "references": 13,
+      "resolved_references": 13,
       "source_sha256": "1f3bdeee393e1ff536f859ce6604f86e71524ba224ca095bc03155fe1340e755"
     },
     {
@@ -1538,8 +1538,8 @@
       "effective": "2024-01-01",
       "official_status": "有效",
       "articles": 306,
-      "references": 320,
-      "resolved_references": 320,
+      "references": 14,
+      "resolved_references": 14,
       "source_sha256": "063e6b6228c44feef7aec32fe4c088012a272c6e5e05b67f6ae0cce6c2e87ed6"
     },
     {
@@ -1550,8 +1550,8 @@
       "effective": "2014-03-01",
       "official_status": "已修改",
       "articles": 218,
-      "references": 243,
-      "resolved_references": 243,
+      "references": 25,
+      "resolved_references": 25,
       "source_sha256": "cdf0c9bf18e56ea1d98a9fbd0a69dba3d8af0df854850358a13725f9995c1a65"
     },
     {
@@ -1562,8 +1562,8 @@
       "effective": "2018-10-26",
       "official_status": "已修改",
       "articles": 218,
-      "references": 243,
-      "resolved_references": 243,
+      "references": 25,
+      "resolved_references": 25,
       "source_sha256": "d2ad14261b09a159b947226d3d7222a5415ac04fd98822ae464032886efa6f36"
     },
     {
@@ -1574,8 +1574,8 @@
       "effective": "2024-07-01",
       "official_status": "有效",
       "articles": 266,
-      "references": 303,
-      "resolved_references": 303,
+      "references": 37,
+      "resolved_references": 37,
       "source_sha256": "a78e7a25c9469c90957d697152c2a83c47892ccde6319e86a5d6ab8f6187e5ce"
     },
     {
@@ -1586,8 +1586,8 @@
       "effective": "1982-12-04",
       "official_status": "有效",
       "articles": 138,
-      "references": 138,
-      "resolved_references": 138,
+      "references": 0,
+      "resolved_references": 0,
       "source_sha256": "3f7bcf385cac98c1bf4ae406865b5e9f4d758f9b18a5ecf82b9f7f113b1cb0c1"
     },
     {
@@ -1598,8 +1598,8 @@
       "effective": "2018-03-11",
       "official_status": "有效",
       "articles": 143,
-      "references": 143,
-      "resolved_references": 143,
+      "references": 0,
+      "resolved_references": 0,
       "source_sha256": "39a8e5d29fd6e9b78bf1fa6d62d116e4856e927f8909b504d0bd2f1cd2108ae7"
     },
     {
@@ -1610,8 +1610,8 @@
       "effective": "2009-08-27",
       "official_status": "已修改",
       "articles": 452,
-      "references": 566,
-      "resolved_references": 566,
+      "references": 114,
+      "resolved_references": 114,
       "source_sha256": "57f6a67a5d57712efcd998df58d5581b1b06214ae8e656c6edb65a634d24b695"
     },
     {
@@ -1622,8 +1622,8 @@
       "effective": "2021-03-01",
       "official_status": "有效",
       "articles": 505,
-      "references": 623,
-      "resolved_references": 623,
+      "references": 118,
+      "resolved_references": 118,
       "source_sha256": "282fee49f12b6420a1a5ecde4ea2aa58b0e496e566cf959378bd1f8edb53f5e6"
     },
     {
@@ -1634,8 +1634,8 @@
       "effective": "2013-01-01",
       "official_status": "已修改",
       "articles": 290,
-      "references": 319,
-      "resolved_references": 319,
+      "references": 29,
+      "resolved_references": 29,
       "source_sha256": "1da441e806771a01e8549598d18574ca89af674b9bfd9417d4218decc1d81380"
     },
     {
@@ -1646,8 +1646,8 @@
       "effective": "2018-10-26",
       "official_status": "有效",
       "articles": 308,
-      "references": 337,
-      "resolved_references": 337,
+      "references": 29,
+      "resolved_references": 29,
       "source_sha256": "6810ffec97e23afcf5e5e0605f6f15c38299e0acb70c55d77c3c5a1882d954a7"
     },
     {
@@ -1658,8 +1658,8 @@
       "effective": "2019-01-01",
       "official_status": "有效",
       "articles": 22,
-      "references": 23,
-      "resolved_references": 23,
+      "references": 1,
+      "resolved_references": 1,
       "source_sha256": "903cc8d5f5c57162c8f5e041293a724e45e9e4e757a2c958fd9121047ffd90ae"
     },
     {
@@ -1670,8 +1670,8 @@
       "effective": "2013-07-01",
       "official_status": "有效",
       "articles": 98,
-      "references": 124,
-      "resolved_references": 124,
+      "references": 26,
+      "resolved_references": 26,
       "source_sha256": "ede08615cfea42f23c6650c852cd5a3a7641bd176c12b2d34428cce5822938dc"
     },
     {
@@ -1682,8 +1682,8 @@
       "effective": "2015-03-15",
       "official_status": "已修改",
       "articles": 105,
-      "references": 112,
-      "resolved_references": 112,
+      "references": 7,
+      "resolved_references": 7,
       "source_sha256": "96edbf2c0ac15d55ea9b33911d3da4ba653691366277c1a50d18e1a67d9f3cc9"
     },
     {
@@ -1694,8 +1694,8 @@
       "effective": "2023-03-15",
       "official_status": "有效",
       "articles": 120,
-      "references": 127,
-      "resolved_references": 127,
+      "references": 7,
+      "resolved_references": 7,
       "source_sha256": "9a0d451088f1360af2a97e8ce777a0c45b42991d90fba2288ed9a8d6f2c328ad"
     }
   ]

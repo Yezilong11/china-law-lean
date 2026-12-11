@@ -88,6 +88,8 @@ def int_to_chinese(number: int) -> str:
                 zero = True
         return out
 
+    if 10 <= number and number < 20:
+        return "十" + (digits[number - 10] if number > 10 else "")
     if number < 10000:
         return below_ten_thousand(number)
     high, low = divmod(number, 10000)
@@ -215,6 +217,9 @@ def extract_references(document: Document, documents: list[Document]) -> list[Re
 
     for article in document.articles:
         for match in REF_RE.finditer(article.text):
+            # The leading “第X条” is the article's own label, not a reference.
+            if match.start() == 0:
+                continue
             target_number = chinese_to_int(match.group(1))
             target_suffix = f"之{match.group(3)}" if match.group(3) else ""
             prefix = article.text[max(0, match.start() - 100) : match.start()]

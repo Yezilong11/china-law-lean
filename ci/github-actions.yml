@@ -19,8 +19,12 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Offline verification
         run: python -m cnlaw.cli verify
-      - name: Check generated Lean is current
-        run: git diff --exit-code -- lean/ChinaLaw/Data.lean
+      - name: Build Administrative Punishment Law inventory
+        run: python studies/administrative_punishment_2021/build_inventory.py
+      - name: Check Administrative Punishment Law inventory
+        run: python studies/administrative_punishment_2021/check_inventory.py
+      - name: Check generated files are current
+        run: git diff --exit-code -- lean/ChinaLaw/Data.lean lean/ChinaLaw/Data studies/administrative_punishment_2021
 
   lean:
     runs-on: ubuntu-latest

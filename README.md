@@ -13,10 +13,11 @@
 | 法律文件 | 21 个版本 |
 | 法律类别 | 12 类 |
 | 条文 | 5,347 条 |
-| 显式条文引用 | 5,921 条 |
-| 已解析引用 | 5,921 条 |
+| 显式条文引用 | 574 条 |
+| 已解析引用 | 574 条 |
 | 机械检查发现 | 0 |
 | Lean 数据定理 | 170 |
+| 行政处罚法程序定理 | 13 |
 | Lean 变异测试 | 7 |
 
 覆盖：
@@ -37,6 +38,17 @@
 真实语料还暴露并解决了一个关键中文法条问题：**“第十七条之一”不是“第十七条”的重复，而是独立条号**。2020 年刑法包含 53 条此类附标条文。
 
 完整机器可读报告见 [`data/reports/report.json`](data/reports/report.json)。
+
+## 完整法律研究：行政处罚法
+
+[`studies/administrative_punishment_2021/report.md`](studies/administrative_punishment_2021/report.md) 对《中华人民共和国行政处罚法》（2021）进行了单独深入检验：
+
+- 86/86 条规范清单覆盖；
+- 义务、禁止、许可、权力、权利、程序、效果和责任的分类标注；
+- 决定前告知、陈述申辩、听证、法制审核、送达和缴纳罚款的状态机；
+- 13 个 Lean 程序定理；
+- 0 个已确认机械或模态错误；
+- 15 个待法律专家复核的语义和程序衔接候选。
 
 ## 验证边界
 
@@ -140,7 +152,8 @@ lean/ChinaLaw/Data.lean
 - `lean/ChinaLaw/Tests.lean`：变异测试；
 - `tests/`：Python 单元测试；
 - `docs/`：方法、数据来源和路线图；
-- `ci/github-actions.yml`：可选的 GitHub Actions 模板。
+- `ci/github-actions.yml`：可选的 GitHub Actions 模板；
+- `studies/administrative_punishment_2021/`：行政处罚法完整规范清单、程序模型和研究报告。
 
 ## 下一步
 
