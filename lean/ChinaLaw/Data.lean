@@ -1,9 +1,22 @@
+import ChinaLaw.Data.AdministrativeCompulsionLaw2011
+import ChinaLaw.Data.AdministrativeLicensingLaw2003
+import ChinaLaw.Data.AdministrativeLicensingLaw2019
 import ChinaLaw.Data.AdministrativePunishmentLaw2021
 import ChinaLaw.Data.CivilCode2020
+import ChinaLaw.Data.CivilProcedureLaw2017
+import ChinaLaw.Data.CivilProcedureLaw2021
+import ChinaLaw.Data.CivilProcedureLaw2023
+import ChinaLaw.Data.CompanyLaw2013
+import ChinaLaw.Data.CompanyLaw2018
+import ChinaLaw.Data.CompanyLaw2023
 import ChinaLaw.Data.Constitution1982
 import ChinaLaw.Data.Constitution2018
 import ChinaLaw.Data.CriminalLaw2009
 import ChinaLaw.Data.CriminalLaw2020
+import ChinaLaw.Data.CriminalProcedureLaw2012
+import ChinaLaw.Data.CriminalProcedureLaw2018
+import ChinaLaw.Data.IndividualIncomeTaxLaw2018
+import ChinaLaw.Data.LaborContractLaw2012
 import ChinaLaw.Data.LegislationLaw2015
 import ChinaLaw.Data.LegislationLaw2023
 
@@ -19,33 +32,72 @@ namespace ChinaLaw.Data
 open ChinaLaw
 
 def documents : List Document := [
+  ChinaLaw.Data.AdministrativeCompulsionLaw2011.document,
+  ChinaLaw.Data.AdministrativeLicensingLaw2003.document,
+  ChinaLaw.Data.AdministrativeLicensingLaw2019.document,
   ChinaLaw.Data.AdministrativePunishmentLaw2021.document,
   ChinaLaw.Data.CivilCode2020.document,
+  ChinaLaw.Data.CivilProcedureLaw2017.document,
+  ChinaLaw.Data.CivilProcedureLaw2021.document,
+  ChinaLaw.Data.CivilProcedureLaw2023.document,
+  ChinaLaw.Data.CompanyLaw2013.document,
+  ChinaLaw.Data.CompanyLaw2018.document,
+  ChinaLaw.Data.CompanyLaw2023.document,
   ChinaLaw.Data.Constitution1982.document,
   ChinaLaw.Data.Constitution2018.document,
   ChinaLaw.Data.CriminalLaw2009.document,
   ChinaLaw.Data.CriminalLaw2020.document,
+  ChinaLaw.Data.CriminalProcedureLaw2012.document,
+  ChinaLaw.Data.CriminalProcedureLaw2018.document,
+  ChinaLaw.Data.IndividualIncomeTaxLaw2018.document,
+  ChinaLaw.Data.LaborContractLaw2012.document,
   ChinaLaw.Data.LegislationLaw2015.document,
   ChinaLaw.Data.LegislationLaw2023.document,
 ]
 
 def articles : List Article :=
-  ChinaLaw.Data.AdministrativePunishmentLaw2021.articles
+  ChinaLaw.Data.AdministrativeCompulsionLaw2011.articles
+  ++ ChinaLaw.Data.AdministrativeLicensingLaw2003.articles
+  ++ ChinaLaw.Data.AdministrativeLicensingLaw2019.articles
+  ++ ChinaLaw.Data.AdministrativePunishmentLaw2021.articles
   ++ ChinaLaw.Data.CivilCode2020.articles
+  ++ ChinaLaw.Data.CivilProcedureLaw2017.articles
+  ++ ChinaLaw.Data.CivilProcedureLaw2021.articles
+  ++ ChinaLaw.Data.CivilProcedureLaw2023.articles
+  ++ ChinaLaw.Data.CompanyLaw2013.articles
+  ++ ChinaLaw.Data.CompanyLaw2018.articles
+  ++ ChinaLaw.Data.CompanyLaw2023.articles
   ++ ChinaLaw.Data.Constitution1982.articles
   ++ ChinaLaw.Data.Constitution2018.articles
   ++ ChinaLaw.Data.CriminalLaw2009.articles
   ++ ChinaLaw.Data.CriminalLaw2020.articles
+  ++ ChinaLaw.Data.CriminalProcedureLaw2012.articles
+  ++ ChinaLaw.Data.CriminalProcedureLaw2018.articles
+  ++ ChinaLaw.Data.IndividualIncomeTaxLaw2018.articles
+  ++ ChinaLaw.Data.LaborContractLaw2012.articles
   ++ ChinaLaw.Data.LegislationLaw2015.articles
   ++ ChinaLaw.Data.LegislationLaw2023.articles
 
 def references : List Reference :=
-  ChinaLaw.Data.AdministrativePunishmentLaw2021.references
+  ChinaLaw.Data.AdministrativeCompulsionLaw2011.references
+  ++ ChinaLaw.Data.AdministrativeLicensingLaw2003.references
+  ++ ChinaLaw.Data.AdministrativeLicensingLaw2019.references
+  ++ ChinaLaw.Data.AdministrativePunishmentLaw2021.references
   ++ ChinaLaw.Data.CivilCode2020.references
+  ++ ChinaLaw.Data.CivilProcedureLaw2017.references
+  ++ ChinaLaw.Data.CivilProcedureLaw2021.references
+  ++ ChinaLaw.Data.CivilProcedureLaw2023.references
+  ++ ChinaLaw.Data.CompanyLaw2013.references
+  ++ ChinaLaw.Data.CompanyLaw2018.references
+  ++ ChinaLaw.Data.CompanyLaw2023.references
   ++ ChinaLaw.Data.Constitution1982.references
   ++ ChinaLaw.Data.Constitution2018.references
   ++ ChinaLaw.Data.CriminalLaw2009.references
   ++ ChinaLaw.Data.CriminalLaw2020.references
+  ++ ChinaLaw.Data.CriminalProcedureLaw2012.references
+  ++ ChinaLaw.Data.CriminalProcedureLaw2018.references
+  ++ ChinaLaw.Data.IndividualIncomeTaxLaw2018.references
+  ++ ChinaLaw.Data.LaborContractLaw2012.references
   ++ ChinaLaw.Data.LegislationLaw2015.references
   ++ ChinaLaw.Data.LegislationLaw2023.references
 

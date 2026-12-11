@@ -83,6 +83,136 @@
       "detail_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E6%B3%95&id=ff8080817703add20177373df6a43e33",
       "expected_category": "法律",
       "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "administrative-licensing-law-2003",
+      "family": "administrative-licensing-law",
+      "version": "2003",
+      "title": "中华人民共和国行政许可法（2003年文本）",
+      "bbbs": "2c909fdd678bf17901678bf616a602c1",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf616a602c1",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "administrative-licensing-law-2019",
+      "family": "administrative-licensing-law",
+      "version": "2019",
+      "title": "中华人民共和国行政许可法（2019年修正文本）",
+      "bbbs": "ff8080816f135f46016f216bf96b1ae6",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f216bf96b1ae6",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "administrative-compulsion-law-2011",
+      "family": "administrative-compulsion-law",
+      "version": "2011",
+      "title": "中华人民共和国行政强制法",
+      "bbbs": "2c909fdd678bf17901678bf72f7a0613",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "individual-income-tax-law-2018",
+      "family": "individual-income-tax-law",
+      "version": "2018",
+      "title": "中华人民共和国个人所得税法（2018年修正文本）",
+      "bbbs": "2c909fdd678bf17901678bf724bd0609",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf724bd0609",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "criminal-procedure-law-2012",
+      "family": "criminal-procedure-law",
+      "version": "2012",
+      "title": "中华人民共和国刑事诉讼法（2012年修正文本）",
+      "bbbs": "2c909fdd678bf17901678bf73b09063b",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf73b09063b",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "criminal-procedure-law-2018",
+      "family": "criminal-procedure-law",
+      "version": "2018",
+      "title": "中华人民共和国刑事诉讼法（2018年修正文本）",
+      "bbbs": "ff8080816f135f46016f1d1b81b01351",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "labor-contract-law-2012",
+      "family": "labor-contract-law",
+      "version": "2012",
+      "title": "中华人民共和国劳动合同法（2012年修正文本）",
+      "bbbs": "2c909fdd678bf17901678bf74d7106b3",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf74d7106b3",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "company-law-2013",
+      "family": "company-law",
+      "version": "2013",
+      "title": "中华人民共和国公司法（2013年修正文本）",
+      "bbbs": "2c909fdd678bf17901678bf76abb070d",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf76abb070d",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "company-law-2018",
+      "family": "company-law",
+      "version": "2018",
+      "title": "中华人民共和国公司法（2018年修正文本）",
+      "bbbs": "ff8080816f135f46016f1cc98ad81134",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1cc98ad81134",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "company-law-2023",
+      "family": "company-law",
+      "version": "2023",
+      "title": "中华人民共和国公司法（2023年修订文本）",
+      "bbbs": "ff8081818c9108eb018cb6922f750c07",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8081818c9108eb018cb6922f750c07",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "civil-procedure-law-2017",
+      "family": "civil-procedure-law",
+      "version": "2017",
+      "title": "中华人民共和国民事诉讼法（2017年修正文本）",
+      "bbbs": "2c909fdd678bf17901678bf856910a05",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf856910a05",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "civil-procedure-law-2021",
+      "family": "civil-procedure-law",
+      "version": "2021",
+      "title": "中华人民共和国民事诉讼法（2021年修正文本）",
+      "bbbs": "ff8081817ed766ea017ee6ab99ad1cbc",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8081817ed766ea017ee6ab99ad1cbc",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "civil-procedure-law-2023",
+      "family": "civil-procedure-law",
+      "version": "2023",
+      "title": "中华人民共和国民事诉讼法（2023年修正文本）",
+      "bbbs": "ff8081818a21dc13018b425303b7086d",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8081818a21dc13018b425303b7086d",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
     }
   ]
 }
