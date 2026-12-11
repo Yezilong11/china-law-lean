@@ -1,0 +1,161 @@
+"""Command-line interface for the China Law Lean pipeline."""
+
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+
+from .checker import build_report
+from .fetch import fetch_all
+from .lean_gen import generate_all
+from .model import Document
+from .parser import normalise_all
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+RAW = DATA / "raw"
+NORMALIZED = DATA / "normalized"
+REPORTS = DATA / "reports"
+LEAN_DATA = ROOT / "lean" / "ChinaLaw" / "Data.lean"
+
+
+def load_documents() -> list[Document]:
+    return [
+        Document.from_dict(json.loads(path.read_text(encoding="utf-8")))
+        for path in sorted(NORMALIZED.glob("*.json"))
+    ]
+
+
+def command_fetch() -> None:
+    records = fetch_all(DATA / "manifest.json", RAW)
+    RAW.mkdir(parents=True, exist_ok=True)
+    for record in records:
+        path = RAW / f"{record['entry']['id']}.detail.json"
+        path.write_text(
+            json.dumps(
+                {
+                    "entry": record["entry"],
+                    "detail": record["detail"],
+                    "source": record["source"].__dict__,
+                    "docx_path": str(Path(record["docx_path"]).relative_to(ROOT)),
+                },
+                ensure_ascii=False,
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+
+
+def command_normalize() -> None:
+    records = []
+    for path in sorted(RAW.glob("*.detail.json")):
+        value = json.loads(path.read_text(encoding="utf-8"))
+        value["docx_path"] = str(ROOT / value["docx_path"])
+        records.append(value)
+    if not records:
+        raise SystemExit("No raw records found; run `python -m cnlaw.cli fetch` first")
+    documents = normalise_all(records)
+    NORMALIZED.mkdir(parents=True, exist_ok=True)
+    for document in documents:
+        path = NORMALIZED / f"{document.id}.json"
+        path.write_text(
+            json.dumps(document.to_dict(), ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+    print(f"normalized {len(documents)} documents")
+
+
+def _write_summary(report: dict) -> None:
+    lines = [
+        "# 验证报告摘要",
+        "",
+        f"快照日期：{report['snapshot_date']}",
+        "",
+        "数据源：国家法律法规数据库",
+        "",
+        "## 总览",
+        "",
+        f"- 文件版本：{report['documents']}",
+        f"- 条文：{report['articles']:,}",
+        f"- 显式引用：{report['references']:,}",
+        f"- 已解析引用：{report['resolved_references']:,}",
+        f"- 机械检查发现：{report['findings']}",
+    ]
+    if LEAN_DATA.exists():
+        lean_files = [LEAN_DATA] + sorted((ROOT / "lean" / "ChinaLaw" / "Data").glob("*.lean"))
+        data_theorems = sum(
+            1 for path in lean_files for line in path.read_text(encoding="utf-8").splitlines()
+            if line.startswith("theorem ")
+        )
+        test_theorems = sum(
+            1 for line in (ROOT / "lean" / "ChinaLaw" / "Tests.lean").read_text(encoding="utf-8").splitlines()
+            if line.startswith("theorem ")
+        )
+        lines.extend([f"- Lean 数据定理：{data_theorems}", f"- Lean 变异测试：{test_theorems}"])
+    lines.extend(["", "## 文件", "", "| 文件 | 条文 | 引用 | 状态 |", "|---|---:|---:|---|"])
+    for item in report["document_summaries"]:
+        label = item["title"] if item["version"] in item["title"] else f"{item['title']} {item['version']}"
+        lines.append(f"| {label} | {item['articles']:,} | {item['references']:,} | {item['official_status']} |")
+    lines.extend(["", "## 版本差异", "", "| 法律 | 旧版本 | 新版本 | 新增条号 | 删除条号 | 文本变化条号 |", "|---|---|---|---:|---:|---:|"])
+    for diff in report.get("version_diffs", []):
+        lines.append(f"| {diff['family']} | {diff['from']} | {diff['to']} | {diff['added']} | {diff['removed']} | {diff['changed']} |")
+    lines.extend([
+        "",
+        "差异按条号文本哈希计算，不代表法律实质变化数量。",
+        "",
+        "## 结论",
+        "",
+        "本报告只覆盖当前快照和已实现的机械规则，不覆盖上下文引用、司法解释、规范冲突或法律解释正确性。",
+        "",
+    ])
+    (REPORTS / "summary.md").write_text("\n".join(lines), encoding="utf-8")
+
+
+def command_check() -> None:
+    documents = load_documents()
+    if not documents:
+        raise SystemExit("No normalized documents found; run `python -m cnlaw.cli normalize` first")
+    report = build_report(documents)
+    REPORTS.mkdir(parents=True, exist_ok=True)
+    (REPORTS / "report.json").write_text(
+        json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    _write_summary(report)
+    print(
+        f"documents={report['documents']} articles={report['articles']} "
+        f"references={report['references']} resolved={report['resolved_references']} "
+        f"findings={report['findings']}"
+    )
+    print("findings_by_rule=" + json.dumps(report["findings_by_rule"], ensure_ascii=False))
+    errors = report["findings_by_severity"].get("error", 0)
+    if errors:
+        raise SystemExit(f"verification failed: {errors} error-level findings")
+
+
+def command_generate() -> None:
+    generate_all(NORMALIZED, LEAN_DATA)
+    print(f"generated {LEAN_DATA.relative_to(ROOT)}")
+
+
+def command_verify() -> None:
+    command_check()
+    command_generate()
+    print("offline verification and Lean generation completed")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="China Law Lean verification pipeline")
+    sub = parser.add_subparsers(dest="command", required=True)
+    sub.add_parser("fetch", help="download official DOCX sources")
+    sub.add_parser("normalize", help="parse DOCX and extract references")
+    sub.add_parser("check", help="run mechanical checks")
+    sub.add_parser("generate", help="generate Lean data and theorems")
+    sub.add_parser("verify", help="run offline checks and generate Lean")
+    args = parser.parse_args()
+    {"fetch": command_fetch, "normalize": command_normalize, "check": command_check,
+     "generate": command_generate, "verify": command_verify}[args.command]()
+
+
+if __name__ == "__main__":
+    main()

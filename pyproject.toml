@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "china-law-lean"
+version = "0.1.0"
+description = "Kernel-checked mechanical verification for Chinese legal texts"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "China Law Lean contributors"}]
+
+[project.scripts]
+china-law-lean = "cnlaw.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cnlaw*"]

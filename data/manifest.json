@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "source_name": "国家法律法规数据库",
+  "source_base": "https://flk.npc.gov.cn",
+  "retrieved_at": "2026-12-11",
+  "documents": [
+    {
+      "id": "constitution-1982",
+      "family": "constitution",
+      "version": "1982",
+      "title": "中华人民共和国宪法（1982年）",
+      "bbbs": "2c909fdd678bf17901678bf59eb80037",
+      "detail_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%881982%E5%B9%B4%EF%BC%89&id=2c909fdd678bf17901678bf59eb80037",
+      "expected_category": "宪法",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "constitution-2018",
+      "family": "constitution",
+      "version": "2018",
+      "title": "中华人民共和国宪法（2018年修正文本）",
+      "bbbs": "2c909fdd678bf17901678bf5a483004b",
+      "detail_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "expected_category": "宪法",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "criminal-law-2009",
+      "family": "criminal-law",
+      "version": "2009",
+      "title": "中华人民共和国刑法（2009年修正文本）",
+      "bbbs": "2c909fdd678bf17901678bf6922504bf",
+      "detail_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%88%91%E6%B3%95&id=2c909fdd678bf17901678bf6922504bf",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "criminal-law-2020",
+      "family": "criminal-law",
+      "version": "2020",
+      "title": "中华人民共和国刑法（2020年修正文本）",
+      "bbbs": "ff808181796a636a0179822a19640c92",
+      "detail_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%88%91%E6%B3%95&id=ff808181796a636a0179822a19640c92",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "legislation-law-2015",
+      "family": "legislation-law",
+      "version": "2015",
+      "title": "中华人民共和国立法法（2015年修正文本）",
+      "bbbs": "2c909fdd678bf17901678bf783fc0767",
+      "detail_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%AB%8B%E6%B3%95%E6%B3%95&id=2c909fdd678bf17901678bf783fc0767",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "legislation-law-2023",
+      "family": "legislation-law",
+      "version": "2023",
+      "title": "中华人民共和国立法法（2023年修正文本）",
+      "bbbs": "ff808181865edc140186d9d6f1cb2503",
+      "detail_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E7%AB%8B%E6%B3%95%E6%B3%95&id=ff808181865edc140186d9d6f1cb2503",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "civil-code-2020",
+      "family": "civil-code",
+      "version": "2020",
+      "title": "中华人民共和国民法典",
+      "bbbs": "ff808081729d1efe01729d50b5c500bf",
+      "detail_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "administrative-punishment-law-2021",
+      "family": "administrative-punishment-law",
+      "version": "2021",
+      "title": "中华人民共和国行政处罚法（2021年修订）",
+      "bbbs": "ff8080817703add20177373df6a43e33",
+      "detail_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E6%B3%95&id=ff8080817703add20177373df6a43e33",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    }
+  ]
+}
