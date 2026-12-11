@@ -1,0 +1,23 @@
+{
+  "id": "external-audit-ff8080816f3e98bd016f424cdc840494",
+  "family": "external-regulation-ff8080816f3e98bd016f424cdc840494",
+  "version": "2026-12-10",
+  "title": "关于统计报表管理的暂行规定",
+  "category": "行政法规",
+  "authority": "国务院",
+  "published": "1980-11-17",
+  "effective": "",
+  "official_status": "有效",
+  "official_article_count": 0,
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f424cdc840494",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3e98bd016f424cdc840494",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3e98bd016f424cdc840494&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "5e234050b00a055644d31ed38612f950a46c4af438310fa1afbc463eccf82191",
+    "bytes": 25114
+  },
+  "articles": [],
+  "references": [],
+  "official_tree_available": false
+}

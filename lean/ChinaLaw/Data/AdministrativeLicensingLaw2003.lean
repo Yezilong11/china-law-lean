@@ -6,7 +6,7 @@ set_option maxHeartbeats 0
 namespace ChinaLaw.Data.AdministrativeLicensingLaw2003
 open ChinaLaw
 
-def document : Document := { id := "administrative-licensing-law-2003", family := "administrative-licensing-law", version := "2003", published := 20030827, effective := 20040701, articleCount := 83, subarticles := [] }
+def document : Document := { id := "administrative-licensing-law-2003", family := "administrative-licensing-law", version := "2003", published := 20030827, effective := some 20040701, articleCount := 83, sourceHash := "53ff7d818f3b37eb2da8858c27c9f2bd30d56b23b9348a1b4c9ed27b43983c7f", subarticles := [] }
 
 def articles : List Article := [
   { docId := "administrative-licensing-law-2003", number := 1, suffix := "", textHash := "a79333b134f1c95074581308f844e8b61719cfa52c315e430b1b56fd019c9d3c" },

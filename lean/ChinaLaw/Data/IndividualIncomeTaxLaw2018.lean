@@ -6,7 +6,7 @@ set_option maxHeartbeats 0
 namespace ChinaLaw.Data.IndividualIncomeTaxLaw2018
 open ChinaLaw
 
-def document : Document := { id := "individual-income-tax-law-2018", family := "individual-income-tax-law", version := "2018", published := 20180831, effective := 20190101, articleCount := 22, subarticles := [] }
+def document : Document := { id := "individual-income-tax-law-2018", family := "individual-income-tax-law", version := "2018", published := 20180831, effective := some 20190101, articleCount := 22, sourceHash := "903cc8d5f5c57162c8f5e041293a724e45e9e4e757a2c958fd9121047ffd90ae", subarticles := [] }
 
 def articles : List Article := [
   { docId := "individual-income-tax-law-2018", number := 1, suffix := "", textHash := "95a208b6b6a9c39374f1a11451ed07e8dd1cdb896b5316ab75617d2dde9f7343" },

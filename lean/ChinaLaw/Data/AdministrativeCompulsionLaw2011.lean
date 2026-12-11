@@ -6,7 +6,7 @@ set_option maxHeartbeats 0
 namespace ChinaLaw.Data.AdministrativeCompulsionLaw2011
 open ChinaLaw
 
-def document : Document := { id := "administrative-compulsion-law-2011", family := "administrative-compulsion-law", version := "2011", published := 20110630, effective := 20120101, articleCount := 71, subarticles := [] }
+def document : Document := { id := "administrative-compulsion-law-2011", family := "administrative-compulsion-law", version := "2011", published := 20110630, effective := some 20120101, articleCount := 71, sourceHash := "d81290cda422913aaa8d567590053bd9b3e32da9f5e74f94d8af884f3ad181de", subarticles := [] }
 
 def articles : List Article := [
   { docId := "administrative-compulsion-law-2011", number := 1, suffix := "", textHash := "fa17101fa9b2626ad1dc89ec6e54a1ac42dc261e483ed569f7119b68be1cc60e" },

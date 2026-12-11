@@ -6,7 +6,7 @@ set_option maxHeartbeats 0
 namespace ChinaLaw.Data.Constitution2018
 open ChinaLaw
 
-def document : Document := { id := "constitution-2018", family := "constitution", version := "2018", published := 20180311, effective := 20180311, articleCount := 143, subarticles := [] }
+def document : Document := { id := "constitution-2018", family := "constitution", version := "2018", published := 20180311, effective := some 20180311, articleCount := 143, sourceHash := "39a8e5d29fd6e9b78bf1fa6d62d116e4856e927f8909b504d0bd2f1cd2108ae7", subarticles := [] }
 
 def articles : List Article := [
   { docId := "constitution-2018", number := 1, suffix := "", textHash := "9a62c8b1e1842c0983d0b3a1718ad5c6cd48bf480395f2df79ac880c4114f5ff" },

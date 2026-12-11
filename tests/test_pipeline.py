@@ -168,6 +168,18 @@ class LeanGenerationTests(unittest.TestCase):
             self.assertIn("theorem numbers_contiguous", module_text)
             self.assertIn("decide +kernel", module_text)
 
+    def test_generate_lean_without_effective_date_or_articles(self) -> None:
+        doc = document("sample-empty", "sample", [])
+        doc.effective = ""
+        doc.official_tree_available = False
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "Data.lean"
+            generate_lean([doc], output)
+            module_text = (output.parent / "Data" / "SampleEmpty.lean").read_text(encoding="utf-8")
+            self.assertIn("effective := none", module_text)
+            self.assertIn("articleCount := 0", module_text)
+            self.assertIn("sourceHash :=", module_text)
+
 
 if __name__ == "__main__":
     unittest.main()

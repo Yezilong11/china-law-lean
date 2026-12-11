@@ -6,7 +6,7 @@ set_option maxHeartbeats 0
 namespace ChinaLaw.Data.AdministrativePunishmentLaw2021
 open ChinaLaw
 
-def document : Document := { id := "administrative-punishment-law-2021", family := "administrative-punishment-law", version := "2021", published := 20210122, effective := 20210715, articleCount := 86, subarticles := [] }
+def document : Document := { id := "administrative-punishment-law-2021", family := "administrative-punishment-law", version := "2021", published := 20210122, effective := some 20210715, articleCount := 86, sourceHash := "bb7696e614c35b21a6d4f9c962027fbe652ceae9d39b5104c3f07f254f444c68", subarticles := [] }
 
 def articles : List Article := [
   { docId := "administrative-punishment-law-2021", number := 1, suffix := "", textHash := "4fa7e9a07434cdbb9a010ce575b0b270a2d7030ff4df531a8a993f62291f2679" },

@@ -1,0 +1,44 @@
+{
+  "entry": {
+    "id": "external-audit-ff8080816f3cbb3c016f41348bc71d01",
+    "family": "external-regulation-ff8080816f3cbb3c016f41348bc71d01",
+    "version": "2026-12-10",
+    "title": "国务院关于鼓励外商投资的规定",
+    "bbbs": "ff8080816f3cbb3c016f41348bc71d01",
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41348bc71d01",
+    "expected_category": "行政法规",
+    "expected_authority": "国务院"
+  },
+  "detail": {
+    "bbbs": "ff8080816f3cbb3c016f41348bc71d01",
+    "ossFile": {
+      "ossWordPath": "prod/19861011/517fbe31ce5245799e47bfc6bc8e898f.docx",
+      "ossWordOfdPath": "prod/19861011/517fbe31ce5245799e47bfc6bc8e898f.ofd",
+      "ossWordOfdSize": 94283,
+      "ossPdfPath": "prod/19861011/9e3a4f50025c4f20ae7b19fcd6f91330.pdf",
+      "ossPdfOfdPath": "prod/19861011/9e3a4f50025c4f20ae7b19fcd6f91330.ofd",
+      "ossPdfOfdSize": 3011387
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "1986-10-11",
+    "sxrq": null,
+    "title": "国务院关于鼓励外商投资的规定",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41348bc71d01",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3cbb3c016f41348bc71d01",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3cbb3c016f41348bc71d01&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "68ef2f0f0bcdddf9681118d6dd51740a26574744adfd9b93a266f2886e14fc3f",
+    "bytes": 18720
+  },
+  "docx_path": "data/raw/external-audit-ff8080816f3cbb3c016f41348bc71d01.docx"
+}

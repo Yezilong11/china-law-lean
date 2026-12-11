@@ -30,13 +30,15 @@ def render_document(document: Document) -> str:
         f"({article.number}, {lean_string(article.suffix)})"
         for article in document.articles if article.suffix
     )
+    effective = f"some {date_number(document.effective)}" if document.effective else "none"
     return (
         "{ id := " + lean_string(document.id)
         + ", family := " + lean_string(document.family)
         + ", version := " + lean_string(document.version)
         + ", published := " + str(date_number(document.published))
-        + ", effective := " + str(date_number(document.effective))
+        + ", effective := " + effective
         + ", articleCount := " + str(len(document.articles))
+        + ", sourceHash := " + lean_string(document.source.sha256)
         + ", subarticles := [" + subarticles + "] }"
     )
 

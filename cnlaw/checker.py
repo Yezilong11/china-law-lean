@@ -47,7 +47,18 @@ def check_document(document: Document) -> list[Finding]:
                 )
             expected = max(expected, number + 1)
 
-    if len(document.articles) != document.official_article_count:
+    if not document.official_tree_available:
+        findings.append(
+            Finding(
+                rule="official_tree_unavailable",
+                severity="review",
+                document=document.id,
+                article=None,
+                message="official detail response has no article tree; DOCX parsed without tree cross-check",
+                evidence="official detail API content is null",
+            )
+        )
+    elif len(document.articles) != document.official_article_count:
         findings.append(
             Finding(
                 rule="official_tree_count_mismatch",
@@ -182,6 +193,8 @@ def build_report(documents: list[Document]) -> dict[str, Any]:
         "resolved_references": sum(
             1 for document in documents for reference in document.references if reference.resolved
         ),
+        "non_article_documents": sum(1 for document in documents if not document.articles),
+        "documents_without_official_tree": sum(1 for document in documents if not document.official_tree_available),
         "findings": len(findings),
         "findings_by_rule": dict(sorted(by_rule.items())),
         "findings_by_severity": dict(sorted(by_severity.items())),
@@ -196,6 +209,7 @@ def build_report(documents: list[Document]) -> dict[str, Any]:
                 "effective": document.effective,
                 "official_status": document.official_status,
                 "articles": len(document.articles),
+                "official_tree_available": document.official_tree_available,
                 "references": len(document.references),
                 "resolved_references": sum(1 for ref in document.references if ref.resolved),
                 "source_sha256": document.source.sha256,

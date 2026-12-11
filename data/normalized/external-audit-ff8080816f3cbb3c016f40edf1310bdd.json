@@ -1,0 +1,23 @@
+{
+  "id": "external-audit-ff8080816f3cbb3c016f40edf1310bdd",
+  "family": "external-regulation-ff8080816f3cbb3c016f40edf1310bdd",
+  "version": "2026-12-10",
+  "title": "评定授予人民警察警衔实施办法",
+  "category": "行政法规",
+  "authority": "国务院",
+  "published": "1992-08-06",
+  "effective": "",
+  "official_status": "有效",
+  "official_article_count": 0,
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40edf1310bdd",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3cbb3c016f40edf1310bdd",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3cbb3c016f40edf1310bdd&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "f2c3372ef8847e376eaedcde9ae51aeb2157aa9d87e69d0587994b3e0de1a297",
+    "bytes": 24495
+  },
+  "articles": [],
+  "references": [],
+  "official_tree_available": false
+}

@@ -1,0 +1,44 @@
+{
+  "entry": {
+    "id": "external-audit-ff8080816f3cbb3c016f41037d6c116b",
+    "family": "external-regulation-ff8080816f3cbb3c016f41037d6c116b",
+    "version": "2026-12-10",
+    "title": "电力安全事故应急处置和调查处理条例",
+    "bbbs": "ff8080816f3cbb3c016f41037d6c116b",
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41037d6c116b",
+    "expected_category": "行政法规",
+    "expected_authority": "国务院"
+  },
+  "detail": {
+    "bbbs": "ff8080816f3cbb3c016f41037d6c116b",
+    "ossFile": {
+      "ossWordPath": "prod/20110707/e8ac95571c54466f89cb65d65951ec31.docx",
+      "ossWordOfdPath": "prod/20110707/e8ac95571c54466f89cb65d65951ec31.ofd",
+      "ossWordOfdSize": 174286,
+      "ossPdfPath": "prod/20110707/b8c92211327740b282426ed3763848e6.pdf",
+      "ossPdfOfdPath": "prod/20110707/b8c92211327740b282426ed3763848e6.ofd",
+      "ossPdfOfdSize": 6119625
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2011-07-07",
+    "sxrq": null,
+    "title": "电力安全事故应急处置和调查处理条例",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41037d6c116b",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3cbb3c016f41037d6c116b",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3cbb3c016f41037d6c116b&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "34f3ee10c2a7c6889b174179fa910cccd2cd2fb023b51abaec6d50c7dd41d528",
+    "bytes": 31376
+  },
+  "docx_path": "data\\raw\\external-audit-ff8080816f3cbb3c016f41037d6c116b.docx"
+}

@@ -6,7 +6,7 @@ set_option maxHeartbeats 0
 namespace ChinaLaw.Data.LaborContractLaw2012
 open ChinaLaw
 
-def document : Document := { id := "labor-contract-law-2012", family := "labor-contract-law", version := "2012", published := 20121228, effective := 20130701, articleCount := 98, subarticles := [] }
+def document : Document := { id := "labor-contract-law-2012", family := "labor-contract-law", version := "2012", published := 20121228, effective := some 20130701, articleCount := 98, sourceHash := "ede08615cfea42f23c6650c852cd5a3a7641bd176c12b2d34428cce5822938dc", subarticles := [] }
 
 def articles : List Article := [
   { docId := "labor-contract-law-2012", number := 1, suffix := "", textHash := "95b0567aabeb30866b8ccb465530aee1c85adb0f76c6fccf073355e58e3285f5" },

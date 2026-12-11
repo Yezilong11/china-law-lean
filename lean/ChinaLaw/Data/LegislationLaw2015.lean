@@ -7,7 +7,7 @@ set_option maxHeartbeats 0
 namespace ChinaLaw.Data.LegislationLaw2015
 open ChinaLaw
 
-def document : Document := { id := "legislation-law-2015", family := "legislation-law", version := "2015", published := 20150315, effective := 20150315, articleCount := 105, subarticles := [] }
+def document : Document := { id := "legislation-law-2015", family := "legislation-law", version := "2015", published := 20150315, effective := some 20150315, articleCount := 105, sourceHash := "96edbf2c0ac15d55ea9b33911d3da4ba653691366277c1a50d18e1a67d9f3cc9", subarticles := [] }
 
 def articles : List Article := [
   { docId := "legislation-law-2015", number := 1, suffix := "", textHash := "135415a5b4f9adf12a969db4570f76f046fecb82e4e4800104ac057558810551" },

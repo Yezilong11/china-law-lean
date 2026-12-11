@@ -16,7 +16,8 @@ open ChinaLaw
 
 def badDate : Document :=
   { id := "synthetic-bad-date", family := "test", version := "1",
-    published := 20230101, effective := 20220101, articleCount := 1, subarticles := [] }
+    published := 20230101, effective := some 20220101, articleCount := 1,
+    sourceHash := "synthetic", subarticles := [] }
 
 theorem bad_date_is_rejected : Document.valid badDate = false := by
   decide +kernel

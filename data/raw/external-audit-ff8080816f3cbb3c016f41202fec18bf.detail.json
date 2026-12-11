@@ -1,0 +1,44 @@
+{
+  "entry": {
+    "id": "external-audit-ff8080816f3cbb3c016f41202fec18bf",
+    "family": "external-regulation-ff8080816f3cbb3c016f41202fec18bf",
+    "version": "2026-12-10",
+    "title": "畜禽规模养殖污染防治条例",
+    "bbbs": "ff8080816f3cbb3c016f41202fec18bf",
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41202fec18bf",
+    "expected_category": "行政法规",
+    "expected_authority": "国务院"
+  },
+  "detail": {
+    "bbbs": "ff8080816f3cbb3c016f41202fec18bf",
+    "ossFile": {
+      "ossWordPath": "prod/20131111/44ee3606d7b1401392de6691b259e42a.docx",
+      "ossWordOfdPath": "prod/20131111/44ee3606d7b1401392de6691b259e42a.ofd",
+      "ossWordOfdSize": 139439,
+      "ossPdfPath": "prod/20131111/d2bd5abbc57a465082e6cb5283d19e31.pdf",
+      "ossPdfOfdPath": "prod/20131111/d2bd5abbc57a465082e6cb5283d19e31.ofd",
+      "ossPdfOfdSize": 3815898
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2013-11-11",
+    "sxrq": null,
+    "title": "畜禽规模养殖污染防治条例",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41202fec18bf",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3cbb3c016f41202fec18bf",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3cbb3c016f41202fec18bf&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "4f9562f6611ea0b3b4f0481ea8d3a59f4b34deb0ef3931f3bd882d9388e6c325",
+    "bytes": 26521
+  },
+  "docx_path": "data\\raw\\external-audit-ff8080816f3cbb3c016f41202fec18bf.docx"
+}

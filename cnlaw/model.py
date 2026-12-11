@@ -59,6 +59,7 @@ class Document:
     source: Source
     articles: list[Article]
     references: list[Reference] = field(default_factory=list)
+    official_tree_available: bool = True
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
@@ -82,6 +83,7 @@ class Document:
             source=source,
             articles=articles,
             references=references,
+            official_tree_available=bool(value.get("official_tree_available", True)),
         )
 
 

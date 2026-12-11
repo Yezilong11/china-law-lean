@@ -1,0 +1,44 @@
+{
+  "entry": {
+    "id": "external-audit-ff8080816f3cbb3c016f409700e404e5",
+    "family": "external-regulation-ff8080816f3cbb3c016f409700e404e5",
+    "version": "2026-12-10",
+    "title": "中华人民共和国邮政法实施细则",
+    "bbbs": "ff8080816f3cbb3c016f409700e404e5",
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f409700e404e5",
+    "expected_category": "行政法规",
+    "expected_authority": "国务院"
+  },
+  "detail": {
+    "bbbs": "ff8080816f3cbb3c016f409700e404e5",
+    "ossFile": {
+      "ossWordPath": "prod/19901112/59c88703fa8946c99a9ccb797f5de496.docx",
+      "ossWordOfdPath": "prod/19901112/59c88703fa8946c99a9ccb797f5de496.ofd",
+      "ossWordOfdSize": 176551,
+      "ossPdfPath": "prod/19901112/b195e9ccaf1847609d957c4d5d192edd.pdf",
+      "ossPdfOfdPath": "prod/19901112/b195e9ccaf1847609d957c4d5d192edd.ofd",
+      "ossPdfOfdSize": 10006465
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "1990-11-12",
+    "sxrq": null,
+    "title": "中华人民共和国邮政法实施细则",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f409700e404e5",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3cbb3c016f409700e404e5",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3cbb3c016f409700e404e5&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "45b00796c9f048386947fb066bc612e48cb2443e80068e350e60e0ae1a9cf6ed",
+    "bytes": 30336
+  },
+  "docx_path": "data\\raw\\external-audit-ff8080816f3cbb3c016f409700e404e5.docx"
+}

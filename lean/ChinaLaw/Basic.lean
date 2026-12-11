@@ -19,8 +19,10 @@ structure Document where
   family : String
   version : String
   published : Nat
-  effective : Nat
+  effective : Option Nat
   articleCount : Nat
+  /-- SHA-256 of the official source file, binding this data to its provenance. -/
+  sourceHash : String
   /-- Explicit `之一`-style article keys, represented as `(baseNumber, suffix)`. -/
   subarticles : List (Nat × String)
   deriving Repr, DecidableEq
@@ -49,7 +51,7 @@ namespace Document
 
 /-- Basic metadata invariant: a version cannot take effect before publication. -/
 def valid (d : Document) : Bool :=
-  d.published ≤ d.effective && d.articleCount > 0 && d.id != "" &&
+  d.effective.all (fun effective => d.published ≤ effective) && d.id != "" && d.sourceHash != "" &&
   d.subarticles.all (fun k => k.1 > 0 && k.1 ≤ d.articleCount && k.2 != "")
 
 end Document

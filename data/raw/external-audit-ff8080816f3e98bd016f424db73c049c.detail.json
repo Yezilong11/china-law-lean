@@ -1,0 +1,44 @@
+{
+  "entry": {
+    "id": "external-audit-ff8080816f3e98bd016f424db73c049c",
+    "family": "external-regulation-ff8080816f3e98bd016f424db73c049c",
+    "version": "2026-12-10",
+    "title": "军服管理条例",
+    "bbbs": "ff8080816f3e98bd016f424db73c049c",
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f424db73c049c",
+    "expected_category": "行政法规",
+    "expected_authority": "国务院"
+  },
+  "detail": {
+    "bbbs": "ff8080816f3e98bd016f424db73c049c",
+    "ossFile": {
+      "ossWordPath": "prod/20090113/87ebecaa22164fedb4459061a9df2e9a.docx",
+      "ossWordOfdPath": "prod/20090113/87ebecaa22164fedb4459061a9df2e9a.ofd",
+      "ossWordOfdSize": 91518,
+      "ossPdfPath": "prod/20090113/5bf748cf6333410887dd531652fdfaa5.pdf",
+      "ossPdfOfdPath": "prod/20090113/5bf748cf6333410887dd531652fdfaa5.ofd",
+      "ossPdfOfdSize": 2839056
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2009-01-13",
+    "sxrq": null,
+    "title": "军服管理条例",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f424db73c049c",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3e98bd016f424db73c049c",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3e98bd016f424db73c049c&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "a02752fa036e1967f2fb43c12316099397bec9b1ac383cf2104c46d200a00b7b",
+    "bytes": 21799
+  },
+  "docx_path": "data/raw/external-audit-ff8080816f3e98bd016f424db73c049c.docx"
+}

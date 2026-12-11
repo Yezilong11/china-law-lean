@@ -6,7 +6,7 @@ set_option maxHeartbeats 0
 namespace ChinaLaw.Data.CivilCode2020
 open ChinaLaw
 
-def document : Document := { id := "civil-code-2020", family := "civil-code", version := "2020", published := 20200528, effective := 20210101, articleCount := 1260, subarticles := [] }
+def document : Document := { id := "civil-code-2020", family := "civil-code", version := "2020", published := 20200528, effective := some 20210101, articleCount := 1260, sourceHash := "6926a597a66c5aad4803591ce9a51a8eebe847260f5ba2805210b608ded78353", subarticles := [] }
 
 def articles : List Article := [
   { docId := "civil-code-2020", number := 1, suffix := "", textHash := "22934259da927d6d7cc89c3e1ae1e1f71c1ffcc0145785c9f4b512200b99554e" },

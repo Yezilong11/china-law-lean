@@ -1,0 +1,44 @@
+{
+  "entry": {
+    "id": "external-audit-ff8080816f3cbb3c016f40e7c6ac0a43",
+    "family": "external-regulation-ff8080816f3cbb3c016f40e7c6ac0a43",
+    "version": "2026-12-10",
+    "title": "民用运力国防动员条例",
+    "bbbs": "ff8080816f3cbb3c016f40e7c6ac0a43",
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40e7c6ac0a43",
+    "expected_category": "行政法规",
+    "expected_authority": "国务院"
+  },
+  "detail": {
+    "bbbs": "ff8080816f3cbb3c016f40e7c6ac0a43",
+    "ossFile": {
+      "ossWordPath": "prod/20190302/6318019bf01c4007826ca037def12cf6.docx",
+      "ossWordOfdPath": "prod/20190302/6318019bf01c4007826ca037def12cf6.ofd",
+      "ossWordOfdSize": 155440,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2019-03-02",
+    "sxrq": null,
+    "title": "民用运力国防动员条例",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40e7c6ac0a43",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3cbb3c016f40e7c6ac0a43",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3cbb3c016f40e7c6ac0a43&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "83836fca6c864434230023e3d8b1e52054b919fd15648dfea046dd633ee30a98",
+    "bytes": 27024
+  },
+  "docx_path": "data\\raw\\external-audit-ff8080816f3cbb3c016f40e7c6ac0a43.docx"
+}

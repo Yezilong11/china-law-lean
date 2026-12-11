@@ -213,6 +213,866 @@
       "detail_url": "https://flk.npc.gov.cn/detail?id=ff8081818a21dc13018b425303b7086d",
       "expected_category": "法律",
       "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "external-audit-2c909fdd678bf17901678bf5c6680131",
+      "family": "external-law-2c909fdd678bf17901678bf5c6680131",
+      "version": "2026-12-10",
+      "title": "中华人民共和国香港特别行政区基本法",
+      "bbbs": "2c909fdd678bf17901678bf5c6680131",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "external-audit-2c909fdd678bf17901678bf5d0280195",
+      "family": "external-law-2c909fdd678bf17901678bf5d0280195",
+      "version": "2026-12-10",
+      "title": "中华人民共和国澳门特别行政区基本法",
+      "bbbs": "2c909fdd678bf17901678bf5d0280195",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5d0280195",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "external-audit-2c909fdd678bf17901678bf5d73701a9",
+      "family": "external-law-2c909fdd678bf17901678bf5d73701a9",
+      "version": "2026-12-10",
+      "title": "中国人民解放军军官军衔条例",
+      "bbbs": "2c909fdd678bf17901678bf5d73701a9",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5d73701a9",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-2c909fdd678bf17901678bf707d50569",
+      "family": "external-law-2c909fdd678bf17901678bf707d50569",
+      "version": "2026-12-10",
+      "title": "中华人民共和国海岛保护法",
+      "bbbs": "2c909fdd678bf17901678bf707d50569",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf707d50569",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-2c909fdd678bf17901678bf70e16059b",
+      "family": "external-law-2c909fdd678bf17901678bf70e16059b",
+      "version": "2026-12-10",
+      "title": "中华人民共和国石油天然气管道保护法",
+      "bbbs": "2c909fdd678bf17901678bf70e16059b",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-2c909fdd678bf17901678bf736e30627",
+      "family": "external-law-2c909fdd678bf17901678bf736e30627",
+      "version": "2026-12-10",
+      "title": "中华人民共和国居民身份证法",
+      "bbbs": "2c909fdd678bf17901678bf736e30627",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf736e30627",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-2c909fdd678bf17901678bf78cff0785",
+      "family": "external-law-2c909fdd678bf17901678bf78cff0785",
+      "version": "2026-12-10",
+      "title": "中华人民共和国税收征收管理法",
+      "bbbs": "2c909fdd678bf17901678bf78cff0785",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf78cff0785",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-2c909fdd678bf17901678bf7bb6307f3",
+      "family": "external-law-2c909fdd678bf17901678bf7bb6307f3",
+      "version": "2026-12-10",
+      "title": "中华人民共和国邮政法",
+      "bbbs": "2c909fdd678bf17901678bf7bb6307f3",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-2c909fdd678bf17901678bf7c4060811",
+      "family": "external-law-2c909fdd678bf17901678bf7c4060811",
+      "version": "2026-12-10",
+      "title": "中华人民共和国保险法",
+      "bbbs": "2c909fdd678bf17901678bf7c4060811",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7c4060811",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-2c909fdd678bf17901678bf81e8c090b",
+      "family": "external-law-2c909fdd678bf17901678bf81e8c090b",
+      "version": "2026-12-10",
+      "title": "中华人民共和国航道法",
+      "bbbs": "2c909fdd678bf17901678bf81e8c090b",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf81e8c090b",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-2c909fdd678bf17901678bf8382809ab",
+      "family": "external-law-2c909fdd678bf17901678bf8382809ab",
+      "version": "2026-12-10",
+      "title": "中华人民共和国中医药法",
+      "bbbs": "2c909fdd678bf17901678bf8382809ab",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf8382809ab",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-6bae366fd9f94fbf9450c48a68bfc68a",
+      "family": "external-law-6bae366fd9f94fbf9450c48a68bfc68a",
+      "version": "2026-12-10",
+      "title": "中华人民共和国环境保护税法",
+      "bbbs": "6bae366fd9f94fbf9450c48a68bfc68a",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-ff8080816f135f46016f1d0fc5761317",
+      "family": "external-law-ff8080816f135f46016f1d0fc5761317",
+      "version": "2026-12-10",
+      "title": "中华人民共和国船舶吨税法",
+      "bbbs": "ff8080816f135f46016f1d0fc5761317",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d0fc5761317",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f404be4af02ad",
+      "family": "external-regulation-ff8080816f3cbb3c016f404be4af02ad",
+      "version": "2026-12-10",
+      "title": "计算机软件保护条例",
+      "bbbs": "ff8080816f3cbb3c016f404be4af02ad",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f404be4af02ad",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f4052ddb0031e",
+      "family": "external-regulation-ff8080816f3cbb3c016f4052ddb0031e",
+      "version": "2026-12-10",
+      "title": "现役军人和人民武装警察居民身份证申领发放办法",
+      "bbbs": "ff8080816f3cbb3c016f4052ddb0031e",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f4052ddb0031e",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f407ec5300375",
+      "family": "external-regulation-ff8080816f3cbb3c016f407ec5300375",
+      "version": "2026-12-10",
+      "title": "中国人民解放军驻铁路、水路沿线交通部门军事代表条例",
+      "bbbs": "ff8080816f3cbb3c016f407ec5300375",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f407ec5300375",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f409700e404e5",
+      "family": "external-regulation-ff8080816f3cbb3c016f409700e404e5",
+      "version": "2026-12-10",
+      "title": "中华人民共和国邮政法实施细则",
+      "bbbs": "ff8080816f3cbb3c016f409700e404e5",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f409700e404e5",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40d5cf830663",
+      "family": "external-regulation-ff8080816f3cbb3c016f40d5cf830663",
+      "version": "2026-12-10",
+      "title": "国务院关于开展全民义务植树运动的实施办法",
+      "bbbs": "ff8080816f3cbb3c016f40d5cf830663",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40d5cf830663",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40d73bfc06b1",
+      "family": "external-regulation-ff8080816f3cbb3c016f40d73bfc06b1",
+      "version": "2026-12-10",
+      "title": "中华人民共和国城镇集体所有制企业条例",
+      "bbbs": "ff8080816f3cbb3c016f40d73bfc06b1",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40d73bfc06b1",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40d9ff6b0741",
+      "family": "external-regulation-ff8080816f3cbb3c016f40d9ff6b0741",
+      "version": "2026-12-10",
+      "title": "企业国有资产监督管理暂行条例",
+      "bbbs": "ff8080816f3cbb3c016f40d9ff6b0741",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40d9ff6b0741",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40dc6b7b07e0",
+      "family": "external-regulation-ff8080816f3cbb3c016f40dc6b7b07e0",
+      "version": "2026-12-10",
+      "title": "农民承担费用和劳务管理条例",
+      "bbbs": "ff8080816f3cbb3c016f40dc6b7b07e0",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40dc6b7b07e0",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40dd0536080e",
+      "family": "external-regulation-ff8080816f3cbb3c016f40dd0536080e",
+      "version": "2026-12-10",
+      "title": "规划环境影响评价条例",
+      "bbbs": "ff8080816f3cbb3c016f40dd0536080e",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40dd0536080e",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40dd9c260826",
+      "family": "external-regulation-ff8080816f3cbb3c016f40dd9c260826",
+      "version": "2026-12-10",
+      "title": "中国公民往来台湾地区管理办法",
+      "bbbs": "ff8080816f3cbb3c016f40dd9c260826",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40dd9c260826",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40dea19f087a",
+      "family": "external-regulation-ff8080816f3cbb3c016f40dea19f087a",
+      "version": "2026-12-10",
+      "title": "医疗废物管理条例",
+      "bbbs": "ff8080816f3cbb3c016f40dea19f087a",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40dea19f087a",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40df32460884",
+      "family": "external-regulation-ff8080816f3cbb3c016f40df32460884",
+      "version": "2026-12-10",
+      "title": "防治船舶污染海洋环境管理条例",
+      "bbbs": "ff8080816f3cbb3c016f40df32460884",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40df32460884",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40e063d508c7",
+      "family": "external-regulation-ff8080816f3cbb3c016f40e063d508c7",
+      "version": "2026-12-10",
+      "title": "放射性物品运输安全管理条例",
+      "bbbs": "ff8080816f3cbb3c016f40e063d508c7",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40e063d508c7",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40e3cfa70969",
+      "family": "external-regulation-ff8080816f3cbb3c016f40e3cfa70969",
+      "version": "2026-12-10",
+      "title": "乡村医生从业管理条例",
+      "bbbs": "ff8080816f3cbb3c016f40e3cfa70969",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40e3cfa70969",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40e7c6ac0a43",
+      "family": "external-regulation-ff8080816f3cbb3c016f40e7c6ac0a43",
+      "version": "2026-12-10",
+      "title": "民用运力国防动员条例",
+      "bbbs": "ff8080816f3cbb3c016f40e7c6ac0a43",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40e7c6ac0a43",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40e829a20a56",
+      "family": "external-regulation-ff8080816f3cbb3c016f40e829a20a56",
+      "version": "2026-12-10",
+      "title": "公安部对部分刀具实行管制的暂行规定",
+      "bbbs": "ff8080816f3cbb3c016f40e829a20a56",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40e829a20a56",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40edf1310bdd",
+      "family": "external-regulation-ff8080816f3cbb3c016f40edf1310bdd",
+      "version": "2026-12-10",
+      "title": "评定授予人民警察警衔实施办法",
+      "bbbs": "ff8080816f3cbb3c016f40edf1310bdd",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40edf1310bdd",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40ee9ee50c0f",
+      "family": "external-regulation-ff8080816f3cbb3c016f40ee9ee50c0f",
+      "version": "2026-12-10",
+      "title": "安全生产许可证条例",
+      "bbbs": "ff8080816f3cbb3c016f40ee9ee50c0f",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40ee9ee50c0f",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40f31d430d8b",
+      "family": "external-regulation-ff8080816f3cbb3c016f40f31d430d8b",
+      "version": "2026-12-10",
+      "title": "中华人民共和国海洋石油勘探开发环境保护管理条例",
+      "bbbs": "ff8080816f3cbb3c016f40f31d430d8b",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40f31d430d8b",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40f37ba30da7",
+      "family": "external-regulation-ff8080816f3cbb3c016f40f37ba30da7",
+      "version": "2026-12-10",
+      "title": "建设项目环境保护管理条例",
+      "bbbs": "ff8080816f3cbb3c016f40f37ba30da7",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40f37ba30da7",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40f93dba0f16",
+      "family": "external-regulation-ff8080816f3cbb3c016f40f93dba0f16",
+      "version": "2026-12-10",
+      "title": "危险废物经营许可证管理办法",
+      "bbbs": "ff8080816f3cbb3c016f40f93dba0f16",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40f93dba0f16",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f40fe730c106d",
+      "family": "external-regulation-ff8080816f3cbb3c016f40fe730c106d",
+      "version": "2026-12-10",
+      "title": "中华人民共和国海洋倾废管理条例",
+      "bbbs": "ff8080816f3cbb3c016f40fe730c106d",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40fe730c106d",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f41037d6c116b",
+      "family": "external-regulation-ff8080816f3cbb3c016f41037d6c116b",
+      "version": "2026-12-10",
+      "title": "电力安全事故应急处置和调查处理条例",
+      "bbbs": "ff8080816f3cbb3c016f41037d6c116b",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41037d6c116b",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f41099ee712ca",
+      "family": "external-regulation-ff8080816f3cbb3c016f41099ee712ca",
+      "version": "2026-12-10",
+      "title": "放射性废物安全管理条例",
+      "bbbs": "ff8080816f3cbb3c016f41099ee712ca",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41099ee712ca",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f410ca6ab13a5",
+      "family": "external-regulation-ff8080816f3cbb3c016f410ca6ab13a5",
+      "version": "2026-12-10",
+      "title": "违反行政事业性收费和罚没收入收支两条线管理规定行政处分暂行规定",
+      "bbbs": "ff8080816f3cbb3c016f410ca6ab13a5",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f410ca6ab13a5",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f41103e211490",
+      "family": "external-regulation-ff8080816f3cbb3c016f41103e211490",
+      "version": "2026-12-10",
+      "title": "对外劳务合作管理条例",
+      "bbbs": "ff8080816f3cbb3c016f41103e211490",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41103e211490",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f4115a6ee1622",
+      "family": "external-regulation-ff8080816f3cbb3c016f4115a6ee1622",
+      "version": "2026-12-10",
+      "title": "财政违法行为处罚处分条例",
+      "bbbs": "ff8080816f3cbb3c016f4115a6ee1622",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f4115a6ee1622",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f41168ef4165f",
+      "family": "external-regulation-ff8080816f3cbb3c016f41168ef4165f",
+      "version": "2026-12-10",
+      "title": "中国人民解放军实施《中华人民共和国执业医师法》办法",
+      "bbbs": "ff8080816f3cbb3c016f41168ef4165f",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41168ef4165f",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f41202fec18bf",
+      "family": "external-regulation-ff8080816f3cbb3c016f41202fec18bf",
+      "version": "2026-12-10",
+      "title": "畜禽规模养殖污染防治条例",
+      "bbbs": "ff8080816f3cbb3c016f41202fec18bf",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41202fec18bf",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f412396fc1973",
+      "family": "external-regulation-ff8080816f3cbb3c016f412396fc1973",
+      "version": "2026-12-10",
+      "title": "征收教育费附加的暂行规定",
+      "bbbs": "ff8080816f3cbb3c016f412396fc1973",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f412396fc1973",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f412a31091aaf",
+      "family": "external-regulation-ff8080816f3cbb3c016f412a31091aaf",
+      "version": "2026-12-10",
+      "title": "国务院关于外商投资企业和外国企业适用增值税、消费税、营业税等税收暂行条例有关问题的通知",
+      "bbbs": "ff8080816f3cbb3c016f412a31091aaf",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f412a31091aaf",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f412c3e031b23",
+      "family": "external-regulation-ff8080816f3cbb3c016f412c3e031b23",
+      "version": "2026-12-10",
+      "title": "放射性同位素与射线装置安全和防护条例",
+      "bbbs": "ff8080816f3cbb3c016f412c3e031b23",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f412c3e031b23",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f41348bc71d01",
+      "family": "external-regulation-ff8080816f3cbb3c016f41348bc71d01",
+      "version": "2026-12-10",
+      "title": "国务院关于鼓励外商投资的规定",
+      "bbbs": "ff8080816f3cbb3c016f41348bc71d01",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41348bc71d01",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f4136f7ed1d4f",
+      "family": "external-regulation-ff8080816f3cbb3c016f4136f7ed1d4f",
+      "version": "2026-12-10",
+      "title": "民用爆炸物品安全管理条例",
+      "bbbs": "ff8080816f3cbb3c016f4136f7ed1d4f",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f4136f7ed1d4f",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f414169611f09",
+      "family": "external-regulation-ff8080816f3cbb3c016f414169611f09",
+      "version": "2026-12-10",
+      "title": "中国公民因私事往来香港地区或者澳门地区的暂行管理办法",
+      "bbbs": "ff8080816f3cbb3c016f414169611f09",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f414169611f09",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f414212f61f1c",
+      "family": "external-regulation-ff8080816f3cbb3c016f414212f61f1c",
+      "version": "2026-12-10",
+      "title": "行政区划管理条例",
+      "bbbs": "ff8080816f3cbb3c016f414212f61f1c",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f414212f61f1c",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f414e564d2130",
+      "family": "external-regulation-ff8080816f3cbb3c016f414e564d2130",
+      "version": "2026-12-10",
+      "title": "中华人民共和国价格管理条例",
+      "bbbs": "ff8080816f3cbb3c016f414e564d2130",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f414e564d2130",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f415620d42280",
+      "family": "external-regulation-ff8080816f3cbb3c016f415620d42280",
+      "version": "2026-12-10",
+      "title": "医疗用毒性药品管理办法",
+      "bbbs": "ff8080816f3cbb3c016f415620d42280",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f415620d42280",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f41585aaa22a1",
+      "family": "external-regulation-ff8080816f3cbb3c016f41585aaa22a1",
+      "version": "2026-12-10",
+      "title": "扫除文盲工作条例",
+      "bbbs": "ff8080816f3cbb3c016f41585aaa22a1",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41585aaa22a1",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f4158ea5222c4",
+      "family": "external-regulation-ff8080816f3cbb3c016f4158ea5222c4",
+      "version": "2026-12-10",
+      "title": "行政区域边界争议处理条例",
+      "bbbs": "ff8080816f3cbb3c016f4158ea5222c4",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f4158ea5222c4",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f4159694422d7",
+      "family": "external-regulation-ff8080816f3cbb3c016f4159694422d7",
+      "version": "2026-12-10",
+      "title": "防止拆船污染环境管理条例",
+      "bbbs": "ff8080816f3cbb3c016f4159694422d7",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f4159694422d7",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f415d64e5236d",
+      "family": "external-regulation-ff8080816f3cbb3c016f415d64e5236d",
+      "version": "2026-12-10",
+      "title": "高等教育自学考试暂行条例",
+      "bbbs": "ff8080816f3cbb3c016f415d64e5236d",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f415d64e5236d",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3cbb3c016f4635be1b2873",
+      "family": "external-law-ff8080816f3cbb3c016f4635be1b2873",
+      "version": "2026-12-10",
+      "title": "中华人民共和国资源税法",
+      "bbbs": "ff8080816f3cbb3c016f4635be1b2873",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f4635be1b2873",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-ff8080816f3e9784016f41d53efd00b7",
+      "family": "external-regulation-ff8080816f3e9784016f41d53efd00b7",
+      "version": "2026-12-10",
+      "title": "防治海洋工程建设项目污染损害海洋环境管理条例",
+      "bbbs": "ff8080816f3e9784016f41d53efd00b7",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f41d53efd00b7",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e9784016f41ea30ce0195",
+      "family": "external-regulation-ff8080816f3e9784016f41ea30ce0195",
+      "version": "2026-12-10",
+      "title": "金融机构撤销条例",
+      "bbbs": "ff8080816f3e9784016f41ea30ce0195",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f41ea30ce0195",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e9784016f4237f6770351",
+      "family": "external-regulation-ff8080816f3e9784016f4237f6770351",
+      "version": "2026-12-10",
+      "title": "卫星地面接收设施接收外国卫星传送电视节目管理办法",
+      "bbbs": "ff8080816f3e9784016f4237f6770351",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4237f6770351",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e9784016f4243e3530414",
+      "family": "external-regulation-ff8080816f3e9784016f4243e3530414",
+      "version": "2026-12-10",
+      "title": "工人考核条例",
+      "bbbs": "ff8080816f3e9784016f4243e3530414",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4243e3530414",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e9784016f4243e3cb0416",
+      "family": "external-regulation-ff8080816f3e9784016f4243e3cb0416",
+      "version": "2026-12-10",
+      "title": "医疗事故处理条例",
+      "bbbs": "ff8080816f3e9784016f4243e3cb0416",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4243e3cb0416",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e9784016f424816c20464",
+      "family": "external-regulation-ff8080816f3e9784016f424816c20464",
+      "version": "2026-12-10",
+      "title": "中国公民出国旅游管理办法",
+      "bbbs": "ff8080816f3e9784016f424816c20464",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f424816c20464",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e9784016f424f1b4a04d9",
+      "family": "external-regulation-ff8080816f3e9784016f424f1b4a04d9",
+      "version": "2026-12-10",
+      "title": "废弃电器电子产品回收处理管理条例",
+      "bbbs": "ff8080816f3e9784016f424f1b4a04d9",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f424f1b4a04d9",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e9784016f424ff3ad04e9",
+      "family": "external-regulation-ff8080816f3e9784016f424ff3ad04e9",
+      "version": "2026-12-10",
+      "title": "中华人民共和国商标法实施条例",
+      "bbbs": "ff8080816f3e9784016f424ff3ad04e9",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f424ff3ad04e9",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e9784016f4253f35d051a",
+      "family": "external-regulation-ff8080816f3e9784016f4253f35d051a",
+      "version": "2026-12-10",
+      "title": "民兵工作条例",
+      "bbbs": "ff8080816f3e9784016f4253f35d051a",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e98bd016f420639130314",
+      "family": "external-regulation-ff8080816f3e98bd016f420639130314",
+      "version": "2026-12-10",
+      "title": "学校体育工作条例",
+      "bbbs": "ff8080816f3e98bd016f420639130314",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e98bd016f420698f00316",
+      "family": "external-regulation-ff8080816f3e98bd016f420698f00316",
+      "version": "2026-12-10",
+      "title": "外国籍非军用船舶通过琼州海峡管理规则",
+      "bbbs": "ff8080816f3e98bd016f420698f00316",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420698f00316",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e98bd016f420808e70339",
+      "family": "external-regulation-ff8080816f3e98bd016f420808e70339",
+      "version": "2026-12-10",
+      "title": "结汇、售汇及付汇管理规定",
+      "bbbs": "ff8080816f3e98bd016f420808e70339",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420808e70339",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e98bd016f423fc6ee03e1",
+      "family": "external-regulation-ff8080816f3e98bd016f423fc6ee03e1",
+      "version": "2026-12-10",
+      "title": "奥林匹克标志保护条例",
+      "bbbs": "ff8080816f3e98bd016f423fc6ee03e1",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f423fc6ee03e1",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e98bd016f4241e4b20407",
+      "family": "external-regulation-ff8080816f3e98bd016f4241e4b20407",
+      "version": "2026-12-10",
+      "title": "中华人民共和国对外国籍船舶管理规则",
+      "bbbs": "ff8080816f3e98bd016f4241e4b20407",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f4241e4b20407",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e98bd016f42477b640455",
+      "family": "external-regulation-ff8080816f3e98bd016f42477b640455",
+      "version": "2026-12-10",
+      "title": "行政区域界线管理条例",
+      "bbbs": "ff8080816f3e98bd016f42477b640455",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f42477b640455",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e98bd016f424cdc840494",
+      "family": "external-regulation-ff8080816f3e98bd016f424cdc840494",
+      "version": "2026-12-10",
+      "title": "关于统计报表管理的暂行规定",
+      "bbbs": "ff8080816f3e98bd016f424cdc840494",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f424cdc840494",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8080816f3e98bd016f424db73c049c",
+      "family": "external-regulation-ff8080816f3e98bd016f424db73c049c",
+      "version": "2026-12-10",
+      "title": "军服管理条例",
+      "bbbs": "ff8080816f3e98bd016f424db73c049c",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f424db73c049c",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff80808171e9e18101727e5543627f52",
+      "family": "external-law-ff80808171e9e18101727e5543627f52",
+      "version": "2026-12-10",
+      "title": "中华人民共和国森林法",
+      "bbbs": "ff80808171e9e18101727e5543627f52",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff80808171e9e18101727e5543627f52",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-ff808081777d07c50177b8d5366638be",
+      "family": "external-regulation-ff808081777d07c50177b8d5366638be",
+      "version": "2026-12-10",
+      "title": "中华人民共和国渔业法实施细则",
+      "bbbs": "ff808081777d07c50177b8d5366638be",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff808081777d07c50177b8d5366638be",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff808081777d07c50177b8ffc4f43a66",
+      "family": "external-regulation-ff808081777d07c50177b8ffc4f43a66",
+      "version": "2026-12-10",
+      "title": "排污许可管理条例",
+      "bbbs": "ff808081777d07c50177b8ffc4f43a66",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff808081777d07c50177b8ffc4f43a66",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8081817ab22e0c017abd51fda1054a",
+      "family": "external-law-ff8081817ab22e0c017abd51fda1054a",
+      "version": "2026-12-10",
+      "title": "中国人民解放军选举全国人民代表大会和县级以上地方各级人民代表大会代表的办法",
+      "bbbs": "ff8081817ab22e0c017abd51fda1054a",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab22e0c017abd51fda1054a",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-ff8081817d99a651017deb6fd24533af",
+      "family": "external-law-ff8081817d99a651017deb6fd24533af",
+      "version": "2026-12-10",
+      "title": "中华人民共和国湿地保护法",
+      "bbbs": "ff8081817d99a651017deb6fd24533af",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8081817d99a651017deb6fd24533af",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-ff8081817f072a2e017f0ae1a7f600f0",
+      "family": "external-law-ff8081817f072a2e017f0ae1a7f600f0",
+      "version": "2026-12-10",
+      "title": "中华人民共和国工会法",
+      "bbbs": "ff8081817f072a2e017f0ae1a7f600f0",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8081817f072a2e017f0ae1a7f600f0",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会"
+    },
+    {
+      "id": "external-audit-ff80818180e0a61301811e3e6c391f6f",
+      "family": "external-regulation-ff80818180e0a61301811e3e6c391f6f",
+      "version": "2026-12-10",
+      "title": "中华人民共和国海关统计条例",
+      "bbbs": "ff80818180e0a61301811e3e6c391f6f",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff80818180e0a61301811e3e6c391f6f",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff80818185567186018562ddd6a70690",
+      "family": "external-law-ff80818185567186018562ddd6a70690",
+      "version": "2026-12-10",
+      "title": "中华人民共和国野生动物保护法",
+      "bbbs": "ff80818185567186018562ddd6a70690",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff80818185567186018562ddd6a70690",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-ff8081818f197cf0018f1a72b2c801e0",
+      "family": "external-law-ff8081818f197cf0018f1a72b2c801e0",
+      "version": "2026-12-10",
+      "title": "中华人民共和国关税法",
+      "bbbs": "ff8081818f197cf0018f1a72b2c801e0",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8081818f197cf0018f1a72b2c801e0",
+      "expected_category": "法律",
+      "expected_authority": "全国人民代表大会常务委员会"
+    },
+    {
+      "id": "external-audit-ff8081819b697249019bc0b370d50de0",
+      "family": "external-regulation-ff8081819b697249019bc0b370d50de0",
+      "version": "2026-12-10",
+      "title": "行政执法监督条例",
+      "bbbs": "ff8081819b697249019bc0b370d50de0",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8081819b697249019bc0b370d50de0",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8081819cf9f396019d89be423b53a2",
+      "family": "external-regulation-ff8081819cf9f396019d89be423b53a2",
+      "version": "2026-12-10",
+      "title": "中华人民共和国反外国不当域外管辖条例",
+      "bbbs": "ff8081819cf9f396019d89be423b53a2",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8081819cf9f396019d89be423b53a2",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8081819e48b493019ef8abe4021c0c",
+      "family": "external-regulation-ff8081819e48b493019ef8abe4021c0c",
+      "version": "2026-12-10",
+      "title": "国务院关于产业链供应链安全的规定",
+      "bbbs": "ff8081819e48b493019ef8abe4021c0c",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8081819e48b493019ef8abe4021c0c",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
+    },
+    {
+      "id": "external-audit-ff8081819ff541ea01a0ae8ea0603d55",
+      "family": "external-regulation-ff8081819ff541ea01a0ae8ea0603d55",
+      "version": "2026-12-10",
+      "title": "消耗臭氧层物质管理条例",
+      "bbbs": "ff8081819ff541ea01a0ae8ea0603d55",
+      "detail_url": "https://flk.npc.gov.cn/detail?id=ff8081819ff541ea01a0ae8ea0603d55",
+      "expected_category": "行政法规",
+      "expected_authority": "国务院"
     }
   ]
 }

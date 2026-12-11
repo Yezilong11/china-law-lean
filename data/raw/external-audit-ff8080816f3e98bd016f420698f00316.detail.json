@@ -1,0 +1,44 @@
+{
+  "entry": {
+    "id": "external-audit-ff8080816f3e98bd016f420698f00316",
+    "family": "external-regulation-ff8080816f3e98bd016f420698f00316",
+    "version": "2026-12-10",
+    "title": "外国籍非军用船舶通过琼州海峡管理规则",
+    "bbbs": "ff8080816f3e98bd016f420698f00316",
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420698f00316",
+    "expected_category": "行政法规",
+    "expected_authority": "国务院"
+  },
+  "detail": {
+    "bbbs": "ff8080816f3e98bd016f420698f00316",
+    "ossFile": {
+      "ossWordPath": "prod/19640608/86c5e840390d41b295dbaa1d67577e91.docx",
+      "ossWordOfdPath": "prod/19640608/86c5e840390d41b295dbaa1d67577e91.ofd",
+      "ossWordOfdSize": 71673,
+      "ossPdfPath": "prod/19640608/2407f8ae60c548549edb2a1e5e6ecf34.pdf",
+      "ossPdfOfdPath": "prod/19640608/2407f8ae60c548549edb2a1e5e6ecf34.ofd",
+      "ossPdfOfdSize": 1113208
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "1964-06-08",
+    "sxrq": null,
+    "title": "外国籍非军用船舶通过琼州海峡管理规则",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420698f00316",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3e98bd016f420698f00316",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3e98bd016f420698f00316&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "4c16685c414da42426b3bb5ca4cf5a5183b01edfd302c5ddf290b1cec72301d1",
+    "bytes": 20199
+  },
+  "docx_path": "data/raw/external-audit-ff8080816f3e98bd016f420698f00316.docx"
+}

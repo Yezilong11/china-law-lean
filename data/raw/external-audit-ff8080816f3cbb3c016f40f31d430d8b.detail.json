@@ -1,0 +1,44 @@
+{
+  "entry": {
+    "id": "external-audit-ff8080816f3cbb3c016f40f31d430d8b",
+    "family": "external-regulation-ff8080816f3cbb3c016f40f31d430d8b",
+    "version": "2026-12-10",
+    "title": "中华人民共和国海洋石油勘探开发环境保护管理条例",
+    "bbbs": "ff8080816f3cbb3c016f40f31d430d8b",
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40f31d430d8b",
+    "expected_category": "行政法规",
+    "expected_authority": "国务院"
+  },
+  "detail": {
+    "bbbs": "ff8080816f3cbb3c016f40f31d430d8b",
+    "ossFile": {
+      "ossWordPath": "prod/19831229/bed3a92d5e0d4a70942e87a9bb75928c.docx",
+      "ossWordOfdPath": "prod/19831229/bed3a92d5e0d4a70942e87a9bb75928c.ofd",
+      "ossWordOfdSize": 129324,
+      "ossPdfPath": "prod/19831229/326ef34c00c343bb9db1f7a4a68734dd.pdf",
+      "ossPdfOfdPath": "prod/19831229/326ef34c00c343bb9db1f7a4a68734dd.ofd",
+      "ossPdfOfdSize": 4963979
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "1983-12-29",
+    "sxrq": null,
+    "title": "中华人民共和国海洋石油勘探开发环境保护管理条例",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40f31d430d8b",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3cbb3c016f40f31d430d8b",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3cbb3c016f40f31d430d8b&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "905ca104c05f23866e5e748d0545be469d24e8488b3df12d0b60b92947348ee6",
+    "bytes": 26512
+  },
+  "docx_path": "data\\raw\\external-audit-ff8080816f3cbb3c016f40f31d430d8b.docx"
+}

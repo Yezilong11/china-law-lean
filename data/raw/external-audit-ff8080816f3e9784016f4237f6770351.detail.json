@@ -1,0 +1,44 @@
+{
+  "entry": {
+    "id": "external-audit-ff8080816f3e9784016f4237f6770351",
+    "family": "external-regulation-ff8080816f3e9784016f4237f6770351",
+    "version": "2026-12-10",
+    "title": "卫星地面接收设施接收外国卫星传送电视节目管理办法",
+    "bbbs": "ff8080816f3e9784016f4237f6770351",
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4237f6770351",
+    "expected_category": "行政法规",
+    "expected_authority": "国务院"
+  },
+  "detail": {
+    "bbbs": "ff8080816f3e9784016f4237f6770351",
+    "ossFile": {
+      "ossWordPath": "prod/20180918/ff37826759d54421bcd8b355ea3adaac.docx",
+      "ossWordOfdPath": "prod/20180918/ff37826759d54421bcd8b355ea3adaac.ofd",
+      "ossWordOfdSize": 85821,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2018-09-18",
+    "sxrq": null,
+    "title": "卫星地面接收设施接收外国卫星传送电视节目管理办法",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4237f6770351",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3e9784016f4237f6770351",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3e9784016f4237f6770351&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "aba2c5e30a297ad01bde5aab783f28bbfbea556174194ec37a3a9141d0533111",
+    "bytes": 22538
+  },
+  "docx_path": "data/raw/external-audit-ff8080816f3e9784016f4237f6770351.docx"
+}

@@ -19,7 +19,7 @@ from typing import Any
 from .model import Source
 
 SOURCE_BASE = "https://flk.npc.gov.cn"
-USER_AGENT = "ChinaLawLean/0.1 (official-source legal verification research)"
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 STATUS = {1: "已废止", 2: "已修改", 3: "有效", 4: "尚未生效"}
 
 

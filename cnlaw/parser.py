@@ -112,9 +112,11 @@ def _normalise_heading(value: str) -> str:
     return re.sub(r"[\s\u3000]+", "", clean_text(value))
 
 
-def official_article_index(tree: dict[str, Any]) -> dict[tuple[int, str], dict[str, Any]]:
+def official_article_index(tree: dict[str, Any] | None) -> dict[tuple[int, str], dict[str, Any]]:
     """Map full article keys (number and 之-suffix) to official node metadata."""
 
+    if not tree:
+        return {}
     result: dict[tuple[int, str], dict[str, Any]] = {}
 
     def walk(node: dict[str, Any], parents: list[str]) -> None:
@@ -201,8 +203,9 @@ def select_target_document(
     candidates = [doc for doc in documents if doc.family == family]
     if not candidates:
         return None
-    eligible = [doc for doc in candidates if doc.effective <= source_effective]
-    return max(eligible or candidates, key=lambda doc: (doc.effective, doc.version))
+    eligible = [doc for doc in candidates if doc.effective and doc.effective <= source_effective]
+    dated = [doc for doc in candidates if doc.effective]
+    return max(eligible or dated or candidates, key=lambda doc: (doc.effective, doc.version))
 
 
 def extract_references(document: Document, documents: list[Document]) -> list[Reference]:
@@ -296,6 +299,7 @@ def normalise_record(record: dict[str, Any], documents: list[Document]) -> Docum
         official_article_count=len(official),
         source=source,
         articles=articles,
+        official_tree_available=bool(detail.get("content")),
     )
     document.references = extract_references(document, documents)
     return document
@@ -321,6 +325,7 @@ def normalise_all(records: list[dict[str, Any]]) -> list[Document]:
                 official_article_count=len(official_article_index(detail["content"])),
                 source=Source(**record["source"]),
                 articles=[],
+                official_tree_available=bool(detail.get("content")),
             )
         )
 

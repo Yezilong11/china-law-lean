@@ -1,0 +1,57 @@
+{
+  "entry": {
+    "id": "external-audit-ff808081777d07c50177b8d5366638be",
+    "family": "external-regulation-ff808081777d07c50177b8d5366638be",
+    "version": "2026-12-10",
+    "title": "中华人民共和国渔业法实施细则",
+    "bbbs": "ff808081777d07c50177b8d5366638be",
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff808081777d07c50177b8d5366638be",
+    "expected_category": "行政法规",
+    "expected_authority": "国务院"
+  },
+  "detail": {
+    "bbbs": "ff808081777d07c50177b8d5366638be",
+    "ossFile": {
+      "ossWordPath": "prod/20201129/eef25e1fd6d2434eb3f6208136192afa.docx",
+      "ossWordOfdPath": "prod/20201129/eef25e1fd6d2434eb3f6208136192afa.ofd",
+      "ossWordOfdSize": 142332,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": [
+      {
+        "bbbs": "ff808081777d07c50177b8d5366638be",
+        "title": "中华人民共和国渔业法实施细则",
+        "gbrq": "2020-11-29",
+        "highLight": true
+      },
+      {
+        "bbbs": "ff8080816f3cbb3c016f41502159218e",
+        "title": "中华人民共和国渔业法实施细则",
+        "gbrq": "1987-10-20",
+        "highLight": false
+      }
+    ],
+    "xgzl": [],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2020-11-29",
+    "sxrq": "2020-11-29",
+    "title": "中华人民共和国渔业法实施细则",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff808081777d07c50177b8d5366638be",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff808081777d07c50177b8d5366638be",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff808081777d07c50177b8d5366638be&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "90d7e013d92361ec219a59b51ef255c70a08d5654f9a0351fd633c865028bf77",
+    "bytes": 28925
+  },
+  "docx_path": "data/raw/external-audit-ff808081777d07c50177b8d5366638be.docx"
+}

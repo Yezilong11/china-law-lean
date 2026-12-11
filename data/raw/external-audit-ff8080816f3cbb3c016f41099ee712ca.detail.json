@@ -1,0 +1,44 @@
+{
+  "entry": {
+    "id": "external-audit-ff8080816f3cbb3c016f41099ee712ca",
+    "family": "external-regulation-ff8080816f3cbb3c016f41099ee712ca",
+    "version": "2026-12-10",
+    "title": "放射性废物安全管理条例",
+    "bbbs": "ff8080816f3cbb3c016f41099ee712ca",
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41099ee712ca",
+    "expected_category": "行政法规",
+    "expected_authority": "国务院"
+  },
+  "detail": {
+    "bbbs": "ff8080816f3cbb3c016f41099ee712ca",
+    "ossFile": {
+      "ossWordPath": "prod/20111220/7b402d986c2d4166a945059c6b5628b7.docx",
+      "ossWordOfdPath": "prod/20111220/7b402d986c2d4166a945059c6b5628b7.ofd",
+      "ossWordOfdSize": 158379,
+      "ossPdfPath": "prod/20111220/ff5932ee0e484e899e5b621b309a0a3a.pdf",
+      "ossPdfOfdPath": "prod/20111220/ff5932ee0e484e899e5b621b309a0a3a.ofd",
+      "ossPdfOfdSize": 5481706
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2011-12-20",
+    "sxrq": null,
+    "title": "放射性废物安全管理条例",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41099ee712ca",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3cbb3c016f41099ee712ca",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3cbb3c016f41099ee712ca&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "1baa461ca92e335bbca6c3940b08be627f6a779e80cd0095192addc222d085d5",
+    "bytes": 28663
+  },
+  "docx_path": "data\\raw\\external-audit-ff8080816f3cbb3c016f41099ee712ca.docx"
+}

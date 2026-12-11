@@ -1,0 +1,44 @@
+{
+  "entry": {
+    "id": "external-audit-ff8080816f3cbb3c016f407ec5300375",
+    "family": "external-regulation-ff8080816f3cbb3c016f407ec5300375",
+    "version": "2026-12-10",
+    "title": "中国人民解放军驻铁路、水路沿线交通部门军事代表条例",
+    "bbbs": "ff8080816f3cbb3c016f407ec5300375",
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f407ec5300375",
+    "expected_category": "行政法规",
+    "expected_authority": "国务院"
+  },
+  "detail": {
+    "bbbs": "ff8080816f3cbb3c016f407ec5300375",
+    "ossFile": {
+      "ossWordPath": "prod/19780629/73177785c85442f2b11432164662b83e.docx",
+      "ossWordOfdPath": "prod/19780629/73177785c85442f2b11432164662b83e.ofd",
+      "ossWordOfdSize": 101330,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "1978-06-29",
+    "sxrq": null,
+    "title": "中国人民解放军驻铁路、水路沿线交通部门军事代表条例",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f407ec5300375",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3cbb3c016f407ec5300375",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3cbb3c016f407ec5300375&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "5f807f5d9e07e3977cf7c386d5e86a5d1837a9de88e903591e01ace6fbd12da5",
+    "bytes": 22939
+  },
+  "docx_path": "data\\raw\\external-audit-ff8080816f3cbb3c016f407ec5300375.docx"
+}

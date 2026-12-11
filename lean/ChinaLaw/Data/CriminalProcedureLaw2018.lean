@@ -6,7 +6,7 @@ set_option maxHeartbeats 0
 namespace ChinaLaw.Data.CriminalProcedureLaw2018
 open ChinaLaw
 
-def document : Document := { id := "criminal-procedure-law-2018", family := "criminal-procedure-law", version := "2018", published := 20181026, effective := 20181026, articleCount := 308, subarticles := [] }
+def document : Document := { id := "criminal-procedure-law-2018", family := "criminal-procedure-law", version := "2018", published := 20181026, effective := some 20181026, articleCount := 308, sourceHash := "6810ffec97e23afcf5e5e0605f6f15c38299e0acb70c55d77c3c5a1882d954a7", subarticles := [] }
 
 def articles : List Article := [
   { docId := "criminal-procedure-law-2018", number := 1, suffix := "", textHash := "4e9823e4bfe2c017b0253b98db1b09d3be7920873ef031e1076e5f7dbbdc00dc" },

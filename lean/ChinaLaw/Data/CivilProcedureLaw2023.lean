@@ -6,7 +6,7 @@ set_option maxHeartbeats 0
 namespace ChinaLaw.Data.CivilProcedureLaw2023
 open ChinaLaw
 
-def document : Document := { id := "civil-procedure-law-2023", family := "civil-procedure-law", version := "2023", published := 20230901, effective := 20240101, articleCount := 306, subarticles := [] }
+def document : Document := { id := "civil-procedure-law-2023", family := "civil-procedure-law", version := "2023", published := 20230901, effective := some 20240101, articleCount := 306, sourceHash := "063e6b6228c44feef7aec32fe4c088012a272c6e5e05b67f6ae0cce6c2e87ed6", subarticles := [] }
 
 def articles : List Article := [
   { docId := "civil-procedure-law-2023", number := 1, suffix := "", textHash := "c53d284b7d230de679a0ca5979d837bd9ec03fe0c2fc2019281023d8ddf48e55" },

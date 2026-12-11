@@ -1,0 +1,23 @@
+{
+  "id": "external-audit-ff8080816f3cbb3c016f412a31091aaf",
+  "family": "external-regulation-ff8080816f3cbb3c016f412a31091aaf",
+  "version": "2026-12-10",
+  "title": "国务院关于外商投资企业和外国企业适用增值税、消费税、营业税等税收暂行条例有关问题的通知",
+  "category": "行政法规",
+  "authority": "国务院",
+  "published": "1994-02-22",
+  "effective": "",
+  "official_status": "有效",
+  "official_article_count": 0,
+  "source": {
+    "detail_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f412a31091aaf",
+    "api_url": "https://flk.npc.gov.cn/law-search/search/flfgDetails?bbbs=ff8080816f3cbb3c016f412a31091aaf",
+    "docx_url": "https://flk.npc.gov.cn/law-search/download/pc?format=docx&bbbs=ff8080816f3cbb3c016f412a31091aaf&fileId=",
+    "retrieved_at": "2026-12-11",
+    "sha256": "6645ea267b4ea911f7c81dad4a0080b54a5425c8723225232ef88ae36ceab3fc",
+    "bytes": 20870
+  },
+  "articles": [],
+  "references": [],
+  "official_tree_available": false
+}

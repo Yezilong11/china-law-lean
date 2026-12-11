@@ -6,7 +6,7 @@ set_option maxHeartbeats 0
 namespace ChinaLaw.Data.CompanyLaw2023
 open ChinaLaw
 
-def document : Document := { id := "company-law-2023", family := "company-law", version := "2023", published := 20231229, effective := 20240701, articleCount := 266, subarticles := [] }
+def document : Document := { id := "company-law-2023", family := "company-law", version := "2023", published := 20231229, effective := some 20240701, articleCount := 266, sourceHash := "a78e7a25c9469c90957d697152c2a83c47892ccde6319e86a5d6ab8f6187e5ce", subarticles := [] }
 
 def articles : List Article := [
   { docId := "company-law-2023", number := 1, suffix := "", textHash := "80f9818eb04f743f6127bb4c92c1d36f74c12b7c36ce6812fe883b506009acf3" },

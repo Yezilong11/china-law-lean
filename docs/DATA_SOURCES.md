@@ -37,6 +37,17 @@
 
 原始 DOCX 的 SHA-256 记录在每个规范化 JSON 的 `source.sha256` 字段中。
 
+## 外部审计暴露的 86 部法规
+
+另有一批 86 部法规来自 `cn-law-reference-audit.pages.dev` 的发现与待复核项所暴露的官方 ID。本项目没有使用该项目的镜像文本，而是用这些 ID 重新从国家法律法规数据库下载官方 DOCX，再独立解析和验证。
+
+- 法律：20 部；
+- 行政法规：66 部；
+- 官方状态：均为有效；
+- 导入脚本：`tools/import_external_audit.py` 与 `tools/import_external_audit_browser.js`。
+
+该项目只作为候选索引，不作为权威文本来源。
+
 ## 相关标准
 
 - GB/T 47229.1-2026《法律法规电子文件 第1部分：页面格式》
