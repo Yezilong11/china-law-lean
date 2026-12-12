@@ -1,10 +1,13 @@
 from __future__ import annotations
 
 import unittest
+from pathlib import Path
 
 from cnlaw.model import Article, Document, Source
 from cnlaw.semantic_audit import audit, detect_definition_cycles
 from cnlaw.semantic_extract import extract_document
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def sample_document(text: str) -> Document:
@@ -51,6 +54,14 @@ class SemanticAuditIntegrationTests(unittest.TestCase):
         self.assertEqual(report["negative_regression"]["passed"], 40)
         self.assertEqual(report["negative_regression"]["failed"], [])
         self.assertEqual(report["lego_alignment"]["civil_code_text_matches"], 1260)
+
+    def test_lean_semantic_modules_are_generated(self) -> None:
+        modules = list((ROOT / "lean" / "ChinaLaw" / "SemanticData").glob("*.lean"))
+        self.assertEqual(len(modules), 107)
+        aggregator = (ROOT / "lean" / "ChinaLaw" / "SemanticData.lean").read_text(encoding="utf-8")
+        self.assertIn("theorem audit_summary_valid", aggregator)
+        self.assertIn("theorem semantic_norm_count", aggregator)
+        self.assertIn("theorem negative_regression_complete", aggregator)
 
 
 if __name__ == "__main__":

@@ -28,7 +28,7 @@ jobs:
       - name: Semantic v2 audit
         run: python -m cnlaw.cli semantic-verify
       - name: Check generated files are current
-        run: git diff --exit-code -- lean/ChinaLaw/Data.lean lean/ChinaLaw/Data lean/ChinaLaw/NormData.lean lean/ChinaLaw/NormData data/norms data/semantic data/reports/norm-audit.json data/reports/norm-audit.md data/reports/semantic-audit.json data/reports/semantic-audit.md studies/administrative_punishment_2021
+        run: git diff --exit-code -- lean/ChinaLaw/Data.lean lean/ChinaLaw/Data lean/ChinaLaw/NormData.lean lean/ChinaLaw/NormData lean/ChinaLaw/SemanticData.lean lean/ChinaLaw/SemanticData data/norms data/semantic data/reports/norm-audit.json data/reports/norm-audit.md data/reports/semantic-audit.json data/reports/semantic-audit.md studies/administrative_punishment_2021
 
   lean:
     runs-on: ubuntu-latest

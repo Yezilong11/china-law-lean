@@ -70,7 +70,31 @@ python -m cnlaw.cli semantic-verify
 python -m unittest discover -s tests -v
 ```
 
+## Lean 接入
+
+`lean/ChinaLaw/Semantic.lean` 定义 v2 证明边界：
+
+- `SourceSpan`；
+- `Condition / Applicability`；
+- `NormTemplate / NormInstance`；
+- `Dependency / Definition`；
+- `Finding / AuditSummary`。
+
+`cnlaw.semantic_lean_gen` 生成 107 个逐文档模块，证明：
+
+- 规范序号从 1 连续；
+- 所有源区间 `start < stop`；
+- 定义字段与依赖完整；
+- 所有故障均为 review 级；
+- 规范、定义、故障数量与清单一致；
+- 全语料审计摘要有效；
+- 40 个冻结负例全部通过；
+- LEGO 民法典正文匹配数量一致。
+
+Lean 不证明启发式抽取的法律解释正确；字段、引文和哈希一致性由 Python 审计验证。
+
 报告：
 
 - `data/reports/semantic-audit.json`
 - `data/reports/semantic-audit.md`
+- `lean/ChinaLaw/SemanticData.lean`

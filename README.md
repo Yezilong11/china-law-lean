@@ -69,7 +69,10 @@
 - 40 个旧伪影负例：40/40 不再复现；
 - LEGO 民法典正文匹配：1,260/1,260；
 - 关联条文：1,211；
-- 关联条文上的规范实例：2,924。
+- 关联条文上的规范实例：2,924；
+- Lean 语义模块：107；
+- Lean 语义定理：755；
+- Lean 语义变异测试：7。
 
 新模型把审计输出分为数据一致性、启发式复核和外部法依赖，不再把字符串相同直接视为规则重复或冲突。
 
@@ -214,6 +217,10 @@ lean/ChinaLaw/NormData.lean
 - `lean/ChinaLaw/NormData/*.lean`：每部法律的规范证书；
 - `lean/ChinaLaw/Tests.lean`：结构变异测试；
 - `lean/ChinaLaw/NormTests.lean`：规范审计变异测试；
+- `lean/ChinaLaw/Semantic.lean`：v2 语义证明边界；
+- `lean/ChinaLaw/SemanticData.lean`：v2 语义汇总；
+- `lean/ChinaLaw/SemanticData/*.lean`：逐文档语义证书；
+- `lean/ChinaLaw/SemanticTests.lean`：v2 语义变异测试；
 - `tests/`：Python 单元测试；
 - `docs/`：方法、数据来源和路线图；
 - `ci/github-actions.yml`：可选的 GitHub Actions 模板；

@@ -3,4 +3,7 @@ Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d
 Lake version:
 Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
 LEAN_NUM_THREADS=1
-Build completed successfully (224 jobs).
+Build completed successfully (334 jobs).
+Semantic v2 modules: 107
+Semantic v2 theorems: 755
+Semantic v2 mutation tests: 7

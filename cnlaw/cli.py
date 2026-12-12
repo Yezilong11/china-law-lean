@@ -203,10 +203,16 @@ def command_semantic_audit() -> None:
         raise SystemExit(1)
 
 
+def command_semantic_generate() -> None:
+    from .semantic_lean_gen import generate
+    generate()
+
+
 def command_semantic_verify() -> None:
     command_semantic_extract()
     command_semantic_audit()
-    print("semantic v2 extraction and audit completed")
+    command_semantic_generate()
+    print("semantic v2 extraction, audit and Lean generation completed")
 
 
 def main() -> None:
@@ -223,13 +229,15 @@ def main() -> None:
     sub.add_parser("norm-verify", help="extract, audit and generate normative certificates")
     sub.add_parser("semantic-extract", help="extract span-aware semantic v2 inventory")
     sub.add_parser("semantic-audit", help="run applicability-first semantic audit")
-    sub.add_parser("semantic-verify", help="extract and audit semantic v2 inventory")
+    sub.add_parser("semantic-generate", help="generate Lean semantic v2 certificates")
+    sub.add_parser("semantic-verify", help="extract, audit and generate semantic v2 certificates")
     args = parser.parse_args()
     {"fetch": command_fetch, "normalize": command_normalize, "check": command_check,
      "generate": command_generate, "verify": command_verify, "norms": command_norms,
      "norm-audit": command_norm_audit, "norm-generate": command_norm_generate,
      "norm-verify": command_norm_verify, "semantic-extract": command_semantic_extract,
-     "semantic-audit": command_semantic_audit, "semantic-verify": command_semantic_verify}[args.command]()
+     "semantic-audit": command_semantic_audit, "semantic-generate": command_semantic_generate,
+     "semantic-verify": command_semantic_verify}[args.command]()
 
 
 if __name__ == "__main__":

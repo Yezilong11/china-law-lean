@@ -1,0 +1,466 @@
+import ChinaLaw.SemanticData.AdministrativeCompulsionLaw2011
+import ChinaLaw.SemanticData.AdministrativeLicensingLaw2003
+import ChinaLaw.SemanticData.AdministrativeLicensingLaw2019
+import ChinaLaw.SemanticData.AdministrativePunishmentLaw2021
+import ChinaLaw.SemanticData.CivilCode2020
+import ChinaLaw.SemanticData.CivilProcedureLaw2017
+import ChinaLaw.SemanticData.CivilProcedureLaw2021
+import ChinaLaw.SemanticData.CivilProcedureLaw2023
+import ChinaLaw.SemanticData.CompanyLaw2013
+import ChinaLaw.SemanticData.CompanyLaw2018
+import ChinaLaw.SemanticData.CompanyLaw2023
+import ChinaLaw.SemanticData.Constitution1982
+import ChinaLaw.SemanticData.Constitution2018
+import ChinaLaw.SemanticData.CriminalLaw2009
+import ChinaLaw.SemanticData.CriminalLaw2020
+import ChinaLaw.SemanticData.CriminalProcedureLaw2012
+import ChinaLaw.SemanticData.CriminalProcedureLaw2018
+import ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf5c6680131
+import ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf5d0280195
+import ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf5d73701a9
+import ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf707d50569
+import ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf70e16059b
+import ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf736e30627
+import ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf78cff0785
+import ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf7bb6307f3
+import ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf7c4060811
+import ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf81e8c090b
+import ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf8382809ab
+import ChinaLaw.SemanticData.ExternalAudit6bae366fd9f94fbf9450c48a68bfc68a
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f135f46016f1d0fc5761317
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f404be4af02ad
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4052ddb0031e
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f407ec5300375
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f409700e404e5
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40d5cf830663
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40d73bfc06b1
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40d9ff6b0741
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dc6b7b07e0
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dd0536080e
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dd9c260826
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dea19f087a
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40df32460884
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e063d508c7
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e3cfa70969
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e7c6ac0a43
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e829a20a56
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40edf1310bdd
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40ee9ee50c0f
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40f31d430d8b
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40f37ba30da7
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40f93dba0f16
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40fe730c106d
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41037d6c116b
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41099ee712ca
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f410ca6ab13a5
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41103e211490
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4115a6ee1622
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41168ef4165f
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41202fec18bf
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f412396fc1973
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f412a31091aaf
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f412c3e031b23
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41348bc71d01
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4136f7ed1d4f
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f414169611f09
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f414212f61f1c
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f414e564d2130
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f415620d42280
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41585aaa22a1
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4158ea5222c4
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4159694422d7
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f415d64e5236d
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4635be1b2873
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f41d53efd00b7
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f41ea30ce0195
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4237f6770351
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4243e3530414
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4243e3cb0416
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f424816c20464
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f424f1b4a04d9
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f424ff3ad04e9
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4253f35d051a
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f420639130314
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f420698f00316
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f420808e70339
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f423fc6ee03e1
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f4241e4b20407
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f42477b640455
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f424cdc840494
+import ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f424db73c049c
+import ChinaLaw.SemanticData.ExternalAuditFf80808171e9e18101727e5543627f52
+import ChinaLaw.SemanticData.ExternalAuditFf808081777d07c50177b8d5366638be
+import ChinaLaw.SemanticData.ExternalAuditFf808081777d07c50177b8ffc4f43a66
+import ChinaLaw.SemanticData.ExternalAuditFf8081817ab22e0c017abd51fda1054a
+import ChinaLaw.SemanticData.ExternalAuditFf8081817d99a651017deb6fd24533af
+import ChinaLaw.SemanticData.ExternalAuditFf8081817f072a2e017f0ae1a7f600f0
+import ChinaLaw.SemanticData.ExternalAuditFf80818180e0a61301811e3e6c391f6f
+import ChinaLaw.SemanticData.ExternalAuditFf80818185567186018562ddd6a70690
+import ChinaLaw.SemanticData.ExternalAuditFf8081818f197cf0018f1a72b2c801e0
+import ChinaLaw.SemanticData.ExternalAuditFf8081819b697249019bc0b370d50de0
+import ChinaLaw.SemanticData.ExternalAuditFf8081819cf9f396019d89be423b53a2
+import ChinaLaw.SemanticData.ExternalAuditFf8081819e48b493019ef8abe4021c0c
+import ChinaLaw.SemanticData.ExternalAuditFf8081819ff541ea01a0ae8ea0603d55
+import ChinaLaw.SemanticData.IndividualIncomeTaxLaw2018
+import ChinaLaw.SemanticData.LaborContractLaw2012
+import ChinaLaw.SemanticData.LegislationLaw2015
+import ChinaLaw.SemanticData.LegislationLaw2023
+
+/-! Generated semantic v2 audit data.  Do not edit by hand. -/
+
+namespace ChinaLaw.SemanticData
+open ChinaLaw ChinaLaw.Semantic
+
+def norms : List NormInstance :=
+  ChinaLaw.SemanticData.AdministrativeCompulsionLaw2011.norms
+  ++ ChinaLaw.SemanticData.AdministrativeLicensingLaw2003.norms
+  ++ ChinaLaw.SemanticData.AdministrativeLicensingLaw2019.norms
+  ++ ChinaLaw.SemanticData.AdministrativePunishmentLaw2021.norms
+  ++ ChinaLaw.SemanticData.CivilCode2020.norms
+  ++ ChinaLaw.SemanticData.CivilProcedureLaw2017.norms
+  ++ ChinaLaw.SemanticData.CivilProcedureLaw2021.norms
+  ++ ChinaLaw.SemanticData.CivilProcedureLaw2023.norms
+  ++ ChinaLaw.SemanticData.CompanyLaw2013.norms
+  ++ ChinaLaw.SemanticData.CompanyLaw2018.norms
+  ++ ChinaLaw.SemanticData.CompanyLaw2023.norms
+  ++ ChinaLaw.SemanticData.Constitution1982.norms
+  ++ ChinaLaw.SemanticData.Constitution2018.norms
+  ++ ChinaLaw.SemanticData.CriminalLaw2009.norms
+  ++ ChinaLaw.SemanticData.CriminalLaw2020.norms
+  ++ ChinaLaw.SemanticData.CriminalProcedureLaw2012.norms
+  ++ ChinaLaw.SemanticData.CriminalProcedureLaw2018.norms
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf5c6680131.norms
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf5d0280195.norms
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf5d73701a9.norms
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf707d50569.norms
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf70e16059b.norms
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf736e30627.norms
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf78cff0785.norms
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf7bb6307f3.norms
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf7c4060811.norms
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf81e8c090b.norms
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf8382809ab.norms
+  ++ ChinaLaw.SemanticData.ExternalAudit6bae366fd9f94fbf9450c48a68bfc68a.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f135f46016f1d0fc5761317.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f404be4af02ad.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4052ddb0031e.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f407ec5300375.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f409700e404e5.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40d5cf830663.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40d73bfc06b1.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40d9ff6b0741.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dc6b7b07e0.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dd0536080e.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dd9c260826.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dea19f087a.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40df32460884.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e063d508c7.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e3cfa70969.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e7c6ac0a43.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e829a20a56.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40edf1310bdd.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40ee9ee50c0f.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40f31d430d8b.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40f37ba30da7.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40f93dba0f16.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40fe730c106d.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41037d6c116b.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41099ee712ca.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f410ca6ab13a5.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41103e211490.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4115a6ee1622.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41168ef4165f.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41202fec18bf.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f412396fc1973.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f412a31091aaf.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f412c3e031b23.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41348bc71d01.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4136f7ed1d4f.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f414169611f09.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f414212f61f1c.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f414e564d2130.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f415620d42280.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41585aaa22a1.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4158ea5222c4.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4159694422d7.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f415d64e5236d.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4635be1b2873.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f41d53efd00b7.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f41ea30ce0195.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4237f6770351.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4243e3530414.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4243e3cb0416.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f424816c20464.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f424f1b4a04d9.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f424ff3ad04e9.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4253f35d051a.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f420639130314.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f420698f00316.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f420808e70339.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f423fc6ee03e1.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f4241e4b20407.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f42477b640455.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f424cdc840494.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f424db73c049c.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf80808171e9e18101727e5543627f52.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf808081777d07c50177b8d5366638be.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf808081777d07c50177b8ffc4f43a66.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081817ab22e0c017abd51fda1054a.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081817d99a651017deb6fd24533af.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081817f072a2e017f0ae1a7f600f0.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf80818180e0a61301811e3e6c391f6f.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf80818185567186018562ddd6a70690.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081818f197cf0018f1a72b2c801e0.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081819b697249019bc0b370d50de0.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081819cf9f396019d89be423b53a2.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081819e48b493019ef8abe4021c0c.norms
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081819ff541ea01a0ae8ea0603d55.norms
+  ++ ChinaLaw.SemanticData.IndividualIncomeTaxLaw2018.norms
+  ++ ChinaLaw.SemanticData.LaborContractLaw2012.norms
+  ++ ChinaLaw.SemanticData.LegislationLaw2015.norms
+  ++ ChinaLaw.SemanticData.LegislationLaw2023.norms
+
+def definitions : List Definition :=
+  ChinaLaw.SemanticData.AdministrativeCompulsionLaw2011.definitions
+  ++ ChinaLaw.SemanticData.AdministrativeLicensingLaw2003.definitions
+  ++ ChinaLaw.SemanticData.AdministrativeLicensingLaw2019.definitions
+  ++ ChinaLaw.SemanticData.AdministrativePunishmentLaw2021.definitions
+  ++ ChinaLaw.SemanticData.CivilCode2020.definitions
+  ++ ChinaLaw.SemanticData.CivilProcedureLaw2017.definitions
+  ++ ChinaLaw.SemanticData.CivilProcedureLaw2021.definitions
+  ++ ChinaLaw.SemanticData.CivilProcedureLaw2023.definitions
+  ++ ChinaLaw.SemanticData.CompanyLaw2013.definitions
+  ++ ChinaLaw.SemanticData.CompanyLaw2018.definitions
+  ++ ChinaLaw.SemanticData.CompanyLaw2023.definitions
+  ++ ChinaLaw.SemanticData.Constitution1982.definitions
+  ++ ChinaLaw.SemanticData.Constitution2018.definitions
+  ++ ChinaLaw.SemanticData.CriminalLaw2009.definitions
+  ++ ChinaLaw.SemanticData.CriminalLaw2020.definitions
+  ++ ChinaLaw.SemanticData.CriminalProcedureLaw2012.definitions
+  ++ ChinaLaw.SemanticData.CriminalProcedureLaw2018.definitions
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf5c6680131.definitions
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf5d0280195.definitions
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf5d73701a9.definitions
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf707d50569.definitions
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf70e16059b.definitions
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf736e30627.definitions
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf78cff0785.definitions
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf7bb6307f3.definitions
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf7c4060811.definitions
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf81e8c090b.definitions
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf8382809ab.definitions
+  ++ ChinaLaw.SemanticData.ExternalAudit6bae366fd9f94fbf9450c48a68bfc68a.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f135f46016f1d0fc5761317.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f404be4af02ad.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4052ddb0031e.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f407ec5300375.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f409700e404e5.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40d5cf830663.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40d73bfc06b1.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40d9ff6b0741.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dc6b7b07e0.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dd0536080e.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dd9c260826.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dea19f087a.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40df32460884.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e063d508c7.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e3cfa70969.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e7c6ac0a43.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e829a20a56.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40edf1310bdd.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40ee9ee50c0f.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40f31d430d8b.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40f37ba30da7.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40f93dba0f16.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40fe730c106d.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41037d6c116b.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41099ee712ca.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f410ca6ab13a5.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41103e211490.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4115a6ee1622.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41168ef4165f.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41202fec18bf.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f412396fc1973.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f412a31091aaf.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f412c3e031b23.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41348bc71d01.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4136f7ed1d4f.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f414169611f09.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f414212f61f1c.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f414e564d2130.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f415620d42280.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41585aaa22a1.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4158ea5222c4.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4159694422d7.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f415d64e5236d.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4635be1b2873.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f41d53efd00b7.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f41ea30ce0195.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4237f6770351.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4243e3530414.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4243e3cb0416.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f424816c20464.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f424f1b4a04d9.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f424ff3ad04e9.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4253f35d051a.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f420639130314.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f420698f00316.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f420808e70339.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f423fc6ee03e1.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f4241e4b20407.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f42477b640455.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f424cdc840494.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f424db73c049c.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf80808171e9e18101727e5543627f52.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf808081777d07c50177b8d5366638be.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf808081777d07c50177b8ffc4f43a66.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081817ab22e0c017abd51fda1054a.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081817d99a651017deb6fd24533af.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081817f072a2e017f0ae1a7f600f0.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf80818180e0a61301811e3e6c391f6f.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf80818185567186018562ddd6a70690.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081818f197cf0018f1a72b2c801e0.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081819b697249019bc0b370d50de0.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081819cf9f396019d89be423b53a2.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081819e48b493019ef8abe4021c0c.definitions
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081819ff541ea01a0ae8ea0603d55.definitions
+  ++ ChinaLaw.SemanticData.IndividualIncomeTaxLaw2018.definitions
+  ++ ChinaLaw.SemanticData.LaborContractLaw2012.definitions
+  ++ ChinaLaw.SemanticData.LegislationLaw2015.definitions
+  ++ ChinaLaw.SemanticData.LegislationLaw2023.definitions
+
+def findings : List Semantic.Finding :=
+  ChinaLaw.SemanticData.AdministrativeCompulsionLaw2011.findings
+  ++ ChinaLaw.SemanticData.AdministrativeLicensingLaw2003.findings
+  ++ ChinaLaw.SemanticData.AdministrativeLicensingLaw2019.findings
+  ++ ChinaLaw.SemanticData.AdministrativePunishmentLaw2021.findings
+  ++ ChinaLaw.SemanticData.CivilCode2020.findings
+  ++ ChinaLaw.SemanticData.CivilProcedureLaw2017.findings
+  ++ ChinaLaw.SemanticData.CivilProcedureLaw2021.findings
+  ++ ChinaLaw.SemanticData.CivilProcedureLaw2023.findings
+  ++ ChinaLaw.SemanticData.CompanyLaw2013.findings
+  ++ ChinaLaw.SemanticData.CompanyLaw2018.findings
+  ++ ChinaLaw.SemanticData.CompanyLaw2023.findings
+  ++ ChinaLaw.SemanticData.Constitution1982.findings
+  ++ ChinaLaw.SemanticData.Constitution2018.findings
+  ++ ChinaLaw.SemanticData.CriminalLaw2009.findings
+  ++ ChinaLaw.SemanticData.CriminalLaw2020.findings
+  ++ ChinaLaw.SemanticData.CriminalProcedureLaw2012.findings
+  ++ ChinaLaw.SemanticData.CriminalProcedureLaw2018.findings
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf5c6680131.findings
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf5d0280195.findings
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf5d73701a9.findings
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf707d50569.findings
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf70e16059b.findings
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf736e30627.findings
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf78cff0785.findings
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf7bb6307f3.findings
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf7c4060811.findings
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf81e8c090b.findings
+  ++ ChinaLaw.SemanticData.ExternalAudit2c909fdd678bf17901678bf8382809ab.findings
+  ++ ChinaLaw.SemanticData.ExternalAudit6bae366fd9f94fbf9450c48a68bfc68a.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f135f46016f1d0fc5761317.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f404be4af02ad.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4052ddb0031e.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f407ec5300375.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f409700e404e5.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40d5cf830663.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40d73bfc06b1.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40d9ff6b0741.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dc6b7b07e0.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dd0536080e.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dd9c260826.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40dea19f087a.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40df32460884.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e063d508c7.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e3cfa70969.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e7c6ac0a43.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40e829a20a56.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40edf1310bdd.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40ee9ee50c0f.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40f31d430d8b.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40f37ba30da7.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40f93dba0f16.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f40fe730c106d.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41037d6c116b.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41099ee712ca.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f410ca6ab13a5.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41103e211490.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4115a6ee1622.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41168ef4165f.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41202fec18bf.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f412396fc1973.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f412a31091aaf.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f412c3e031b23.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41348bc71d01.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4136f7ed1d4f.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f414169611f09.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f414212f61f1c.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f414e564d2130.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f415620d42280.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f41585aaa22a1.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4158ea5222c4.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4159694422d7.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f415d64e5236d.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3cbb3c016f4635be1b2873.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f41d53efd00b7.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f41ea30ce0195.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4237f6770351.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4243e3530414.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4243e3cb0416.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f424816c20464.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f424f1b4a04d9.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f424ff3ad04e9.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e9784016f4253f35d051a.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f420639130314.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f420698f00316.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f420808e70339.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f423fc6ee03e1.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f4241e4b20407.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f42477b640455.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f424cdc840494.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8080816f3e98bd016f424db73c049c.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf80808171e9e18101727e5543627f52.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf808081777d07c50177b8d5366638be.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf808081777d07c50177b8ffc4f43a66.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081817ab22e0c017abd51fda1054a.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081817d99a651017deb6fd24533af.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081817f072a2e017f0ae1a7f600f0.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf80818180e0a61301811e3e6c391f6f.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf80818185567186018562ddd6a70690.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081818f197cf0018f1a72b2c801e0.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081819b697249019bc0b370d50de0.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081819cf9f396019d89be423b53a2.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081819e48b493019ef8abe4021c0c.findings
+  ++ ChinaLaw.SemanticData.ExternalAuditFf8081819ff541ea01a0ae8ea0603d55.findings
+  ++ ChinaLaw.SemanticData.IndividualIncomeTaxLaw2018.findings
+  ++ ChinaLaw.SemanticData.LaborContractLaw2012.findings
+  ++ ChinaLaw.SemanticData.LegislationLaw2015.findings
+  ++ ChinaLaw.SemanticData.LegislationLaw2023.findings
+
+def auditSummary : AuditSummary := {
+  documents := 107
+  articles := 9069
+  norms := 27844
+  definitions := 197
+  dataErrors := 0
+  reviewCount := 1039
+  externalCount := 2122
+  negativeTotal := 40
+  negativePassed := 40
+  negativeFailed := []
+  legoConceptCards := 409
+  legoGraphEdges := 4152
+  legoGoldArticles := 1260
+  legoLinkedArticles := 1211
+  legoTextMatches := 1260
+}
+
+theorem audit_summary_valid : AuditSummary.valid auditSummary = true := by decide +kernel
+theorem semantic_norm_count : norms.length = auditSummary.norms := by decide +kernel
+theorem semantic_definition_count : definitions.length = auditSummary.definitions := by decide +kernel
+theorem semantic_finding_count : findings.length = auditSummary.reviewCount + auditSummary.externalCount := by decide +kernel
+theorem negative_regression_complete : auditSummary.negativeTotal = 40 ∧ auditSummary.negativePassed = 40 ∧ auditSummary.negativeFailed = [] := by decide +kernel
+theorem lego_alignment_complete : auditSummary.legoTextMatches = auditSummary.legoGoldArticles := by decide +kernel
+
+end ChinaLaw.SemanticData
