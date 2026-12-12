@@ -176,6 +176,39 @@ def command_norm_verify() -> None:
     print("normative audit and Lean generation completed")
 
 
+def command_semantic_extract() -> None:
+    from .semantic_extract import build_inventory
+    inventory = build_inventory(NORMALIZED)
+    output = DATA / "semantic" / "inventory_v2.json"
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(inventory.to_dict(), ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"semantic_norms={sum(len(d['norms']) for d in inventory.documents)} documents={len(inventory.documents)}")
+
+
+def command_semantic_audit() -> None:
+    from .semantic_audit import audit, write_markdown
+    report = audit()
+    output = REPORTS / "semantic-audit.json"
+    output.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    write_markdown(report)
+    print(json.dumps({
+        "scope": report["scope"],
+        "data_errors": report["data_consistency"]["count"],
+        "review": report["heuristic_review"]["count"],
+        "external": report["external_law_dependency"]["count"],
+        "negative_regression": report["negative_regression"],
+        "lego": report["lego_alignment"],
+    }, ensure_ascii=False))
+    if report["data_consistency"]["count"] or report["negative_regression"]["failed"]:
+        raise SystemExit(1)
+
+
+def command_semantic_verify() -> None:
+    command_semantic_extract()
+    command_semantic_audit()
+    print("semantic v2 extraction and audit completed")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="China Law Lean verification pipeline")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -188,11 +221,15 @@ def main() -> None:
     sub.add_parser("norm-audit", help="audit normative rules and faults")
     sub.add_parser("norm-generate", help="generate Lean normative certificates")
     sub.add_parser("norm-verify", help="extract, audit and generate normative certificates")
+    sub.add_parser("semantic-extract", help="extract span-aware semantic v2 inventory")
+    sub.add_parser("semantic-audit", help="run applicability-first semantic audit")
+    sub.add_parser("semantic-verify", help="extract and audit semantic v2 inventory")
     args = parser.parse_args()
     {"fetch": command_fetch, "normalize": command_normalize, "check": command_check,
      "generate": command_generate, "verify": command_verify, "norms": command_norms,
      "norm-audit": command_norm_audit, "norm-generate": command_norm_generate,
-     "norm-verify": command_norm_verify}[args.command]()
+     "norm-verify": command_norm_verify, "semantic-extract": command_semantic_extract,
+     "semantic-audit": command_semantic_audit, "semantic-verify": command_semantic_verify}[args.command]()
 
 
 if __name__ == "__main__":

@@ -1,0 +1,285 @@
+{
+  "source": "../norm_audit_external_review.md",
+  "cases": [
+    {
+      "id": "C01",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "minor",
+      "conclusion": "两个相同但书分别管三年期间与起算，并非同一规则重复。"
+    },
+    {
+      "id": "C02",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "minor",
+      "conclusion": "2009 年版第397条相同但书分别依附一般渎职与徇私舞弊情形。"
+    },
+    {
+      "id": "C03",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "第120条之一与之三同刑度不等于同一犯罪规则。"
+    },
+    {
+      "id": "C04",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "第133条之一与之二的「前两款」各指本条自身。"
+    },
+    {
+      "id": "C05",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "两条单位犯罪转介同文，但第一款所指和单位构成不同。"
+    },
+    {
+      "id": "C06",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "两处从重罪择一的竞合规则外形相同，但适用前提不同。"
+    },
+    {
+      "id": "C07",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "minor",
+      "conclusion": "2020 年刑法快照第397条仍有两处同文、不同适用分支的转介。"
+    },
+    {
+      "id": "C08",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "港基附件三的 2005 年决定与 1998 年决定同标题、不同法律对象。"
+    },
+    {
+      "id": "C09",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "港基附件三 2017 年列入《国歌法》的决定是独立文件。"
+    },
+    {
+      "id": "C10",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "港基附件三 2020 年的同名决定不是第160条内的第四条同文程序。"
+    },
+    {
+      "id": "C11",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "澳基附件三 2005 年决定与 1999 年决定同名但对象不同。"
+    },
+    {
+      "id": "C12",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "澳基附件三 2017 年决定加入《国歌法》，不与旧决定重复。"
+    },
+    {
+      "id": "C13",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "minor",
+      "conclusion": "第63条前后两款各有刑责转介，分别针对纳税人和扣缴义务人。"
+    },
+    {
+      "id": "C14",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "minor",
+      "conclusion": "第82条两处「尚不构成犯罪」接在两类不同税务失职行为后。"
+    },
+    {
+      "id": "C15",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "第16条两次给付义务分别源于合同成立超过两年和订约时已经知道未如实告知。"
+    },
+    {
+      "id": "C16",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "相同罚幅属于两项不同改正命令，并且责令机关不同。"
+    },
+    {
+      "id": "C17",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "minor",
+      "conclusion": "第55条两款分别涉及许可证与进口、转让批准文件，刑责转介不重复。"
+    },
+    {
+      "id": "C18",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "minor",
+      "conclusion": "1996 年文本两个核销义务分别跟单信用证／保函与跟单托收，不是重复抽取同一项。"
+    },
+    {
+      "id": "C19",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "minor",
+      "conclusion": "第49条三个刑责句尾各附于不同猎捕场景，n9 还处于持枪证分支。"
+    },
+    {
+      "id": "C20",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "minor",
+      "conclusion": "第50条重复的刑责句尾分别依附猎捕与交易／运输。"
+    },
+    {
+      "id": "C21",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "minor",
+      "conclusion": "第52条同一刑责句尾分别承接两组不同保护类别和凭证条件。"
+    },
+    {
+      "id": "C22",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "minor",
+      "conclusion": "第53条一款处理食用／为食用非法购买，另一款处理食品生产经营。"
+    },
+    {
+      "id": "C23",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "第12、14、15条授权的法源恰是第17条禁设规则的排除范围。"
+    },
+    {
+      "id": "C24",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "2019 年版同样是分层授权与禁止未经授权的文件设许可。"
+    },
+    {
+      "id": "C25",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "精神正常时依法应罚不豁免查明事实、证据充分的前提。"
+    },
+    {
+      "id": "C26",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "一般可抵押类别并不排除特定资产因类型或状态落入第399条禁抵押。"
+    },
+    {
+      "id": "C27",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "2009 年版重大立功应减刑必须经提请及法院裁定，第79条不否定实体义务。"
+    },
+    {
+      "id": "C28",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "2009 年版悔改或立功可减刑与非经法定程序不得减刑相容。"
+    },
+    {
+      "id": "C29",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "2009 年版假释须同时过实体、排除和程序门槛，三者不是矛盾。"
+    },
+    {
+      "id": "C30",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "修正案（十一）并入版的重大立功应减刑依然要走第79条程序。"
+    },
+    {
+      "id": "C31",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "修正案（十一）并入版的减刑实体裁量资格不授权绕过法定裁定。"
+    },
+    {
+      "id": "C32",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "修正案（十一）并入版假释资格与依法提请、合议裁定要求相容。"
+    },
+    {
+      "id": "C33",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "保险合同解除规则因主体、事由、阶段及期间不同，不是无条件冲突。"
+    },
+    {
+      "id": "C34",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "民法与电力事故等级表的「以上」均含本数，真正不同的是不同范围内的「以下」。"
+    },
+    {
+      "id": "C35",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "2012年与2018年刑诉法的「侦查」是真实版本改写，不是同一时点两个定义。"
+    },
+    {
+      "id": "C36",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "不同年代和层级的「信函」定义被当成并列定义；具体寄递业务是否专营须另查。"
+    },
+    {
+      "id": "C37",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "《海洋倾废管理条例》第2条给出一个包含排除项的定义，不是两个定义。"
+    },
+    {
+      "id": "C38",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "major",
+      "conclusion": "税率表一与表二的税基公式各适用于不同所得，不能相互覆盖。"
+    },
+    {
+      "id": "C39",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "minor",
+      "conclusion": "投保人的定义可以用缔约事实与依约负担保费锚定，不是空转循环。"
+    },
+    {
+      "id": "C40",
+      "verdict": "model_artifact",
+      "confidence": "high",
+      "severity": "minor",
+      "conclusion": "保险人的定义有保险公司身份及依约理赔责任，反向报出的同一图环不构成第二个问题。"
+    }
+  ]
+}

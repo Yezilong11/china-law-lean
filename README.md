@@ -59,6 +59,24 @@
 
 数据：[`data/norms/inventory.json`](data/norms/inventory.json)
 
+## 语义层 v2 重设计
+
+在吸纳 LEGO 民法典专家图谱、LegalRuleML 规范类型和 40 个外部复核负例后，项目建立了新的 span-aware 语义模型：
+
+- 规范实例：27,844；
+- 定义：197；
+- 数据一致性错误：0；
+- 40 个旧伪影负例：40/40 不再复现；
+- LEGO 民法典正文匹配：1,260/1,260；
+- 关联条文：1,211；
+- 关联条文上的规范实例：2,924。
+
+新模型把审计输出分为数据一致性、启发式复核和外部法依赖，不再把字符串相同直接视为规则重复或冲突。
+
+报告：[`data/reports/semantic-audit.md`](data/reports/semantic-audit.md)
+
+方法：[`docs/SEMANTIC_V2.md`](docs/SEMANTIC_V2.md)
+
 ## 完整法律研究：行政处罚法
 
 [`studies/administrative_punishment_2021/report.md`](studies/administrative_punishment_2021/report.md) 对《中华人民共和国行政处罚法》（2021）进行了单独深入检验：
@@ -109,6 +127,7 @@ Lean **不证明**：
 ```bash
 python -m cnlaw.cli verify
 python -m cnlaw.cli norm-verify
+python -m cnlaw.cli semantic-verify
 python -m unittest discover -s tests -v
 lake build
 ```
@@ -183,8 +202,10 @@ lean/ChinaLaw/NormData.lean
 - `data/manifest.json`：语料范围和官方 ID；
 - `data/raw/`：官方 DOCX 与详情响应；
 - `data/normalized/`：规范化条文和引用；
-- `data/norms/`：全语料规范条目；
-- `data/reports/`：结构验证与规范审计报告；
+- `data/norms/`：v1 全语料规范条目；
+- `data/semantic/`：v2 span-aware 规范实例与冻结负例；
+- `reference/LEGO/`：吸纳的民法典专家图谱与 schema；
+- `data/reports/`：结构验证、规范审计与语义重设计报告；
 - `lean/ChinaLaw/Basic.lean`：证明边界与核心谓词；
 - `lean/ChinaLaw/Data.lean`：汇总数据与全局定理；
 - `lean/ChinaLaw/Data/*.lean`：每部法律的独立数据与内核定理；
