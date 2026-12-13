@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "expected": 3161,
+  "reviewed": 3161,
+  "missing": 0,
+  "by_verdict": {
+    "ambiguity": 2,
+    "external_law_dependency": 965,
+    "model_artifact": 1534,
+    "not_issue": 660
+  },
+  "by_adjudication_status": {
+    "accepted": 2192,
+    "needs_external_review": 967,
+    "needs_human_review": 2
+  },
+  "negative_regression_cases": 2194,
+  "positive_cases": 967
+}

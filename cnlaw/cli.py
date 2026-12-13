@@ -212,7 +212,28 @@ def command_semantic_verify() -> None:
     command_semantic_extract()
     command_semantic_audit()
     command_semantic_generate()
-    print("semantic v2 extraction, audit and Lean generation completed")
+    print("semantic v3 extraction, audit and Lean generation completed")
+
+
+def command_semantic_query(args: argparse.Namespace) -> None:
+    from .semantic_query import format_text, query
+    result = query(args.document, args.article, args.suffix, args.modality, args.actor, args.keyword)
+    print(json.dumps(result, ensure_ascii=False, indent=2) if args.json else format_text(result))
+
+
+def command_semantic_report(args: argparse.Namespace) -> None:
+    from .semantic_query import generate_html
+    output = args.output or ROOT / "reviews" / "semantic-audit.html"
+    generate_html(REPORTS / "semantic-audit.json", output)
+    print(f"wrote {output}")
+
+
+def command_gold_verify() -> None:
+    from .semantic_query import validate_gold
+    result = validate_gold()
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    if not result["ok"]:
+        raise SystemExit(1)
 
 
 def main() -> None:
@@ -227,17 +248,33 @@ def main() -> None:
     sub.add_parser("norm-audit", help="audit normative rules and faults")
     sub.add_parser("norm-generate", help="generate Lean normative certificates")
     sub.add_parser("norm-verify", help="extract, audit and generate normative certificates")
-    sub.add_parser("semantic-extract", help="extract span-aware semantic v2 inventory")
+    sub.add_parser("semantic-extract", help="extract span-aware semantic v3 inventory")
     sub.add_parser("semantic-audit", help="run applicability-first semantic audit")
-    sub.add_parser("semantic-generate", help="generate Lean semantic v2 certificates")
-    sub.add_parser("semantic-verify", help="extract, audit and generate semantic v2 certificates")
+    sub.add_parser("semantic-generate", help="generate Lean semantic v3 certificates")
+    sub.add_parser("semantic-verify", help="extract, audit and generate semantic v3 certificates")
+    query_parser = sub.add_parser("semantic-query", help="query semantic norms by document, article, modality or keyword")
+    query_parser.add_argument("--document")
+    query_parser.add_argument("--article", type=int)
+    query_parser.add_argument("--suffix")
+    query_parser.add_argument("--modality")
+    query_parser.add_argument("--actor")
+    query_parser.add_argument("--keyword")
+    query_parser.add_argument("--json", action="store_true")
+    report_parser = sub.add_parser("semantic-report", help="generate a browsable HTML semantic audit report")
+    report_parser.add_argument("--output", type=Path)
+    sub.add_parser("gold-verify", help="validate the complete gold candidate dataset")
     args = parser.parse_args()
-    {"fetch": command_fetch, "normalize": command_normalize, "check": command_check,
-     "generate": command_generate, "verify": command_verify, "norms": command_norms,
-     "norm-audit": command_norm_audit, "norm-generate": command_norm_generate,
-     "norm-verify": command_norm_verify, "semantic-extract": command_semantic_extract,
-     "semantic-audit": command_semantic_audit, "semantic-generate": command_semantic_generate,
-     "semantic-verify": command_semantic_verify}[args.command]()
+    if args.command == "semantic-query":
+        command_semantic_query(args)
+    elif args.command == "semantic-report":
+        command_semantic_report(args)
+    else:
+        {"fetch": command_fetch, "normalize": command_normalize, "check": command_check,
+         "generate": command_generate, "verify": command_verify, "norms": command_norms,
+         "norm-audit": command_norm_audit, "norm-generate": command_norm_generate,
+         "norm-verify": command_norm_verify, "semantic-extract": command_semantic_extract,
+         "semantic-audit": command_semantic_audit, "semantic-generate": command_semantic_generate,
+         "semantic-verify": command_semantic_verify, "gold-verify": command_gold_verify}[args.command]()
 
 
 if __name__ == "__main__":

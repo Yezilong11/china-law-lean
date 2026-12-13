@@ -4,6 +4,10 @@ Lake version:
 Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
 LEAN_NUM_THREADS=1
 Build completed successfully (334 jobs).
-Semantic v2 modules: 107
-Semantic v2 theorems: 755
-Semantic v2 mutation tests: 7
+Semantic schema: v3
+Semantic modules: 107
+Semantic norms: 26617
+Semantic definitions: 196
+Semantic findings: 1569
+Semantic theorems: 755
+Semantic mutation tests: 7

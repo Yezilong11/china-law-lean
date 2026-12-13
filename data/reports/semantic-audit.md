@@ -4,8 +4,8 @@
 
 - 文档：107
 - 条文：9069
-- 规范实例：27844
-- 定义：197
+- 规范实例：26617
+- 定义：196
 
 ## 数据一致性
 
@@ -13,14 +13,11 @@
 
 ## 启发式复核
 
-- 候选：1039
-- applicable_modal_conflict: 18
-- definition_conflict: 1
-- repeated_norm_template: 1020
+- 候选：0
 
 ## 外部法依赖
 
-- 候选：2122
+- 候选：1569
 
 ## 40 个冻结负例回归
 
@@ -35,7 +32,7 @@
 - gold_articles: 1260
 - linked_articles: 1211
 - civil_code_text_matches: 1260
-- norms_on_linked_articles: 2924
+- norms_on_linked_articles: 2907
 - definitions: 7
 
 ## 结论

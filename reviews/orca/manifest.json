@@ -1,0 +1,128 @@
+[
+  {
+    "name": "conflicts",
+    "label": "高风险语义冲突与定义",
+    "count": 19,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\conflicts.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\conflicts.md"
+  },
+  {
+    "name": "repeat-01",
+    "label": "重复规范模板",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\repeat-01.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\repeat-01.md"
+  },
+  {
+    "name": "repeat-02",
+    "label": "重复规范模板",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\repeat-02.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\repeat-02.md"
+  },
+  {
+    "name": "repeat-03",
+    "label": "重复规范模板",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\repeat-03.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\repeat-03.md"
+  },
+  {
+    "name": "repeat-04",
+    "label": "重复规范模板",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\repeat-04.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\repeat-04.md"
+  },
+  {
+    "name": "repeat-05",
+    "label": "重复规范模板",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\repeat-05.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\repeat-05.md"
+  },
+  {
+    "name": "repeat-06",
+    "label": "重复规范模板",
+    "count": 20,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\repeat-06.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\repeat-06.md"
+  },
+  {
+    "name": "external-01",
+    "label": "外部法依赖",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\external-01.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\external-01.md"
+  },
+  {
+    "name": "external-02",
+    "label": "外部法依赖",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\external-02.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\external-02.md"
+  },
+  {
+    "name": "external-03",
+    "label": "外部法依赖",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\external-03.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\external-03.md"
+  },
+  {
+    "name": "external-04",
+    "label": "外部法依赖",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\external-04.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\external-04.md"
+  },
+  {
+    "name": "external-05",
+    "label": "外部法依赖",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\external-05.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\external-05.md"
+  },
+  {
+    "name": "external-06",
+    "label": "外部法依赖",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\external-06.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\external-06.md"
+  },
+  {
+    "name": "external-07",
+    "label": "外部法依赖",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\external-07.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\external-07.md"
+  },
+  {
+    "name": "external-08",
+    "label": "外部法依赖",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\external-08.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\external-08.md"
+  },
+  {
+    "name": "external-09",
+    "label": "外部法依赖",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\external-09.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\external-09.md"
+  },
+  {
+    "name": "external-10",
+    "label": "外部法依赖",
+    "count": 200,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\external-10.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\external-10.md"
+  },
+  {
+    "name": "external-11",
+    "label": "外部法依赖",
+    "count": 122,
+    "slice": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\slices\\external-11.jsonl",
+    "spec": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean\\reviews\\orca\\specs\\external-11.md"
+  }
+]

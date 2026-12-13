@@ -59,26 +59,57 @@
 
 数据：[`data/norms/inventory.json`](data/norms/inventory.json)
 
-## 语义层 v2 重设计
+## 语义层 v2/v3 重设计
 
-在吸纳 LEGO 民法典专家图谱、LegalRuleML 规范类型和 40 个外部复核负例后，项目建立了新的 span-aware 语义模型：
+在吸纳 LEGO 民法典专家图谱、LegalRuleML 规范类型和 40 个外部复核负例后，项目建立了 span-aware 语义模型，并完成 3,161 个候选的多智能体复核。
 
-- 规范实例：27,844；
-- 定义：197；
+### 黄金复核
+
+- 候选总数：3,161；
+- 已复核：3,161；
+- `confirmed_issue`：0；
+- `model_artifact`：1,534；
+- `not_issue`：660；
+- `external_law_dependency`：965；
+- `ambiguity`：2。
+
+### v3 抽取与审计
+
+- 规范实例：26,617；
+- 定义：196；
+- 隔离附表/附件碎片：1,009；
 - 数据一致性错误：0；
+- 启发式复核候选：0；
+- 外部法依赖候选：1,569；
 - 40 个旧伪影负例：40/40 不再复现；
 - LEGO 民法典正文匹配：1,260/1,260；
 - 关联条文：1,211；
-- 关联条文上的规范实例：2,924；
-- Lean 语义模块：107；
-- Lean 语义定理：755；
-- Lean 语义变异测试：7。
+- 关联条文上的规范实例：2,907；
+- 外部引用分类器黄金集精确率：80.9%；
+- 外部引用分类器黄金集召回率：83.8%。
 
-新模型把审计输出分为数据一致性、启发式复核和外部法依赖，不再把字符串相同直接视为规则重复或冲突。
+v3 的主要改进是：外部引用分类、模板键纳入主体/条件/阶段、附表附件隔离、动作残片过滤、条件互斥与例外作用域、主体和定义术语修正。
 
 报告：[`data/reports/semantic-audit.md`](data/reports/semantic-audit.md)
 
-方法：[`docs/SEMANTIC_V2.md`](docs/SEMANTIC_V2.md)
+可浏览报告：[`reviews/semantic-audit.html`](reviews/semantic-audit.html)
+
+黄金集：[`data/semantic/gold/summary.json`](data/semantic/gold/summary.json)
+
+方法：[`docs/SEMANTIC_V2.md`](docs/SEMANTIC_V2.md) · [`docs/SEMANTIC_V3.md`](docs/SEMANTIC_V3.md)
+
+### 实际使用入口
+
+```bash
+# 查询民法典第395条的规范实例
+python -m cnlaw.cli semantic-query --document civil-code-2020 --article 395
+
+# 生成可搜索、可筛选的 HTML 审计报告
+python -m cnlaw.cli semantic-report
+
+# 校验3,161个黄金候选完整
+python -m cnlaw.cli gold-verify
+```
 
 ## 完整法律研究：行政处罚法
 

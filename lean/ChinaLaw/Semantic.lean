@@ -29,12 +29,13 @@ structure SourceSpan where
   start : Nat
   stop : Nat
   quoteHash : String
+  region : String
   deriving Repr, DecidableEq
 
 namespace SourceSpan
 
 def valid (s : SourceSpan) : Bool :=
-  s.document != "" && s.article > 0 && s.start < s.stop && s.quoteHash != ""
+  s.document != "" && s.article > 0 && s.start < s.stop && s.quoteHash != "" && s.region != ""
 
 def key (s : SourceSpan) : String :=
   s.document ++ "#" ++ toString s.article ++ s.suffix ++

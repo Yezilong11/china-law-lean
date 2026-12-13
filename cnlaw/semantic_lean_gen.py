@@ -41,7 +41,8 @@ def render_span(span: dict, quote_hash: str | None = None) -> str:
         + ", item := " + lean_string(span["item"])
         + ", start := " + str(span["start"])
         + ", stop := " + str(span["end"])
-        + ", quoteHash := " + lean_string(quote_hash or sha256(span["quote"])) + " }"
+        + ", quoteHash := " + lean_string(quote_hash or sha256(span["quote"]))
+        + ", region := " + lean_string(span.get("region", "main")) + " }"
     )
 
 

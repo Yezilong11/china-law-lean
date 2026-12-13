@@ -25,10 +25,18 @@ jobs:
         run: python studies/administrative_punishment_2021/check_inventory.py
       - name: Normative rule audit
         run: python -m cnlaw.cli norm-verify
-      - name: Semantic v2 audit
+      - name: Semantic v3 audit
         run: python -m cnlaw.cli semantic-verify
+      - name: Aggregate candidate reviews
+        run: python tools/aggregate_orca_reviews.py
+      - name: Build gold dataset
+        run: python tools/build_gold_dataset.py
+      - name: Verify gold dataset
+        run: python -m cnlaw.cli gold-verify
+      - name: Build HTML semantic report
+        run: python -m cnlaw.cli semantic-report
       - name: Check generated files are current
-        run: git diff --exit-code -- lean/ChinaLaw/Data.lean lean/ChinaLaw/Data lean/ChinaLaw/NormData.lean lean/ChinaLaw/NormData lean/ChinaLaw/SemanticData.lean lean/ChinaLaw/SemanticData data/norms data/semantic data/reports/norm-audit.json data/reports/norm-audit.md data/reports/semantic-audit.json data/reports/semantic-audit.md studies/administrative_punishment_2021
+        run: git diff --exit-code -- lean/ChinaLaw/Data.lean lean/ChinaLaw/Data lean/ChinaLaw/NormData.lean lean/ChinaLaw/NormData lean/ChinaLaw/SemanticData.lean lean/ChinaLaw/SemanticData data/norms data/semantic data/reports/norm-audit.json data/reports/norm-audit.md data/reports/semantic-audit.json data/reports/semantic-audit.md reviews/semantic-candidate-review.json reviews/semantic-candidate-review.md reviews/semantic-audit.html studies/administrative_punishment_2021
 
   lean:
     runs-on: ubuntu-latest

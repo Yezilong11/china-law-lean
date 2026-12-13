@@ -8,7 +8,7 @@ open ChinaLaw ChinaLaw.Semantic
 
 def validSpan : SourceSpan :=
   { document := "d1", article := 1, suffix := "", paragraph := 0, item := "",
-    start := 0, stop := 10, quoteHash := "h" }
+    start := 0, stop := 10, quoteHash := "h", region := "main" }
 
 def validTemplate : NormTemplate :=
   { id := "t1", docId := "d1", modality := .duty, actorRole := "行政机关",

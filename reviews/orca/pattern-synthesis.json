@@ -1,0 +1,709 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-14",
+  "source": "reviews/semantic-candidate-review.json::results",
+  "snapshot_note": "全量完成：3,161 reviewed, missing=0, allow_partial=false。与 data/semantic/gold/summary.json 互证。",
+  "scope": {
+    "total_candidates": 3161,
+    "reviewed": 3161,
+    "reviewed_slices": 18,
+    "pending": 0,
+    "pending_slices": [],
+    "allow_partial": false
+  },
+  "overall": {
+    "by_verdict": {
+      "model_artifact": 1534,
+      "external_law_dependency": 965,
+      "not_issue": 660,
+      "ambiguity": 2,
+      "confirmed_issue": 0
+    },
+    "by_severity": {
+      "none": 2030,
+      "minor": 1129,
+      "major": 2,
+      "blocking": 0
+    },
+    "by_confidence": {
+      "high": 2923,
+      "medium": 238,
+      "low": 0
+    },
+    "needs_adjudication": 967,
+    "by_rule": {
+      "external_reference": {
+        "external_law_dependency": 965,
+        "not_issue": 105,
+        "model_artifact": 1050,
+        "ambiguity": 2
+      },
+      "repeated_norm_template": {
+        "model_artifact": 478,
+        "not_issue": 542
+      },
+      "applicable_modal_conflict": {
+        "not_issue": 13,
+        "model_artifact": 5
+      },
+      "definition_conflict": {
+        "model_artifact": 1
+      }
+    },
+    "by_slice": {
+      "conflicts": {
+        "not_issue": 13,
+        "model_artifact": 6
+      },
+      "external-01": {
+        "external_law_dependency": 165,
+        "not_issue": 5,
+        "model_artifact": 28,
+        "ambiguity": 2
+      },
+      "external-02": {
+        "external_law_dependency": 175,
+        "model_artifact": 24,
+        "not_issue": 1
+      },
+      "external-03": {
+        "model_artifact": 117,
+        "external_law_dependency": 67,
+        "not_issue": 16
+      },
+      "external-04": {
+        "model_artifact": 70,
+        "external_law_dependency": 130
+      },
+      "external-05": {
+        "external_law_dependency": 17,
+        "model_artifact": 183
+      },
+      "external-06": {
+        "model_artifact": 152,
+        "external_law_dependency": 48
+      },
+      "external-07": {
+        "model_artifact": 73,
+        "external_law_dependency": 112,
+        "not_issue": 15
+      },
+      "external-08": {
+        "model_artifact": 96,
+        "external_law_dependency": 104
+      },
+      "external-09": {
+        "model_artifact": 151,
+        "not_issue": 23,
+        "external_law_dependency": 26
+      },
+      "external-10": {
+        "model_artifact": 92,
+        "not_issue": 8,
+        "external_law_dependency": 100
+      },
+      "external-11": {
+        "external_law_dependency": 21,
+        "not_issue": 37,
+        "model_artifact": 64
+      },
+      "repeat-01": {
+        "model_artifact": 140,
+        "not_issue": 60
+      },
+      "repeat-02": {
+        "model_artifact": 138,
+        "not_issue": 62
+      },
+      "repeat-03": {
+        "not_issue": 160,
+        "model_artifact": 40
+      },
+      "repeat-04": {
+        "not_issue": 168,
+        "model_artifact": 32
+      },
+      "repeat-05": {
+        "not_issue": 78,
+        "model_artifact": 122
+      },
+      "repeat-06": {
+        "model_artifact": 6,
+        "not_issue": 14
+      }
+    }
+  },
+  "confirmed_issues": 0,
+  "ambiguity_candidates": [
+    "EXT-0049:external-01",
+    "EXT-0072:external-01"
+  ],
+  "major_candidates": [
+    "REP-0001:repeat-06",
+    "REP-0019:repeat-06"
+  ],
+  "model_artifact_defects": [
+    {
+      "type": "internal_reference_mislabel",
+      "label": "内部引用误标",
+      "count": 420,
+      "representative": [
+        "EXT-0022",
+        "EXT-0024",
+        "EXT-0046",
+        "EXT-0098",
+        "EXT-0120",
+        "EXT-0178"
+      ],
+      "root_cause": "外部引用触发正则把 本法/本条/本章/本节/前款/前条/第一审程序 当作外部法源",
+      "fix_location": "cnlaw/semantic_audit.py::audit() 外部检测正则(约217-219)",
+      "rules": [
+        "external_reference"
+      ]
+    },
+    {
+      "type": "template_granularity_coarse",
+      "label": "模板粒度过粗",
+      "count": 356,
+      "representative": [
+        "REP-0001",
+        "REP-0007",
+        "REP-0016",
+        "REP-0161"
+      ],
+      "root_cause": "template.id 仅用 modality+normalise_action(action)，通用后果/动词把语义不同规范并入",
+      "fix_location": "cnlaw/semantic_extract.py::extract_document() template_id(约263); normalise_action()(128-131)",
+      "rules": [
+        "repeated_norm_template"
+      ]
+    },
+    {
+      "type": "appendix_table_fragment",
+      "label": "附件/附表/表格碎片",
+      "count": 240,
+      "representative": [
+        "EXT-0137",
+        "EXT-0151",
+        "EXT-0162",
+        "REP-0169",
+        "REP-0193"
+      ],
+      "root_cause": "资源税税目税率表单元格、附件三、决议标题、界别/名额、修正案标题被抽成规范",
+      "fix_location": "cnlaw/semantic_extract.py::split_paragraphs()/split_clauses()(81-96); extract_document()(221-291)",
+      "rules": [
+        "external_reference",
+        "repeated_norm_template"
+      ]
+    },
+    {
+      "type": "cert_form_name",
+      "label": "书名号内证书/表单名",
+      "count": 162,
+      "representative": [
+        "EXT-0034",
+        "EXT-0068",
+        "EXT-0191",
+        "EXT-0091"
+      ],
+      "root_cause": "《爆破作业人员许可证》《居民身份证申领登记表》等自身设立证件/表单名被当法律名",
+      "fix_location": "cnlaw/semantic_audit.py::audit() 外部检测正则(约218)；加证书/表单白名单+法源后缀判定",
+      "rules": [
+        "external_reference"
+      ]
+    },
+    {
+      "type": "generic_legal_mention",
+      "label": "普通提及/概括法律表述",
+      "count": 159,
+      "representative": [
+        "EXT-0002",
+        "EXT-0046",
+        "EXT-0047",
+        "EXT-0096"
+      ],
+      "root_cause": "依照法律规定/依法/违反法律规定/依照法定程序 无可定位外部条文",
+      "fix_location": "cnlaw/semantic_audit.py::audit() 外部检测正则(约218)",
+      "rules": [
+        "external_reference"
+      ]
+    },
+    {
+      "type": "private_autonomy_doc",
+      "label": "非法律自治文件",
+      "count": 48,
+      "representative": [
+        "EXT-0146",
+        "EXT-0097",
+        "EXT-0154"
+      ],
+      "root_cause": "公司章程/股东会决议/合同约定被当外部法源",
+      "fix_location": "cnlaw/semantic_audit.py::audit() 外部检测正则(约218)",
+      "rules": [
+        "external_reference"
+      ]
+    },
+    {
+      "type": "sentence_duplicate",
+      "label": "同句重复实例",
+      "count": 45,
+      "representative": [
+        "EXT-0013",
+        "EXT-0014",
+        "EXT-0021",
+        "EXT-0022",
+        "EXT-0166"
+      ],
+      "root_cause": "同一句被抽成多条规范(external-02 约23组)",
+      "fix_location": "cnlaw/semantic_extract.py::extract_document() 同句去重; semantic_audit.py::audit() exact_duplicate_norm(212-215)",
+      "rules": [
+        "external_reference"
+      ]
+    },
+    {
+      "type": "condition_attachment_error",
+      "label": "条件/例外归属误标",
+      "count": 37,
+      "representative": [
+        "EXT-0010",
+        "EXT-0011",
+        "CF-0012",
+        "CF-0013"
+      ],
+      "root_cause": "条件/例外从相邻款/项错误附加，或例外跨款配对",
+      "fix_location": "cnlaw/semantic_extract.py::condition_from_prefix()(121-125)/detect_exception()(116-118); semantic_audit.py::can_apply_together()(80-97)",
+      "rules": [
+        "external_reference",
+        "applicable_modal_conflict"
+      ]
+    },
+    {
+      "type": "action_key_fragment",
+      "label": "动作键残片/截断",
+      "count": 32,
+      "representative": [
+        "REP-0011",
+        "REP-0019",
+        "REP-0005"
+      ],
+      "root_cause": "normalise_action 把动作截成 根据改革发展的/根据/转让的/人 等残片",
+      "fix_location": "cnlaw/semantic_extract.py::normalise_action()(128-131); modality_segments()(141-169)",
+      "rules": [
+        "repeated_norm_template"
+      ]
+    },
+    {
+      "type": "repeal_commencement",
+      "label": "废止/施行条款提及",
+      "count": 19,
+      "representative": [
+        "EXT-0016",
+        "EXT-0068",
+        "EXT-0128"
+      ],
+      "root_cause": "同时废止《...条例》仅指立法清理对象",
+      "fix_location": "cnlaw/semantic_audit.py::audit() 外部检测正则(约218)",
+      "rules": [
+        "external_reference"
+      ]
+    },
+    {
+      "type": "no_reference_span",
+      "label": "无引用片段误挂",
+      "count": 8,
+      "representative": [
+        "EXT-0073",
+        "EXT-0082",
+        "EXT-0091"
+      ],
+      "root_cause": "本句不含任何引用，因相邻上下文被误挂",
+      "fix_location": "cnlaw/semantic_extract.py::extract_document()(259-291); semantic_audit.py::norm_text()/audit()(41-48,217)",
+      "rules": [
+        "external_reference"
+      ]
+    },
+    {
+      "type": "actor_mislabel",
+      "label": "主体误标",
+      "count": 3,
+      "representative": [
+        "CF-0017",
+        "REP-0019",
+        "REP-0020"
+      ],
+      "root_cause": "劳动者可以解除标为用人单位; a111 备案审查机关被标为审查对象",
+      "fix_location": "cnlaw/semantic_extract.py::actor_from_clause()(134-138); ACTOR_RE(35-44)",
+      "rules": [
+        "applicable_modal_conflict",
+        "repeated_norm_template"
+      ]
+    },
+    {
+      "type": "cross_paragraph_misalign",
+      "label": "跨款误配",
+      "count": 2,
+      "representative": [
+        "CF-0012",
+        "CF-0013"
+      ],
+      "root_cause": "例外被跨款与另一款许可配对，未遵守 inherited_from/款号",
+      "fix_location": "cnlaw/semantic_audit.py::can_apply_together()/exception_blocks()(67-97)",
+      "rules": [
+        "applicable_modal_conflict"
+      ]
+    },
+    {
+      "type": "modality_misclass",
+      "label": "模态误判",
+      "count": 1,
+      "representative": [
+        "CF-0009"
+      ],
+      "root_cause": "（三）是否属于不应追究刑事责任的 审查清单项因含 不应 被判 prohibition",
+      "fix_location": "cnlaw/semantic_extract.py::MODAL_PATTERNS(45-50); modality_segments()",
+      "rules": [
+        "applicable_modal_conflict"
+      ]
+    },
+    {
+      "type": "enumeration_scope_loss",
+      "label": "枚举范围丢失",
+      "count": 1,
+      "representative": [
+        "CF-0015"
+      ],
+      "root_cause": "下列编号项(经常项目13项/资本项目3项)未进入条件",
+      "fix_location": "cnlaw/semantic_extract.py::split_clauses(); condition_from_prefix(); pending_condition=下列(247-252)",
+      "rules": [
+        "applicable_modal_conflict"
+      ]
+    },
+    {
+      "type": "definition_term_extraction",
+      "label": "定义术语抽取错误",
+      "count": 1,
+      "representative": [
+        "CF-0019"
+      ],
+      "root_cause": "前款/本条例 被当作被定义术语(实为指代/范围标记)",
+      "fix_location": "cnlaw/semantic_extract.py::definition_term()(172-177)",
+      "rules": [
+        "definition_conflict"
+      ]
+    }
+  ],
+  "model_artifact_defect_total": 1534,
+  "external_law_dependency_types": [
+    {
+      "type": "named_law_statute",
+      "label": "指名法律(法典/具体法律)",
+      "count": 220,
+      "examples": [
+        "《刑法》",
+        "《民事诉讼法》",
+        "《公司法》",
+        "《证券法》"
+      ]
+    },
+    {
+      "type": "admin_regulation_named",
+      "label": "指名行政法规/规章(具名条例/规定/办法/细则)",
+      "count": 41,
+      "examples": [
+        "《...条例》",
+        "《...规定》",
+        "《...办法》"
+      ]
+    },
+    {
+      "type": "admin_regulation",
+      "label": "行政法规/国务院规定(泛指)",
+      "count": 154,
+      "examples": [
+        "法律、行政法规",
+        "国务院规定",
+        "国务院财政部门规定"
+      ]
+    },
+    {
+      "type": "judicial_interpretation",
+      "label": "司法解释",
+      "count": 0,
+      "examples": [
+        "语料正文少直接点名，建议图谱补注"
+      ]
+    },
+    {
+      "type": "principle_authorization",
+      "label": "原则性法律授权/委任",
+      "count": 423,
+      "examples": [
+        "依照有关法律",
+        "依照法律规定",
+        "法律另有规定，从其规定",
+        "除法律另有规定外"
+      ]
+    },
+    {
+      "type": "foreign_law",
+      "label": "外国法",
+      "count": 8,
+      "examples": [
+        "EXT-0064",
+        "EXT-0106",
+        "EXT-0118",
+        "EXT-0176"
+      ]
+    },
+    {
+      "type": "treaty_international",
+      "label": "国际条约/互惠",
+      "count": 36,
+      "examples": [
+        "司法协助",
+        "承认与执行",
+        "互惠原则"
+      ]
+    },
+    {
+      "type": "unlocatable",
+      "label": "无法定位",
+      "count": 83,
+      "examples": [
+        "另有规定",
+        "有关法律(未列名)"
+      ]
+    }
+  ],
+  "external_law_dependency_total": 965,
+  "named_law_core_total": 261,
+  "priority_fixes": [
+    {
+      "rank": 1,
+      "title": "重构外部引用触发(排除内部引用/证书表单/附表附件/普通提及/自治)",
+      "impact": "≈816",
+      "difficulty": "中",
+      "regression_risk": "中",
+      "location": "semantic_audit.py::audit() 约217-219",
+      "defect_types": [
+        "internal_reference_mislabel",
+        "cert_form_name",
+        "generic_legal_mention",
+        "private_autonomy_doc",
+        "repeal_commencement",
+        "no_reference_span"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "模板键纳入主体/条件/对象或要求同(article,suffix)才判重复",
+      "impact": "356",
+      "difficulty": "中",
+      "regression_risk": "中",
+      "location": "semantic_extract.py::extract_document() 263; normalise_action() 128-131",
+      "defect_types": [
+        "template_granularity_coarse"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "抽取阶段隔离附表/附件/决议标题/表格单元格",
+      "impact": "240",
+      "difficulty": "中",
+      "regression_risk": "低-中",
+      "location": "semantic_extract.py::split_paragraphs()/split_clauses() 81-96",
+      "defect_types": [
+        "appendix_table_fragment"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "证书/表单名白名单+法源后缀判定",
+      "impact": "162",
+      "difficulty": "低",
+      "regression_risk": "低",
+      "location": "semantic_audit.py::audit() 约218",
+      "defect_types": [
+        "cert_form_name"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "概括表述降级为普通提及",
+      "impact": "159",
+      "difficulty": "低",
+      "regression_risk": "低",
+      "location": "semantic_audit.py::audit() 约218",
+      "defect_types": [
+        "generic_legal_mention"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "条件/例外按inherited_from/款号/项号约束;同句去重",
+      "impact": "≈84",
+      "difficulty": "中-高",
+      "regression_risk": "中",
+      "location": "semantic_extract.py::condition_from_prefix()/detect_exception(); semantic_audit.py::can_apply_together()",
+      "defect_types": [
+        "condition_attachment_error",
+        "cross_paragraph_misalign",
+        "sentence_duplicate"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "非法律自治文件与废止条款不计外部依赖",
+      "impact": "67",
+      "difficulty": "低",
+      "regression_risk": "低",
+      "location": "semantic_audit.py::audit() 约218",
+      "defect_types": [
+        "private_autonomy_doc",
+        "repeal_commencement"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "修正动作键切分剔除残片/截断/列表项/保留语",
+      "impact": "32",
+      "difficulty": "低-中",
+      "regression_risk": "低",
+      "location": "semantic_extract.py::normalise_action() 128-131; modality_segments() 141-169",
+      "defect_types": [
+        "action_key_fragment"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "主体标注修正(劳动者解除/a111备案审查机关)并专项抽查",
+      "impact": "3+系统性",
+      "difficulty": "中",
+      "regression_risk": "中",
+      "location": "semantic_extract.py::actor_from_clause() 134-138; ACTOR_RE 35-44",
+      "defect_types": [
+        "actor_mislabel"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "定义术语取所称/是指后词拒绝前款/本条例;模态排除是否属于不应",
+      "impact": "2+定义质量",
+      "difficulty": "低",
+      "regression_risk": "低",
+      "location": "semantic_extract.py::definition_term() 172-177; MODAL_PATTERNS 45-50",
+      "defect_types": [
+        "definition_term_extraction",
+        "modality_misclass"
+      ]
+    }
+  ],
+  "existing_gold_infrastructure": {
+    "path": "data/semantic/gold/",
+    "files": [
+      "candidates.jsonl",
+      "regression_negatives.jsonl",
+      "regression_positives.jsonl",
+      "summary.json"
+    ],
+    "builder": "tools/build_gold_dataset.py",
+    "aggregator": "tools/aggregate_orca_reviews.py",
+    "current": {
+      "reviewed": 3161,
+      "missing": 0,
+      "negative_regression_cases": 2194,
+      "positive_cases": 967
+    }
+  },
+  "gold_set": {
+    "root": "data/semantic/gold/",
+    "augment_files": [
+      "candidates.jsonl (新增 defect_type/external_source_type)",
+      "defects/internal_reference.jsonl",
+      "defects/template_coarse.jsonl",
+      "defects/appendix_table.jsonl",
+      "defects/cert_form_name.jsonl",
+      "defects/generic_mention.jsonl",
+      "defects/condition_attachment.jsonl",
+      "defects/action_fragment.jsonl",
+      "defects/actor_mislabel.jsonl",
+      "defects/sentence_duplicate.jsonl",
+      "defects/definition_term.jsonl",
+      "external/named_law.jsonl",
+      "external/admin_regulation.jsonl",
+      "external/reservation.jsonl",
+      "external/unnamed_delegation.jsonl",
+      "external/treaty.jsonl",
+      "external/foreign_law.jsonl",
+      "external/unlocatable.jsonl",
+      "ledger.json"
+    ],
+    "record_fields": [
+      "review_key",
+      "candidate_id",
+      "slice",
+      "document",
+      "article",
+      "span{start,end}",
+      "evidence",
+      "verdict",
+      "confidence",
+      "severity",
+      "defect_type",
+      "external_source_type",
+      "reference_target",
+      "rationale",
+      "annotator",
+      "reviewed_at"
+    ],
+    "sampling": {
+      "internal_reference": 50,
+      "template_coarse": 50,
+      "appendix_table": 50,
+      "cert_form_name": 50,
+      "generic_mention": 50,
+      "private_autonomy_doc": 30,
+      "sentence_duplicate": 45,
+      "condition_attachment": 37,
+      "action_fragment": 32,
+      "actor_mislabel": 15,
+      "cross_paragraph_misalign": 10,
+      "modality_misclass": 10,
+      "enumeration_scope_loss": 10,
+      "definition_term": 10,
+      "external_types_each": "20-30"
+    }
+  },
+  "regression_set": {
+    "frozen_negatives": {
+      "current": 2194,
+      "seed_cases": 40,
+      "target": "每类代表最小复现纳入金标准子集",
+      "check": "semantic_audit.py::audit() 276-309"
+    },
+    "new_module": "tests/test_semantic_patterns.py",
+    "assertions": [
+      "internal_reference 不入 external 队列",
+      "证书/表单书名号不入 external 队列",
+      "附表/附件区域不产生规范",
+      "跨(article,suffix)且主体/条件不同不得判 repeated_norm_template",
+      "a111/劳动者可以解除 主体断言",
+      "定义术语不得为前款/本条例"
+    ],
+    "ci_gate": [
+      "python -m cnlaw.cli semantic-verify",
+      "python -m unittest discover -s tests -v",
+      "python tools/aggregate_orca_reviews.py",
+      "python tools/build_gold_dataset.py",
+      "gold 误报消除率与真依赖召回率同时达标",
+      "data_consistency=0 且冻结负例100%通过且 summary.missing=0"
+    ],
+    "versioning": "gold/regression 随 SEMANTIC_V2 schema 打 tag"
+  },
+  "data_quality_notes": [
+    "全量聚合已完成: 3161 reviewed / missing 0 / allow_partial false, 与 data/semantic/gold/summary.json 互证",
+    "原则性授权 vs 普通提及 跨批次口径不一致(external-01/02 vs external-05/08)，需统一",
+    "失效引用(治安管理处罚条例/学位条例/国务院行政区规定)需法规时效层单独核查",
+    "a111 备案审查主体错标提示全库同型系统性归属缺陷",
+    "外部引用触发正则 semantic_audit.py:218 为最大单点误报源(≈816项)"
+  ]
+}

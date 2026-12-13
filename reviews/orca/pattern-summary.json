@@ -1,0 +1,12 @@
+{
+  "reviewed": 619,
+  "patterns": {
+    "same_action_phrase": 340,
+    "parallel_provision": 375,
+    "internal_reference": 59,
+    "condition_scope": 426,
+    "actor_stage": 436,
+    "definition_term": 73,
+    "ordinary_mention": 209
+  }
+}

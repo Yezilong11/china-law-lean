@@ -37,7 +37,7 @@ ACTOR_RE = re.compile(
     r"省、自治区、直辖市人民政府|县级以上地方人民政府|地方各级人民政府|国务院部门|国务院|"
     r"行政机关|实施机关|制定机关|主管机关|有关机关|被请求机关|司法机关|财政部门|银行|"
     r"人民法院|人民检察院|公安机关|监察机关|立法机关|执法部门|执法人员|登记机构|"
-    r"扣缴义务人|纳税人|用人单位|消费者|经营者|生产者|进口者|出口者|受害人|权利人|"
+    r"扣缴义务人|纳税人|用人单位|劳动者|乡村医生|消费者|经营者|生产者|进口者|出口者|受害人|权利人|"
     r"义务人|监护人|当事人|相对人|公民|法人|组织|个人|企业|公司|事业单位|社会团体|"
     r"学会|协会|政府|部门|国家|机构|人员|法律|行政法规|地方性法规|部门规章|地方政府规章|"
     r"其他规范性文件|投保人|保险人|被保险人|受益人|保险代理人|保险经纪人)"
@@ -56,7 +56,7 @@ PURPOSE_RE = re.compile(r"为了|旨在")
 EXCEPTION_RE = re.compile(r"除外|但是|但书|另有规定|法律另有|行政法规另有|规章另有")
 CONDITION_MARKERS = re.compile(
     r"的|时|后|前|如|若|在|情况|情形|条件|未经|经|限制|期满|逾期|涉嫌|构成|依法|违反|"
-    r"需要|有下列|下列|无法|不能|不足|超过|未满|尚未|已满"
+    r"需要|有下列|下列|无法|不能|不足|超过|未满|尚未|已满|协商一致|双方|共同"
 )
 STAGE_PATTERNS = [
     ("investigation", re.compile(r"调查|检查|取证|立案")),
@@ -101,6 +101,28 @@ def item_label(paragraph: str) -> str:
     return match.group(1) if match else ""
 
 
+def paragraph_region(paragraph: str, current: str) -> str:
+    stripped = paragraph.strip()
+    if re.match(r"^(?:附件|附表|附录)\s*[一二三四五六七八九十百0-9]*", stripped):
+        return "appendix"
+    if re.search(r"税目.*税率|征税对象.*计税依据|证书名称|许可证名称|申请表名称|判定项|事故等级|表[一二三四五六七八九十0-9]", stripped):
+        return "table"
+    return current
+
+
+def is_meaningful_action(action: str) -> bool:
+    value = re.sub(r"[\s，,。；;：:（）()“”‘’]", "", action)
+    if len(value) < 2:
+        return False
+    if value in {"根据", "按照", "依照", "适用", "执行", "转让", "人", "人员", "机关", "部门", "政府", "国家", "法律", "法规", "规定", "下列", "以上", "以下", "不得超过", "但是", "除外", "的", "是单数"}:
+        return False
+    if re.match(r"^[一二三四五六七八九十百零〇两0-9]+", value) and len(value) < 8:
+        return False
+    if value.endswith("的") and len(value) < 8:
+        return False
+    return True
+
+
 def detect_stage(text: str, inherited: str = "general") -> str:
     for stage, pattern in STAGE_PATTERNS:
         if pattern.search(text):
@@ -143,6 +165,10 @@ def modality_segments(clause: str, inherited_actor: str) -> list[tuple[Modality,
     for modality, pattern in MODAL_PATTERNS:
         for match in pattern.finditer(clause):
             matches.append((match.start(), modality, match))
+    matches = [
+        row for row in matches
+        if not (row[1] == Modality.PROHIBITION and "是否属于" in clause[max(0, row[0] - 6):row[0]])
+    ]
     matches.sort(key=lambda row: row[0])
     if not matches:
         actor, _ = actor_from_clause(clause, inherited_actor)
@@ -164,17 +190,23 @@ def modality_segments(clause: str, inherited_actor: str) -> list[tuple[Modality,
         action = clause[match.end():end].strip(" ，,：:；;。")
         actor_matches = list(ACTOR_RE.finditer(clause[:match.start()]))
         actor = actor_matches[-1].group(1) if actor_matches else inherited_actor
-        if action:
+        if action and is_meaningful_action(action):
             segments.append((modality, action, actor))
     return segments or [(Modality.OTHER, clause, inherited_actor)]
 
 
 def definition_term(text: str) -> str:
+    ignored = {"前款", "前条", "本条例", "本法", "该条", "上述", "本款", "本项"}
     quoted = re.search(r"[“\"]([^”\"]+)[”\"]", text)
-    if quoted:
+    if quoted and quoted.group(1).strip() not in ignored:
         return quoted.group(1).strip()
-    match = re.search(r"([\u4e00-\u9fffA-Za-z0-9]{2,30})(?:是指|所称)", text)
-    return match.group(1).strip() if match else ""
+    match = re.search(r"所称\s*([\u4e00-\u9fffA-Za-z0-9]{2,30})", text)
+    if match and match.group(1).strip() not in ignored:
+        return match.group(1).strip()
+    match = re.search(r"([\u4e00-\u9fffA-Za-z0-9]{2,30})(?:是指|系指)", text)
+    if match and match.group(1).strip() not in ignored:
+        return match.group(1).strip()
+    return ""
 
 
 def build_definitions(spans: list[tuple[SourceSpan, str]]) -> list[Definition]:
@@ -210,6 +242,8 @@ def build_definitions(spans: list[tuple[SourceSpan, str]]) -> list[Definition]:
 def extract_document(document: Document) -> dict[str, Any]:
     norms: list[NormInstance] = []
     all_spans: list[tuple[SourceSpan, str]] = []
+    skipped_fragments: list[dict] = []
+    seen_norm_keys: set[tuple] = set()
 
     for article in document.articles:
         current_actor = "未标明"
@@ -217,9 +251,24 @@ def extract_document(document: Document) -> dict[str, Any]:
         current_stage = "general"
         pending_condition = ""
         previous_norm_id = ""
+        current_region = "main"
 
         for paragraph_index, paragraph, paragraph_offset in split_paragraphs(article.text):
             item = item_label(paragraph)
+            current_region = paragraph_region(paragraph, current_region)
+            if current_region != "main":
+                skipped_fragments.append({
+                    "document": document.id,
+                    "article": article.number,
+                    "suffix": article.suffix,
+                    "paragraph": paragraph_index,
+                    "start": paragraph_offset,
+                    "end": paragraph_offset + len(paragraph),
+                    "quote": paragraph,
+                    "region": current_region,
+                    "reason": "appendix_or_table_fragment",
+                })
+                continue
             if item and pending_condition:
                 current_conditions = [pending_condition]
 
@@ -233,6 +282,7 @@ def extract_document(document: Document) -> dict[str, Any]:
                     start=start,
                     end=end,
                     quote=clause,
+                    region=current_region,
                 )
                 all_spans.append((span, clause))
                 inherited: list[str] = []
@@ -260,7 +310,14 @@ def extract_document(document: Document) -> dict[str, Any]:
                     current_actor = actor
                     if actor == "未标明" and previous_norm_id:
                         inherited.append(previous_norm_id)
-                    template_id = f"tpl:{document.id}:{modality.value}:{normalise_action(action)}"
+                    conditions = [Condition(text=value, polarity="positive", scope=span.key()) for value in current_conditions]
+                    exceptions = [Condition(text=exception, polarity="exception", scope=span.key())] if exception else []
+                    condition_signature = "|".join(sorted(c.key() for c in conditions))
+                    exception_signature = "|".join(sorted(c.key() for c in exceptions))
+                    template_id = (
+                        f"tpl:{document.id}:{modality.value}:{actor}:{stage}:"
+                        f"{condition_signature}:{exception_signature}:{normalise_action(action)}"
+                    )
                     template = NormTemplate(
                         id=template_id,
                         modality=modality,
@@ -271,8 +328,13 @@ def extract_document(document: Document) -> dict[str, Any]:
                         stage=stage,
                         priority="exception" if exception else "",
                     )
-                    conditions = [Condition(text=value, polarity="positive", scope=span.key()) for value in current_conditions]
-                    exceptions = [Condition(text=exception, polarity="exception", scope=span.key())] if exception else []
+                    dedup_key = (
+                        span.key(), modality.value, actor, stage,
+                        condition_signature, exception_signature, normalise_action(action),
+                    )
+                    if dedup_key in seen_norm_keys:
+                        continue
+                    seen_norm_keys.add(dedup_key)
                     norm_id = f"{document.id}-a{article.number}{article.suffix}-p{paragraph_index}-{item or 'root'}-{len(norms) + 1}"
                     norms.append(NormInstance(
                         id=norm_id,
@@ -299,6 +361,7 @@ def extract_document(document: Document) -> dict[str, Any]:
         "article_count": len(document.articles),
         "norms": [norm.to_dict() for norm in norms],
         "definitions": [definition.to_dict() for definition in definitions],
+        "skipped_fragments": skipped_fragments,
     }
 
 
@@ -308,4 +371,4 @@ def build_inventory(normalized_dir: Path) -> SemanticInventory:
         document = Document.from_dict(json.loads(path.read_text(encoding="utf-8")))
         print(f"semantic extract: {document.id} ({len(document.articles)} articles)", flush=True)
         documents.append(extract_document(document))
-    return SemanticInventory(schema_version=2, documents=documents)
+    return SemanticInventory(schema_version=3, documents=documents)

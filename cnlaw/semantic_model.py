@@ -38,6 +38,7 @@ class SourceSpan:
     start: int
     end: int
     quote: str
+    region: str = "main"
 
     def key(self) -> str:
         return (

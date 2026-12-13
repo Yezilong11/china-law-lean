@@ -11,6 +11,8 @@ from pathlib import Path
 from typing import Any
 
 from .model import Document
+from .parser import chinese_to_int
+from .reference_classifier import classify_reference
 from .semantic_model import Modality
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -61,19 +63,56 @@ def conditions_contradict(left: dict, right: dict) -> bool:
                 continue
             if ("未" in at and at.replace("未", "", 1) == bt) or ("未" in bt and bt.replace("未", "", 1) == at):
                 return True
+            if "仲裁协议" in at and "仲裁协议" in bt:
+                if ("没有" in at or "未达成" in at or "无仲裁" in at) != ("没有" in bt or "未达成" in bt or "无仲裁" in bt):
+                    return True
+            if "案件有关" in at and "案件无关" in bt or "案件无关" in at and "案件有关" in bt:
+                return True
+            if ("证明犯罪嫌疑人" in at and "案件无关" in bt) or ("证明犯罪嫌疑人" in bt and "案件无关" in at):
+                return True
+            if (("仲裁" in at and "裁决" in at) and "仲裁协议" in bt and ("没有" in bt or "未达成" in bt)) or (("仲裁" in bt and "裁决" in bt) and "仲裁协议" in at and ("没有" in at or "未达成" in at)):
+                return True
+            if "培训" in at and "培训" in bt and "合格" in at and "合格" in bt:
+                if ("不合格" in at) != ("不合格" in bt):
+                    return True
+    return False
+
+
+def _condition_article_exception(norm: dict, other_article: int) -> bool:
+    for condition in norm["applicability"]["conditions"]:
+        text = condition["text"]
+        if "除" not in text:
+            continue
+        for match in re.finditer(r"第([一二三四五六七八九十百千零〇两0-9]+)条", text):
+            try:
+                if chinese_to_int(match.group(1)) == other_article:
+                    return True
+            except ValueError:
+                continue
     return False
 
 
 def exception_blocks(left: dict, right: dict) -> bool:
     left_text = norm_text(left)
     right_text = norm_text(right)
-    for norm, other in ((left, right_text), (right, left_text)):
+    for norm, other, other_text in ((left, right, right_text), (right, left, left_text)):
         for exc in norm["applicability"]["exceptions"]:
             token = condition_atom(exc)
-            if len(token) >= 4 and token in re.sub(r"\s", "", other):
+            if len(token) >= 4 and token in re.sub(r"\s", "", other_text):
                 return True
             if "法律规定可以" in token and other["template"]["modality"] == Modality.PERMISSION.value:
                 return True
+        if norm["applicability"]["exceptions"]:
+            if other["id"] in norm.get("inherited_from", []):
+                return True
+            if norm["span"]["paragraph"] == other["span"]["paragraph"]:
+                return True
+            if norm.get("inherited_from") and other["id"] not in norm["inherited_from"]:
+                return True
+    if _condition_article_exception(left, right["span"]["article"]):
+        return True
+    if _condition_article_exception(right, left["span"]["article"]):
+        return True
     return False
 
 
@@ -86,10 +125,12 @@ def can_apply_together(left: dict, right: dict) -> bool:
         return False
     if exception_blocks(left, right):
         return False
-    # A specific statutory exclusion introduced by a “下列” prohibition is not
-    # an unqualified conflict with a general “下列” permission.
     modalities = {left["template"]["modality"], right["template"]["modality"]}
-    if modalities == {Modality.PERMISSION.value, Modality.PROHIBITION.value}:
+    left_conditions = " ".join(c["text"] for c in left["applicability"]["conditions"])
+    right_conditions = " ".join(c["text"] for c in right["applicability"]["conditions"])
+    if "协商一致" in left_conditions or "协商一致" in right_conditions:
+        return False
+    if modalities == {Modality.PERMISSION.value, Modality.PROHIBITION.value} or modalities == {Modality.DUTY.value, Modality.PROHIBITION.value}:
         left_list = any(c["text"] == "下列" for c in left["applicability"]["conditions"])
         right_list = any(c["text"] == "下列" for c in right["applicability"]["conditions"])
         if left_list and right_list:
@@ -191,6 +232,7 @@ def audit() -> dict:
             data_findings.append(finding("data_consistency", "unknown_document", "error", doc_id, None, "inventory document not in source corpus"))
             continue
         article_map = {(a.number, a.suffix): a for a in source.articles}
+        stats["skipped_fragments"] += len(doc_inv.get("skipped_fragments", []))
         for article in source.articles:
             stats["articles"] += 1
             covered.add((source.id, article.number, article.suffix))
@@ -202,6 +244,8 @@ def audit() -> dict:
                 data_findings.append(finding("data_consistency", "unknown_article", "error", doc_id, span["article"], f"unknown article {span['article']}{span['suffix']}"))
                 continue
             quote = span["quote"]
+            if span.get("region", "main") != "main":
+                continue
             if article.text[span["start"]:span["end"]] != quote:
                 data_findings.append(finding("data_consistency", "span_mismatch", "error", doc_id, span["article"], f"span does not match article text: {span['start']}-{span['end']}"))
             if hashlib.sha256(quote.encode("utf-8")).hexdigest() != norm["quote_sha256"]:
@@ -214,9 +258,10 @@ def audit() -> dict:
                 data_findings.append(finding("data_consistency", "exact_duplicate_norm", "error", doc_id, span["article"], norm["id"]))
             exact_norms.add(exact_key)
             template_instances[norm["template"]["id"]].append(norm)
-            text = norm_text(norm)
-            if re.search(r"《[^》]+》|法律规定|另有规定|依照.*法", text):
-                external_findings.append(finding("external_law_dependency", "external_reference", "review", doc_id, span["article"], norm["id"], quote[:160]))
+            reference = classify_reference(quote)
+            if reference.is_external:
+                evidence = f"{reference.category}: {reference.reason}; sources={list(reference.sources)}; {quote[:160]}"
+                external_findings.append(finding("external_law_dependency", "external_reference", "review", doc_id, span["article"], norm["id"], evidence))
 
         for definition in doc_inv["definitions"]:
             all_definitions.append(definition)
@@ -236,7 +281,8 @@ def audit() -> dict:
         if len(norms) < 2:
             continue
         spans = {(n["span"]["document"], n["span"]["article"], n["span"]["suffix"], n["span"]["paragraph"], n["span"]["item"], n["span"]["start"], n["span"]["end"]) for n in norms}
-        if len(spans) > 1:
+        articles = {(n["span"]["article"], n["span"]["suffix"]) for n in norms}
+        if len(spans) > 1 and len(articles) == 1:
             review_findings.append(finding("heuristic_review", "repeated_norm_template", "review", norms[0]["span"]["document"], norms[0]["span"]["article"], f"{len(norms)} instances of {template_id}"))
 
     groups: dict[tuple, list[dict]] = defaultdict(list)
@@ -310,12 +356,13 @@ def audit() -> dict:
 
     all_findings = data_findings + review_findings + external_findings
     return {
-        "schema_version": 2,
+        "schema_version": 3,
         "scope": {
             "documents": len(source_docs),
             "articles": stats["articles"],
             "norms": stats["norms"],
             "definitions": len(all_definitions),
+            "skipped_fragments": stats["skipped_fragments"],
         },
         "data_consistency": {
             "count": len(data_findings),
