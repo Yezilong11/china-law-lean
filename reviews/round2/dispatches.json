@@ -83,6 +83,12 @@
       "terminal": "term_9b682a24-0552-431f-9938-704a258ee0e4",
       "count": 100,
       "status": "running"
+    },
+    {
+      "slice": "norm-c002",
+      "terminal": "term_63d497bc-a63b-4cf7-91a8-4997e922d68e",
+      "count": 100,
+      "status": "running"
     }
   ]
 }
