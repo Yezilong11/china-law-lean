@@ -26,8 +26,8 @@
 
 ## 全量规范复核
 
-- 切片：`reviews/round2/norm-review/slices/`，共 135 片，每片 200 条；
-- 结果：`reviews/round2/norm-review/results/`；
+- 切片：`reviews/round2/norm-review/slices-compact/`，共 269 片，每片 100 条紧凑字段；
+- 结果：`reviews/round2/norm-review/results/`，文件名 `norm-c*.jsonl`；
 - 汇总：`python tools/aggregate_norm_reviews.py`；
 - 汇总输出：`reviews/round2/norm-review-summary.json`。
 

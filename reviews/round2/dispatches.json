@@ -35,7 +35,8 @@
       "slice": "norms-001",
       "terminal": "term_b84d59f3-0c2f-4d13-a00c-2affd52d2cbe",
       "count": 200,
-      "status": "running"
+      "status": "failed_context_length",
+      "note": "200-norm slice exceeded model context; replaced by 100-norm compact slices."
     },
     {
       "slice": "external-05",
@@ -69,6 +70,18 @@
     {
       "slice": "real-cases",
       "terminal": "term_351171ff-d2d9-451a-958a-d335509e9bef",
+      "status": "running"
+    },
+    {
+      "slice": "norms-002",
+      "terminal": "term_261ea3a6-aa4f-4679-80a0-875f4df71ae4",
+      "count": 200,
+      "status": "running"
+    },
+    {
+      "slice": "norm-c001",
+      "terminal": "term_9b682a24-0552-431f-9938-704a258ee0e4",
+      "count": 100,
       "status": "running"
     }
   ]

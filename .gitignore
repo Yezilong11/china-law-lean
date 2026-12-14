@@ -11,4 +11,6 @@ reviews/orca/work/
 reviews/round2/logs/
 reviews/round2/external-graph/slices/
 reviews/round2/norm-review/slices/
+reviews/round2/norm-review/slices-compact/
 reviews/round2/specs/norms-*.md
+reviews/round2/specs/norm-c*.md

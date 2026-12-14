@@ -51,10 +51,10 @@ JSONL每行一个候选；MD包含统计表、无法定位清单和需要协调�
 
 NORM_SPEC = '''你是中国法律规范抽取与解释专家。仓库位于 E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean。
 
-任务：逐条复核分配给你的200个规范实例。
+任务：逐条复核分配给你的100个规范实例。
 
 必须读取：
-1. reviews/round2/norm-review/slices/<SLICE>.jsonl
+1. reviews/round2/norm-review/slices-compact/<SLICE>.jsonl
 2. data/normalized/<document-id>.json 中对应条文
 3. data/semantic/inventory_v2.json 中对应规范
 4. reviews/legal-experts/major-defects.md/json
@@ -139,18 +139,24 @@ def build_norms() -> None:
     rows = []
     for doc in inventory["documents"]:
         for norm in doc["norms"]:
+            template = norm["template"]
+            applicability = norm["applicability"]
             rows.append({
                 "norm_id": norm["id"], "document": norm["span"]["document"],
                 "article": norm["span"]["article"], "suffix": norm["span"]["suffix"],
                 "paragraph": norm["span"]["paragraph"], "item": norm["span"]["item"],
                 "region": norm["span"].get("region", "main"), "quote": norm["span"]["quote"],
-                "template": norm["template"], "applicability": norm["applicability"],
-                "source": norm.get("source"), "review_status": norm.get("review_status"),
+                "modality": template["modality"], "actor_role": template["actor_role"],
+                "action_key": template["action_key"], "consequence": template["consequence"],
+                "stage": template["stage"], "priority": template["priority"],
+                "conditions": [c["text"] for c in applicability["conditions"]],
+                "exceptions": [c["text"] for c in applicability["exceptions"]],
+                "time_scope": applicability["time_scope"], "inherited_from": norm.get("inherited_from", []),
                 "table": norm.get("table", {}),
             })
-    for index in range(0, len(rows), 200):
-        name = f"norms-{index // 200 + 1:03d}"
-        write_jsonl(BASE / "norm-review" / "slices" / f"{name}.jsonl", rows[index:index + 200])
+    for index in range(0, len(rows), 100):
+        name = f"norm-c{index // 100 + 1:03d}"
+        write_jsonl(BASE / "norm-review" / "slices-compact" / f"{name}.jsonl", rows[index:index + 100])
         (BASE / "specs").mkdir(parents=True, exist_ok=True)
         (BASE / "specs" / f"{name}.md").write_text(NORM_SPEC.replace("<SLICE>", name), encoding="utf-8")
 

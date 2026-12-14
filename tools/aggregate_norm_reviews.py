@@ -14,7 +14,7 @@ OUT = ROOT / "reviews" / "round2" / "norm-review-summary.json"
 def main() -> None:
     rows = []
     errors = []
-    for path in sorted((BASE / "results").glob("norms-*.jsonl")):
+    for path in sorted((BASE / "results").glob("norm-c*.jsonl")):
         for line_no, line in enumerate(path.read_text(encoding="utf-8-sig").splitlines(), 1):
             if not line.strip():
                 continue

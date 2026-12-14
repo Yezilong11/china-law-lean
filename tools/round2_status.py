@@ -17,12 +17,12 @@ def count_jsonl(path: Path) -> int:
 
 def main() -> None:
     external = sorted((BASE / "external-graph" / "results").glob("external-*.jsonl"))
-    norms = sorted((BASE / "norm-review" / "results").glob("norms-*.jsonl"))
+    norms = sorted((BASE / "norm-review" / "results").glob("norm-c*.jsonl"))
     external_rows = sum(count_jsonl(path) for path in external)
     norm_rows = sum(count_jsonl(path) for path in norms)
     print(json.dumps({
         "external": {"slices": len(external), "expected_slices": 8, "rows": external_rows, "expected_rows": 957},
-        "norms": {"slices": len(norms), "expected_slices": 135, "rows": norm_rows, "expected_rows": 26878},
+        "norms": {"slices": len(norms), "expected_slices": 269, "rows": norm_rows, "expected_rows": 26878},
         "major_closure": (BASE / "major-closure.json").exists(),
         "real_cases": count_jsonl(ROOT / "data/semantic/regression/real_cases.jsonl"),
     }, ensure_ascii=False, indent=2))
