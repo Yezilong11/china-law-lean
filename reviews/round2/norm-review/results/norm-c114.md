@@ -3,7 +3,7 @@
 ## 一、范围、依据与结论
 
 - 复核对象：[norm-c114.jsonl](<reviews/round2/norm-review/slices-compact/norm-c114.jsonl>) 全部 **100** 个实例，覆盖2009年《刑法》第446—452条17个实例、2020年《刑法》第1—34条83个实例。
-- 原文校验：100/100 的 compact quote 与 [inventory_v2.json](<data/semantic/inventory_v2.json>) span.quote 逐字一致，且均等于对应 [normalized](<data/normalized/criminal-law-2009.json>) 条文 `[start:end]` 的连续原文；因此 `corrected_quote` 全部为 null。
+- 原文校验：100/100 的 compact quote 与 [inventory_v2.json](<data/semantic/inventory_v2.json>) span.quote 逐字一致，且均等于对应 normalized 条文 `[start:end]` 的连续原文（2009年文本见 [criminal-law-2009.json](<data/normalized/criminal-law-2009.json>)，2020年文本见 [criminal-law-2020.json](<data/normalized/criminal-law-2020.json>)）；因此 `corrected_quote` 全部为 null。
 - 表格/区域：100条均为 `table={}`；其中第452条附件一、二有3个 `region=appendix` 实例，其余97条为 `region=main`。不存在税率表、事故表等表格重建问题。
 - 库存核对：逐条对照 template、applicability、span、inherited_from、table；100/100 norm_id 均存在于当前 schema_version=3 inventory。
 - 专家意见：已读取 [major-defects.md](<reviews/legal-experts/major-defects.md>)、[major-defects.json](<reviews/legal-experts/major-defects.json>)、[skipped-fragments.md](<reviews/legal-experts/skipped-fragments.md>)、[skipped-fragments.json](<reviews/legal-experts/skipped-fragments.json>)。major 两项缺陷针对劳动合同法第80—95条、立法法第111条，不直接涉及本切片；本报告沿用其“规制对象不得替代主体、动作不得为条号或整句残片、触发条件不得丢失、枚举条件不得独立升格”的口径。

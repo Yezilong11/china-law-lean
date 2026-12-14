@@ -110,106 +110,106 @@
 
 | # | norm_id | 条/款/项 | verdict | modality | actor_role | action_key | inherited_from 数 | confidence | 核心修复 |
 |---:|---|---|---|---|---|---|---:|---|---|
-| 1 | `criminal-procedure-law-2012-a290-p0-root-966` | law-2012-a290-p0-root-966 | corrected | power | 军队保卫部门 | 对军队内部发生的刑事案件行使侦查权 | 0 | high | 军队保卫部门是法定侦查权主体，不是泛称“部门”；“军队内部发生的刑事案件”是适用条件。删除条号，阶段应为侦查。 |
-| 2 | `criminal-procedure-law-2012-a290-p1-root-967` | law-2012-a290-p1-root-967 | corrected | power | 监狱 | 对罪犯在监狱内犯罪的案件进行侦查 | 0 | high | 监狱对罪犯在监狱内犯罪的案件行使侦查权；原“部门”过泛，整句重复入条件，阶段应由一般改为侦查。 |
-| 3 | `criminal-procedure-law-2012-a290-p2-root-968` | law-2012-a290-p2-root-968 | corrected | procedure | 军队保卫部门、监狱 | 办理刑事案件时适用本法的有关规定 | 0 | high | 本条是准用本法规定的程序条款；主体应为军队保卫部门和监狱，条件仅保留“办理刑事案件”，不重复整句。 |
-| 4 | `criminal-procedure-law-2018-a1-p0-root-1` | law-2018-a1-p0-root-1 | corrected | purpose | 全国人民代表大会 | 根据宪法制定本法 | 0 | medium | 第一条是立法目的条款；制定主体按 normalized 权威元数据为全国人民代表大会。action_key 不应包含条号和全文，立法目的作为目的条件保留。 |
-| 5 | `criminal-procedure-law-2018-a2-p0-root-2` | law-2018-a2-p0-root-2 | corrected | purpose | 未标明 | 保证准确及时查明犯罪事实正确应用法律惩罚犯罪分子保障无罪的人不受刑事追究教育公民自觉遵守法律维护社会主义法制尊重和保障人权保护公民权利保障社会主义建设事业顺利进行 | 0 | high | 第二条是刑事诉讼法任务的目的性规范，不是法律责任；“法律”不是主体，stage=review 和 consequence 重复全文均应清除。 |
-| 6 | `criminal-procedure-law-2018-a3-p0-root-3` | law-2018-a3-p0-root-3 | corrected | power | 公安机关 | 负责刑事案件的侦查、拘留、执行逮捕和预审 | 0 | high | 第三条配置公安机关侦查权，不是 execution 阶段的具体执行动作；删除条号，conditions 不应重复整句。 |
-| 7 | `criminal-procedure-law-2018-a3-p0-root-4` | law-2018-a3-p0-root-4 | corrected | power | 人民检察院 | 负责检察、批准逮捕、检察机关直接受理的案件的侦查和提起公诉 | 0 | high | 第三条配置人民检察院检察、批捕、直接受理案件侦查和公诉权；stage 应为 general，条件不应重复整句。 |
-| 8 | `criminal-procedure-law-2018-a3-p0-root-5` | law-2018-a3-p0-root-5 | corrected | power | 人民法院 | 负责审判 | 0 | high | 第三条配置人民法院审判权；原条件错抄上一句人民检察院职权，必须清除，阶段应为 general。 |
-| 9 | `criminal-procedure-law-2018-a3-p0-root-6` | law-2018-a3-p0-root-6 | corrected | prohibition | 其他任何机关、团体和个人 | 行使这些权力 | 3 | high | “这些权力”指前三句分别配置给公安机关、人民检察院、人民法院的权力；禁止主体是其他任何机关、团体和个人，不是“法律”。但书应完整保留为例外。 |
-| 10 | `criminal-procedure-law-2018-a3-p1-root-7` | law-2018-a3-p1-root-7 | corrected | duty | 人民法院、人民检察院和公安机关 | 严格遵守本法和其他法律的有关规定 | 0 | high | 第二款是三机关进行刑事诉讼时的合规义务；原条件错抄第一款末句，stage=review 无依据，应为 general。 |
-| 11 | `criminal-procedure-law-2018-a4-p0-root-8` | law-2018-a4-p0-root-8 | corrected | power | 国家安全机关 | 办理危害国家安全的刑事案件并行使与公安机关相同的职权 | 0 | high | 国家安全机关是明确授权主体，不是“国家”；“依照法律规定”为条件，办理危害国家安全案件时行使与公安机关相同职权。 |
-| 12 | `criminal-procedure-law-2018-a5-p0-root-9` | law-2018-a5-p0-root-9 | corrected | power | 人民法院、人民检察院 | 依照法律规定独立行使审判权或者检察权 | 0 | medium | 第五条同时规定人民法院审判权和人民检察院检察权，原主体仅列人民法院不完整；不受干涉是权力行使保障，保留在条件/动作文本中，stage 为 general。 |
-| 13 | `criminal-procedure-law-2018-a6-p0-root-10` | law-2018-a6-p0-root-10 | corrected | duty | 人民法院、人民检察院和公安机关 | 依靠群众 | 0 | high | “必须依靠群众”是三机关刑事诉讼义务；补“进行刑事诉讼”条件，stage 不应为 review。 |
-| 14 | `criminal-procedure-law-2018-a6-p0-root-11` | law-2018-a6-p0-root-11 | corrected | duty | 人民法院、人民检察院和公安机关 | 以事实为根据以法律为准绳 | 0 | high | “必须以事实为根据，以法律为准绳”是独立义务；补“进行刑事诉讼”条件，stage 应为 general。 |
-| 15 | `criminal-procedure-law-2018-a6-p0-root-12` | law-2018-a6-p0-root-12 | corrected | duty | 人民法院、人民检察院和公安机关 | 在适用法律上对一切公民一律平等 | 0 | medium | 本条前半规定法律适用平等，后半禁止特权；原 modality=permission、actor=法律、action_key=有任何特权均错误。按上下文以三机关为义务主体，用 duty 承载平等原则。 |
-| 16 | `criminal-procedure-law-2018-a7-p0-root-13` | law-2018-a7-p0-root-13 | corrected | duty | 人民法院、人民检察院和公安机关 | 分工负责互相配合互相制约 | 0 | high | 第七条是三机关刑事诉讼基本原则；action_key 可保留完整行为组合，但应补“进行刑事诉讼”条件，stage 应由 execution 改为 general。 |
-| 17 | `criminal-procedure-law-2018-a8-p0-root-14` | law-2018-a8-p0-root-14 | corrected | power | 人民检察院 | 依法对刑事诉讼实行法律监督 | 0 | high | 第八条是人民检察院法律监督职权配置；删除条号，conditions 不重复整句，stage 为 general。 |
-| 18 | `criminal-procedure-law-2018-a9-p0-root-15` | law-2018-a9-p0-root-15 | corrected | right | 各民族公民 | 用本民族语言文字进行诉讼 | 0 | high | 第九条第一款是各民族公民的诉讼语言权利，不是 other；actor=公民过泛，action_key 不应含条号。 |
-| 19 | `criminal-procedure-law-2018-a9-p0-root-16` | law-2018-a9-p0-root-16 | corrected | duty | 人民法院、人民检察院和公安机关 | 为不通晓当地通用的语言文字的诉讼参与人翻译 | 0 | high | 翻译义务主体是三机关；条件应仅保留“不通晓当地通用的语言文字的诉讼参与人”，不能把义务主体写入条件。 |
-| 20 | `criminal-procedure-law-2018-a9-p1-root-17` | law-2018-a9-p1-root-17 | corrected | duty | 人民法院、人民检察院和公安机关 | 用当地通用的语言进行审讯并用当地通用的文字发布判决书、布告和其他文件 | 0 | medium | 第二款主体承接上一款三机关；地区条件正确，但 stage=decision 过窄，审讯和发布文件贯穿程序，应为 general。 |
-| 21 | `criminal-procedure-law-2018-a10-p0-root-18` | law-2018-a10-p0-root-18 | corrected | procedure | 人民法院 | 审判案件时实行两审终审制 | 0 | high | 第十条是审级制度；删除条号，补“审判案件”条件，stage 保持 general。 |
-| 22 | `criminal-procedure-law-2018-a11-p0-root-19` | law-2018-a11-p0-root-19 | corrected | duty | 人民法院 | 公开进行审判 | 0 | high | 公开审判是人民法院义务，原 other 不准；原 exception 混入“一律公开进行”，应只保留“本法另有规定的以外”。 |
-| 23 | `criminal-procedure-law-2018-a11-p0-root-20` | law-2018-a11-p0-root-20 | corrected | duty | 人民法院 | 保证被告人获得辩护 | 0 | medium | 本句同时包含被告人辩护权和人民法院保障义务；在一条输入一行下以 duty 承载法院义务，action_text 保留被告人权利，stage 为 general，不得继承公开审判条件。 |
-| 24 | `criminal-procedure-law-2018-a12-p0-root-21` | law-2018-a12-p0-root-21 | corrected | prohibition | 任何机关、团体和个人 | 确定有罪 | 0 | medium | 未经人民法院依法判决不得确定有罪；人民法院是判决主体/条件，不是被禁止确定有罪的主体。禁止主体按“任何人”扩张为任何机关、团体和个人，阶段为 decision。 |
-| 25 | `criminal-procedure-law-2018-a13-p0-root-22` | law-2018-a13-p0-root-22 | corrected | procedure | 人民法院 | 依照本法实行人民陪审员陪审的制度 | 0 | high | 第十三条是审判组织制度；删除条号，补“审判案件”条件，stage 为 general。 |
-| 26 | `criminal-procedure-law-2018-a14-p0-root-23` | law-2018-a14-p0-root-23 | corrected | duty | 人民法院、人民检察院和公安机关 | 保障犯罪嫌疑人、被告人和其他诉讼参与人依法享有的辩护权和其他诉讼权利 | 0 | high | 第十四条第一款义务主体、动作均正确；stage=review 过窄，辩护权和其他诉讼权利保障贯穿程序，应为 general。 |
-| 27 | `criminal-procedure-law-2018-a14-p1-root-24` | law-2018-a14-p1-root-24 | corrected | right | 诉讼参与人 | 提出控告 | 0 | high | 控告主体是诉讼参与人，不是“公民”；条件应去掉主体重复并补“人身侮辱”的行为对象，stage=review 可保留。 |
-| 28 | `criminal-procedure-law-2018-a15-p0-root-25` | law-2018-a15-p0-root-25 | corrected | permission | 办案机关 | 依法从宽处理 | 0 | medium | 认罪认罚从宽是办案机关可行使的处置权限；原 actor=未标明过虚。三项条件应分别保留，stage 为 general。 |
-| 29 | `criminal-procedure-law-2018-a16-p0-root-26` | law-2018-a16-p0-root-26 | corrected | duty | 办案机关 | 不追究刑事责任；已经追究的撤销案件或者不起诉或者终止审理或者宣告无罪 | 0 | medium | 第十六条主干是不追究刑事责任及已追究时的程序处置义务；主体按上下文为办案机关，六项情形由分项实例展开，action_key 应完整保留四种处置。 |
-| 30 | `criminal-procedure-law-2018-a16-p1-一-27` | law-2018-a16-p1-一-27 | corrected | other | 未标明 | 情节显著轻微、危害不大，不认为是犯罪 | 1 | high | 第十六条第一项是主干免责处置的触发条件，不是独立义务；去除项号，actor=未标明，直接继承主干 root-26。 |
-| 31 | `criminal-procedure-law-2018-a16-p2-二-28` | law-2018-a16-p2-二-28 | corrected | other | 未标明 | 犯罪已过追诉时效期限 | 1 | high | 第二项是追诉时效免责条件；原继承上一项造成错误串联，应直接继承主干 root-26，去除项号。 |
-| 32 | `criminal-procedure-law-2018-a16-p3-三-29` | law-2018-a16-p3-三-29 | corrected | other | 未标明 | 经特赦令免除刑罚 | 1 | high | 第三项是特赦免责条件；应直接继承主干 root-26，不能继承第二项，动作去项号。 |
-| 33 | `criminal-procedure-law-2018-a16-p4-四-30` | law-2018-a16-p4-四-30 | corrected | other | 未标明 | 依照刑法告诉才处理的犯罪，没有告诉或者撤回告诉 | 1 | high | 第四项是告诉才处理犯罪的免责条件，不是 procedure；直接继承主干 root-26，去除项号。 |
-| 34 | `criminal-procedure-law-2018-a16-p5-五-31` | law-2018-a16-p5-五-31 | corrected | other | 未标明 | 犯罪嫌疑人、被告人死亡 | 1 | high | 第五项是死亡免责条件；直接继承主干 root-26，不能继承第四项，动作去项号。 |
-| 35 | `criminal-procedure-law-2018-a16-p6-六-32` | law-2018-a16-p6-六-32 | corrected | other | 未标明 | 其他法律规定免予追究刑事责任 | 1 | high | 第六项是法定免责条件，不是 liability；原 consequence 重复条件、inherited_from 为空，应直接继承主干 root-26。 |
-| 36 | `criminal-procedure-law-2018-a17-p0-root-33` | law-2018-a17-p0-root-33 | corrected | procedure | 我国司法机关 | 适用本法规定 | 0 | high | 第十七条第一款是本法对外国人犯罪的适用范围；原 duty、actor=未标明、conditions=[] 均不准确，stage 为 general。 |
-| 37 | `criminal-procedure-law-2018-a17-p1-root-34` | law-2018-a17-p1-root-34 | corrected | procedure | 我国司法机关 | 通过外交途径解决 | 1 | high | 第二款是外交特权豁免外国人犯罪的特殊解决程序；条件应完整，主体为我国司法机关，继承第一款适用范围规则。 |
-| 38 | `criminal-procedure-law-2018-a18-p0-root-35` | law-2018-a18-p0-root-35 | corrected | permission | 我国司法机关和外国司法机关 | 相互请求刑事司法协助 | 0 | high | 司法协助请求主体应完整包含我国和外国司法机关；条约或互惠是两项备选条件，不应把主体混入条件。 |
-| 39 | `criminal-procedure-law-2018-a19-p0-root-36` | law-2018-a19-p0-root-36 | corrected | power | 公安机关 | 进行刑事案件的侦查 | 0 | high | 第十九条配置公安机关侦查权，法律另有规定除外；原 other、stage=general 不准，条件不应重复整句。 |
-| 40 | `criminal-procedure-law-2018-a19-p1-root-37` | law-2018-a19-p1-root-37 | corrected | permission | 人民检察院 | 立案侦查 | 0 | high | 本句是人民检察院在诉讼监督中发现特定司法工作人员犯罪时的立案侦查权限；原字段基本正确，仅删除条件中的主体重复并保持 investigation。 |
-| 41 | `criminal-procedure-law-2018-a19-p1-root-38` | law-2018-a19-p1-root-38 | corrected | permission | 人民检察院 | 立案侦查 | 0 | high | 本句包含案件范围、直接受理需要和省级以上检察院决定三项条件；拆列可核验，actor 和 permission 正确。 |
-| 42 | `criminal-procedure-law-2018-a19-p2-root-39` | law-2018-a19-p2-root-39 | corrected | procedure | 人民法院 | 直接受理自诉案件 | 0 | high | 自诉案件由人民法院直接受理；原条件错抄上一句人民检察院立案侦查条件，应改为“自诉案件”。 |
-| 43 | `criminal-procedure-law-2018-a20-p0-root-40` | law-2018-a20-p0-root-40 | corrected | procedure | 基层人民法院 | 管辖第一审普通刑事案件 | 0 | high | 第二十条是级别管辖规则；删除条号，conditions 不重复整句，例外只保留上级人民法院管辖的除外。 |
-| 44 | `criminal-procedure-law-2018-a21-p0-root-41` | law-2018-a21-p0-root-41 | corrected | procedure | 中级人民法院 | 管辖第一审刑事案件 | 0 | high | 第二十一条主干是中级人民法院级别管辖；删除条号，“下列”不是有效条件，具体案件范围由两个分项实例承载。 |
-| 45 | `criminal-procedure-law-2018-a21-p1-一-42` | law-2018-a21-p1-一-42 | corrected | procedure | 中级人民法院 | 管辖危害国家安全、恐怖活动案件的第一审刑事案件 | 1 | high | 第一项是中级人民法院管辖的案件范围，不是“国家”行为；去除项号，直接继承主干 root-41。 |
-| 46 | `criminal-procedure-law-2018-a21-p2-二-43` | law-2018-a21-p2-二-43 | corrected | procedure | 中级人民法院 | 管辖可能判处无期徒刑、死刑的案件的第一审刑事案件 | 1 | high | 第二项是中级人民法院管辖范围；原 actor=国家 错误，动作缺管辖行为，应继承主干 root-41。 |
-| 47 | `criminal-procedure-law-2018-a22-p0-root-44` | law-2018-a22-p0-root-44 | corrected | procedure | 高级人民法院 | 管辖全省（自治区、直辖市）性的重大刑事案件 | 0 | high | 第二十二条是高级人民法院级别管辖；删除条号，action_key 保留“全省性重大刑事案件”范围，条件保留第一审。 |
-| 48 | `criminal-procedure-law-2018-a23-p0-root-45` | law-2018-a23-p0-root-45 | corrected | procedure | 最高人民法院 | 管辖全国性的重大刑事案件 | 0 | high | 第二十三条是最高人民法院级别管辖；删除条号，action_key 保留全国性重大案件范围，条件保留第一审。 |
-| 49 | `criminal-procedure-law-2018-a24-p0-root-46` | law-2018-a24-p0-root-46 | corrected | permission | 上级人民法院 | 审判下级人民法院管辖的第一审刑事案件 | 0 | high | 第二十四条前句是上级人民法院提级审判权限；actor 应具体为上级人民法院，条件仅保留“必要的时候”。 |
-| 50 | `criminal-procedure-law-2018-a24-p0-root-47` | law-2018-a24-p0-root-47 | corrected | permission | 下级人民法院 | 请求移送上一级人民法院审判 | 0 | high | 第二十四条后句是下级人民法院移送请求权限；原 actor=人民法院过泛，动作和条件基本正确。 |
-| 51 | `criminal-procedure-law-2018-a25-p0-root-48` | law-2018-a25-p0-root-48 | corrected | procedure | 犯罪地的人民法院 | 管辖刑事案件 | 0 | high | 第二十五条前句是地域管辖规则；删除条号，条件不应重复整句，actor 已具体到犯罪地人民法院。 |
-| 52 | `criminal-procedure-law-2018-a25-p0-root-49` | law-2018-a25-p0-root-49 | corrected | permission | 被告人居住地的人民法院 | 管辖刑事案件 | 1 | high | 后句是被告人居住地法院的替代管辖权限；actor 应具体，条件保留“更为适宜”，继承犯罪地管辖主干。 |
-| 53 | `criminal-procedure-law-2018-a26-p0-root-50` | law-2018-a26-p0-root-50 | corrected | procedure | 最初受理的人民法院 | 审判几个同级人民法院都有权管辖的案件 | 0 | high | 第二十六条前句确定最初受理法院审判，不是 right；原 conditions=[] 遗漏共同管辖前提，动作缺“几个同级法院都有权管辖”。 |
-| 54 | `criminal-procedure-law-2018-a26-p0-root-51` | law-2018-a26-p0-root-51 | corrected | permission | 最初受理的人民法院 | 移送主要犯罪地的人民法院审判 | 1 | high | 后句是必要时的移送权限；主体承接最初受理法院，条件正确，继承前句管辖规则。 |
-| 55 | `criminal-procedure-law-2018-a27-p0-root-52` | law-2018-a27-p0-root-52 | corrected | permission | 上级人民法院 | 指定下级人民法院审判管辖不明的案件 | 0 | high | 第二十七条包含两个并行指定权限；本实例承载第一动作，原 action_key 在“也”处截断，条件应明确“管辖不明的案件”。 |
-| 56 | `criminal-procedure-law-2018-a27-p0-root-53` | law-2018-a27-p0-root-53 | corrected | permission | 上级人民法院 | 指定下级人民法院将案件移送其他人民法院审判 | 0 | high | 本实例承载第二动作，原动作完整但 quote 重复全文；保留独立权限，不继承第一动作作为条件。 |
-| 57 | `criminal-procedure-law-2018-a28-p0-root-54` | law-2018-a28-p0-root-54 | corrected | procedure | 未标明 | 专门人民法院案件的管辖另行规定 | 0 | medium | 第二十八条是准用/另行规定声明，未明确具体规范主体；actor=人民法院过泛，conditions 不重复整句，stage 为 general。 |
-| 58 | `criminal-procedure-law-2018-a29-p0-root-55` | law-2018-a29-p0-root-55 | corrected | duty | 审判人员、检察人员、侦查人员 | 自行回避 | 0 | high | 第二十九条主干包含自行回避义务和当事人申请回避权；本实例承载义务，原 action_key 在“也”处截断，主体应为三类人员。 |
-| 59 | `criminal-procedure-law-2018-a29-p0-root-56` | law-2018-a29-p0-root-56 | corrected | right | 当事人及其法定代理人 | 要求审判人员、检察人员、侦查人员回避 | 0 | high | 本实例承载当事人及其法定代理人的申请回避权；原 actor=当事人遗漏法定代理人，动作缺人员对象。 |
-| 60 | `criminal-procedure-law-2018-a29-p1-一-57` | law-2018-a29-p1-一-57 | corrected | other | 未标明 | 是本案的当事人或者是当事人的近亲属 | 2 | high | 第一项是回避事由条件，不是当事人行为；actor=当事人错误，去除项号，同时继承自行回避义务和申请回避权。 |
-| 61 | `criminal-procedure-law-2018-a29-p2-二-58` | law-2018-a29-p2-二-58 | corrected | other | 未标明 | 本人或者他的近亲属和本案有利害关系 | 2 | high | 第二项是回避事由条件；actor=当事人错误，去除项号，直接继承两个主干规范。 |
-| 62 | `criminal-procedure-law-2018-a29-p3-三-59` | law-2018-a29-p3-三-59 | corrected | other | 未标明 | 担任过本案的证人、鉴定人、辩护人、诉讼代理人 | 2 | high | 第三项是回避事由条件；actor=当事人错误，stage=review 无依据，去除项号并继承两个主干。 |
-| 63 | `criminal-procedure-law-2018-a29-p4-四-60` | law-2018-a29-p4-四-60 | corrected | other | 未标明 | 与本案当事人有其他关系，可能影响公正处理案件 | 2 | high | 第四项是回避事由条件；actor=当事人错误，stage=review 无依据，去除项号并继承两个主干。 |
-| 64 | `criminal-procedure-law-2018-a30-p0-root-61` | law-2018-a30-p0-root-61 | corrected | prohibition | 审判人员、检察人员、侦查人员 | 接受当事人及其委托的人的请客送礼 | 0 | high | 第三十条前句第一项禁止请客送礼；原 actor=人员过泛，删除条号，阶段为 general。 |
-| 65 | `criminal-procedure-law-2018-a30-p0-root-62` | law-2018-a30-p0-root-62 | corrected | prohibition | 审判人员、检察人员、侦查人员 | 违反规定会见当事人及其委托的人 | 0 | high | 第三十条前句第二项禁止违规会见；原 actor=当事人错误，应为三类人员，阶段为 general。 |
-| 66 | `criminal-procedure-law-2018-a30-p1-root-63` | law-2018-a30-p1-root-63 | corrected | duty | 未标明 | 依法追究法律责任 | 2 | medium | 第三十条第二款前句是违反禁止规范后的法律责任；原 actor=人员把违法者当责任追究主体，改为未标明，并继承两项禁止规范。 |
-| 67 | `criminal-procedure-law-2018-a30-p1-root-64` | law-2018-a30-p1-root-64 | corrected | right | 当事人及其法定代理人 | 要求他们回避 | 2 | high | 第二款后句是申请回避权；原条件错抄“违反前款规定”，该权利并非以违反本条为条件。继承第二十九条主干，阶段为 general。 |
-| 68 | `criminal-procedure-law-2018-a31-p0-root-65` | law-2018-a31-p0-root-65 | corrected | duty | 院长、检察长、公安机关负责人 | 分别决定审判人员、检察人员、侦查人员的回避 | 0 | high | 第三十一条第一款是回避决定权限/义务；原 actor=人员错误，主体应是院长、检察长、公安机关负责人，stage=decision。 |
-| 69 | `criminal-procedure-law-2018-a31-p0-root-66` | law-2018-a31-p0-root-66 | corrected | procedure | 本院审判委员会 | 决定院长的回避 | 0 | high | 院长回避由本院审判委员会决定；原 actor=人员错误，conditions 重复整句，阶段为 decision。 |
-| 70 | `criminal-procedure-law-2018-a31-p0-root-67` | law-2018-a31-p0-root-67 | corrected | procedure | 同级人民检察院检察委员会 | 决定检察长和公安机关负责人的回避 | 0 | high | 检察长和公安机关负责人回避由同级人民检察院检察委员会决定；原 actor=公安机关错误，阶段为 decision。 |
-| 71 | `criminal-procedure-law-2018-a31-p1-root-68` | law-2018-a31-p1-root-68 | corrected | prohibition | 侦查人员 | 停止对案件的侦查 | 1 | high | 侦查人员在回避决定前不能停止侦查；原 procedure 不准，action_key 混入条件，主体应为侦查人员。 |
-| 72 | `criminal-procedure-law-2018-a31-p2-root-69` | law-2018-a31-p2-root-69 | corrected | permission | 当事人及其法定代理人 | 申请复议一次 | 1 | high | 驳回回避申请后当事人及其法定代理人可申请复议一次；原 actor=当事人遗漏法定代理人，条件应去掉主体重复。 |
-| 73 | `criminal-procedure-law-2018-a32-p0-root-70` | law-2018-a32-p0-root-70 | corrected | procedure | 书记员、翻译人员和鉴定人 | 适用本章关于回避的规定 | 0 | high | 第三十二条第一款是回避规定的适用范围；原 actor=人员过泛，条件不应重复整句。 |
-| 74 | `criminal-procedure-law-2018-a32-p1-root-71` | law-2018-a32-p1-root-71 | corrected | permission | 辩护人、诉讼代理人 | 要求回避、申请复议 | 1 | high | 第二款是辩护人、诉讼代理人的程序权限；原 actor=人员错误，条件错抄第一款，应继承 root-70。 |
-| 75 | `criminal-procedure-law-2018-a33-p0-root-72` | law-2018-a33-p0-root-72 | corrected | permission | 犯罪嫌疑人、被告人 | 委托一至二人作为辩护人 | 0 | high | 第三十三条前句是犯罪嫌疑人、被告人委托辩护人的权限；原 actor=未标明，action_key 可保留数量限制，stage 为 general。 |
-| 76 | `criminal-procedure-law-2018-a33-p0-root-73` | law-2018-a33-p0-root-73 | corrected | permission | 犯罪嫌疑人、被告人 | 委托下列人员作为辩护人 | 1 | medium | “下列的人可以被委托为辩护人”承接前句委托权限；actor 应为委托主体，而不是未标明，“下列”由三个分项实例展开。 |
-| 77 | `criminal-procedure-law-2018-a33-p1-一-74` | law-2018-a33-p1-一-74 | corrected | other | 未标明 | 律师 | 1 | high | 第一项是可受托辩护人的资格条件，不是独立义务；去除项号，actor=未标明，直接继承 root-73。 |
-| 78 | `criminal-procedure-law-2018-a33-p2-二-75` | law-2018-a33-p2-二-75 | corrected | other | 未标明 | 人民团体或者犯罪嫌疑人、被告人所在单位推荐的人 | 1 | high | 第二项是辩护人资格条件；原继承第一项造成串联，应直接继承 root-73，去除项号。 |
-| 79 | `criminal-procedure-law-2018-a33-p3-三-76` | law-2018-a33-p3-三-76 | corrected | other | 未标明 | 犯罪嫌疑人、被告人的监护人、亲友 | 1 | high | 第三项是辩护人资格条件；原 actor=监护人只是范围之一，inherited_from 为空，应直接继承 root-73。 |
-| 80 | `criminal-procedure-law-2018-a33-p4-root-77` | law-2018-a33-p4-root-77 | corrected | prohibition | 正在被执行刑罚或者依法被剥夺、限制人身自由的人 | 担任辩护人 | 0 | high | 正在服刑或被剥夺、限制人身自由者不得担任辩护人；原 actor=监护人错误，stage=execution 不准，应为任职资格禁止。 |
-| 81 | `criminal-procedure-law-2018-a33-p5-root-78` | law-2018-a33-p5-root-78 | corrected | prohibition | 被开除公职和被吊销律师、公证员执业证书的人 | 担任辩护人 | 1 | high | 被开除公职或吊销执业证书者禁任辩护人，但监护人、近亲属除外；原 actor=监护人错误，例外仅“除外”不完整，stage 应为 general。 |
-| 82 | `criminal-procedure-law-2018-a34-p0-root-79` | law-2018-a34-p0-root-79 | corrected | right | 犯罪嫌疑人 | 委托辩护人 | 0 | high | 第三十四条前句是犯罪嫌疑人委托辩护权；原 actor=未标明、conditions=[]，起始时间应进入条件而非 time_scope。 |
-| 83 | `criminal-procedure-law-2018-a34-p0-root-80` | law-2018-a34-p0-root-80 | corrected | prohibition | 犯罪嫌疑人、被告人 | 委托非律师作为辩护人 | 1 | medium | “在侦查期间，只能委托律师作为辩护人”是辩护人资格限制；以 prohibition 承载“非律师不得受托”，主体承接犯罪嫌疑人、被告人。 |
-| 84 | `criminal-procedure-law-2018-a34-p0-root-81` | law-2018-a34-p0-root-81 | corrected | right | 被告人 | 随时委托辩护人 | 0 | high | 被告人有权随时委托辩护人；原条件错抄侦查期间律师限制，inherited_from 也错误串联，应独立成 rights 规范。 |
-| 85 | `criminal-procedure-law-2018-a34-p1-root-82` | law-2018-a34-p1-root-82 | corrected | duty | 侦查机关 | 告知犯罪嫌疑人有权委托辩护人 | 1 | high | 第一次讯问或采取强制措施时侦查机关负有告知义务；原自引用 inherited_from 必须清除，actor 应为侦查机关。 |
-| 86 | `criminal-procedure-law-2018-a34-p1-root-83` | law-2018-a34-p1-root-83 | rejected | — | — | — | 0 | high | 同 span 的 root-82 已完整承载侦查机关告知义务；本实例把告知内容“有权委托辩护人”误拆成 right，且 actor、conditions、inherited_from 均错误，其中 inherited_from 自引用，应拒绝。 |
-| 87 | `criminal-procedure-law-2018-a34-p1-root-84` | law-2018-a34-p1-root-84 | corrected | duty | 人民检察院 | 告知犯罪嫌疑人有权委托辩护人 | 1 | high | 人民检察院在收到审查起诉材料三日内负有告知义务；原字段基本正确，补继承犯罪嫌疑人委托辩护权，阶段为 pre_decision。 |
-| 88 | `criminal-procedure-law-2018-a34-p1-root-85` | law-2018-a34-p1-root-85 | rejected | — | — | — | 0 | high | 同 span 的 root-84 已完整承载人民检察院告知义务；本实例把“有权”告知内容误作独立 right，actor 误为人民检察院且条件重复，应拒绝。 |
-| 89 | `criminal-procedure-law-2018-a34-p1-root-86` | law-2018-a34-p1-root-86 | corrected | duty | 人民法院 | 告知被告人有权委托辩护人 | 1 | high | 人民法院在受理案件三日内负有告知义务；原条件错抄人民检察院条件，应改为人民法院受理条件并继承被告人委托权。 |
-| 90 | `criminal-procedure-law-2018-a34-p1-root-87` | law-2018-a34-p1-root-87 | rejected | — | — | — | 0 | high | 同 span 的 root-86 已完整承载人民法院告知义务；本实例把告知内容误拆成 right，actor 误为人民法院且条件错抄，应拒绝。 |
-| 91 | `criminal-procedure-law-2018-a34-p1-root-88` | law-2018-a34-p1-root-88 | corrected | duty | 人民法院、人民检察院和公安机关 | 及时转达其要求 | 2 | high | 在押犯罪嫌疑人、被告人要求委托辩护人时三机关应及时转达；原条件混入义务主体，阶段为 pre_decision。 |
-| 92 | `criminal-procedure-law-2018-a34-p2-root-89` | law-2018-a34-p2-root-89 | corrected | permission | 监护人、近亲属 | 代为委托辩护人 | 0 | high | 在押犯罪嫌疑人、被告人可由监护人、近亲属代为委托；原 actor 误为三机关，条件残片“也”应清除。 |
-| 93 | `criminal-procedure-law-2018-a34-p3-root-90` | law-2018-a34-p3-root-90 | corrected | duty | 辩护人 | 及时告知办理案件的机关 | 0 | high | 辩护人接受委托后负有及时告知办理机关义务；原 actor 误为三机关，阶段按通知行为标 service。 |
-| 94 | `criminal-procedure-law-2018-a35-p0-root-91` | law-2018-a35-p0-root-91 | corrected | permission | 犯罪嫌疑人、被告人及其近亲属 | 向法律援助机构提出申请 | 0 | high | 本人及近亲属可申请法律援助；原 actor=未标明，条件不应混入申请主体，stage 为 general。 |
-| 95 | `criminal-procedure-law-2018-a35-p0-root-92` | law-2018-a35-p0-root-92 | corrected | duty | 法律援助机构 | 指派律师为其提供辩护 | 1 | high | 符合法律援助条件时法律援助机构应指派律师；原 actor=法律错误，条件应去掉主体重复，继承申请规范。 |
-| 96 | `criminal-procedure-law-2018-a35-p1-root-93` | law-2018-a35-p1-root-93 | corrected | duty | 人民法院、人民检察院和公安机关 | 通知法律援助机构指派律师为其提供辩护 | 0 | high | 盲聋哑或特定精神病人且无委托辩护人时三机关应通知法援；原条件混入义务主体，stage=service 改为 pre_decision。 |
-| 97 | `criminal-procedure-law-2018-a35-p2-root-94` | law-2018-a35-p2-root-94 | corrected | duty | 人民法院、人民检察院和公安机关 | 通知法律援助机构指派律师为其提供辩护 | 0 | high | 可能判处无期、死刑且无委托辩护人时三机关应通知法援；原条件混入义务主体，stage=service 改为 pre_decision。 |
-| 98 | `criminal-procedure-law-2018-a36-p0-root-95` | law-2018-a36-p0-root-95 | corrected | permission | 法律援助机构 | 在人民法院、看守所等场所派驻值班律师 | 0 | high | 第三十六条前句是法律援助机构的派驻权限；原 actor=法律错误，stage=general 可保留。 |
-| 99 | `criminal-procedure-law-2018-a36-p0-root-96` | law-2018-a36-p0-root-96 | corrected | duty | 值班律师 | 为犯罪嫌疑人、被告人提供法律咨询、程序选择建议、申请变更强制措施、对案件处理提出意见等法律帮助 | 0 | high | 满足无委托辩护人且法援未指派律师两项条件时，由值班律师提供法律帮助；原 actor=法律错误，条件不应重复整句。 |
-| 100 | `criminal-procedure-law-2018-a36-p1-root-97` | law-2018-a36-p1-root-97 | corrected | duty | 人民法院、人民检察院、看守所 | 告知犯罪嫌疑人、被告人有权约见值班律师并为约见提供便利 | 0 | high | 第三十六条第二款义务主体包括人民法院、人民检察院和看守所；原 actor 遗漏看守所，条件错抄上一款，动作缺“提供便利”。 |
+| 1 | `criminal-procedure-law-2012-a290-p0-root-966` | a290-p0-root-966 | corrected | power | 军队保卫部门 | 对军队内部发生的刑事案件行使侦查权 | 0 | high | 军队保卫部门是法定侦查权主体，不是泛称“部门”；“军队内部发生的刑事案件”是适用条件。删除条号，阶段应为侦查。 |
+| 2 | `criminal-procedure-law-2012-a290-p1-root-967` | a290-p1-root-967 | corrected | power | 监狱 | 对罪犯在监狱内犯罪的案件进行侦查 | 0 | high | 监狱对罪犯在监狱内犯罪的案件行使侦查权；原“部门”过泛，整句重复入条件，阶段应由一般改为侦查。 |
+| 3 | `criminal-procedure-law-2012-a290-p2-root-968` | a290-p2-root-968 | corrected | procedure | 军队保卫部门、监狱 | 办理刑事案件时适用本法的有关规定 | 0 | high | 本条是准用本法规定的程序条款；主体应为军队保卫部门和监狱，条件仅保留“办理刑事案件”，不重复整句。 |
+| 4 | `criminal-procedure-law-2018-a1-p0-root-1` | a1-p0-root-1 | corrected | purpose | 全国人民代表大会 | 根据宪法制定本法 | 0 | medium | 第一条是立法目的条款；制定主体按 normalized 权威元数据为全国人民代表大会。action_key 不应包含条号和全文，立法目的作为目的条件保留。 |
+| 5 | `criminal-procedure-law-2018-a2-p0-root-2` | a2-p0-root-2 | corrected | purpose | 未标明 | 保证准确及时查明犯罪事实正确应用法律惩罚犯罪分子保障无罪的人不受刑事追究教育公民自觉遵守法律积极同犯罪行为作斗争维护社会主义法制尊重和保障人权保护公民的人身权利财产权利民主权利和其他权利保障社会主义建设事业顺利进行 | 0 | high | 第二条是刑事诉讼法任务的目的性规范，不是法律责任；“法律”不是主体，stage=review 和 consequence 重复全文均应清除。 |
+| 6 | `criminal-procedure-law-2018-a3-p0-root-3` | a3-p0-root-3 | corrected | power | 公安机关 | 负责刑事案件的侦查、拘留、执行逮捕和预审 | 0 | high | 第三条配置公安机关侦查权，不是 execution 阶段的具体执行动作；删除条号，conditions 不应重复整句。 |
+| 7 | `criminal-procedure-law-2018-a3-p0-root-4` | a3-p0-root-4 | corrected | power | 人民检察院 | 负责检察、批准逮捕、检察机关直接受理的案件的侦查和提起公诉 | 0 | high | 第三条配置人民检察院检察、批捕、直接受理案件侦查和公诉权；stage 应为 general，条件不应重复整句。 |
+| 8 | `criminal-procedure-law-2018-a3-p0-root-5` | a3-p0-root-5 | corrected | power | 人民法院 | 负责审判 | 0 | high | 第三条配置人民法院审判权；原条件错抄上一句人民检察院职权，必须清除，阶段应为 general。 |
+| 9 | `criminal-procedure-law-2018-a3-p0-root-6` | a3-p0-root-6 | corrected | prohibition | 其他任何机关、团体和个人 | 行使这些权力 | 3 | high | “这些权力”指前三句分别配置给公安机关、人民检察院、人民法院的权力；禁止主体是其他任何机关、团体和个人，不是“法律”。但书应完整保留为例外。 |
+| 10 | `criminal-procedure-law-2018-a3-p1-root-7` | a3-p1-root-7 | corrected | duty | 人民法院、人民检察院和公安机关 | 严格遵守本法和其他法律的有关规定 | 0 | high | 第二款是三机关进行刑事诉讼时的合规义务；原条件错抄第一款末句，stage=review 无依据，应为 general。 |
+| 11 | `criminal-procedure-law-2018-a4-p0-root-8` | a4-p0-root-8 | corrected | power | 国家安全机关 | 办理危害国家安全的刑事案件并行使与公安机关相同的职权 | 0 | high | 国家安全机关是明确授权主体，不是“国家”；“依照法律规定”为条件，办理危害国家安全案件时行使与公安机关相同职权。 |
+| 12 | `criminal-procedure-law-2018-a5-p0-root-9` | a5-p0-root-9 | corrected | power | 人民法院、人民检察院 | 依照法律规定独立行使审判权或者检察权，不受行政机关、社会团体和个人的干涉 | 0 | medium | 第五条同时规定人民法院审判权和人民检察院检察权，原主体仅列人民法院不完整；不受干涉是权力行使保障而非适用条件，纳入 action_key，stage 为 general。 |
+| 13 | `criminal-procedure-law-2018-a6-p0-root-10` | a6-p0-root-10 | corrected | duty | 人民法院、人民检察院和公安机关 | 依靠群众 | 0 | high | “必须依靠群众”是三机关刑事诉讼义务；补“进行刑事诉讼”条件，stage 不应为 review。 |
+| 14 | `criminal-procedure-law-2018-a6-p0-root-11` | a6-p0-root-11 | corrected | duty | 人民法院、人民检察院和公安机关 | 以事实为根据以法律为准绳 | 0 | high | “必须以事实为根据，以法律为准绳”是独立义务；补“进行刑事诉讼”条件，stage 应为 general。 |
+| 15 | `criminal-procedure-law-2018-a6-p0-root-12` | a6-p0-root-12 | corrected | duty | 人民法院、人民检察院和公安机关 | 在适用法律上对一切公民一律平等 | 0 | medium | 本条前半规定法律适用平等，后半禁止特权；原 modality=permission、actor=法律、action_key=有任何特权均错误。按上下文以三机关为义务主体，用 duty 承载平等原则。 |
+| 16 | `criminal-procedure-law-2018-a7-p0-root-13` | a7-p0-root-13 | corrected | duty | 人民法院、人民检察院和公安机关 | 分工负责互相配合互相制约 | 0 | high | 第七条是三机关刑事诉讼基本原则；action_key 可保留完整行为组合，但应补“进行刑事诉讼”条件，stage 应由 execution 改为 general。 |
+| 17 | `criminal-procedure-law-2018-a8-p0-root-14` | a8-p0-root-14 | corrected | power | 人民检察院 | 依法对刑事诉讼实行法律监督 | 0 | high | 第八条是人民检察院法律监督职权配置；删除条号，conditions 不重复整句，stage 为 general。 |
+| 18 | `criminal-procedure-law-2018-a9-p0-root-15` | a9-p0-root-15 | corrected | right | 各民族公民 | 用本民族语言文字进行诉讼 | 0 | high | 第九条第一款是各民族公民的诉讼语言权利，不是 other；actor=公民过泛，action_key 不应含条号。 |
+| 19 | `criminal-procedure-law-2018-a9-p0-root-16` | a9-p0-root-16 | corrected | duty | 人民法院、人民检察院和公安机关 | 为不通晓当地通用的语言文字的诉讼参与人翻译 | 0 | high | 翻译义务主体是三机关；条件应仅保留“不通晓当地通用的语言文字的诉讼参与人”，不能把义务主体写入条件。 |
+| 20 | `criminal-procedure-law-2018-a9-p1-root-17` | a9-p1-root-17 | corrected | duty | 人民法院、人民检察院和公安机关 | 用当地通用的语言进行审讯并用当地通用的文字发布判决书、布告和其他文件 | 0 | medium | 第二款主体承接上一款三机关；地区条件正确，但 stage=decision 过窄，审讯和发布文件贯穿程序，应为 general。 |
+| 21 | `criminal-procedure-law-2018-a10-p0-root-18` | a10-p0-root-18 | corrected | procedure | 人民法院 | 审判案件时实行两审终审制 | 0 | high | 第十条是审级制度；删除条号，补“审判案件”条件，stage 保持 general。 |
+| 22 | `criminal-procedure-law-2018-a11-p0-root-19` | a11-p0-root-19 | corrected | duty | 人民法院 | 公开进行审判 | 0 | high | 公开审判是人民法院义务，原 other 不准；原 exception 混入“一律公开进行”，应只保留“本法另有规定的以外”。 |
+| 23 | `criminal-procedure-law-2018-a11-p0-root-20` | a11-p0-root-20 | corrected | duty | 人民法院 | 保证被告人获得辩护 | 0 | medium | 本句同时包含被告人辩护权和人民法院保障义务；在一条输入一行下以 duty 承载法院义务，action_text 保留被告人权利，stage 为 general，不得继承公开审判条件。 |
+| 24 | `criminal-procedure-law-2018-a12-p0-root-21` | a12-p0-root-21 | corrected | prohibition | 任何机关、团体和个人 | 确定有罪 | 0 | medium | 未经人民法院依法判决不得确定有罪；人民法院是判决主体/条件，不是被禁止确定有罪的主体。禁止主体按“任何人”扩张为任何机关、团体和个人，阶段为 decision。 |
+| 25 | `criminal-procedure-law-2018-a13-p0-root-22` | a13-p0-root-22 | corrected | procedure | 人民法院 | 依照本法实行人民陪审员陪审的制度 | 0 | high | 第十三条是审判组织制度；删除条号，补“审判案件”条件，stage 为 general。 |
+| 26 | `criminal-procedure-law-2018-a14-p0-root-23` | a14-p0-root-23 | corrected | duty | 人民法院、人民检察院和公安机关 | 保障犯罪嫌疑人、被告人和其他诉讼参与人依法享有的辩护权和其他诉讼权利 | 0 | high | 第十四条第一款义务主体、动作均正确；stage=review 过窄，辩护权和其他诉讼权利保障贯穿程序，应为 general。 |
+| 27 | `criminal-procedure-law-2018-a14-p1-root-24` | a14-p1-root-24 | corrected | right | 诉讼参与人 | 提出控告 | 0 | high | 控告主体是诉讼参与人，不是“公民”；条件应去掉主体重复并补“人身侮辱”的行为对象，stage=review 可保留。 |
+| 28 | `criminal-procedure-law-2018-a15-p0-root-25` | a15-p0-root-25 | corrected | permission | 办案机关 | 依法从宽处理 | 0 | medium | 认罪认罚从宽是办案机关可行使的处置权限；原 actor=未标明过虚。三项条件应分别保留，stage 为 general。 |
+| 29 | `criminal-procedure-law-2018-a16-p0-root-26` | a16-p0-root-26 | corrected | duty | 办案机关 | 不追究刑事责任；已经追究的撤销案件或者不起诉或者终止审理或者宣告无罪 | 0 | medium | 第十六条主干是不追究刑事责任及已追究时的程序处置义务；主体按上下文为办案机关，六项情形由分项实例展开，action_key 应完整保留四种处置。 |
+| 30 | `criminal-procedure-law-2018-a16-p1-一-27` | a16-p1-一-27 | corrected | other | 未标明 | 情节显著轻微、危害不大，不认为是犯罪 | 1 | high | 第十六条第一项是主干免责处置的触发条件，不是独立义务；去除项号，actor=未标明，直接继承主干 root-26。 |
+| 31 | `criminal-procedure-law-2018-a16-p2-二-28` | a16-p2-二-28 | corrected | other | 未标明 | 犯罪已过追诉时效期限 | 1 | high | 第二项是追诉时效免责条件；原继承上一项造成错误串联，应直接继承主干 root-26，去除项号。 |
+| 32 | `criminal-procedure-law-2018-a16-p3-三-29` | a16-p3-三-29 | corrected | other | 未标明 | 经特赦令免除刑罚 | 1 | high | 第三项是特赦免责条件；应直接继承主干 root-26，不能继承第二项，动作去项号。 |
+| 33 | `criminal-procedure-law-2018-a16-p4-四-30` | a16-p4-四-30 | corrected | other | 未标明 | 依照刑法告诉才处理的犯罪，没有告诉或者撤回告诉 | 1 | high | 第四项是告诉才处理犯罪的免责条件，不是 procedure；直接继承主干 root-26，去除项号。 |
+| 34 | `criminal-procedure-law-2018-a16-p5-五-31` | a16-p5-五-31 | corrected | other | 未标明 | 犯罪嫌疑人、被告人死亡 | 1 | high | 第五项是死亡免责条件；直接继承主干 root-26，不能继承第四项，动作去项号。 |
+| 35 | `criminal-procedure-law-2018-a16-p6-六-32` | a16-p6-六-32 | corrected | other | 未标明 | 其他法律规定免予追究刑事责任 | 1 | high | 第六项是法定免责条件，不是 liability；原 consequence 重复条件、inherited_from 为空，应直接继承主干 root-26。 |
+| 36 | `criminal-procedure-law-2018-a17-p0-root-33` | a17-p0-root-33 | corrected | procedure | 我国司法机关 | 适用本法规定 | 0 | high | 第十七条第一款是本法对外国人犯罪的适用范围；原 duty、actor=未标明、conditions=[] 均不准确，stage 为 general。 |
+| 37 | `criminal-procedure-law-2018-a17-p1-root-34` | a17-p1-root-34 | corrected | procedure | 我国司法机关 | 通过外交途径解决 | 1 | high | 第二款是外交特权豁免外国人犯罪的特殊解决程序；条件应完整，主体为我国司法机关，继承第一款适用范围规则。 |
+| 38 | `criminal-procedure-law-2018-a18-p0-root-35` | a18-p0-root-35 | corrected | permission | 我国司法机关和外国司法机关 | 相互请求刑事司法协助 | 0 | high | 司法协助请求主体应完整包含我国和外国司法机关；条约或互惠是备选条件，合并为一个带“或者”的条件，避免被解释为 cumulative，主体不混入条件。 |
+| 39 | `criminal-procedure-law-2018-a19-p0-root-36` | a19-p0-root-36 | corrected | power | 公安机关 | 进行刑事案件的侦查 | 0 | high | 第十九条配置公安机关侦查权，法律另有规定除外；原 other、stage=general 不准，条件不应重复整句。 |
+| 40 | `criminal-procedure-law-2018-a19-p1-root-37` | a19-p1-root-37 | corrected | permission | 人民检察院 | 立案侦查 | 0 | high | 本句是人民检察院在诉讼监督中发现特定司法工作人员犯罪时的立案侦查权限；原字段基本正确，仅删除条件中的主体重复并保持 investigation。 |
+| 41 | `criminal-procedure-law-2018-a19-p1-root-38` | a19-p1-root-38 | corrected | permission | 人民检察院 | 立案侦查 | 0 | high | 本句包含案件范围、直接受理需要和省级以上检察院决定三项条件；拆列可核验，actor 和 permission 正确。 |
+| 42 | `criminal-procedure-law-2018-a19-p2-root-39` | a19-p2-root-39 | corrected | procedure | 人民法院 | 直接受理自诉案件 | 0 | high | 自诉案件由人民法院直接受理；原条件错抄上一句人民检察院立案侦查条件，应改为“自诉案件”。 |
+| 43 | `criminal-procedure-law-2018-a20-p0-root-40` | a20-p0-root-40 | corrected | procedure | 基层人民法院 | 管辖第一审普通刑事案件 | 0 | high | 第二十条是级别管辖规则；删除条号，conditions 不重复整句，例外只保留上级人民法院管辖的除外。 |
+| 44 | `criminal-procedure-law-2018-a21-p0-root-41` | a21-p0-root-41 | corrected | procedure | 中级人民法院 | 管辖第一审刑事案件 | 0 | high | 第二十一条主干是中级人民法院级别管辖；删除条号，“下列”不是有效条件，具体案件范围由两个分项实例承载。 |
+| 45 | `criminal-procedure-law-2018-a21-p1-一-42` | a21-p1-一-42 | corrected | procedure | 中级人民法院 | 管辖危害国家安全、恐怖活动案件的第一审刑事案件 | 1 | high | 第一项是中级人民法院管辖的案件范围，不是“国家”行为；去除项号，直接继承主干 root-41。 |
+| 46 | `criminal-procedure-law-2018-a21-p2-二-43` | a21-p2-二-43 | corrected | procedure | 中级人民法院 | 管辖可能判处无期徒刑、死刑的案件的第一审刑事案件 | 1 | high | 第二项是中级人民法院管辖范围；原 actor=国家 错误，动作缺管辖行为，应继承主干 root-41。 |
+| 47 | `criminal-procedure-law-2018-a22-p0-root-44` | a22-p0-root-44 | corrected | procedure | 高级人民法院 | 管辖全省（自治区、直辖市）性的重大刑事案件 | 0 | high | 第二十二条是高级人民法院级别管辖；删除条号，action_key 保留“全省性重大刑事案件”范围，条件保留第一审。 |
+| 48 | `criminal-procedure-law-2018-a23-p0-root-45` | a23-p0-root-45 | corrected | procedure | 最高人民法院 | 管辖全国性的重大刑事案件 | 0 | high | 第二十三条是最高人民法院级别管辖；删除条号，action_key 保留全国性重大案件范围，条件保留第一审。 |
+| 49 | `criminal-procedure-law-2018-a24-p0-root-46` | a24-p0-root-46 | corrected | permission | 上级人民法院 | 审判下级人民法院管辖的第一审刑事案件 | 0 | high | 第二十四条前句是上级人民法院提级审判权限；actor 应具体为上级人民法院，条件仅保留“必要的时候”。 |
+| 50 | `criminal-procedure-law-2018-a24-p0-root-47` | a24-p0-root-47 | corrected | permission | 下级人民法院 | 请求移送上一级人民法院审判 | 0 | high | 第二十四条后句是下级人民法院移送请求权限；原 actor=人民法院过泛，动作和条件基本正确。 |
+| 51 | `criminal-procedure-law-2018-a25-p0-root-48` | a25-p0-root-48 | corrected | procedure | 犯罪地的人民法院 | 管辖刑事案件 | 0 | high | 第二十五条前句是地域管辖规则；删除条号，条件不应重复整句，actor 已具体到犯罪地人民法院。 |
+| 52 | `criminal-procedure-law-2018-a25-p0-root-49` | a25-p0-root-49 | corrected | permission | 被告人居住地的人民法院 | 管辖刑事案件 | 1 | high | 后句是被告人居住地法院的替代管辖权限；actor 应具体，条件保留“更为适宜”，继承犯罪地管辖主干。 |
+| 53 | `criminal-procedure-law-2018-a26-p0-root-50` | a26-p0-root-50 | corrected | procedure | 最初受理的人民法院 | 审判几个同级人民法院都有权管辖的案件 | 0 | high | 第二十六条前句确定最初受理法院审判，不是 right；原 conditions=[] 遗漏共同管辖前提，动作缺“几个同级法院都有权管辖”。 |
+| 54 | `criminal-procedure-law-2018-a26-p0-root-51` | a26-p0-root-51 | corrected | permission | 最初受理的人民法院 | 移送主要犯罪地的人民法院审判 | 1 | high | 后句是必要时的移送权限；主体承接最初受理法院，条件正确，继承前句管辖规则。 |
+| 55 | `criminal-procedure-law-2018-a27-p0-root-52` | a27-p0-root-52 | corrected | permission | 上级人民法院 | 指定下级人民法院审判管辖不明的案件 | 0 | high | 第二十七条包含两个并行指定权限；本实例承载第一动作，原 action_key 在“也”处截断，条件应明确“管辖不明的案件”。 |
+| 56 | `criminal-procedure-law-2018-a27-p0-root-53` | a27-p0-root-53 | corrected | permission | 上级人民法院 | 指定下级人民法院将案件移送其他人民法院审判 | 0 | high | 本实例承载第二动作，原动作完整但 quote 重复全文；保留独立权限，不继承第一动作作为条件。 |
+| 57 | `criminal-procedure-law-2018-a28-p0-root-54` | a28-p0-root-54 | corrected | procedure | 未标明 | 专门人民法院案件的管辖另行规定 | 0 | medium | 第二十八条是准用/另行规定声明，未明确具体规范主体；actor=人民法院过泛，conditions 不重复整句，stage 为 general。 |
+| 58 | `criminal-procedure-law-2018-a29-p0-root-55` | a29-p0-root-55 | corrected | duty | 审判人员、检察人员、侦查人员 | 自行回避 | 0 | high | 第二十九条主干包含自行回避义务和当事人申请回避权；本实例承载义务，原 action_key 在“也”处截断，主体应为三类人员。 |
+| 59 | `criminal-procedure-law-2018-a29-p0-root-56` | a29-p0-root-56 | corrected | right | 当事人及其法定代理人 | 要求审判人员、检察人员、侦查人员回避 | 0 | high | 本实例承载当事人及其法定代理人的申请回避权；原 actor=当事人遗漏法定代理人，动作缺人员对象。 |
+| 60 | `criminal-procedure-law-2018-a29-p1-一-57` | a29-p1-一-57 | corrected | other | 未标明 | 是本案的当事人或者是当事人的近亲属 | 2 | high | 第一项是回避事由条件，不是当事人行为；actor=当事人错误，去除项号，同时继承自行回避义务和申请回避权。 |
+| 61 | `criminal-procedure-law-2018-a29-p2-二-58` | a29-p2-二-58 | corrected | other | 未标明 | 本人或者他的近亲属和本案有利害关系 | 2 | high | 第二项是回避事由条件；actor=当事人错误，去除项号，直接继承两个主干规范。 |
+| 62 | `criminal-procedure-law-2018-a29-p3-三-59` | a29-p3-三-59 | corrected | other | 未标明 | 担任过本案的证人、鉴定人、辩护人、诉讼代理人 | 2 | high | 第三项是回避事由条件；actor=当事人错误，stage=review 无依据，去除项号并继承两个主干。 |
+| 63 | `criminal-procedure-law-2018-a29-p4-四-60` | a29-p4-四-60 | corrected | other | 未标明 | 与本案当事人有其他关系，可能影响公正处理案件 | 2 | high | 第四项是回避事由条件；actor=当事人错误，stage=review 无依据，去除项号并继承两个主干。 |
+| 64 | `criminal-procedure-law-2018-a30-p0-root-61` | a30-p0-root-61 | corrected | prohibition | 审判人员、检察人员、侦查人员 | 接受当事人及其委托的人的请客送礼 | 0 | high | 第三十条前句第一项禁止请客送礼；原 actor=人员过泛，删除条号，阶段为 general。 |
+| 65 | `criminal-procedure-law-2018-a30-p0-root-62` | a30-p0-root-62 | corrected | prohibition | 审判人员、检察人员、侦查人员 | 违反规定会见当事人及其委托的人 | 0 | high | 第三十条前句第二项禁止违规会见；原 actor=当事人错误，应为三类人员，阶段为 general。 |
+| 66 | `criminal-procedure-law-2018-a30-p1-root-63` | a30-p1-root-63 | corrected | duty | 未标明 | 依法追究法律责任 | 2 | medium | 第三十条第二款前句是违反禁止规范后的法律责任；原 actor=人员把违法者当责任追究主体，改为未标明，并继承两项禁止规范。 |
+| 67 | `criminal-procedure-law-2018-a30-p1-root-64` | a30-p1-root-64 | corrected | right | 当事人及其法定代理人 | 要求他们回避 | 2 | high | 第二款后句是申请回避权；原条件错抄“违反前款规定”，该权利并非以违反本条为条件。继承第二十九条主干，阶段为 general。 |
+| 68 | `criminal-procedure-law-2018-a31-p0-root-65` | a31-p0-root-65 | corrected | duty | 院长、检察长、公安机关负责人 | 分别决定审判人员、检察人员、侦查人员的回避 | 0 | high | 第三十一条第一款是回避决定权限/义务；原 actor=人员错误，主体应是院长、检察长、公安机关负责人，stage=decision。 |
+| 69 | `criminal-procedure-law-2018-a31-p0-root-66` | a31-p0-root-66 | corrected | procedure | 本院审判委员会 | 决定院长的回避 | 0 | high | 院长回避由本院审判委员会决定；原 actor=人员错误，conditions 重复整句，阶段为 decision。 |
+| 70 | `criminal-procedure-law-2018-a31-p0-root-67` | a31-p0-root-67 | corrected | procedure | 同级人民检察院检察委员会 | 决定检察长和公安机关负责人的回避 | 0 | high | 检察长和公安机关负责人回避由同级人民检察院检察委员会决定；原 actor=公安机关错误，阶段为 decision。 |
+| 71 | `criminal-procedure-law-2018-a31-p1-root-68` | a31-p1-root-68 | corrected | prohibition | 侦查人员 | 停止对案件的侦查 | 1 | high | 侦查人员在回避决定前不能停止侦查；原 procedure 不准，action_key 混入条件，主体应为侦查人员。 |
+| 72 | `criminal-procedure-law-2018-a31-p2-root-69` | a31-p2-root-69 | corrected | permission | 当事人及其法定代理人 | 申请复议一次 | 1 | high | 驳回回避申请后当事人及其法定代理人可申请复议一次；原 actor=当事人遗漏法定代理人，条件应去掉主体重复。 |
+| 73 | `criminal-procedure-law-2018-a32-p0-root-70` | a32-p0-root-70 | corrected | procedure | 书记员、翻译人员和鉴定人 | 适用本章关于回避的规定 | 0 | high | 第三十二条第一款是回避规定的适用范围；原 actor=人员过泛，条件不应重复整句。 |
+| 74 | `criminal-procedure-law-2018-a32-p1-root-71` | a32-p1-root-71 | corrected | permission | 辩护人、诉讼代理人 | 要求回避、申请复议 | 1 | high | 第二款是辩护人、诉讼代理人的程序权限；原 actor=人员错误，条件错抄第一款，应继承 root-70。 |
+| 75 | `criminal-procedure-law-2018-a33-p0-root-72` | a33-p0-root-72 | corrected | permission | 犯罪嫌疑人、被告人 | 委托一至二人作为辩护人 | 0 | high | 第三十三条前句是犯罪嫌疑人、被告人委托辩护人的权限；原 actor=未标明，action_key 可保留数量限制，stage 为 general。 |
+| 76 | `criminal-procedure-law-2018-a33-p0-root-73` | a33-p0-root-73 | corrected | permission | 犯罪嫌疑人、被告人 | 委托下列人员作为辩护人 | 1 | medium | “下列的人可以被委托为辩护人”承接前句委托权限；actor 应为委托主体，而不是未标明，“下列”由三个分项实例展开。 |
+| 77 | `criminal-procedure-law-2018-a33-p1-一-74` | a33-p1-一-74 | corrected | other | 未标明 | 律师 | 1 | high | 第一项是可受托辩护人的资格条件，不是独立义务；去除项号，actor=未标明，直接继承 root-73。 |
+| 78 | `criminal-procedure-law-2018-a33-p2-二-75` | a33-p2-二-75 | corrected | other | 未标明 | 人民团体或者犯罪嫌疑人、被告人所在单位推荐的人 | 1 | high | 第二项是辩护人资格条件；原继承第一项造成串联，应直接继承 root-73，去除项号。 |
+| 79 | `criminal-procedure-law-2018-a33-p3-三-76` | a33-p3-三-76 | corrected | other | 未标明 | 犯罪嫌疑人、被告人的监护人、亲友 | 1 | high | 第三项是辩护人资格条件；原 actor=监护人只是范围之一，inherited_from 为空，应直接继承 root-73。 |
+| 80 | `criminal-procedure-law-2018-a33-p4-root-77` | a33-p4-root-77 | corrected | prohibition | 正在被执行刑罚或者依法被剥夺、限制人身自由的人 | 担任辩护人 | 0 | high | 正在服刑或被剥夺、限制人身自由者不得担任辩护人；原 actor=监护人错误，stage=execution 不准，应为任职资格禁止。 |
+| 81 | `criminal-procedure-law-2018-a33-p5-root-78` | a33-p5-root-78 | corrected | prohibition | 被开除公职和被吊销律师、公证员执业证书的人 | 担任辩护人 | 1 | high | 被开除公职或吊销执业证书者禁任辩护人，但监护人、近亲属除外；原 actor=监护人错误，例外仅“除外”不完整，stage 应为 general。 |
+| 82 | `criminal-procedure-law-2018-a34-p0-root-79` | a34-p0-root-79 | corrected | right | 犯罪嫌疑人 | 委托辩护人 | 0 | high | 第三十四条前句是犯罪嫌疑人委托辩护权；原 actor=未标明、conditions=[]，起始时间应进入条件而非 time_scope。 |
+| 83 | `criminal-procedure-law-2018-a34-p0-root-80` | a34-p0-root-80 | corrected | prohibition | 犯罪嫌疑人、被告人 | 委托非律师作为辩护人 | 1 | medium | “在侦查期间，只能委托律师作为辩护人”是辩护人资格限制；以 prohibition 承载“非律师不得受托”，主体承接犯罪嫌疑人、被告人。 |
+| 84 | `criminal-procedure-law-2018-a34-p0-root-81` | a34-p0-root-81 | corrected | right | 被告人 | 随时委托辩护人 | 0 | high | 被告人有权随时委托辩护人；原条件错抄侦查期间律师限制，inherited_from 也错误串联，应独立成 rights 规范。 |
+| 85 | `criminal-procedure-law-2018-a34-p1-root-82` | a34-p1-root-82 | corrected | duty | 侦查机关 | 告知犯罪嫌疑人有权委托辩护人 | 1 | high | 第一次讯问或采取强制措施时侦查机关负有告知义务；原自引用 inherited_from 必须清除，actor 应为侦查机关。 |
+| 86 | `criminal-procedure-law-2018-a34-p1-root-83` | a34-p1-root-83 | rejected | — | — | — | 0 | high | 同 span 的 root-82 已完整承载侦查机关告知义务；本实例把告知内容“有权委托辩护人”误拆成 right，且 actor、conditions、inherited_from 均错误，其中 inherited_from 自引用，应拒绝。 |
+| 87 | `criminal-procedure-law-2018-a34-p1-root-84` | a34-p1-root-84 | corrected | duty | 人民检察院 | 告知犯罪嫌疑人有权委托辩护人 | 1 | high | 人民检察院在收到审查起诉材料三日内负有告知义务；原字段基本正确，补继承犯罪嫌疑人委托辩护权，阶段为 pre_decision。 |
+| 88 | `criminal-procedure-law-2018-a34-p1-root-85` | a34-p1-root-85 | rejected | — | — | — | 0 | high | 同 span 的 root-84 已完整承载人民检察院告知义务；本实例把“有权”告知内容误作独立 right，actor 误为人民检察院且条件重复，应拒绝。 |
+| 89 | `criminal-procedure-law-2018-a34-p1-root-86` | a34-p1-root-86 | corrected | duty | 人民法院 | 告知被告人有权委托辩护人 | 1 | high | 人民法院在受理案件三日内负有告知义务；原条件错抄人民检察院条件，应改为人民法院受理条件并继承被告人委托权。 |
+| 90 | `criminal-procedure-law-2018-a34-p1-root-87` | a34-p1-root-87 | rejected | — | — | — | 0 | high | 同 span 的 root-86 已完整承载人民法院告知义务；本实例把告知内容误拆成 right，actor 误为人民法院且条件错抄，应拒绝。 |
+| 91 | `criminal-procedure-law-2018-a34-p1-root-88` | a34-p1-root-88 | corrected | duty | 人民法院、人民检察院和公安机关 | 及时转达其要求 | 2 | high | 在押犯罪嫌疑人、被告人要求委托辩护人时三机关应及时转达；原条件混入义务主体，阶段为 pre_decision。 |
+| 92 | `criminal-procedure-law-2018-a34-p2-root-89` | a34-p2-root-89 | corrected | permission | 监护人、近亲属 | 代为委托辩护人 | 0 | high | 在押犯罪嫌疑人、被告人可由监护人、近亲属代为委托；原 actor 误为三机关，条件残片“也”应清除。 |
+| 93 | `criminal-procedure-law-2018-a34-p3-root-90` | a34-p3-root-90 | corrected | duty | 辩护人 | 及时告知办理案件的机关 | 0 | high | 辩护人接受委托后负有及时告知办理机关义务；原 actor 误为三机关，阶段按通知行为标 service。 |
+| 94 | `criminal-procedure-law-2018-a35-p0-root-91` | a35-p0-root-91 | corrected | permission | 犯罪嫌疑人、被告人及其近亲属 | 向法律援助机构提出申请 | 0 | high | 本人及近亲属可申请法律援助；原 actor=未标明，条件不应混入申请主体，stage 为 general。 |
+| 95 | `criminal-procedure-law-2018-a35-p0-root-92` | a35-p0-root-92 | corrected | duty | 法律援助机构 | 指派律师为其提供辩护 | 1 | high | 符合法律援助条件时法律援助机构应指派律师；原 actor=法律错误，条件应去掉主体重复，继承申请规范。 |
+| 96 | `criminal-procedure-law-2018-a35-p1-root-93` | a35-p1-root-93 | corrected | duty | 人民法院、人民检察院和公安机关 | 通知法律援助机构指派律师为其提供辩护 | 0 | high | 盲聋哑或特定精神病人且无委托辩护人时三机关应通知法援；原条件混入义务主体，stage=service 改为 pre_decision。 |
+| 97 | `criminal-procedure-law-2018-a35-p2-root-94` | a35-p2-root-94 | corrected | duty | 人民法院、人民检察院和公安机关 | 通知法律援助机构指派律师为其提供辩护 | 0 | high | 可能判处无期、死刑且无委托辩护人时三机关应通知法援；原条件混入义务主体，stage=service 改为 pre_decision。 |
+| 98 | `criminal-procedure-law-2018-a36-p0-root-95` | a36-p0-root-95 | corrected | permission | 法律援助机构 | 在人民法院、看守所等场所派驻值班律师 | 0 | high | 第三十六条前句是法律援助机构的派驻权限；原 actor=法律错误，stage=general 可保留。 |
+| 99 | `criminal-procedure-law-2018-a36-p0-root-96` | a36-p0-root-96 | corrected | duty | 值班律师 | 为犯罪嫌疑人、被告人提供法律咨询、程序选择建议、申请变更强制措施、对案件处理提出意见等法律帮助 | 0 | high | 满足无委托辩护人且法援未指派律师两项条件时，由值班律师提供法律帮助；原 actor=法律错误，条件不应重复整句。 |
+| 100 | `criminal-procedure-law-2018-a36-p1-root-97` | a36-p1-root-97 | corrected | duty | 人民法院、人民检察院、看守所 | 告知犯罪嫌疑人、被告人有权约见值班律师并为约见提供便利 | 0 | high | 第三十六条第二款义务主体包括人民法院、人民检察院和看守所；原 actor 遗漏看守所，条件错抄上一款，动作缺“提供便利”。 |
 
 ## 八、与两份历史缺陷报告的交叉核对
 

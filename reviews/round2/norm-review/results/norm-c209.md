@@ -33,19 +33,20 @@
 | modality | 9 |
 | actor_role | 73 |
 | action_key | 62 |
-| stage | 61 |
+| stage | 45 |
 | conditions | 76 |
 | exceptions | 20 |
 | time_scope | 3 |
 | consequence | 47 |
 | priority | 5 |
 | inherited_from | 51 |
+| quote | 11 |
 
 ## 三、主要缺陷与处理
 
 ### 3.1 列举违法情形误升格为独立规范（21条）
 
-第九条5项、第十二条4项、第十三条3项、第十四条4项、第十六条5项，均为“有下列行为之一……处罚”结构中的择一触发情形。它们不独立承担义务或处罚模态，原实例又把“国家/政府/人员”等误作主体。本轮拒绝其独立实例身份，并将各项原文逐项写入相应处罚主干的 `corrected_applicability.conditions`，scope 指向各项原 span。
+第九条5项、第十二条4项、第十三条3项、第十四条4项、第十六条5项，均为“有下列行为之一……处罚”结构中的择一触发情形。它们不独立承担义务或处罚模态，原实例又把“国家/政府/人员”等误作主体。本轮拒绝其独立实例身份，并将各项原文合并为相应处罚主干的一条“有下列行为之一”择一条件，避免把本应择一适用的情形误读为累积条件；拒绝项的 `corrected_inherited_from` 保留各项合并来源。
 
 ### 3.2 主体错绑与复合主体遗漏
 
@@ -76,8 +77,8 @@
 
 ### 3.6 quote 与 table
 
-- 100/100 原 quote 均为逐字连续引文，无需 `corrected_quote`；本报告所有 `corrected_quote=null`。
-- 合并列举情形时没有扩展单一 quote 去覆盖中间其他制裁分句，而是通过 conditions 的各项 scope 保留可追溯性，避免 quote 重叠。
+- 100/100 原 quote 均为逐字连续引文；其中 11 条因同句拆分而收窄 `corrected_quote` 到各自义务/权限分句（root-133/134、138—142、144/145、149/150），其余为 null。
+- 合并列举情形时没有扩展单一 quote 去覆盖中间其他制裁分句，而是通过 conditions 的完整择一文本和拒绝项的继承目标保留可追溯性，避免 quote 重叠。
 - 全部 `region=main`、`table={}`，无表格或附件元数据修正。
 
 ## 四、拆分与合并建议
@@ -125,8 +126,8 @@
 |---:|---|---:|---|---|---|
 | 1 | `a8-p0-root-66` | 8 | corrected | high | 第八条加重处分档。actor_role 应由泛称“人员”改为直接负责的主管人员和其他直接责任人员；conditions 不得依次串联责令改正、单位警告、记大过等前档后果，只保留违法触发行为和“情节较重”。stage 保持 general。 |
 | 2 | `a8-p0-root-67` | 8 | corrected | high | 第八条严重处分档。actor_role 应具体化；conditions 应删除前档处罚结果，不得把“情节较重”作为“情节严重”的累积条件。本档不继承 root-66，避免把加重档错误串联。 |
-| 3 | `a9-p0-root-68` | 9 | corrected | high | 第九条处罚主干。actor_role 应为单位和个人，不能仅取个人；action_key 去除条号并保留完整处理动作；conditions 将五项列举违法行为逐项并入并保留各自 span；stage 由 execution 归为一般责任 general。 |
-| 4 | `a9-p0-root-69` | 9 | corrected | medium | 第九条第二句同时规定单位警告和公务员人员记大过，主体不能仅为“人员”。本行完整承载复合制裁，conditions 继承五项违法行为并保留公务员身份条件；工程上宜将单位处罚与人员处分拆成两条。 |
+| 3 | `a9-p0-root-68` | 9 | corrected | high | 第九条处罚主干。actor_role 应为单位和个人，不能仅取个人；action_key 去除条号并保留完整处理动作；conditions 将五项列举违法行为合并为完整择一条件，避免误读为累积条件；stage 由 execution 归为一般责任 general。 |
+| 4 | `a9-p0-root-69` | 9 | corrected | medium | 第九条第二句同时规定单位警告和公务员人员记大过，主体不能仅为“人员”。本行完整承载复合制裁；公务员身份条件保留在人员处分动作/后果中，不设为整条规范前提，以免误使单位警告也以人员具有公务员身份为条件。工程上宜将单位处罚与人员处分拆成两条。 |
 | 5 | `a9-p0-root-70` | 9 | corrected | high | 第九条情节较重处分档。actor_role 应补公务员身份；conditions 只保留违法行为、身份和情节较重，不得把单位警告、记大过及本档后果全部当前置条件；继承 root-68 的违法清单。 |
 | 6 | `a9-p0-root-71` | 9 | corrected | high | 第九条情节严重处分档。actor_role 应补公务员身份；conditions 不得串联“情节较重”或前档处分，严重档直接以违法清单、身份和情节严重为适用条件；继承 root-68。 |
 | 7 | `a9-p1-一-72` | 9 | rejected | high | “截留、挪用国家建设资金”是第九条处罚主干项下的择一违法情形，不是独立规范；原 modality=other、actor_role=国家 均误。应并入 a9-p0-root-68 及 root-69—71 的 conditions，本实例拒绝独立成例。 |
@@ -190,24 +191,24 @@
 | 65 | `a18-p0-root-130` | 18 | corrected | high | 第十八条情节严重开除档。actor_role 应为公务员身份的责任人员；conditions 应保留会计违法、身份和情节严重，不得把情节较重作为累积条件；继承 root-127。 |
 | 66 | `a19-p0-root-131` | 19 | corrected | high | 第十九条是行政性收费特别法转介规则，不是实体 penalty。actor_role 不能是法律，应为有关部门；action_key 去条号并仅保留处理处罚处分动作；conditions 与 exceptions 分离，priority=exception。 |
 | 67 | `a20-p0-root-132` | 20 | corrected | high | 第二十条刑事责任主体是单位和个人，不能仅取个人；action_key 去条号；conditions 应拆分违法行为和构成犯罪两项，不能重复整句刑事责任；stage 保持 general。 |
-| 68 | `a21-p0-root-133` | 21 | corrected | high | 第二十一条配合调查义务的主体是被调查、检查的单位和个人，不是财政部门。action_key 正确但 actor_role 错绑；conditions 只保留调查检查场景，stage=investigation 正确。 |
-| 69 | `a21-p0-root-134` | 21 | corrected | high | 第二十一条禁止拒绝、阻挠、拖延的主体是被调查、检查的单位和个人，不是财政部门；禁止动作与 root-133 的配合义务可并列保留，conditions 只保留调查检查场景。 |
-| 70 | `a21-p1-root-135` | 21 | corrected | high | 第二十一条第二款“违反前款规定的，责令限期改正”是以被调查、检查的单位和个人为规制对象的改正命令，不是财政部门自身义务。conditions 应明确违反前款，并继承 root-133/134。 |
+| 68 | `a21-p0-root-133` | 21 | corrected | high | 第二十一条配合调查义务的主体是被调查、检查的单位和个人，不是财政部门。action_key 正确但 actor_role 错绑；conditions 只保留调查检查场景，stage=investigation 正确。quote 收窄到配合义务分句，与 root-134 的禁止分句分开。 |
+| 69 | `a21-p0-root-134` | 21 | corrected | high | 第二十一条禁止拒绝、阻挠、拖延的主体是被调查、检查的单位和个人，不是财政部门；禁止动作与 root-133 的配合义务可并列保留，conditions 只保留调查检查场景。quote 收窄到禁止分句。 |
+| 70 | `a21-p1-root-135` | 21 | corrected | high | 第二十一条第二款“违反前款规定的，责令限期改正”是调查检查机关对违反前款者的改正命令，义务主体应为财政部门、审计机关、监察机关，不能仅写财政部门。conditions 应明确违反前款，并继承 root-133/134。 |
 | 71 | `a21-p1-root-136` | 21 | corrected | high | 第二十一条逾期不改正处分档。actor_role 应补公务员身份；conditions 应保留违反前款、责令限期改正和逾期不改正，不得重复本档处分结果；继承 root-135。 |
 | 72 | `a21-p1-root-137` | 21 | corrected | high | 第二十一条情节严重处分档。actor_role 应补公务员身份；conditions 应保留违反前款、逾期不改正和情节严重，不得把警告、记过、记大过作为累积条件；继承 root-135 而非 root-136。 |
-| 73 | `a22-p0-root-138` | 22 | corrected | high | 第二十二条查询业务往来单位情况的权限主体是财政部门、审计机关、监察机关三者，不能仅写财政部门；action_key 正确；conditions 保留调查检查及负责人批准，stage=investigation 正确。 |
-| 74 | `a22-p0-root-139` | 22 | corrected | high | 第二十二条查询存款权限主体应为三机关全称；action_key 尾部混入“有关单位和金融机构”，应删除，因为它们是配合义务主体而非查询动作对象；继承 root-138 的共同批准语境。 |
-| 75 | `a22-p0-root-140` | 22 | corrected | high | 第二十二条配合义务主体是有关单位和金融机构，不是财政部门。action_key=配合 过泛，应补“予以配合”；conditions 应指向经批准的查询行为；继承 root-138/139。 |
-| 76 | `a22-p1-root-141` | 22 | corrected | high | 第二十二条“执法人员不得少于2人”是调查检查人数禁止。actor_role=执法人员 正确，但 action_key 仅“少于2人”是阈值残片，应补禁止行为；conditions 去除尾部主体，仅保留调查检查场景。 |
-| 77 | `a22-p1-root-142` | 22 | corrected | high | 第二十二条出示证件义务主体、动作和 investigation 阶段均正确；conditions 末尾“执法人员”是主体残留，应仅保留调查检查场景；继承 root-141 的同款程序语境。 |
+| 73 | `a22-p0-root-138` | 22 | corrected | high | 第二十二条查询业务往来单位情况的权限主体是财政部门、审计机关、监察机关三者，不能仅写财政部门；action_key 正确；conditions 保留调查检查及负责人批准，stage=investigation 正确。quote 收窄到本项查询权限。 |
+| 74 | `a22-p0-root-139` | 22 | corrected | high | 第二十二条查询存款权限主体应为三机关全称；action_key 尾部混入“有关单位和金融机构”，应删除，因为它们是配合义务主体而非查询动作对象；继承 root-138 的共同批准语境。quote 收窄到存款查询权限。 |
+| 75 | `a22-p0-root-140` | 22 | corrected | high | 第二十二条配合义务主体是有关单位和金融机构，不是财政部门。action_key=配合 过泛，应补“予以配合”；conditions 应指向经批准的查询行为；继承 root-138/139。quote 收窄到配合义务。 |
+| 76 | `a22-p1-root-141` | 22 | corrected | high | 第二十二条“执法人员不得少于2人”是调查检查人数禁止。actor_role=执法人员 正确，但 action_key 仅“少于2人”是阈值残片，应补禁止行为；conditions 去除尾部主体，仅保留调查检查场景。quote 收窄到人数禁止。 |
+| 77 | `a22-p1-root-142` | 22 | corrected | high | 第二十二条出示证件义务主体、动作和 investigation 阶段均正确；conditions 末尾“执法人员”是主体残留，应仅保留调查检查场景；继承 root-141 的同款程序语境。quote 收窄到出示证件义务。 |
 | 78 | `a22-p1-root-143` | 22 | corrected | medium | 第二十二条查询存款时持有通知书和保密义务主体是执法人员。conditions 不能截断为“查询存款时，还”；stage 应由 service 改为 investigation。一个输入实例含两项义务，本行完整承载，工程上宜拆为“持有通知书”和“保密”两条。 |
-| 79 | `a23-p0-root-144` | 23 | corrected | high | 第二十三条先行登记保存权限主体应为三机关全称；conditions 已基本完整。time_scope=7日 不应挂在登记保存权限上，七日是后续处理决定期限，应清空；stage=investigation 正确。 |
-| 80 | `a23-p0-root-145` | 23 | corrected | high | 第二十三条七日内处理决定义务主体应为三机关全称；conditions 应明确已经先行登记保存证据，而非只重复风险与批准；time_scope=7日 正确；继承 root-144。 |
+| 79 | `a23-p0-root-144` | 23 | corrected | high | 第二十三条先行登记保存权限主体应为三机关全称；conditions 已基本完整。time_scope=7日 不应挂在登记保存权限上，七日是后续处理决定期限，应清空；stage=investigation 正确。quote 收窄到登记保存权限。 |
+| 80 | `a23-p0-root-145` | 23 | corrected | high | 第二十三条七日内处理决定义务主体应为三机关全称；conditions 应明确已经先行登记保存证据，而非只重复风险与批准；time_scope=7日 正确；继承 root-144。quote 收窄到七日处理决定义务。 |
 | 81 | `a23-p0-root-146` | 23 | corrected | high | 第二十三条禁止销毁、转移证据的主体应完整包含当事人或者有关人员；conditions 应明确“在此期间”指先行登记保存期间，time_scope 同步记录；继承 root-144/145。 |
 | 82 | `a24-p0-root-147` | 24 | corrected | high | 第二十四条责令停止正在进行财政违法行为的义务主体是财政部门和审计机关，不能仅写财政部门；action_key 应补“责令停止”的对象语义，conditions 保留正在进行违法行为，stage=investigation 正确。 |
 | 83 | `a24-p0-root-148` | 24 | corrected | medium | 第二十四条财政部门暂停拨款权限正确，但 action_key 混入“已经拨付的，责令其暂停使用”，应把后者作为条件性后果分离；conditions 不能只截取“拒不执行的，财政部门”；stage 应由 execution 归 investigation。本行完整承载，工程上宜拆权限与暂停使用命令。 |
-| 84 | `a24-p0-root-149` | 24 | corrected | medium | 第二十四条审计机关通知暂停拨款权限的 actor_role 不能是财政部门；action_key 尾部混入“财政部门和其他有关主管部门”，应删除。已经拨付的暂停使用作为条件性后果分离；stage 归 investigation，继承 root-147。 |
-| 85 | `a24-p0-root-150` | 24 | corrected | high | 第二十四条结果告知义务主体是财政部门和其他有关主管部门，不能仅写财政部门；conditions 应明确因审计机关通知暂停拨款或者暂停使用而产生；stage 归调查反馈 investigation，不再用 pre_decision；继承 root-149。 |
+| 84 | `a24-p0-root-149` | 24 | corrected | medium | 第二十四条审计机关通知暂停拨款权限的 actor_role 不能是财政部门；action_key 尾部混入“财政部门和其他有关主管部门”，应删除。已经拨付的暂停使用作为条件性后果分离；stage 归 investigation，继承 root-147。quote 收窄到审计机关权限及暂停使用命令，不覆盖 root-150 的告知义务。 |
+| 85 | `a24-p0-root-150` | 24 | corrected | high | 第二十四条结果告知义务主体是财政部门和其他有关主管部门，不能仅写财政部门；conditions 应明确因审计机关通知暂停拨款或者暂停使用而产生；stage 归调查反馈 investigation，不再用 pre_decision；继承 root-149。quote 收窄到结果告知义务。 |
 | 86 | `a25-p0-root-151` | 25 | corrected | medium | 第二十五条到期无法退还的违法所得的收缴义务。条文未明示义务主体，保留未标明，不臆断为财政部门；action_key 正确；conditions 完整；stage 应由 general 改为 execution，time_scope 补限期退还期满后。 |
 | 87 | `a26-p0-root-152` | 26 | corrected | high | 第二十六条公告权限主体应为财政部门、审计机关、监察机关三者，不能仅写财政部门；conditions 原为空，应补单位和个人有本条例所列财政违法行为；stage 保持 general。 |
 | 88 | `a27-p0-root-153` | 27 | corrected | medium | 第二十七条撤销荣誉称号并收回奖励的义务。条文未明示撤销、收回机关，actor_role 不应臆断为个人，保留未标明；action_key 正确；conditions 已完整；stage 保持 general。 |

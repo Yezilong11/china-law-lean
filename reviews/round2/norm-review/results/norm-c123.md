@@ -20,7 +20,7 @@
 | needs_legal_review | 0 | 0% |
 | **合计** | **100** | **100%** |
 
-置信度：**high 85**，**medium 15**，**low 0**。
+置信度：**high 84**，**medium 16**，**low 0**。
 
 本片没有 `confirmed_correct`：每个保留实例至少在 modality、actor_role、action_key、stage、conditions、time_scope 或 inherited_from 之一存在实质问题；**并非引文错误**。没有 `rejected`：100 条均具有独立或可关联的规范价值，包括第八项加重情形、告诉才处理条件和特别法适用规则。没有 `needs_legal_review`：实体法含义均可由现行条文确定，medium 仅表示省略主体、复合主体或程序阶段的建模口径。
 
@@ -82,8 +82,8 @@
 | # | norm_id | 裁决 | 模态/主体/阶段 | 置信度 | 关键复核结论 |
 |---:|---|---|---|---|---|
 | 1 | `criminal-law-2020-a241-p4-root-884` | corrected | procedure / 收买被拐卖的妇女、儿童又出卖的人 / general | medium | 第241条第五款是收买后出卖的转化定罪规则；procedure可保留，但原actor=未标明、action_key整句、conditions重复全句，且错误继承第四款数罪并罚实例。应清除该继承，主体为收买并出卖者，引文准确。 |
-| 2 | `criminal-law-2020-a241-p5-root-885` | corrected | permission / 收买被拐卖的妇女、儿童的人 / general | medium | 第241条第六款前段permission和动作从轻处罚正确；原conditions遗漏收买行为，主体应具体化，且不应继承第五款转化定罪实例。基础收买规范root-880才是有意义的继承来源。 |
-| 3 | `criminal-law-2020-a241-p5-root-886` | corrected | permission / 收买被拐卖的妇女、儿童的人 / general | medium | 第241条第六款后段与前段是按被买儿童/妇女区分的平行从宽权限，必须保留拆分；原actor泛为未标明、conditions遗漏收买行为，并错误串联root-885，应改继承基础收买规范root-880。 |
+| 2 | `criminal-law-2020-a241-p5-root-885` | corrected | permission / 人民法院 / general | medium | 第241条第六款前段permission和动作从轻处罚正确；从轻处罚的动作主体是刑罚裁量机关，收买人是适用对象。原conditions遗漏收买行为，且不应继承第五款转化定罪实例；基础收买规范root-880才是有意义的继承来源。 |
+| 3 | `criminal-law-2020-a241-p5-root-886` | corrected | permission / 人民法院 / general | medium | 第241条第六款后段与前段是按被买儿童/妇女区分的平行从宽权限，必须保留拆分；从轻/减轻处罚的主体为刑罚裁量机关，收买人是适用对象。原conditions遗漏收买行为，并错误串联root-885，应改继承基础收买规范root-880。 |
 | 4 | `criminal-law-2020-a242-p0-root-887` | corrected | procedure / 以暴力、威胁方法阻碍解救的人 / general | high | 第242条第一款是阻碍解救罪的定罪指引；原actor=国家把国家利益/对象当主体，action_key残留条号且conditions重复全句。主体应为阻碍解救行为人，阶段为一般刑事定罪，quote准确。 |
 | 5 | `criminal-law-2020-a242-p1-root-888` | corrected | penalty / 聚众阻碍解救的首要分子 / general | high | 第242条第二款前段直接设置法定刑，modality应由other改为penalty；actor应为聚众阻碍的首要分子而非国家，action_key去整句并补足行为对象，conditions无需重复全句。 |
 | 6 | `criminal-law-2020-a242-p1-root-889` | corrected | procedure / 聚众阻碍解救的其他参与者 / general | high | 第242条第二款后段的other participants是承接前款的首要分子规则；原action_key首字被截为他参与者、actor=国家错误、conditions重复全句且遗漏继承。应继承root-888并保留其他参与者身份条件。 |
@@ -94,10 +94,10 @@
 | 11 | `criminal-law-2020-a244-p0-root-894` | corrected | penalty / 强迫他人劳动的人 / general | high | 第244条第一款前段为强迫劳动罪基本刑，other应改penalty；原actor=未标明、action_key含条号和全句、conditions重复。应把强制方法保留在行为键，法定刑移入consequence。 |
 | 12 | `criminal-law-2020-a244-p0-root-895` | corrected | penalty / 强迫他人劳动的人 / general | high | 第244条第一款后段是情节严重加重刑；原actor未标明、动作和条件均为整句。应继承root-894的强迫劳动行为，仅另列情节严重和加重法定刑。 |
 | 13 | `criminal-law-2020-a244-p1-root-896` | corrected | procedure / 协助强迫他人劳动的人 / general | high | 第244条第二款是协助强迫劳动罪的准用处罚规则；原actor=人员过泛、action_key整句、conditions重复且遗漏前款行为。应补明知条件并继承root-894。 |
-| 14 | `criminal-law-2020-a244-p2-root-897` | corrected | penalty / 单位及其直接负责的主管人员和其他直接责任人员 / general | medium | 第244条第三款同时规定单位罚金与责任人员处罚，procedure/人员不能承载双主体；本行以复合actor和penalty完整保留，条件为单位犯前两款罪，并继承两条实体罪规则。工程上宜再拆单位与个人两例。 |
+| 14 | `criminal-law-2020-a244-p2-root-897` | corrected | penalty / 单位及其直接负责的主管人员和其他直接责任人员 / general | medium | 第244条第三款同时规定单位罚金与责任人员处罚，procedure/人员不能承载双主体；本行以复合actor和penalty完整保留，条件为单位犯前两款罪，并继承强迫劳动基本/加重及协助规则。工程上宜再拆单位与个人两例。 |
 | 15 | `criminal-law-2020-a244之一-p0-root-898` | corrected | penalty / 雇用未成年人从事危重劳动的直接责任人员 / general | high | 第244条之一第一款前段直接规定雇用童工危重劳动罪，other应改penalty；原actor=人员虽接近但应落到直接责任人员，action_key含条号、conditions重复全句。违法前提与情节严重应单列。 |
 | 16 | `criminal-law-2020-a244之一-p0-root-899` | corrected | penalty / 雇用未成年人从事危重劳动的直接责任人员 / general | high | 第244条之一第一款后段是情节特别严重加重刑；原actor=人员、action_key整句且遗漏基础雇用行为。应继承root-898并完整保留未满十六周岁、前款劳动类型和特别严重条件。 |
-| 17 | `criminal-law-2020-a244之一-p1-root-900` | corrected | procedure / 实施前款雇用行为并造成事故的人 / general | high | 第244条之一第二款是数罪并罚规则；原actor=人员、action_key整句且conditions重复。应继承root-898，并把前款行为、事故、其他犯罪三项累积条件拆开。 |
+| 17 | `criminal-law-2020-a244之一-p1-root-900` | corrected | procedure / 实施前款雇用行为并造成事故的人 / general | high | 第244条之一第二款是数罪并罚规则；原actor=人员、action_key整句且conditions重复。应继承前款基本/加重规则root-898/899，并把前款行为、事故、其他犯罪三项累积条件拆开。 |
 | 18 | `criminal-law-2020-a245-p0-root-901` | corrected | penalty / 非法搜查他人身体、住宅或者非法侵入他人住宅的人 / general | high | 第245条第一款是非法搜查住宅/非法侵入住宅罪基本刑，other应改penalty；原actor=未标明、action_key含条号、conditions重复全句。两个择一行为保留在同一行为键，法定刑单列。 |
 | 19 | `criminal-law-2020-a245-p1-root-902` | corrected | penalty / 犯非法搜查、非法侵入住宅罪的司法工作人员 / general | high | 第245条第二款是司法工作人员滥用职权的身份加重，other应改penalty；原actor=工作人员遗漏司法限定，action_key整句且未继承前款罪，应改继承root-901。 |
 | 20 | `criminal-law-2020-a246-p0-root-903` | corrected | penalty / 公然侮辱他人或者诽谤他人的人 / general | high | 第246条第一款是侮辱、诽谤罪基本刑，other应改penalty；原actor=未标明、action_key含条号且conditions重复全句。暴力/其他方法与公然侮辱、捏造诽谤均应保留，情节严重单列。 |
@@ -114,13 +114,13 @@
 | 31 | `criminal-law-2020-a250-p0-root-914` | corrected | penalty / 直接责任人员 / general | high | 第250条主体明定为直接责任人员，other应改penalty；原actor=人员不够精确，action_key含条号且conditions重复。刊载行为、情节恶劣与严重后果应分层，两个情节要件为累积关系。 |
 | 32 | `criminal-law-2020-a251-p0-root-915` | corrected | penalty / 国家机关工作人员 / general | high | 第251条actor=国家应改为国家机关工作人员，other应改penalty；action_key去条号，conditions只保留情节严重，两个并列违法行为保留在行为键。 |
 | 33 | `criminal-law-2020-a252-p0-root-916` | corrected | penalty / 隐匿、毁弃或者非法开拆他人信件的人 / general | high | 第252条actor=公民是受保护对象而非行为人，other应改penalty；原action_key含条号、conditions重复。应补行为主体并保留通信自由受侵害和情节严重两项条件。 |
-| 34 | `criminal-law-2020-a253-p0-root-917` | corrected | penalty / 邮政工作人员 / general | high | 第253条第一款是邮政工作人员侵犯通信自由罪，other应改penalty；原actor=工作人员应精确为邮政工作人员，action_key含条号且conditions重复，consequence遗漏处字。 |
+| 34 | `criminal-law-2020-a253-p0-root-917` | corrected | penalty / 邮政工作人员 / general | high | 第253条第一款是邮政工作人员侵犯通信自由罪，other应改penalty；原actor=工作人员应精确为邮政工作人员，action_key含条号且conditions重复，consequence为空。 |
 | 35 | `criminal-law-2020-a253-p1-root-918` | corrected | procedure / 邮政工作人员 / general | high | 第253条第二款是窃取财物的转化定罪从重规则；原actor=工作人员不精确、action_key整句且conditions重复，遗漏前款罪继承。应继承root-917并保留犯前款罪条件。 |
 | 36 | `criminal-law-2020-a253之一-p0-root-919` | corrected | penalty / 出售或者提供公民个人信息的人 / general | high | 第253条之一第一款前段是侵犯公民个人信息罪基本刑，other应改penalty；原actor=国家把规范来源当主体，action_key含条号且conditions重复。违反国家有关规定与情节严重应为条件。 |
 | 37 | `criminal-law-2020-a253之一-p0-root-920` | corrected | penalty / 出售或者提供公民个人信息的人 / general | high | 第253条之一第一款后段是特别严重加重刑；原actor=国家错误、action_key整句且遗漏基础出售/提供行为。应继承root-919并保留特别严重条件。 |
 | 38 | `criminal-law-2020-a253之一-p1-root-921` | corrected | procedure / 在履行职责或者提供服务过程中获得公民个人信息的人 / general | high | 第253条之一第二款是履职/服务过程中获得个人信息后出售或提供的从重规则；原actor=国家错误、stage=execution误由履行职责触发、action_key整句且conditions重复。应改general并继承root-919。 |
 | 39 | `criminal-law-2020-a253之一-p2-root-922` | corrected | procedure / 非法获取公民个人信息的人 / general | high | 第253条之一第三款是非法获取个人信息的准用处罚规则；原actor=公民过泛、stage=execution错误、action_key整句且conditions重复。应改general并继承第一款root-919。 |
-| 40 | `criminal-law-2020-a253之一-p3-root-923` | corrected | penalty / 单位及其直接负责的主管人员和其他直接责任人员 / general | medium | 第253条之一第四款同时规定单位罚金与责任人员处罚，procedure/人员不能承载双主体；本行以复合actor和penalty保留，条件为单位犯前三款罪，并继承三个实体行为规则。工程上宜拆单位与个人两例。 |
+| 40 | `criminal-law-2020-a253之一-p3-root-923` | corrected | penalty / 单位及其直接负责的主管人员和其他直接责任人员 / general | medium | 第253条之一第四款同时规定单位罚金与责任人员处罚，procedure/人员不能承载双主体；本行以复合actor和penalty保留，条件为单位犯前三款罪，并继承第一款基本/加重、第二款和第三款规则。工程上宜拆单位与个人两例。 |
 | 41 | `criminal-law-2020-a254-p0-root-924` | corrected | penalty / 国家机关工作人员 / general | high | 第254条前段是报复陷害罪基本刑，other应改penalty；原actor=国家应改为国家机关工作人员，action_key含条号且conditions重复。报复对象清单必须完整保留。 |
 | 42 | `criminal-law-2020-a254-p0-root-925` | corrected | penalty / 国家机关工作人员 / general | high | 第254条后段是情节严重加重刑；原actor=国家错误、action_key整句且遗漏基础报复陷害行为。应继承root-924并保留情节严重。 |
 | 43 | `criminal-law-2020-a255-p0-root-926` | corrected | penalty / 公司、企业、事业单位、机关、团体的领导人 / general | high | 第255条actor=公司只是单位类型之一，other应改penalty；原stage=execution由履行职责误触发，action_key含条号且conditions重复。主体应为各单位领导人，阶段回归general。 |
@@ -145,14 +145,14 @@
 | 62 | `criminal-law-2020-a262之二-p0-root-945` | corrected | penalty / 组织未成年人实施违反治安管理活动的人 / general | high | 第262条之二后段是情节严重加重刑；原actor=组织错误、action_key整句且遗漏基础组织行为。应继承root-944并保留情节严重。 |
 | 63 | `criminal-law-2020-a263-p0-root-946` | corrected | penalty / 抢劫人 / general | high | 第263条第一款前段是抢劫罪基本刑，other应改penalty；原actor=未标明、action_key含条号且conditions重复。应补抢劫人，分离手段、行为与法定刑。 |
 | 64 | `criminal-law-2020-a263-p0-root-947` | corrected | penalty / 抢劫人 / general | medium | 第263条第一款后段是加重抢劫的法定刑主干，penalty可保留但stage=execution应改general；原actor未标明、action_key整句且conditions仅有有下列情形之一。本行完整纳入八项择一情形，并继承基本抢劫罪root-946；八项另保留为可关联子规则。 |
-| 65 | `criminal-law-2020-a263-p1-一-948` | corrected | penalty / 抢劫人 / general | high | 第263条第二款第（一）项是独立加重情形，other应改penalty，stage=execution应改general；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
-| 66 | `criminal-law-2020-a263-p2-二-949` | corrected | penalty / 抢劫人 / general | high | 第263条第二款第（二）项是独立加重情形，other应改penalty，stage=execution应改general；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
-| 67 | `criminal-law-2020-a263-p3-三-950` | corrected | penalty / 抢劫人 / general | high | 第263条第二款第（三）项是独立加重情形，other应改penalty，stage=execution应改general；原actor=银行是抢劫对象而非主体，必须清除；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
-| 68 | `criminal-law-2020-a263-p4-四-951` | corrected | penalty / 抢劫人 / general | high | 第263条第二款第（四）项是独立加重情形，other应改penalty，stage=execution应改general；原actor=银行沿用错误对象主体，必须清除；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
-| 69 | `criminal-law-2020-a263-p5-五-952` | corrected | penalty / 抢劫人 / general | high | 第263条第二款第（五）项是独立加重情形，other应改penalty，stage=execution应改general；原actor=银行沿用错误对象主体，必须清除；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
-| 70 | `criminal-law-2020-a263-p6-六-953` | corrected | penalty / 抢劫人 / general | high | 第263条第二款第（六）项是独立加重情形，other应改penalty，stage=execution应改general；原actor=人员把冒充/持枪/物资对象当主体，必须清除；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
-| 71 | `criminal-law-2020-a263-p7-七-954` | corrected | penalty / 抢劫人 / general | high | 第263条第二款第（七）项是独立加重情形，other应改penalty，stage=execution应改general；原actor=人员把冒充/持枪/物资对象当主体，必须清除；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
-| 72 | `criminal-law-2020-a263-p8-八-955` | corrected | penalty / 抢劫人 / general | high | 第263条第二款第（八）项是独立加重情形，other应改penalty，stage=execution应改general；原actor=人员把冒充/持枪/物资对象当主体，必须清除；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
+| 65 | `criminal-law-2020-a263-p1-一-948` | corrected | penalty / 抢劫人 / general | high | 第263条列举的第（一）项是独立加重情形，other应改penalty，stage=execution应改general；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
+| 66 | `criminal-law-2020-a263-p2-二-949` | corrected | penalty / 抢劫人 / general | high | 第263条列举的第（二）项是独立加重情形，other应改penalty，stage=execution应改general；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
+| 67 | `criminal-law-2020-a263-p3-三-950` | corrected | penalty / 抢劫人 / general | high | 第263条列举的第（三）项是独立加重情形，other应改penalty，stage=execution应改general；原actor=银行是抢劫对象而非主体，必须清除；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
+| 68 | `criminal-law-2020-a263-p4-四-951` | corrected | penalty / 抢劫人 / general | high | 第263条列举的第（四）项是独立加重情形，other应改penalty，stage=execution应改general；原actor=银行沿用错误对象主体，必须清除；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
+| 69 | `criminal-law-2020-a263-p5-五-952` | corrected | penalty / 抢劫人 / general | high | 第263条列举的第（五）项是独立加重情形，other应改penalty，stage=execution应改general；原actor=银行沿用错误对象主体，必须清除；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
+| 70 | `criminal-law-2020-a263-p6-六-953` | corrected | penalty / 抢劫人 / general | high | 第263条列举的第（六）项是独立加重情形，other应改penalty，stage=execution应改general；原actor=人员把冒充/持枪/物资对象当主体，必须清除；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
+| 71 | `criminal-law-2020-a263-p7-七-954` | corrected | penalty / 抢劫人 / general | high | 第263条列举的第（七）项是独立加重情形，other应改penalty，stage=execution应改general；原actor=人员把冒充/持枪/物资对象当主体，必须清除；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
+| 72 | `criminal-law-2020-a263-p8-八-955` | corrected | penalty / 抢劫人 / general | high | 第263条列举的第（八）项是独立加重情形，other应改penalty，stage=execution应改general；原actor=人员把冒充/持枪/物资对象当主体，必须清除；action_key去序号，直接继承加重刑主干root-947而非串联前一平级分项。 |
 | 73 | `criminal-law-2020-a264-p0-root-956` | corrected | penalty / 盗窃人 / general | high | 第264条前段是盗窃罪基本刑，other应改penalty；原actor=未标明、action_key含条号且conditions重复。应补盗窃人，并把数额较大与五个并列特殊形态完整保留为择一条件。 |
 | 74 | `criminal-law-2020-a264-p0-root-957` | corrected | penalty / 盗窃人 / general | high | 第264条中段是盗窃罪加重刑；原actor=未标明、action_key整句且conditions重复。应继承root-956基础盗窃行为，并保留数额巨大/其他严重情节的择一关系。 |
 | 75 | `criminal-law-2020-a264-p0-root-958` | corrected | penalty / 盗窃人 / general | high | 第264条后段是盗窃罪最高档刑；原penalty可保留但stage=execution错误，actor未标明、action_key整句且conditions重复。应改general并直接继承基础盗窃罪root-956。 |
@@ -175,12 +175,12 @@
 | 92 | `criminal-law-2020-a271-p0-root-975` | corrected | penalty / 公司、企业或者其他单位的工作人员 / general | high | 第271条前段是职务侵占罪基本刑，other应改penalty；原actor=公司只是单位类型，action_key含条号且conditions重复。主体应为单位工作人员，职务便利与非法占有行为须保留。 |
 | 93 | `criminal-law-2020-a271-p0-root-976` | corrected | penalty / 公司、企业或者其他单位的工作人员 / general | high | 第271条中段是职务侵占罪加重刑；原actor=公司错误、action_key整句且遗漏基础职务侵占行为。应继承root-975并保留数额巨大。 |
 | 94 | `criminal-law-2020-a271-p0-root-977` | corrected | penalty / 公司、企业或者其他单位的工作人员 / general | high | 第271条后段是职务侵占罪最高档刑；原other应改penalty，actor=公司错误、action_key整句且遗漏基础行为。应直接继承root-975并保留数额特别巨大。 |
-| 95 | `criminal-law-2020-a271-p1-root-978` | corrected | procedure / 国有单位从事公务的人员或者受国有单位委派到非国有单位从事公务的人员 / general | high | 第271条第二款是国有单位公务人员/受派人员的贪污罪转化规则；原actor=公司错误、action_key整句且conditions重复。应明确两类公务人员主体，继承职务侵占基础行为root-975并指向第382、383条。 |
+| 95 | `criminal-law-2020-a271-p1-root-978` | corrected | procedure / 国有单位从事公务的人员或者受国有单位委派到非国有单位从事公务的人员 / general | high | 第271条第二款是国有单位公务人员/受派人员的贪污罪转化规则；原actor=公司错误、action_key整句且conditions重复。应明确两类公务人员主体，继承前款三档职务侵占规则root-975—977并指向第382、383条。 |
 | 96 | `criminal-law-2020-a272-p0-root-979` | corrected | penalty / 公司、企业或者其他单位的工作人员 / general | high | 第272条前段是挪用资金罪基本刑，other应改penalty；原actor=公司错误、action_key含条号且conditions重复。应补单位工作人员，并完整保留三个择一形态，尤其非法活动分支不受数额较大和三个月限制。 |
 | 97 | `criminal-law-2020-a272-p0-root-980` | corrected | penalty / 公司、企业或者其他单位的工作人员 / general | high | 第272条中段是挪用资金罪加重刑；原actor=公司错误、action_key整句且遗漏基础挪用行为。应继承root-979并保留数额巨大。 |
 | 98 | `criminal-law-2020-a272-p0-root-981` | corrected | penalty / 公司、企业或者其他单位的工作人员 / general | high | 第272条后段是挪用资金罪最高档刑；原other应改penalty，actor=公司错误、action_key整句且遗漏基础行为。应直接继承root-979并保留数额特别巨大。 |
-| 99 | `criminal-law-2020-a272-p1-root-982` | corrected | procedure / 国有单位从事公务的人员或者受国有单位委派到非国有单位从事公务的人员 / general | high | 第272条第二款是国有单位公务人员/受派人员挪用公款的转化规则；原actor=公司错误、action_key整句且conditions重复。应明确两类公务人员主体，继承root-979并指向第384条。 |
-| 100 | `criminal-law-2020-a272-p2-root-983` | corrected | permission / 挪用本单位资金的人 / general | high | 第272条第三款前段permission和从轻/减轻动作正确；原actor=公司错误、conditions虽接近但遗漏基础行为继承，time_scope为空且stage=general未反映提起公诉前的时间限定。本行补主体、继承root-979并把提起公诉前写入time_scope；后段犯罪较轻规则root-984不在本切片。 |
+| 99 | `criminal-law-2020-a272-p1-root-982` | corrected | procedure / 国有单位从事公务的人员或者受国有单位委派到非国有单位从事公务的人员 / general | high | 第272条第二款是国有单位公务人员/受派人员挪用公款的转化规则；原actor=公司错误、action_key整句且conditions重复。应明确两类公务人员主体，继承前款三档挪用资金规则root-979—981并指向第384条。 |
+| 100 | `criminal-law-2020-a272-p2-root-983` | corrected | permission / 人民法院 / general | medium | 第272条第三款前段permission和从轻/减轻动作正确；从轻/减轻处罚的主体是刑罚裁量机关，挪用人是适用对象。原actor=公司错误、conditions虽接近但遗漏基础行为继承，time_scope为空且stage=general未反映提起公诉前的时间限定。本行补主体、继承前款三档规则root-979—981并把提起公诉前写入time_scope；后段犯罪较轻规则root-984不在本切片。 |
 
 ## 八、校验与边界
 

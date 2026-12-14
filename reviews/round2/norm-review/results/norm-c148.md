@@ -13,25 +13,25 @@
 
 | verdict | 数量 |
 |---|---:|
-| confirmed_correct | 3 |
-| corrected | 97 |
+| confirmed_correct | 4 |
+| corrected | 96 |
 | rejected | 0 |
 | needs_legal_review | 0 |
 | **合计** | **100** |
 
-置信度：high **85**、medium **15**、low **0**。97条 corrected 均给出完整 corrected_template/applicability；3条 confirmed_correct 保持原实例；无 rejected、无 needs_legal_review。
+置信度：high **85**、medium **15**、low **0**。96条 corrected 均给出完整 corrected_template/applicability；4条 confirmed_correct 保持原实例；无 rejected、无 needs_legal_review。
 
-修正后模态分布（97条 corrected）：definition=4、duty=59、effect=1、penalty=2、permission=11、power=6、procedure=7、prohibition=6、right=1。
+修正后模态分布（96条 corrected）：definition=4、duty=57、effect=1、liability=2、permission=11、power=6、procedure=8、prohibition=6、right=1。
 
-修正后阶段分布（97条 corrected）：decision=33、execution=25、review=39。
+修正后阶段分布（96条 corrected）：decision=33、execution=19、general=5、review=39。
 
 | 字段 | 修正实例数 | 主要问题 |
 |---|---:|---|
-| modality | 33 | other/procedure/liability 等未精确表达义务、权限、权力、权利、效果或责任 |
+| modality | 31 | other/procedure/penalty 等未精确表达义务、权限、权力、权利、效果或责任 |
 | actor_role | 87 | 法律、个人、人员、人民检察院等泛称或错绑 |
 | action_key | 67 | 条号、项号、条件整句、连接词残尾或对象缺失 |
-| stage | 54 | 一般/服务/执行与二审裁判、复核、再审、死刑执行混用 |
-| conditions | 96 | “下列”占位、主体尾巴、跨句污染、条件截断或遗漏 |
+| stage | 48 | 一般/服务/执行与二审裁判、复核、再审、死刑执行混用 |
+| conditions | 95 | “下列”占位、主体尾巴、跨句污染、条件截断或遗漏 |
 | exceptions | 5 | 但书未入例外，或把整句义务误作自身例外 |
 | time_scope | 12 | 漏“以内/以后”，或把刑罚“二年”当作程序时限 |
 | priority | 5 | 独立禁止或原则/例外关系未标识 |
@@ -63,7 +63,7 @@
 1. **主体词典与上下文补足**：增加第二审人民法院、原审人民法院、执行机关、指挥执行的审判人员、在场书记员、上诉权人/抗诉权人等角色；第245、261、263条省略主体按明确同款/同段上下文补足。
 2. **动作清洗**：去条号、项号、尾部“也/都/的/才能执行”，拆分“参照…”“但是…”“除…以外”等连接结构。
 3. **条件与继承**：第238、253、259、262条列表项直接继承主干；第262条888/889按第一二项/第三项分别继承；清除第251、263条跨句条件污染。
-4. **模态与阶段**：核准/监督/强制措施决定配置用power，申诉与上诉抗诉用right/permission，终审与生效范围用effect/definition，刑责处分用penalty；二审裁判=decision，复核/再审=review，死刑与财物处理=execution，临场监督通知=service。
+4. **模态与阶段**：核准/监督/强制措施决定配置用power，申诉与上诉抗诉用right/permission，终审与生效范围用effect/definition，刑责处分用liability；二审裁判=decision，复核/再审=review，跨阶段财物保管=general，死刑执行与判决后财物处理=execution，临场监督通知=service。
 5. **期间与例外**：第243、258条期限补“以内”，第241条保留起算点；第248、259、261条“死刑缓期二年执行”的“二年”是刑罚种类，清出time_scope；第237、242、245、252、262条但书按实际例外关系归并。
 6. **责任粒度**：第245条833/834已分离违法行为条件与刑责/处分后果；不得把通用“追究刑事责任/给予处分”单独作为规则身份。
 
@@ -108,8 +108,8 @@
 | 24 | `criminal-procedure-law-2018-a243-p0-root-821` | 243 | corrected | duty | 第二审人民法院 | 报请最高人民法院批准延长审理期限 | medium | 原动作混入条件；恢复报请批准动作。省略主体按第243条二审法院上下文补足。 |
 | 25 | `criminal-procedure-law-2018-a243-p1-root-822` | 243 | corrected | procedure | 最高人民法院 | 决定受理的上诉、抗诉案件的审理期限 | high | 主体应为最高人民法院，动作只保留决定审理期限，条件删除整句自指。 |
 | 26 | `criminal-procedure-law-2018-a244-p0-root-823` | 244 | corrected | effect | 未标明 | 确定第二审的判决、裁定和最高人民法院的判决、裁定为终审 | high | 本条是终审法律效果，不是法院行为义务；去条号并以效果规范表达。 |
-| 27 | `criminal-procedure-law-2018-a245-p0-root-824` | 245 | corrected | duty | 公安机关、人民检察院和人民法院 | 妥善保管，以供核查，并制作清单，随案移送 | high | 主体正确，但条件重复主体且阶段过泛；条件只留涉案财物，阶段为财物执行处理。 |
-| 28 | `criminal-procedure-law-2018-a245-p0-root-825` | 245 | corrected | prohibition | 任何单位和个人 | 挪用或者自行处理 | high | 禁止主体漏“单位”；涉案财物条件继承root-824，阶段为执行处理。 |
+| 27 | `criminal-procedure-law-2018-a245-p0-root-824` | 245 | confirmed_correct | duty | 公安机关、人民检察院和人民法院 | 妥善保管，以供核查，并制作清单，随案移送 | high | 主体、模态、动作、条件与阶段均符合原文。 |
+| 28 | `criminal-procedure-law-2018-a245-p0-root-825` | 245 | corrected | prohibition | 任何单位和个人 | 挪用或者自行处理 | high | 禁止主体漏“单位”；涉案财物条件继承root-824，跨阶段保管禁止保留general。 |
 | 29 | `criminal-procedure-law-2018-a245-p0-root-826` | 245 | corrected | duty | 公安机关、人民检察院和人民法院 | 及时返还 | medium | 返还义务主体按同款前三机关上下文补足，不是个人；条件只留被害人合法财产。 |
 | 30 | `criminal-procedure-law-2018-a245-p0-root-827` | 245 | corrected | duty | 公安机关、人民检察院和人民法院 | 依照国家有关规定处理 | medium | 处理义务主体按同款前三机关上下文补足；条件去除“对”字并保留物品种类。 |
 | 31 | `criminal-procedure-law-2018-a245-p1-root-828` | 245 | corrected | duty | 公安机关、人民检察院和人民法院 | 将作为证据使用的实物随案移送 | medium | 移送主体按第245条上下文补足；动作去除“对不宜移送的”残尾。 |
@@ -117,14 +117,14 @@
 | 33 | `criminal-procedure-law-2018-a245-p2-root-830` | 245 | confirmed_correct | duty | 人民法院 | 对查封、扣押、冻结的财物及其孳息作出处理 | high | 主体、模态、动作、条件与阶段均符合原文。 |
 | 34 | `criminal-procedure-law-2018-a245-p3-root-831` | 245 | corrected | duty | 有关机关 | 根据判决对查封、扣押、冻结的财物及其孳息进行处理 | high | 条件尾部“有关机关”是主体而非条件；实际处理发生在判决生效后，阶段应为执行。 |
 | 35 | `criminal-procedure-law-2018-a245-p3-root-832` | 245 | corrected | duty | 有关机关 | 一律上缴国库 | high | “除依法返还被害人以外”须进入例外；动作只保留上缴国库，主体承前为有关机关。 |
-| 36 | `criminal-procedure-law-2018-a245-p4-root-833` | 245 | corrected | penalty | 司法工作人员 | 贪污、挪用或者私自处理查封、扣押、冻结的财物及其孳息 | high | 主体补“司法”；触发违法行为与刑责后果分离，通用后果不再充当唯一动作。 |
-| 37 | `criminal-procedure-law-2018-a245-p4-root-834` | 245 | corrected | penalty | 司法工作人员 | 贪污、挪用或者私自处理查封、扣押、冻结的财物及其孳息 | high | 处分主体是司法工作人员；恢复同段违法行为条件并新增“不构成犯罪”分支，去除错误刑责条件。 |
+| 36 | `criminal-procedure-law-2018-a245-p4-root-833` | 245 | corrected | liability | 司法工作人员 | 贪污、挪用或者私自处理查封、扣押、冻结的财物及其孳息 | high | 主体补“司法”；触发违法行为与刑责后果分离，通用后果不再充当唯一动作。 |
+| 37 | `criminal-procedure-law-2018-a245-p4-root-834` | 245 | corrected | liability | 司法工作人员 | 贪污、挪用或者私自处理查封、扣押、冻结的财物及其孳息 | high | 处分主体是司法工作人员；恢复同段违法行为条件并新增“不构成犯罪”分支，去除错误刑责条件。 |
 | 38 | `criminal-procedure-law-2018-a246-p0-root-835` | 246 | corrected | power | 最高人民法院 | 核准死刑 | high | “由最高人民法院核准”是核准权配置，不是泛化other；去条号并明确复核阶段。 |
 | 39 | `criminal-procedure-law-2018-a247-p0-root-836` | 247 | corrected | duty | 高级人民法院 | 复核后报请最高人民法院核准 | high | “应当由高级人民法院复核后”表明义务主体是高级人民法院；条件拆为案件类型与不上诉。 |
 | 40 | `criminal-procedure-law-2018-a247-p0-root-837` | 247 | corrected | permission | 高级人民法院 | 提审或者发回重新审判 | high | 主体明确为高级人民法院；条件去除主体尾巴，保留不同意判处死刑的复核语境。 |
-| 41 | `criminal-procedure-law-2018-a247-p1-root-838` | 247 | corrected | duty | 高级人民法院 | 报请最高人民法院核准 | high | 主体为高级人民法院；两类案件条件拆开并去掉尾部“都”。 |
+| 41 | `criminal-procedure-law-2018-a247-p1-root-838` | 247 | corrected | duty | 高级人民法院 | 报请最高人民法院核准 | high | 主体为高级人民法院；两类案件以“或者”连接，去掉尾部“都”，避免被误读为并列必要条件。 |
 | 42 | `criminal-procedure-law-2018-a248-p0-root-839` | 248 | corrected | power | 高级人民法院 | 核准死刑缓期二年执行的判决 | high | 本条配置高院核准权；“二年”是刑罚种类而非程序时限，阶段为复核。 |
-| 43 | `criminal-procedure-law-2018-a249-p0-root-840` | 249 | corrected | duty | 最高人民法院、高级人民法院 | 由审判员三人组成合议庭进行复核 | high | 补复合法院主体，动作明确为组成合议庭复核；阶段由执行改为复核。 |
+| 43 | `criminal-procedure-law-2018-a249-p0-root-840` | 249 | corrected | duty | 最高人民法院、高级人民法院 | 由审判员三人组成合议庭进行复核 | high | 补复合法院主体，动作明确为组成合议庭复核；两类复核以“或者”连接，阶段由执行改为复核。 |
 | 44 | `criminal-procedure-law-2018-a250-p0-root-841` | 250 | corrected | duty | 最高人民法院 | 作出核准或者不核准死刑的裁定 | high | 补复核死刑案件条件，主体明确为最高人民法院，阶段为复核。 |
 | 45 | `criminal-procedure-law-2018-a250-p0-root-842` | 250 | corrected | permission | 最高人民法院 | 发回重新审判或者予以改判 | high | 条件去除主体尾巴，保留不核准死刑前提；主体明确为最高人民法院。 |
 | 46 | `criminal-procedure-law-2018-a251-p0-root-843` | 251 | corrected | duty | 最高人民法院 | 讯问被告人 | high | 动作误并入下一分句条件；本实例只承载讯问被告人义务，并补复核案件条件。 |
@@ -134,7 +134,7 @@
 | 50 | `criminal-procedure-law-2018-a252-p0-root-847` | 252 | corrected | right | 当事人及其法定代理人、近亲属 | 向人民法院或者人民检察院提出申诉 | medium | 申诉是诉讼权利；动作去除执行限制残尾。不能停止执行作为申诉效果限制保留在例外字段。 |
 | 51 | `criminal-procedure-law-2018-a253-p0-root-848` | 253 | corrected | duty | 人民法院 | 重新审判 | high | 以“有下列情形之一”占位改为明确申诉主体与法定情形条件，阶段为审判监督。 |
 | 52 | `criminal-procedure-law-2018-a253-p1-一-849` | 253 | corrected | duty | 人民法院 | 重新审判 | high | 第（一）项是重新审判义务的条件分支；去项号、补法院主体并直接继承主干。 |
-| 53 | `criminal-procedure-law-2018-a253-p2-二-850` | 253 | corrected | duty | 人民法院 | 重新审判 | high | 第（二）项原条件截断且动作错置；恢复证据排除与主要证据矛盾两类择一情形，直接继承主干。 |
+| 53 | `criminal-procedure-law-2018-a253-p2-二-850` | 253 | corrected | duty | 人民法院 | 重新审判 | high | 第（二）项原条件截断且动作错置；按原文保留证据缺陷及主要证据矛盾的择一结构，直接继承主干。 |
 | 54 | `criminal-procedure-law-2018-a253-p3-三-851` | 253 | corrected | duty | 人民法院 | 重新审判 | high | 第（三）项不是独立程序规则，而是重新审判的法定情形；去项号并继承主干。 |
 | 55 | `criminal-procedure-law-2018-a253-p4-四-852` | 253 | corrected | duty | 人民法院 | 重新审判 | high | 第（四）项为重新审判条件分支；补法院主体、去项号并继承主干。 |
 | 56 | `criminal-procedure-law-2018-a253-p5-五-853` | 253 | corrected | duty | 人民法院 | 重新审判 | high | 第（五）项为重新审判条件分支；补法院主体、去项号并继承主干。 |
@@ -154,17 +154,17 @@
 | 70 | `criminal-procedure-law-2018-a257-p0-root-867` | 257 | corrected | power | 人民检察院 | 依法决定对被告人采取强制措施 | high | “由人民检察院依法决定”是决定权配置；去整句自指并保留抗诉再审案件条件。 |
 | 71 | `criminal-procedure-law-2018-a257-p1-root-868` | 257 | confirmed_correct | permission | 人民法院 | 决定中止原判决、裁定的执行 | high | 主体、模态、动作、条件与阶段均符合原文。 |
 | 72 | `criminal-procedure-law-2018-a258-p0-root-869` | 258 | corrected | duty | 人民法院 | 在作出提审、再审决定之日起三个月以内审结 | high | 动作去除“需要延长期限的”残尾；期限补“以内”，阶段为再审。 |
-| 73 | `criminal-procedure-law-2018-a258-p0-root-870` | 258 | corrected | prohibition | 人民法院 | 超过六个月 | high | 六个月是延长后的总上限，不应与三个月并列；条件补“需要延长”，继承基础审结义务。 |
+| 73 | `criminal-procedure-law-2018-a258-p0-root-870` | 258 | corrected | prohibition | 人民法院 | 延长审理期限超过六个月 | high | 六个月是延长后的总上限，不应与三个月并列；动作补“延长审理期限”，条件补“需要延长”。 |
 | 74 | `criminal-procedure-law-2018-a258-p1-root-871` | 258 | corrected | procedure | 接受抗诉的人民法院 | 适用前款审理期限 | high | 动作删除整句自指；直接继承前款三个月期限与六个月上限，主体明确为接受抗诉法院。 |
 | 75 | `criminal-procedure-law-2018-a258-p1-root-872` | 258 | corrected | duty | 接受抗诉的人民法院 | 自接受抗诉之日起一个月以内作出指令下级人民法院再审的决定 | high | 动作与下级法院期限准用拆开；期限补“以内”，下级法院期限作为consequence并继承前款。 |
-| 76 | `criminal-procedure-law-2018-a259-p0-root-873` | 259 | corrected | duty | 有关执行机关 | 执行判决和裁定 | medium | 去条号，主体按执行编上下文补为有关执行机关；生效时点进入time_scope，阶段为执行。 |
+| 76 | `criminal-procedure-law-2018-a259-p0-root-873` | 259 | corrected | procedure | 执行机关 | 执行已发生法律效力的判决和裁定 | medium | 去条号，主体按执行编上下文补为执行机关；生效时点进入time_scope，阶段为执行。 |
 | 77 | `criminal-procedure-law-2018-a259-p1-root-874` | 259 | corrected | definition | 未标明 | 界定发生法律效力的判决和裁定的范围 | high | 本款是生效裁判范围的定义主干，不是法律主体行为；去“下列”占位并保留范围定义。 |
 | 78 | `criminal-procedure-law-2018-a259-p2-一-875` | 259 | corrected | definition | 未标明 | 认定为发生法律效力的判决和裁定 | high | 第（一）项是生效裁判定义分支；去项号并直接继承定义主干。 |
 | 79 | `criminal-procedure-law-2018-a259-p3-二-876` | 259 | corrected | definition | 未标明 | 认定为发生法律效力的判决和裁定 | high | 第（二）项是生效裁判定义分支；去项号并直接继承定义主干。 |
-| 80 | `criminal-procedure-law-2018-a259-p4-三-877` | 259 | corrected | definition | 未标明 | 认定为发生法律效力的判决和裁定 | high | 第（三）项是生效裁判定义分支；“二年”为刑罚种类不是程序时限，去项号并继承主干。 |
+| 80 | `criminal-procedure-law-2018-a259-p4-三-877` | 259 | corrected | definition | 未标明 | 认定为发生法律效力的判决和裁定 | high | 第（三）项是生效裁判定义分支；两类判决以“或者”连接，“二年”为刑罚种类不是程序时限。 |
 | 81 | `criminal-procedure-law-2018-a260-p0-root-878` | 260 | corrected | duty | 第一审人民法院 | 立即释放 | medium | 条件拆分判决类型、在押和宣判后；主体按条文明确为第一审人民法院，阶段为执行。 |
 | 82 | `criminal-procedure-law-2018-a261-p0-root-879` | 261 | corrected | duty | 最高人民法院院长 | 签发执行死刑的命令 | high | 义务主体是最高人民法院院长而非泛称法院；条件补“或者”，动作明确签发命令。 |
-| 83 | `criminal-procedure-law-2018-a261-p1-root-880` | 261 | corrected | duty | 执行机关 | 提出书面意见，报请高级人民法院裁定减刑 | high | 主体错标为人民法院；减刑程序首义务主体是执行机关。去“予以减刑的”残尾并拆条件；“二年”非时限。 |
+| 83 | `criminal-procedure-law-2018-a261-p1-root-880` | 261 | corrected | duty | 执行机关、高级人民法院 | 提出书面意见，报请高级人民法院裁定减刑 | high | 主体错标为人民法院；减刑程序涉及执行机关提出意见和高级人民法院裁定，补复合主体并拆条件。 |
 | 84 | `criminal-procedure-law-2018-a261-p1-root-881` | 261 | corrected | duty | 高级人民法院 | 报请最高人民法院核准执行死刑 | high | 主体明确为高级人民法院；动作去“执行死刑的”残尾，阶段为核准复核。 |
 | 85 | `criminal-procedure-law-2018-a261-p1-root-882` | 261 | corrected | procedure | 高级人民法院 | 重新计算死刑缓期执行期间，并报最高人民法院备案 | high | 动作去除条件整句；主体按同款上下文补为高级人民法院，保留重算期间与备案复合程序。 |
 | 86 | `criminal-procedure-law-2018-a262-p0-root-883` | 262 | corrected | duty | 下级人民法院 | 交付执行死刑 | high | 主体明确为下级人民法院；期限补“以内”，交付执行阶段应为执行而非服务。 |
@@ -175,8 +175,8 @@
 | 91 | `criminal-procedure-law-2018-a262-p4-root-888` | 262 | corrected | duty | 下级人民法院 | 报请最高人民法院院长再签发执行死刑的命令 | high | 原继承错指第三项怀孕；本句只涉及第一、二项，改为直接继承885、886，动作去“才能执行”残尾。 |
 | 92 | `criminal-procedure-law-2018-a262-p4-root-889` | 262 | corrected | duty | 下级人民法院 | 报请最高人民法院依法改判 | high | 补回对前款第三项（怀孕）的实际继承；主体明确为下级人民法院。 |
 | 93 | `criminal-procedure-law-2018-a263-p0-root-890` | 263 | confirmed_correct | duty | 人民法院 | 通知同级人民检察院派员临场监督 | high | 主体、模态、动作、条件与阶段均符合原文。 |
-| 94 | `criminal-procedure-law-2018-a263-p1-root-891` | 263 | corrected | procedure | 执行死刑的人民法院 | 采用枪决或者注射等方法执行死刑 | medium | 执行方法条不是泛化other；条件错抄上一款通知义务，改回执行死刑语境，主体按上下文补足。 |
-| 95 | `criminal-procedure-law-2018-a263-p2-root-892` | 263 | corrected | permission | 执行死刑的人民法院 | 在刑场或者指定的羁押场所内执行死刑 | medium | 执行地点权限不是一般法院通知义务；条件改为执行死刑，主体按执行语境补足。 |
+| 94 | `criminal-procedure-law-2018-a263-p1-root-891` | 263 | corrected | procedure | 执行机关 | 采用枪决或者注射等方法执行死刑 | medium | 执行方法条不是泛化other；条件错抄上一款通知义务，改回执行死刑语境，主体按执行编上下文补足。 |
+| 95 | `criminal-procedure-law-2018-a263-p2-root-892` | 263 | corrected | permission | 执行机关 | 在刑场或者指定的羁押场所内执行死刑 | medium | 执行地点权限不是一般法院通知义务；条件改为执行死刑，主体按执行编上下文补足。 |
 | 96 | `criminal-procedure-law-2018-a263-p3-root-893` | 263 | corrected | duty | 指挥执行的审判人员 | 验明正身，讯问有无遗言、信札，然后交付执行人员执行死刑 | high | 主体补为指挥执行的审判人员；条件去除主体尾巴，阶段为死刑执行。 |
 | 97 | `criminal-procedure-law-2018-a263-p3-root-894` | 263 | corrected | duty | 指挥执行的审判人员 | 暂停执行，报请最高人民法院裁定 | high | 主体补为指挥执行的审判人员；动作与条件分离，阶段为执行。 |
 | 98 | `criminal-procedure-law-2018-a263-p4-root-895` | 263 | corrected | duty | 交付执行的人民法院 | 公布执行死刑 | medium | 公布义务主体按死刑执行程序补为交付执行法院；原条件错抄上一句发现错误。 |
@@ -186,5 +186,5 @@
 ## 八、校验与写入边界
 
 - 输入校验：100行、100个唯一norm_id；100/100 inventory匹配；100/100 quote为对应normalized条文连续子串；100/100 span切片与quote一致；100/100 quote_sha256一致。
-- 输出校验：100行、100个唯一norm_id；每条含norm_id、verdict、corrected_template、corrected_applicability、corrected_quote、corrected_inherited_from、confidence、evidence、official_url；97条corrected的模板与适用性完整，3条confirmed的修正对象为null。
+- 输出校验：100行、100个唯一norm_id；每条含norm_id、verdict、corrected_template、corrected_applicability、corrected_quote、corrected_inherited_from、confidence、evidence、official_url；96条corrected的模板与适用性完整，4条confirmed的修正对象为null。
 - 本轮只写 [norm-c148.jsonl](<reviews/round2/norm-review/results/norm-c148.jsonl>) 与本报告，未修改 inventory、黄金集、normalized、源码或 Lean 文件。

@@ -71,10 +71,10 @@
 | 31 | `company-law-2018-a4-p0-root-7` | company-law-2018 / 4 | corrected | high | right / 公司股东 / 依法享有资产收益、参与重大决策和选择管理者等权利 |
 | 32 | `company-law-2018-a5-p0-root-8` | company-law-2018 / 5 | corrected | high | duty / 公司 / 遵守法律、行政法规，遵守社会公德、商业道德，诚实守信，接受政府和社会公众的监督，承担社会责任 |
 | 33 | `company-law-2018-a5-p1-root-9` | company-law-2018 / 5 | corrected | high | other / 公司 / 公司的合法权益受法律保护，不受侵犯 |
-| 34 | `company-law-2018-a6-p0-root-10` | company-law-2018 / 6 | corrected | medium | duty / 设立公司的发起人 / 依法向公司登记机关申请设立登记 |
+| 34 | `company-law-2018-a6-p0-root-10` | company-law-2018 / 6 | corrected | medium | duty / 公司设立人 / 依法向公司登记机关申请设立登记 |
 | 35 | `company-law-2018-a6-p0-root-11` | company-law-2018 / 6 | corrected | high | procedure / 公司登记机关 / 分别登记为有限责任公司或者股份有限公司 |
 | 36 | `company-law-2018-a6-p0-root-12` | company-law-2018 / 6 | corrected | high | prohibition / 公司登记机关 / 登记为有限责任公司或者股份有限公司 |
-| 37 | `company-law-2018-a6-p1-root-13` | company-law-2018 / 6 | corrected | medium | duty / 设立公司的发起人 / 在公司登记前依法办理批准手续 |
+| 37 | `company-law-2018-a6-p1-root-13` | company-law-2018 / 6 | corrected | medium | duty / 公司设立人 / 在公司登记前依法办理批准手续 |
 | 38 | `company-law-2018-a6-p2-root-14` | company-law-2018 / 6 | corrected | high | permission / 公众 / 向公司登记机关申请查询公司登记事项 |
 | 39 | `company-law-2018-a6-p2-root-15` | company-law-2018 / 6 | corrected | high | duty / 公司登记机关 / 提供查询服务 |
 | 40 | `company-law-2018-a7-p0-root-16` | company-law-2018 / 7 | corrected | high | procedure / 公司登记机关 / 发给公司营业执照 |
@@ -87,7 +87,7 @@
 | 47 | `company-law-2018-a9-p0-root-23` | company-law-2018 / 9 | corrected | high | duty / 股份有限公司 / 符合本法规定的有限责任公司的条件 |
 | 48 | `company-law-2018-a9-p1-root-24` | company-law-2018 / 9 | corrected | high | other / 变更后的公司 / 承继公司变更前的债权、债务 |
 | 49 | `company-law-2018-a10-p0-root-25` | company-law-2018 / 10 | corrected | high | other / 公司 / 以其主要办事机构所在地为住所 |
-| 50 | `company-law-2018-a11-p0-root-26` | company-law-2018 / 11 | corrected | medium | duty / 设立公司的发起人 / 依法制定公司章程 |
+| 50 | `company-law-2018-a11-p0-root-26` | company-law-2018 / 11 | corrected | medium | duty / 公司设立人 / 依法制定公司章程 |
 | 51 | `company-law-2018-a11-p0-root-27` | company-law-2018 / 11 | corrected | high | other / 公司、股东、董事、监事、高级管理人员 / 受公司章程约束 |
 | 52 | `company-law-2018-a12-p0-root-28` | company-law-2018 / 12 | corrected | high | procedure / 公司 / 由公司章程规定经营范围并依法登记 |
 | 53 | `company-law-2018-a12-p0-root-29` | company-law-2018 / 12 | corrected | high | permission / 公司 / 修改公司章程，改变经营范围 |
@@ -127,7 +127,7 @@
 | 87 | `company-law-2018-a22-p1-root-63` | company-law-2018 / 22 | corrected | high | permission / 股东 / 自决议作出之日起六十日内请求人民法院撤销决议 |
 | 88 | `company-law-2018-a22-p2-root-64` | company-law-2018 / 22 | corrected | high | permission / 人民法院 / 应公司的请求，要求股东提供相应担保 |
 | 89 | `company-law-2018-a22-p3-root-65` | company-law-2018 / 22 | corrected | high | duty / 公司 / 向公司登记机关申请撤销变更登记 |
-| 90 | `company-law-2018-a23-p0-root-66` | company-law-2018 / 23 | corrected | medium | duty / 设立有限责任公司的发起人 / 具备股东符合法定人数、有符合公司章程规定的全体股东认缴的出资额、股东共同制定公司章程、有公司名称并建立符合有限责任公司要求的组织机构、有公司住所的条件 |
+| 90 | `company-law-2018-a23-p0-root-66` | company-law-2018 / 23 | corrected | medium | duty / 设立有限责任公司的股东 / 具备股东符合法定人数、有符合公司章程规定的全体股东认缴的出资额、股东共同制定公司章程、有公司名称并建立符合有限责任公司要求的组织机构、有公司住所的条件 |
 | 91 | `company-law-2018-a23-p1-一-67` | company-law-2018 / 23 | rejected | high | normalized L288。“股东符合法定人数”只是第23条设立条件的清单成员，已并入root-66；不独立成规范，拒绝本碎片。 |
 | 92 | `company-law-2018-a23-p2-二-68` | company-law-2018 / 23 | rejected | high | normalized L288。“有符合公司章程规定的全体股东认缴的出资额”只是第23条设立条件的清单成员，已并入root-66；不独立成规范，拒绝本碎片。 |
 | 93 | `company-law-2018-a23-p3-三-69` | company-law-2018 / 23 | rejected | high | normalized L288。“股东共同制定公司章程”只是第23条设立条件的清单成员，已并入root-66；不独立成规范，拒绝本碎片。 |

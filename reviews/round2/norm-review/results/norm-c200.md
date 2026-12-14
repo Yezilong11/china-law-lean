@@ -40,10 +40,10 @@
 
 | # | norm_id | 文档/条 | 裁决 | 置信度 | 修正后模态/主体/动作或确认、拒绝理由 |
 |---:|---|---|---|---|---|
-| 1 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a22-p1-一-73` | 海洋石油条例 / 22 | corrected | high | duty / 受损害一方 / 在污染损害索赔报告书中载明受石油勘探开发污染损害的时间、地点、范围、对象 / general；inherit=36 |
-| 2 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a22-p2-二-74` | 海洋石油条例 / 22 | corrected | high | duty / 受损害一方 / 在污染损害索赔报告书中列入受污染损害的损失清单包括品名、数量、单价、计算方法以及养殖或自然等情况 / general；inherit=36 |
-| 3 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a22-p3-三-75` | 海洋石油条例 / 22 | corrected | high | duty / 受损害一方 / 在污染损害索赔报告书中附有关科研部门鉴定或公证机关对损害情况的签证 / general；inherit=36 |
-| 4 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a22-p4-四-76` | 海洋石油条例 / 22 | corrected | high | duty / 受损害一方 / 尽可能在污染损害索赔报告书中提供受污染损害的原始单证、有关情况的照片及其他有关索赔的证明单据、材料 / general；inherit=36 |
+| 1 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a22-p1-一-73` | 海洋石油条例 / 22 | corrected | high | duty / 受损害一方 / 在污染损害索赔报告书中载明受石油勘探开发污染损害的时间、地点、范围、对象 / general；inherit=72 |
+| 2 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a22-p2-二-74` | 海洋石油条例 / 22 | corrected | high | duty / 受损害一方 / 在污染损害索赔报告书中列入受污染损害的损失清单包括品名、数量、单价、计算方法以及养殖或自然等情况 / general；inherit=72 |
+| 3 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a22-p3-三-75` | 海洋石油条例 / 22 | corrected | high | duty / 受损害一方 / 在污染损害索赔报告书中附有关科研部门鉴定或公证机关对损害情况的签证 / general；inherit=72 |
+| 4 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a22-p4-四-76` | 海洋石油条例 / 22 | corrected | high | duty / 受损害一方 / 尽可能在污染损害索赔报告书中提供受污染损害的原始单证、有关情况的照片及其他有关索赔的证明单据、材料 / general；inherit=72 |
 | 5 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a23-p0-root-77` | 海洋石油条例 / 23 | corrected | high | duty / 单位和个人 / 向主管部门提交索取清除费用报告书 / general；exception=有商业合同者 |
 | 6 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a23-p0-root-78` | 海洋石油条例 / 23 | corrected | high | duty / 单位和个人 / 在索取清除费用报告书中包括法定内容 / general；inherit=77 |
 | 7 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a23-p1-一-79` | 海洋石油条例 / 23 | corrected | high | duty / 单位和个人 / 在索取清除费用报告书中载明清除污染物的时间、地点、对象 / general；inherit=78 |
@@ -54,7 +54,7 @@
 | 12 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a24-p0-root-84` | 海洋石油条例 / 24 | corrected | high | duty / 企业、事业单位、作业者 / 向主管部门提交报告 / general |
 | 13 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a24-p0-root-85` | 海洋石油条例 / 24 | corrected | high | duty / 企业、事业单位、作业者 / 在报告中证实污染损害属于《中华人民共和国海洋环境保护法》第四十三条所列的情况之一并经过及时采取合理措施仍不能避免 / general；inherit=84 |
 | 14 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a25-p0-root-86` | 海洋石油条例 / 25 | corrected | high | permission / 主管部门 / 进行调解处理 / investigation |
-| 15 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a25-p1-root-87` | 海洋石油条例 / 25 | confirmed_correct | high | 确认正确：permission / 当事人 / 按海洋环保法第41条处理 / investigation。 |
+| 15 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a25-p1-root-87` | 海洋石油条例 / 25 | confirmed_correct | high | 确认正确：permission / 当事人 / 按海洋环保法第42条处理 / investigation。 |
 | 16 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a26-p0-root-88` | 海洋石油条例 / 26 | corrected | high | permission / 主管部门 / 责令其限期治理支付消除污染费用赔偿国家损失 / execution |
 | 17 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a26-p0-root-89` | 海洋石油条例 / 26 | corrected | high | permission / 主管部门 / 责令其交纳排污费 / execution；inherit=88 |
 | 18 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a27-p0-root-90` | 海洋石油条例 / 27 | corrected | high | penalty / 主管部门 / 予以警告或罚款处分 / execution |
@@ -111,7 +111,7 @@
 | 69 | `external-audit-ff8080816f3cbb3c016f40f37ba30da7-a10-p1-一-33` | 建设项目条例 / 10 | corrected | high | duty / 国务院环境保护行政主管部门 / 审批建设项目环境影响报告书、环境影响报告表 / decision；inherit=32 |
 | 70 | `external-audit-ff8080816f3cbb3c016f40f37ba30da7-a10-p2-二-34` | 建设项目条例 / 10 | corrected | high | duty / 国务院环境保护行政主管部门 / 审批建设项目环境影响报告书、环境影响报告表 / decision；inherit=32 |
 | 71 | `external-audit-ff8080816f3cbb3c016f40f37ba30da7-a10-p3-三-35` | 建设项目条例 / 10 | corrected | high | duty / 国务院环境保护行政主管部门 / 审批建设项目环境影响报告书、环境影响报告表 / decision；inherit=32 |
-| 72 | `external-audit-ff8080816f3cbb3c016f40f37ba30da7-a10-p4-root-36` | 建设项目条例 / 10 | corrected | high | duty / 省、自治区、直辖市人民政府 / 规定前款规定以外建设项目环境影响报告书、环境影响报告表的审批权限 / decision；inherit=32 |
+| 72 | `external-audit-ff8080816f3cbb3c016f40f37ba30da7-a10-p4-root-36` | 建设项目条例 / 10 | corrected | high | duty / 省、自治区、直辖市人民政府 / 规定建设项目环境影响报告书、环境影响报告表的审批权限 / decision；inherit=32 |
 | 73 | `external-audit-ff8080816f3cbb3c016f40f37ba30da7-a10-p5-root-37` | 建设项目条例 / 10 | corrected | high | duty / 共同上一级环境保护行政主管部门 / 审批其环境影响报告书或者环境影响报告表 / decision |
 | 74 | `external-audit-ff8080816f3cbb3c016f40f37ba30da7-a11-p0-root-38` | 建设项目条例 / 11 | corrected | high | duty / 环境保护行政主管部门 / 对环境影响报告书、环境影响报告表作出不予批准的决定 / decision |
 | 75 | `external-audit-ff8080816f3cbb3c016f40f37ba30da7-a11-p1-一-39` | 建设项目条例 / 11 | corrected | high | duty / 环境保护行政主管部门 / 对环境影响报告书、环境影响报告表作出不予批准的决定 / decision；inherit=38 |

@@ -13,11 +13,11 @@
 
 1. **模态**：刑罚种类/权利范围/自首累犯构成用 `definition`；死缓刑种变更用 `effect`；义务、禁止、权限、程序、责任、刑罚分别用 `duty/prohibition/permission/procedure/liability/penalty`。不得把“国家”“法律”“行政法规”“公司”等规范语境或规制对象当作义务主体。
 2. **动作**：action_key 去除条号、项号、主体重复和刑罚/后果拼接，保留可验证的行为或法律效果；完整原文留在 action_text。
-3. **阶段**：种类、期限、定义等一般规则为 `general`；量刑、核准、禁止决定、累犯与自首评价为 `decision`；社区矫正、禁止令执行、财产刑缴纳与处置为 `execution`。
+3. **阶段**：种类、期限、定义、一般量刑原则与从轻减轻权限为 `general`；具体量刑、核准、禁止决定、累犯与自首评价为 `decision`；社区矫正、禁止令执行、财产刑缴纳与处置为 `execution`。
 4. **条件与例外**：主体身份、行为时点、情节、财产状况、核准程序分别入 conditions；“除……以外”“但……除外”的真实排除范围入 exceptions。补充性但书（如第37条非刑罚措施、第63条第二款特殊从轻、第67条第三款如实供述从轻）不是例外，priority 不标 exception。
 5. **时间**：保留“以上/以下”“三年至五年”“终身”“任何时候”及羁押折抵比例，不用单独数字替代完整边界。
 6. **继承**：只继承提供实质上下文且不导入错误条件的实例；同条并列义务、不同法律效果、独立定义不互相继承。拒绝的引领句/枚举项/重复碎片不作继承父节点。
-7. **拆分/合并/拒绝**：同句不同模态或不同法律效果分别保留；纯引领句、重复抽取、权利枚举合并后拒绝；同一句含上缴义务与禁止处分的复合规则建议下游拆分。
+7. **拆分/合并/拒绝**：同句不同模态或不同法律效果分别保留；纯引领句、重复抽取、权利枚举合并后拒绝；同一句含上缴义务与禁止处分的复合规则建议下游拆分。第34条种类引领81—83位于c114切片，84暂保留为跨切片定义元素；第54条引领142在本切片内，故143—146完整合并后拒绝。
 
 ## 三、总体统计
 
@@ -82,7 +82,7 @@
 | # | norm_id | 条 | verdict | 核心结果 |
 |---:|---|---|---|---|
 | 1 | `criminal-law-2020-a34-p3-三-84` | 第三十四条 | corrected | corrected；definition；主体=未标明；动作=没收财产；时间=无；继承=criminal-law-2020-a34-p2-二-83 |
-| 2 | `criminal-law-2020-a34-p4-root-85` | 第三十四条 | corrected | corrected；permission；主体=未标明；动作=独立适用附加刑；时间=无；继承=criminal-law-2020-a34-p3-三-84 |
+| 2 | `criminal-law-2020-a34-p4-root-85` | 第三十四条 | corrected | corrected；permission；主体=未标明；动作=独立适用附加刑；时间=无；继承=criminal-law-2020-a34-p0-root-81,criminal-law-2020-a34-p1-一-82,criminal-law-2020-a34-p2-二-83,criminal-law-2020-a34-p3-三-84 |
 | 3 | `criminal-law-2020-a35-p0-root-86` | 第三十五条 | confirmed_correct | confirmed；permission；主体=未标明；动作=独立适用或者附加适用驱逐出境；时间=无 |
 | 4 | `criminal-law-2020-a36-p0-root-87` | 第三十六条 | corrected | corrected；liability；主体=未标明；动作=根据情况判处赔偿经济损失；时间=无 |
 | 5 | `criminal-law-2020-a36-p1-root-88` | 第三十六条 | corrected | corrected；liability；主体=承担民事赔偿责任的犯罪分子；动作=先承担对被害人的民事赔偿责任；时间=无；继承=criminal-law-2020-a36-p0-root-87 |
@@ -90,14 +90,14 @@
 | 7 | `criminal-law-2020-a37-p0-root-90` | 第三十七条 | corrected | corrected；permission；主体=人民法院、主管部门；动作=予以训诫或者责令具结悔过、赔礼道歉、赔偿损失或者由主管部门予以行政处罚或者行政处分；时间=无；继承=criminal-law-2020-a37-p0-root-89 |
 | 8 | `criminal-law-2020-a37之一-p0-root-91` | 第三十七条之一 | corrected | corrected；permission；主体=人民法院；动作=禁止其自刑罚执行完毕之日或者假释之日起从事相关职业；时间=三年至五年 |
 | 9 | `criminal-law-2020-a37之一-p0-root-92` | 第三十七条之一 | corrected | corrected；prohibition；主体=被禁止从事相关职业的人；动作=自刑罚执行完毕之日或者假释之日起从事相关职业；时间=三年至五年；继承=criminal-law-2020-a37之一-p0-root-91 |
-| 10 | `criminal-law-2020-a37之一-p1-root-93` | 第三十七条之一 | corrected | corrected；liability；主体=公安机关；动作=依法给予处罚；时间=无；继承=criminal-law-2020-a37之一-p0-root-91,criminal-law-2020-a37之一-p0-root-92 |
-| 11 | `criminal-law-2020-a37之一-p1-root-94` | 第三十七条之一 | corrected | corrected；procedure；主体=未标明；动作=依照本法第三百一十三条的规定定罪处罚；时间=无；继承=criminal-law-2020-a37之一-p0-root-91,criminal-law-2020-a37之一-p0-root-92,criminal-law-2020-a37之一-p1-root-93 |
-| 12 | `criminal-law-2020-a37之一-p2-root-95` | 第三十七条之一 | corrected | corrected；procedure；主体=未标明；动作=从其规定；时间=无 |
+| 10 | `criminal-law-2020-a37之一-p1-root-93` | 第三十七条之一 | corrected | corrected；liability；主体=公安机关；动作=对违反禁止职业决定的人依法给予处罚；时间=无；继承=criminal-law-2020-a37之一-p0-root-91,criminal-law-2020-a37之一-p0-root-92 |
+| 11 | `criminal-law-2020-a37之一-p1-root-94` | 第三十七条之一 | corrected | corrected；procedure；主体=未标明；动作=依照本法第三百一十三条的规定定罪处罚；时间=无；继承=criminal-law-2020-a37之一-p0-root-91,criminal-law-2020-a37之一-p0-root-92 |
+| 12 | `criminal-law-2020-a37之一-p2-root-95` | 第三十七条之一 | corrected | corrected；procedure；主体=未标明；动作=适用其他法律、行政法规关于禁止或者限制从事相关职业的规定；时间=无 |
 | 13 | `criminal-law-2020-a38-p0-root-96` | 第三十八条 | corrected | corrected；other；主体=未标明；动作=管制的期限为三个月以上二年以下；时间=三个月以上二年以下 |
 | 14 | `criminal-law-2020-a38-p1-root-97` | 第三十八条 | corrected | corrected；permission；主体=未标明；动作=根据犯罪情况，同时禁止犯罪分子在执行期间从事特定活动，进入特定区域、场所，接触特定的人；时间=执行期间；继承=criminal-law-2020-a38-p0-root-96 |
-| 15 | `criminal-law-2020-a38-p1-root-98` | 第三十八条 | corrected | corrected；prohibition；主体=犯罪分子；动作=从事特定活动，进入特定区域、场所，接触特定的人；时间=执行期间；继承=criminal-law-2020-a38-p1-root-97 |
+| 15 | `criminal-law-2020-a38-p1-root-98` | 第三十八条 | corrected | corrected；prohibition；主体=被判处管制的犯罪分子；动作=从事特定活动，进入特定区域、场所，接触特定的人；时间=执行期间；继承=criminal-law-2020-a38-p1-root-97 |
 | 16 | `criminal-law-2020-a38-p2-root-99` | 第三十八条 | corrected | corrected；duty；主体=未标明；动作=依法实行社区矫正；时间=管制执行期间 |
-| 17 | `criminal-law-2020-a38-p3-root-100` | 第三十八条 | corrected | corrected；liability；主体=公安机关；动作=依照《中华人民共和国治安管理处罚法》的规定处罚；时间=无；继承=criminal-law-2020-a38-p1-root-97,criminal-law-2020-a38-p1-root-98 |
+| 17 | `criminal-law-2020-a38-p3-root-100` | 第三十八条 | corrected | corrected；liability；主体=公安机关；动作=对违反禁止令的人依照《中华人民共和国治安管理处罚法》的规定处罚；时间=无；继承=criminal-law-2020-a38-p1-root-97,criminal-law-2020-a38-p1-root-98 |
 | 18 | `criminal-law-2020-a39-p0-root-101` | 第三十九条 | rejected | rejected；本条是以冒号引出五项义务的结构引领句；具体义务由102—106承载。拒绝独立实例，避免仅含“下列”的空泛规则，102—106改以完整主体和期间条件独立成例。 |
 | 19 | `criminal-law-2020-a39-p1-一-102` | 第三十九条 | corrected | corrected；duty；主体=被判处管制的犯罪分子；动作=遵守法律、行政法规，服从监督；时间=执行期间 |
 | 20 | `criminal-law-2020-a39-p2-二-103` | 第三十九条 | corrected | corrected；prohibition；主体=被判处管制的犯罪分子；动作=行使言论、出版、集会、结社、游行、示威自由的权利；时间=执行期间 |
@@ -129,7 +129,7 @@
 | 46 | `criminal-law-2020-a50-p0-root-129` | 第五十条 | corrected | corrected；effect；主体=未标明；动作=减为无期徒刑；时间=二年 |
 | 47 | `criminal-law-2020-a50-p0-root-130` | 第五十条 | corrected | corrected；effect；主体=未标明；动作=减为二十五年有期徒刑；时间=二年|二十五年 |
 | 48 | `criminal-law-2020-a50-p0-root-131` | 第五十条 | corrected | corrected；duty；主体=人民法院；动作=报请最高人民法院核准后执行死刑；时间=无 |
-| 49 | `criminal-law-2020-a50-p0-root-132` | 第五十条 | corrected | corrected；procedure；主体=人民法院；动作=重新计算死刑缓期执行期间并报最高人民法院备案；时间=无；继承=criminal-law-2020-a50-p0-root-131 |
+| 49 | `criminal-law-2020-a50-p0-root-132` | 第五十条 | corrected | corrected；procedure；主体=人民法院；动作=重新计算死刑缓期执行期间并报最高人民法院备案；时间=无 |
 | 50 | `criminal-law-2020-a50-p1-root-133` | 第五十条 | corrected | corrected；permission；主体=人民法院；动作=同时决定对其限制减刑；时间=无 |
 | 51 | `criminal-law-2020-a51-p0-root-134` | 第五十一条 | corrected | corrected；other；主体=未标明；动作=死刑缓期执行期间从判决确定之日起计算；时间=无 |
 | 52 | `criminal-law-2020-a51-p0-root-135` | 第五十一条 | corrected | corrected；other；主体=未标明；动作=死刑缓期执行减为有期徒刑的刑期从死刑缓期执行期满之日起计算；时间=无；继承=criminal-law-2020-a51-p0-root-134 |
@@ -163,7 +163,7 @@
 | 80 | `criminal-law-2020-a62-p0-root-163` | 第六十二条 | confirmed_correct | confirmed；duty；主体=未标明；动作=在法定刑的限度以内判处刑罚；时间=无 |
 | 81 | `criminal-law-2020-a63-p0-root-164` | 第六十三条 | confirmed_correct | confirmed；duty；主体=未标明；动作=在法定刑以下判处刑罚；时间=无 |
 | 82 | `criminal-law-2020-a63-p0-root-165` | 第六十三条 | confirmed_correct | confirmed；duty；主体=未标明；动作=在法定量刑幅度的下一个量刑幅度内判处刑罚；时间=无 |
-| 83 | `criminal-law-2020-a63-p1-root-166` | 第六十三条 | corrected | corrected；permission；主体=人民法院；动作=在法定刑以下判处刑罚；时间=无；继承=criminal-law-2020-a63-p0-root-164 |
+| 83 | `criminal-law-2020-a63-p1-root-166` | 第六十三条 | corrected | corrected；permission；主体=人民法院；动作=在法定刑以下判处刑罚；时间=无 |
 | 84 | `criminal-law-2020-a64-p0-root-167` | 第六十四条 | corrected | corrected；duty；主体=未标明；动作=予以追缴或者责令退赔；时间=无 |
 | 85 | `criminal-law-2020-a64-p0-root-168` | 第六十四条 | corrected | corrected；duty；主体=未标明；动作=及时返还；时间=无；继承=criminal-law-2020-a64-p0-root-167 |
 | 86 | `criminal-law-2020-a64-p0-root-169` | 第六十四条 | corrected | corrected；duty；主体=未标明；动作=没收违禁品和供犯罪所用的本人财物；时间=无 |

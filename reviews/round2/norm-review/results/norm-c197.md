@@ -19,7 +19,7 @@
 | needs_legal_review | 0 |
 | **合计** | **100** |
 
-置信度：**high 92**，**medium 8**，**low 0**。本片是启发式抽取的高缺陷切片：所有action_key均至少带条号、项号、整句自指或残片，主体亦存在泛称、错绑或缺失，因此100条均需至少一个字段纠正；这不是引文错误。
+置信度：**high 92**，**medium 8**，**low 0**。本片是启发式抽取的高缺陷切片：多数action_key带条号、项号、整句自指或残片，主体亦存在泛称、错绑或缺失，因此100条均需至少一个字段纠正；这不是引文错误。
 
 修正字段数量（同一实例可计多字段）：
 
@@ -84,7 +84,7 @@
 | 3 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a41-p0-root-104` | 41/root | corrected/high | penalty／乡村医生／被发证部门收缴乡村医生执业证书／execution | “收缴证书”是行政制裁，主体是以不正当手段取得证书的乡村医生，发证部门是制裁实施者。 |
 | 4 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a41-p0-root-105` | 41/root | corrected/high | liability／乡村医生／依法承担民事赔偿责任／execution | 民事赔偿责任须同时具备不正当取证和患者人身损害；原动作“赔偿·”残片和串联条件应清除，基础违法事实继承root-104。 |
 | 5 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a41-p0-root-106` | 41/root | corrected/high | liability／乡村医生／依法追究刑事责任／general | 刑事责任以构成犯罪为条件，只继承不正当取得证书的基础事实，不把收缴证书或民事赔偿当作追刑前置条件。 |
-| 6 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a42-p0-root-107` | 42/root | corrected/high | penalty／未注册在村医疗卫生机构从事医疗活动者／被取缔，没收违法所得以及药品、医疗器械，并处罚款／execution | 本条是未注册行医的行政处罚主干，受罚对象不是卫生部门或泛称机构；5000元以上是罚款分支条件，取缔和没收不受该金额条件限制。 |
+| 6 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a42-p0-root-107` | 42/root | corrected/high | penalty／未注册在村医疗卫生机构从事医疗活动者／被取缔，没收违法所得以及药品、医疗器械；违法所得5000元以上的并处罚款／execution | 本条是未注册行医的行政处罚主干，受罚对象不是卫生部门或泛称机构；5000元以上仅是罚款分支条件，取缔和没收不受该金额条件限制，故阈值保留在动作和后果中。 |
 | 7 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a42-p0-root-108` | 42/root | corrected/high | penalty／未注册在村医疗卫生机构从事医疗活动者／被并处1000元以上3000元以下罚款／execution | 这是与root-107择一适用的罚款分支，适用条件是没有违法所得或不足5000元；不能继承root-107的5000元以上条件。 |
 | 8 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a42-p0-root-109` | 42/root | corrected/high | liability／未注册在村医疗卫生机构从事医疗活动者／依法承担民事赔偿责任／execution | 民事赔偿主体是未注册行医者；条件是基础违法事实并造成患者人身损害，不要求先达到某一罚款金额。 |
 | 9 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a42-p0-root-110` | 42/root | corrected/high | liability／未注册在村医疗卫生机构从事医疗活动者／依法追究刑事责任／general | 刑事责任主体是未注册行医者；只继承基础违法事实并增加构成犯罪条件，罚款和民事赔偿不是其前置条件。 |

@@ -15,7 +15,7 @@
 3. `action_key` 去除条号、项号和刑罚，保留完整构成行为；`action_text` 保留完整引文；刑罚、罚金、没收财产及参照处罚后果进入 `consequence`。
 4. 基本犯、主观目的、数额、危害结果、加重或减轻情节进入 `conditions`；择一关系必须保留在同一个条件的“或者”中。加减档继承基本犯；并列分项直接继承主干而不串联。
 5. 本片均为分则犯罪构成、刑罚配置、定罪处罚或范围确定规则，统一 `stage=general`；原 `execution`/`investigation` 均属关键词误判。
-6. 为与同文档相邻复核片 `norm-c121` 的字段口径一致，`penalty` 行的 `time_scope` 记录该档刑罚幅度（如“三年以下”“七年以上”），`procedure`/`definition` 行留空；刑罚原文同时完整保留在 `consequence`。
+6. 为与同文档相邻复核片 [norm-c121](<reviews/round2/norm-review/results/norm-c121.md>) 的字段口径一致，`penalty` 行的 `time_scope` 记录该档刑罚幅度（如“三年以下”“七年以上”），`procedure`/`definition` 行留空；刑罚原文同时完整保留在 `consequence`。
 7. 第325条 root-1210 与 root-1211 同文同 span，“可以并处罚金”不是独立许可，故合并到 root-1210 并拒绝 root-1211；其余99条均有独立规范价值。受“一输入一行”限制，单位与责任人员双罚、并列列举分支分别在完整 `consequence` 和 `inherited_from` 中承载。
 
 ## 二、统计

@@ -22,8 +22,8 @@
 
 | 置信度 | 数量 |
 |---|---:|
-| high | 83 |
-| medium | 17 |
+| high | 84 |
+| medium | 16 |
 | low | 0 |
 
 修正字段分布（同一实例可计多字段；按原 inventory 字段比较）：
@@ -88,7 +88,7 @@
 - 备案义务主体：第25、26、31、32、34、35号按“制定机关/报送机关”职能恢复；若项目实行“仅允许条文明示主体”的保守政策，可统一改为“未标明”，但不得继续把法规文本或接收机关当主体。
 - 立法原则义务主体：第59—67号使用“立法主体”这一概括角色；若角色枚举不允许，应扩充角色表，而不是保留“未标明”或把“法律”当主体。
 - 阶段口径：第95—96条使用 decision，第98—102条及第104条备案实例使用 record_review；第103—105条及一般立法权限/原则使用 general。建议项目固化该口径，避免把备案审查退回 general。
-- 第42号审查终止效果主体概括为“审查机关”；如需更细，可展开为全国人大法律委员会、有关专门委员会和常委会工作机构。
+- 第42号审查终止效果按条文展开为全国人大法律委员会、有关专门委员会和常委会工作机构，不另设抽象的“审查机关”角色。
 
 ## 七、100条逐条覆盖索引
 
@@ -135,7 +135,7 @@
 | 39 | `legislation-law-2015-a100-p0-root-278` | legislation-law-2015 / 100 | corrected | high | permission / 全国人民代表大会专门委员会、常务委员会工作机构 / 向制定机关提出书面审查意见、研究意见 |
 | 40 | `legislation-law-2015-a100-p0-root-279` | legislation-law-2015 / 100 | corrected | high | permission / 法律委员会与有关的专门委员会、常务委员会工作机构 / 召开联合审查会议，要求制定机关到会说明情况，再向制定机关提出书面审查意见；继承=legislation-law-2015-a100-p0-root-278 |
 | 41 | `legislation-law-2015-a100-p0-root-280` | legislation-law-2015 / 100 | corrected | high | duty / 制定机关 / 在两个月内研究提出是否修改的意见，并向全国人民代表大会法律委员会和有关的专门委员会或者常务委员会工作机构反馈；time_scope=两个月内；继承=legislation-law-2015-a100-p0-root-278,legislation-law-2015-a100-p0-root-279 |
-| 42 | `legislation-law-2015-a100-p1-root-281` | legislation-law-2015 / 100 | corrected | medium | effect / 审查机关 / 审查终止；继承=legislation-law-2015-a100-p0-root-278,legislation-law-2015-a100-p0-root-279 |
+| 42 | `legislation-law-2015-a100-p1-root-281` | legislation-law-2015 / 100 | corrected | high | effect / 全国人民代表大会法律委员会、有关的专门委员会、常务委员会工作机构 / 审查终止；继承=legislation-law-2015-a100-p0-root-278,legislation-law-2015-a100-p0-root-279 |
 | 43 | `legislation-law-2015-a100-p2-root-282` | legislation-law-2015 / 100 | corrected | high | duty / 全国人民代表大会法律委员会、有关的专门委员会、常务委员会工作机构 / 向委员长会议提出予以撤销的议案、建议；继承=legislation-law-2015-a100-p0-root-278 |
 | 44 | `legislation-law-2015-a101-p0-root-283` | legislation-law-2015 / 101 | corrected | high | duty / 全国人民代表大会有关的专门委员会和常务委员会工作机构 / 按照规定要求将审查、研究情况向提出审查建议的国家机关、社会团体、企业事业组织以及公民反馈 |
 | 45 | `legislation-law-2015-a101-p0-root-284` | legislation-law-2015 / 101 | corrected | high | permission / 全国人民代表大会有关的专门委员会和常务委员会工作机构 / 向社会公开；继承=legislation-law-2015-a101-p0-root-283 |

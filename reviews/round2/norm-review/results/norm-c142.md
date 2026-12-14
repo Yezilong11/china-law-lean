@@ -3,7 +3,7 @@
 ## 一、范围、依据与总体结论
 
 - 复核对象：[norm-c142.jsonl](<reviews/round2/norm-review/slices-compact/norm-c142.jsonl>) 全部 **100** 个实例，编号尾号 198—297，覆盖《中华人民共和国刑事诉讼法》（2018）第六十四条至第八十四条。
-- 原文依据：[criminal-procedure-law-2018.json](<data/normalized/criminal-procedure-law-2018.json>) 第64—84条（L841—1111）；库存依据：[inventory_v2.json](<data/semantic/inventory_v2.json>)。100/100 原引文均为对应条文逐字连续子串，且与 inventory span 一致；compact 与 inventory 的 modality、actor_role、action_key、stage、conditions、exceptions、time_scope、inherited_from、table 无差异。
+- 原文依据：[criminal-procedure-law-2018.json](<data/normalized/criminal-procedure-law-2018.json>) 第64—84条（L841—1111）；库存依据：[inventory_v2.json](<data/semantic/inventory_v2.json>)。100/100 原引文均为对应条文逐字连续子串，且与 inventory span 一致；compact 与 inventory 的语义字段一致（conditions/exceptions 在 compact 中压成文本数组）。
 - 已读取 [major-defects.md](<reviews/legal-experts/major-defects.md>)、[major-defects.json](<reviews/legal-experts/major-defects.json>)、[skipped-fragments.md](<reviews/legal-experts/skipped-fragments.md>)、[skipped-fragments.json](<reviews/legal-experts/skipped-fragments.json>)。两项 major 分别针对劳动合同法第80—95条和立法法第111条，不直接涉及本片；本片沿用其“不得把对象当主体、不得留下介词/连接词残片、不得丢失触发条件、不得把权限误作义务”的复核标准。skipped-fragments 未列出本法，本片100条均为 `region=main`、`table={}`。
 - 官方法源：国家法律法规数据库《中华人民共和国刑事诉讼法》<https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351>。URL 取自 normalized 元数据，未猜造。
 - 本片核心问题为主体遗漏/错绑、动作残片或整句自指、条件跨款污染、列表项缺失主干继承、程序阶段误判、折算单位/量刑门槛误作 time_scope，以及同 span 重复残片。
@@ -195,6 +195,6 @@
 - 输入100行，输出100行，norm_id 一一对应，无重复、无遗漏。
 - confirmed_correct 的 corrected_template / corrected_applicability / corrected_quote 均为 null；rejected 同样为空。
 - corrected 的 corrected_template 与 corrected_applicability 均为完整对象，包含 modality、actor_role、action_key、action_text、consequence、stage、priority，以及 conditions、exceptions、time_scope。
-- corrected 实例的 corrected_inherited_from 均输出数组（无需改动者为 []）；confirmed_correct 与 rejected 实例为 null。
+- corrected 实例的 corrected_inherited_from 均输出数组（无需改动者为 []）；confirmed_correct 与 rejected 实例为 null。96个 corrected_template.id 均唯一，全部条件/例外 scope 均能回指 inventory 实际 span，全部继承父节点均存在且无自引用。
 - 所有 evidence 均指向 normalized 条文、inventory 实例和具体裁决理由；official_url 全部来自 normalized 官方元数据。
 - 本报告及 norm-c142.jsonl 是本任务唯一写入的仓库文件；未修改 inventory、黄金集、源码或其他报告。

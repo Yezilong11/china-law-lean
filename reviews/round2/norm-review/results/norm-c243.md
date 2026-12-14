@@ -19,13 +19,13 @@
 | needs_legal_review | 0 | 0% |
 | **合计** | **100** | **100%** |
 
-置信度：high **95**，medium **5**，low **0**。
+置信度：high **94**，medium **6**，low **0**。
 
-修正字段分布（仅统计 corrected，字段可重叠； rejected 单列，不计入模板修正数）：
+修正字段分布（仅统计 corrected，字段可重叠；rejected 单列，不计入模板修正数）：
 
 | 字段 | 修正数 | 主要问题 |
 |---|---:|---|
-| modality | 38 | other/procedure/duty/permission 泛化，definition、power、effect、penalty、liability 误判 |
+| modality | 37 | other/procedure/duty/permission 泛化，definition、power、effect、penalty、liability 误判 |
 | actor_role | 56 | 主体遗漏、对象/规范来源/被处罚人误作 actor |
 | action_key | 66 | 条号/序号残留、动作截断、复合动作拆分 |
 | consequence | 28 | 整句重复、第二层效果未分离 |
@@ -33,7 +33,7 @@
 | priority | 2 | 豁免/例外权限未标 exception |
 | conditions | 76 | 整句重复、主体残留、空泛“下列”、触发要件缺失 |
 | exceptions | 1 | 第20条批准例外遗漏 |
-| time_scope | 0 | 渔期、指定时间、培育期限缺失 |
+| time_scope | 3 | 渔期、指定时间、培育期限缺失 |
 | inherited_from | 31 | 自引用、错误串联、独立规则误继承、主干继承遗漏 |
 | quote | 3 | 合并列举/例外后扩展连续原文 |
 
@@ -64,7 +64,7 @@
 
 以下覆盖全部 corrected 与 rejected 实例；完整字段以 [norm-c243.jsonl](<reviews/round2/norm-review/results/norm-c243.jsonl>) 为准。
 
-- `external-audit-ff808081777d07c50177b8d5366638be-a3-p2-root-10`（corrected）：跨行政区域内陆水域渔业存在“协商制定管理办法”与“上一级渔业行政主管部门及其渔政监督管理机构监督管理”两种并列路径；原actor只保留前一路径，conditions又重复整句。补全复合主体并仅保留地域对象条件。
+- `external-audit-ff808081777d07c50177b8d5366638be-a3-p2-root-10`（corrected）：跨行政区域内陆水域渔业存在“协商制定管理办法”与“上一级渔业行政主管部门及其渔政监督管理机构监督管理”两种并列路径；原actor只保留前一路径，conditions又重复整句。本行补全复合主体并仅保留地域对象条件，建议工程后续按两种路径拆分。
 - `external-audit-ff808081777d07c50177b8d5366638be-a3-p2-root-11`（corrected）：“可以由国务院渔业行政主管部门监督管理”的权限主体是国务院渔业行政主管部门，不是县级以上地方人民政府；原action只剩“由国务院……监督管理”，缺失权限对象。
 - `external-audit-ff808081777d07c50177b8d5366638be-a3-p3-root-12`（corrected）：这是国家统一管理职权的配置，宜为power而非other；conditions不应重复完整规范句，只保留资源类别条件。
 - `external-audit-ff808081777d07c50177b8d5366638be-a3-p3-root-13`（corrected）：这是地方渔业行政主管部门的管理职权，actor应具体到渔业行政主管部门，modality应为power；条件仅保留定居性、小宗资源这一对象类别。
@@ -115,7 +115,7 @@
 - `external-audit-ff808081777d07c50177b8d5366638be-a18-p0-root-60`（corrected）：具体管理办法制定主体是县级以上人民政府；原条件截断于“但”，应补足两类活动语境并继承root-59。
 - `external-audit-ff808081777d07c50177b8d5366638be-a19-p0-root-61`（corrected）：特殊需要情形下的批准前置义务主体是从事相关捕捞或使用禁用渔具方法的单位个人，不是未标明；三类受规制活动应分别列入条件，阶段为批准前。
 - `external-audit-ff808081777d07c50177b8d5366638be-a20-p0-root-62`（corrected）：一般禁止规范成立，但遗漏同条第二句的特定水域经批准例外；扩展quote至整条，将例外写入exceptions并保留其独立权限实例root-63。
-- `external-audit-ff808081777d07c50177b8d5366638be-a20-p0-root-63`（corrected）：本句是root-62一般禁止的特定水域批准例外，不是duty；主体应为申请使用电力或鱼鹰捕鱼者，批准是行权条件，继承一般禁止。
+- `external-audit-ff808081777d07c50177b8d5366638be-a20-p0-root-63`（corrected）：本句是root-62一般禁止的特定水域批准例外，但“必须经……批准”仍设定批准前置义务，模态应为duty而非permission；主体为电力或鱼鹰捕鱼使用者，priority标exception并继承一般禁止。
 - `external-audit-ff808081777d07c50177b8d5366638be-a21-p0-root-64`（corrected）：义务主体应具体到县级以上人民政府渔业行政主管部门；第三条管理权限是确定品种及标准的条件，原conditions为空。
 - `external-audit-ff808081777d07c50177b8d5366638be-a21-p0-root-65`（corrected）：“禁止使用或者限制使用的渔具……”是“规定”的宾语，不是对公众的独立禁止；主体承前为县级以上渔业行政主管部门，模态应为duty，并继承root-64。
 - `external-audit-ff808081777d07c50177b8d5366638be-a22-p0-root-66`（corrected）：内侧建造人工鱼礁的批准前置义务主体是建造者，不是未标明；阶段为建造批准前，条件保留地域限定。
@@ -165,6 +165,7 @@
 
 本片无 `needs_legal_review`；以下 medium 项主要是复合规范粒度或未尽主体的工程会商，不是法条真伪或效力争议。
 
+- `external-audit-ff808081777d07c50177b8d5366638be-a3-p2-root-10`：跨行政区域内陆水域渔业存在“协商制定管理办法”与“上一级渔业行政主管部门及其渔政监督管理机构监督管理”两种并列路径；原actor只保留前一路径，conditions又重复整句。本行补全复合主体并仅保留地域对象条件，建议工程后续按两种路径拆分。
 - `external-audit-ff808081777d07c50177b8d5366638be-a4-p0-root-15`：“可划叠区或者共管区管理”是困难情形下的权限，不是由国务院决定的单纯程序；国务院决定只是必要时兜底。保留前段权限于action，后段决定放入consequence，并继承第4条前句监管范围语境。
 - `external-audit-ff808081777d07c50177b8d5366638be-a18-p0-root-59`：首句核心是两类活动免申请捕捞许可证的许可/豁免，不是单纯管理义务；本行保留豁免权限，并把“应当加强管理”作为第二层效果记录，建议工程另拆管理义务。
 - `external-audit-ff808081777d07c50177b8d5366638be-a24-p0-root-71`：批准、领证和按区域/期间/限额捕捞是连续条件程序；原actor未标明且期间、区域、限额未结构化。本行保留复合程序，建议工程后续拆分批准义务与捕捞执行义务。

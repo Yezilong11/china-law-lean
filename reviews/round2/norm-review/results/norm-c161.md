@@ -44,7 +44,7 @@
 | conditions | 62 | 整句自指、跨款污染、对象范围或触发要件遗漏 |
 | exceptions | 7 | 但书和“确需”程序未进入例外 |
 | time_scope | 2 | 施行前建设、国防用途终止等时点遗漏 |
-| priority | 0 | 独立例外未标识 |
+| priority | 0 | 独立例外 root-79 原已标识 exception，无需修正 |
 | consequence | 15 | 处罚、责令改正、修复费用等后果遗漏或未分离 |
 | inherited_from | 26 | 自引用、错误跨段继承、共同主体/trigger依赖遗漏 |
 | quote | 0 | 100/100逐字准确 |
@@ -115,7 +115,7 @@
 | 19 | `external-audit-2c909fdd678bf17901678bf707d50569-a20-p0-root-48` | 20/p0 | corrected | duty | 国家 | general | 支持在海岛建立可再生能源开发利用、生态建设等实验基地 | high |
 | 20 | `external-audit-2c909fdd678bf17901678bf707d50569-a21-p0-root-49` | 21/p0 | corrected | duty | 国家 | general | 安排海岛保护专项资金，用于海岛保护、生态修复和科学研究活动 | high |
 | 21 | `external-audit-2c909fdd678bf17901678bf707d50569-a22-p0-root-50` | 22/p0 | corrected | prohibition | 未标明 | general | 破坏、危害设置在海岛的军事设施 | high |
-| 22 | `external-audit-2c909fdd678bf17901678bf707d50569-a22-p1-root-51` | 22/p1 | corrected | prohibition | 未标明 | general | 损毁或者擅自移动依法设置在海岛的公益设施，或者妨碍其正常使用 | high |
+| 22 | `external-audit-2c909fdd678bf17901678bf707d50569-a22-p1-root-51` | 22/p1 | corrected | prohibition | 未标明 | general | 损毁或者擅自移动依法设置在海岛的助航导航、测量、气象观测、海洋监测和地震监测等公益设施，妨碍其正常使用 | high |
 | 23 | `external-audit-2c909fdd678bf17901678bf707d50569-a23-p0-root-52` | 23/p0 | confirmed_correct | duty | 未标明 | general | 遵守有关城乡规划、环境保护、土地管理、海域使用管理、水资源和森林保护等法律、法规的规定保护海岛及其周边海域生态系统 | high |
 | 24 | `external-audit-2c909fdd678bf17901678bf707d50569-a24-p0-root-53` | 24/p0 | confirmed_correct | duty | 未标明 | investigation | 对海岛土地资源、水资源及能源状况进行调查评估依法进行环境影响评价 | high |
 | 25 | `external-audit-2c909fdd678bf17901678bf707d50569-a24-p0-root-54` | 24/p0 | corrected | prohibition | 未标明 | general | 超出海岛的环境容量 | high |

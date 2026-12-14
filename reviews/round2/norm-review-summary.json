@@ -4,8 +4,8 @@
   "expected": 26878,
   "missing": 0,
   "by_verdict": {
-    "corrected": 24004,
-    "rejected": 2059,
+    "corrected": 24003,
+    "rejected": 2060,
     "confirmed_correct": 815
   },
   "by_confidence": {
@@ -412320,45 +412320,6 @@
       "slice": "norm-c134"
     },
     {
-      "norm_id": "criminal-procedure-law-2012-a111-p0-root-391",
-      "verdict": "corrected",
-      "corrected_template": {
-        "id": "tpl:criminal-procedure-law-2012:duty:人民检察院:investigation:positive:criminal-procedure-law-2012#111/p0/root:0-97:人民检察院认为公安机关对应当立案侦查的案件而不立案侦查|或者被害人认为公安机关对应当立案侦查的案件而不立案侦查，向人民检察院提出::要求公安机关说明不立案的理由",
-        "modality": "duty",
-        "actor_role": "人民检察院",
-        "action_key": "要求公安机关说明不立案的理由",
-        "action_text": "要求公安机关说明不立案的理由",
-        "consequence": "",
-        "stage": "investigation",
-        "priority": ""
-      },
-      "corrected_applicability": {
-        "actor_role": "人民检察院",
-        "stage": "investigation",
-        "conditions": [
-          {
-            "text": "人民检察院认为公安机关对应当立案侦查的案件而不立案侦查",
-            "polarity": "positive",
-            "scope": "criminal-procedure-law-2012#111/p0/root:0-97"
-          },
-          {
-            "text": "或者被害人认为公安机关对应当立案侦查的案件而不立案侦查，向人民检察院提出",
-            "polarity": "positive",
-            "scope": "criminal-procedure-law-2012#111/p0/root:0-97"
-          }
-        ],
-        "exceptions": [],
-        "time_scope": "",
-        "priority": ""
-      },
-      "corrected_quote": null,
-      "corrected_inherited_from": [],
-      "confidence": "high",
-      "evidence": "data/normalized/criminal-procedure-law-2012.json 第111条；data/semantic/inventory_v2.json 同名实例 span 0-97，quote 与条文连续原文逐字一致，region=main、table={}。第111条root-391作为完整合并主干，完整保留两种触发路径；原action_key和条件均缺失，予以重建。root-389/390为可合并分支，工程落地应合并。 原例 modality=duty、actor_role=人民检察院、action_key=要求公安机关说明不立案的理由、stage=investigation、conditions=[]、exceptions=[]、time_scope=、inherited_from=[]；裁决为 duty/人民检察院/investigation，time_scope=，inherited_from=[]。",
-      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf73b09063b",
-      "slice": "norm-c134"
-    },
-    {
       "norm_id": "criminal-procedure-law-2012-a111-p0-root-392",
       "verdict": "corrected",
       "corrected_template": {
@@ -412387,10 +412348,10 @@
       },
       "corrected_quote": null,
       "corrected_inherited_from": [
-        "criminal-procedure-law-2012-a111-p0-root-391"
+        "criminal-procedure-law-2012-a111-p0-root-389"
       ],
       "confidence": "high",
-      "evidence": "data/normalized/criminal-procedure-law-2012.json 第111条；data/semantic/inventory_v2.json 同名实例 span 97-144，quote 与条文连续原文逐字一致，region=main、table={}。第111条后句含两个主体义务；本root-392专司人民检察院通知立案，删除混入的“公安机关接到通知后”残片，并继承前句root-391。 原例 modality=duty、actor_role=人民检察院、action_key=通知公安机关立案公安机关接到通知后、stage=investigation、conditions=['人民检察院认为公安机关不立案理由不能成立的']、exceptions=[]、time_scope=、inherited_from=[]；裁决为 duty/人民检察院/investigation，time_scope=，inherited_from=['criminal-procedure-law-2012-a111-p0-root-391']。",
+      "evidence": "data/normalized/criminal-procedure-law-2012.json 第111条；data/semantic/inventory_v2.json 同名实例 span 97-144，quote 与条文连续原文逐字一致，region=main、table={}。第111条后句含两个主体义务；本root-392专司人民检察院通知立案，删除混入的“公安机关接到通知后”残片，并继承前句root-391。 原例 modality=duty、actor_role=人民检察院、action_key=通知公安机关立案公安机关接到通知后、stage=investigation、conditions=['人民检察院认为公安机关不立案理由不能成立的']、exceptions=[]、time_scope=、inherited_from=[]；裁决为 duty/人民检察院/investigation，time_scope=，inherited_from=['criminal-procedure-law-2012-a111-p0-root-391']。 因root-391与root-389重复并被拒绝，继承目标改指root-389。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf73b09063b",
       "slice": "norm-c134"
     },
@@ -419626,8 +419587,8 @@
       "norm_id": "criminal-procedure-law-2012-a183-p0-root-602",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:criminal-procedure-law-2012:prohibition:人民法院:general:positive:criminal-procedure-law-2012#183/p0/root:26-50:有关国家秘密或者个人隐私的案件::不公开审理",
-        "modality": "prohibition",
+        "id": "tpl:criminal-procedure-law-2012:duty:人民法院:general:positive:criminal-procedure-law-2012#183/p0/root:26-50:有关国家秘密或者个人隐私的案件::不公开审理",
+        "modality": "duty",
         "actor_role": "人民法院",
         "action_key": "不公开审理",
         "action_text": "不公开审理",
@@ -419651,7 +419612,7 @@
       },
       "corrected_quote": null,
       "confidence": "high",
-      "evidence": "data/normalized/criminal-procedure-law-2012.json 第183条（L2444起）；inventory_v2.json 实例 criminal-procedure-law-2012-a183-p0-root-602。“不公开审理”是对公开审判义务的法定排除，模态应为prohibition；主体是审理法院，且本例外不应同时列为自身exceptions。 quote与normalized条文逐字相符且保持原source span；region=main、table={}，不涉及skipped-fragments报告的附件/表格隔离问题。major-defects报告的对象为劳动合同法第80—95条及立法法第111条，本案仅沿用其“主体不得误标、动作不得残片、条件不得丢失、模态不得误判”的复核标准，不把该报告结论直接套用到刑事诉讼法。",
+      "evidence": "data/normalized/criminal-procedure-law-2012.json 第183条（L2444起）；inventory_v2.json 实例 criminal-procedure-law-2012-a183-p0-root-602。“不公开审理”是对公开审判义务的法定排除，模态应为prohibition；主体是审理法院，且本例外不应同时列为自身exceptions。 quote与normalized条文逐字相符且保持原source span；region=main、table={}，不涉及skipped-fragments报告的附件/表格隔离问题。major-defects报告的对象为劳动合同法第80—95条及立法法第111条，本案仅沿用其“主体不得误标、动作不得残片、条件不得丢失、模态不得误判”的复核标准，不把该报告结论直接套用到刑事诉讼法。 模态修正：不公开审理是duty，不是prohibition；避免与商业秘密案件可以不公开审理的permission误冲突。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf73b09063b",
       "slice": "norm-c136"
     },
@@ -453269,8 +453230,8 @@
       "norm_id": "criminal-procedure-law-2018-a188-p0-root-633",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:criminal-procedure-law-2018:prohibition:人民法院:general:exception:positive:criminal-procedure-law-2018#188/p0/root:26-50:有关国家秘密或者个人隐私的案件::不公开审理",
-        "modality": "prohibition",
+        "id": "tpl:criminal-procedure-law-2018:duty:人民法院:general:exception:positive:criminal-procedure-law-2018#188/p0/root:26-50:有关国家秘密或者个人隐私的案件::不公开审理",
+        "modality": "duty",
         "actor_role": "人民法院",
         "action_key": "不公开审理",
         "action_text": "但是有关国家秘密或者个人隐私的案件，不公开审理；",
@@ -453294,7 +453255,7 @@
       },
       "corrected_quote": null,
       "confidence": "high",
-      "evidence": "不公开审理主体是人民法院，不是“国家”；国家秘密、个人隐私是案件条件，不应同时重复写入条件与例外。本项是公开审判的法定例外。",
+      "evidence": "不公开审理主体是人民法院，不是“国家”；国家秘密、个人隐私是案件条件，不应同时重复写入条件与例外。本项是公开审判的法定例外。 模态修正：不公开审理是duty，不是prohibition；避免与商业秘密案件可以不公开审理的permission误冲突。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
       "corrected_inherited_from": [
         "criminal-procedure-law-2018-a188-p0-root-632"
@@ -476065,25 +476026,19 @@
         "action_key": "自行立法规定税种、税率、税收宽免和其他税务事项",
         "action_text": "自行立法规定税种、税率、税收宽免和其他税务事项",
         "consequence": "",
-        "stage": [
-          {
-            "text": "参照原在香港实行的低税政策",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#108/1/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "参照原在香港实行的低税政策",
             "polarity": "positive",
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#108/1/root"
           }
         ],
-        "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a108-p0-root-249"
         ],
@@ -476107,12 +476062,12 @@
         "action_key": "提供适当的经济和法律环境，以保持香港的国际金融中心地位",
         "action_text": "提供适当的经济和法律环境，以保持香港的国际金融中心地位",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -476135,12 +476090,12 @@
         "action_key": "法律规定香港特别行政区的货币金融制度",
         "action_text": "法律规定香港特别行政区的货币金融制度",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "未标明",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -476163,12 +476118,12 @@
         "action_key": "自行制定货币金融政策，保障金融企业和金融市场的经营自由，并依法进行管理和监督",
         "action_text": "自行制定货币金融政策，保障金融企业和金融市场的经营自由，并依法进行管理和监督",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -476191,12 +476146,12 @@
         "action_key": "作为香港特别行政区法定货币继续流通",
         "action_text": "作为香港特别行政区法定货币继续流通",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "港元",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -476219,12 +476174,12 @@
         "action_key": "发行港币",
         "action_text": "发行港币",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -476247,25 +476202,19 @@
         "action_key": "为港币发行提供百分之百的准备金",
         "action_text": "为港币发行提供百分之百的准备金",
         "consequence": "",
-        "stage": [
-          {
-            "text": "港币发行",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#111/1/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "港币发行",
             "polarity": "positive",
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#111/1/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -476287,12 +476236,12 @@
         "action_key": "法律规定港币发行制度和准备金制度",
         "action_text": "法律规定港币发行制度和准备金制度",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "未标明",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -476315,23 +476264,13 @@
         "action_key": "授权指定银行根据法定权限发行或继续发行港币",
         "action_text": "授权指定银行根据法定权限发行或继续发行港币",
         "consequence": "",
-        "stage": [
-          {
-            "text": "确知港币发行基础健全",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#111/2/root"
-          },
-          {
-            "text": "发行安排符合保持港币稳定的目的",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#111/2/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "确知港币发行基础健全",
             "polarity": "positive",
@@ -476343,7 +476282,6 @@
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#111/2/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -476365,12 +476303,12 @@
         "action_key": "不实行外汇管制政策",
         "action_text": "不实行外汇管制政策",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -476393,12 +476331,12 @@
         "action_key": "自由兑换",
         "action_text": "自由兑换",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "港币",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a112-p0-root-259"
@@ -476423,12 +476361,12 @@
         "action_key": "继续开放外汇、黄金、证券、期货等市场",
         "action_text": "继续开放外汇、黄金、证券、期货等市场",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a112-p0-root-259"
@@ -476453,12 +476391,12 @@
         "action_key": "保障资金的流动和进出自由",
         "action_text": "保障资金的流动和进出自由",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -476481,12 +476419,12 @@
         "action_key": "管理和支配外汇基金",
         "action_text": "管理和支配外汇基金",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -476509,19 +476447,13 @@
         "action_key": "保持自由港地位并不征收关税",
         "action_text": "保持自由港地位并不征收关税",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [],
-        "conditions": [
-          {
-            "text": "法律另有规定",
-            "polarity": "exception",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#114/0/root"
-          }
-        ],
+        "stage": "general",
+        "conditions": [],
         "exceptions": [],
         "time_scope": "exception",
         "priority": ""
@@ -476543,12 +476475,12 @@
         "action_key": "实行自由贸易政策并保障货物、无形财产和资本的流动自由",
         "action_text": "实行自由贸易政策并保障货物、无形财产和资本的流动自由",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -476571,12 +476503,12 @@
         "action_key": "单独的关税地区",
         "action_text": "单独的关税地区",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -476599,25 +476531,19 @@
         "action_key": "以“中国香港”的名义参加国际组织和国际贸易协定，包括优惠贸易安排",
         "action_text": "以“中国香港”的名义参加国际组织和国际贸易协定，包括优惠贸易安排",
         "consequence": "",
-        "stage": [
-          {
-            "text": "香港特别行政区为单独的关税地区",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#116/1/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "香港特别行政区为单独的关税地区",
             "polarity": "positive",
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#116/1/root"
           }
         ],
-        "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a116-p0-root-266"
         ],
@@ -476641,12 +476567,12 @@
         "action_key": "享有取得的和以前取得仍继续有效的出口配额、关税优惠和其他类似安排",
         "action_text": "享有取得的和以前取得仍继续有效的出口配额、关税优惠和其他类似安排",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a116-p0-root-266"
@@ -476671,25 +476597,19 @@
         "action_key": "对产品签发产地来源证",
         "action_text": "对产品签发产地来源证",
         "consequence": "",
-        "stage": [
-          {
-            "text": "根据当时的产地规则",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#117/0/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "根据当时的产地规则",
             "polarity": "positive",
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#117/0/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -476711,12 +476631,12 @@
         "action_key": "提供经济和法律环境，鼓励各项投资、技术进步并开发新兴产业",
         "action_text": "提供经济和法律环境，鼓励各项投资、技术进步并开发新兴产业",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -476739,12 +476659,12 @@
         "action_key": "制定适当政策促进和协调各行业发展，并注意环境保护",
         "action_text": "制定适当政策促进和协调各行业发展，并注意环境保护",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -476767,23 +476687,13 @@
         "action_key": "承认和保护成立以前批出、决定或续期的超越一九九七年六月三十日年期的土地契约及有关权利",
         "action_text": "承认和保护成立以前批出、决定或续期的超越一九九七年六月三十日年期的土地契约及有关权利",
         "consequence": "一九九七年六月三十日",
-        "stage": [
-          {
-            "text": "香港特别行政区成立以前批出、决定或续期",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#120/0/root"
-          },
-          {
-            "text": "契约年期超越一九九七年六月三十日",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#120/0/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "香港特别行政区成立以前批出、决定或续期",
             "polarity": "positive",
@@ -476795,7 +476705,6 @@
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#120/0/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -476817,23 +476726,13 @@
         "action_key": "不补地价，但每年缴纳相当于当日该土地应课差饷租值百分之三的租金",
         "action_text": "不补地价，但每年缴纳相当于当日该土地应课差饷租值百分之三的租金",
         "consequence": "一九八五年五月二十七日至一九九七年六月三十日；一九九七年七月一日起；不超过二零四七年六月三十日",
-        "stage": [
-          {
-            "text": "一九八五年五月二十七日至一九九七年六月三十日期间批出，或原无续期权利而获得续期",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#121/0/root"
-          },
-          {
-            "text": "契约年期超出一九九七年六月三十日而不超过二零四七年六月三十日",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#121/0/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "相关土地契约承租人",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "一九八五年五月二十七日至一九九七年六月三十日期间批出，或原无续期权利而获得续期",
             "polarity": "positive",
@@ -476845,7 +476744,6 @@
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#121/0/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -476867,12 +476765,12 @@
         "action_key": "随应课差饷租值的改变而调整租金",
         "action_text": "随应课差饷租值的改变而调整租金",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "相关土地契约承租人",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a121-p0-root-273"
@@ -476897,33 +476795,13 @@
         "action_key": "原定租金维持不变",
         "action_text": "原定租金维持不变",
         "consequence": "一九八四年六月三十日；一八九八年",
-        "stage": [
-          {
-            "text": "原旧批约地段、乡村屋地、丁屋地和类似农村土地",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root"
-          },
-          {
-            "text": "一九八四年六月三十日承租人或其后批出的丁屋地承租人",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root"
-          },
-          {
-            "text": "父系为一八九八年在香港的原有乡村居民",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root"
-          },
-          {
-            "text": "承租人仍为该人或其合法父系继承人",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "符合条件农村土地承租人",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "原旧批约地段、乡村屋地、丁屋地和类似农村土地",
             "polarity": "positive",
@@ -476945,7 +476823,6 @@
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -476967,23 +476844,13 @@
         "action_key": "自行制定法律和政策处理成立以后满期而没有续期权利的土地契约",
         "action_text": "自行制定法律和政策处理成立以后满期而没有续期权利的土地契约",
         "consequence": "",
-        "stage": [
-          {
-            "text": "香港特别行政区成立以后满期",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#123/0/root"
-          },
-          {
-            "text": "没有续期权利",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#123/0/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "香港特别行政区成立以后满期",
             "polarity": "positive",
@@ -476995,7 +476862,6 @@
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#123/0/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -477017,12 +476883,12 @@
         "action_key": "保持原在香港实行的航运经营和管理体制，包括有关海员的管理制度",
         "action_text": "保持原在香港实行的航运经营和管理体制，包括有关海员的管理制度",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -477045,12 +476911,12 @@
         "action_key": "自行规定在航运方面的具体职能和责任",
         "action_text": "自行规定在航运方面的具体职能和责任",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -477073,25 +476939,19 @@
         "action_key": "继续进行船舶登记，并以“中国香港”的名义颁发有关证件",
         "action_text": "继续进行船舶登记，并以“中国香港”的名义颁发有关证件",
         "consequence": "",
-        "stage": [
-          {
-            "text": "经中央人民政府授权",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#125/0/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "经中央人民政府授权",
             "polarity": "positive",
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#125/0/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -477113,19 +476973,13 @@
         "action_key": "根据香港特别行政区法律进出其港口",
         "action_text": "根据香港特别行政区法律进出其港口",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "其他船舶",
-        "stage": [],
-        "conditions": [
-          {
-            "text": "外国军用船只进入香港特别行政区须经中央人民政府特别许可",
-            "polarity": "exception",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#126/0/root"
-          }
-        ],
+        "stage": "general",
+        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -477147,12 +477001,12 @@
         "action_key": "继续自由经营",
         "action_text": "继续自由经营",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "私营航运及与航运有关的企业和私营集装箱码头",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -477175,12 +477029,12 @@
         "action_key": "提供条件和采取措施，以保持香港的国际和区域航空中心的地位",
         "action_text": "提供条件和采取措施，以保持香港的国际和区域航空中心的地位",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -477203,25 +477057,19 @@
         "action_key": "继续实行原在香港实行的民用航空管理制度，并设置自己的飞机登记册",
         "action_text": "继续实行原在香港实行的民用航空管理制度，并设置自己的飞机登记册",
         "consequence": "",
-        "stage": [
-          {
-            "text": "按中央人民政府关于飞机国籍标志和登记标志的规定",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#129/0/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "按中央人民政府关于飞机国籍标志和登记标志的规定",
             "polarity": "positive",
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#129/0/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -477243,12 +477091,12 @@
         "action_key": "进入香港特别行政区须经中央人民政府特别许可",
         "action_text": "进入香港特别行政区须经中央人民政府特别许可",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "外国国家航空器",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -477271,12 +477119,12 @@
         "action_key": "负责民用航空的日常业务和技术管理，包括机场管理、提供空中交通服务和履行区域性航行规划职责",
         "action_text": "负责民用航空的日常业务和技术管理，包括机场管理、提供空中交通服务和履行区域性航行规划职责",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -477299,25 +477147,19 @@
         "action_key": "经同香港特别行政区政府磋商作出安排，为指定航空公司提供香港和中华人民共和国其他地区之间的往返航班",
         "action_text": "经同香港特别行政区政府磋商作出安排，为指定航空公司提供香港和中华人民共和国其他地区之间的往返航班",
         "consequence": "",
-        "stage": [
-          {
-            "text": "在香港特别行政区注册并以香港为主要营业地的航空公司和中华人民共和国的其他航空公司",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#131/0/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "中央人民政府",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "在香港特别行政区注册并以香港为主要营业地的航空公司和中华人民共和国的其他航空公司",
             "polarity": "positive",
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#131/0/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -477339,23 +477181,13 @@
         "action_key": "签订有关往返并经停香港或中华人民共和国内地的民用航空运输协定",
         "action_text": "签订有关往返并经停香港或中华人民共和国内地的民用航空运输协定",
         "consequence": "",
-        "stage": [
-          {
-            "text": "涉及中华人民共和国其他地区同其他国家和地区往返并经停香港特别行政区的航班",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/0/root"
-          },
-          {
-            "text": "涉及香港特别行政区同其他国家和地区往返并经停中华人民共和国其他地区的航班",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/0/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "中央人民政府",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "涉及中华人民共和国其他地区同其他国家和地区往返并经停香港特别行政区的航班",
             "polarity": "positive",
@@ -477367,7 +477199,6 @@
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/0/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -477389,25 +477220,19 @@
         "action_key": "签订民用航空运输协定时考虑香港特别行政区的特殊情况和经济利益，并同香港特别行政区政府磋商",
         "action_text": "签订民用航空运输协定时考虑香港特别行政区的特殊情况和经济利益，并同香港特别行政区政府磋商",
         "consequence": "",
-        "stage": [
-          {
-            "text": "签订本条第一款所指民用航空运输协定",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/1/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "中央人民政府",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "签订本条第一款所指民用航空运输协定",
             "polarity": "positive",
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/1/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -477429,25 +477254,19 @@
         "action_key": "作为中华人民共和国政府代表团的成员参加",
         "action_text": "作为中华人民共和国政府代表团的成员参加",
         "consequence": "",
-        "stage": [
-          {
-            "text": "中央人民政府同外国政府商谈有关本条第一款所指航班的安排",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/2/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府代表",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "中央人民政府同外国政府商谈有关本条第一款所指航班的安排",
             "polarity": "positive",
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/2/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -477469,25 +477288,19 @@
         "action_key": "经中央人民政府具体授权从事民用航空运输协定和协议事项",
         "action_text": "经中央人民政府具体授权从事民用航空运输协定和协议事项",
         "consequence": "",
-        "stage": [
-          {
-            "text": "中央人民政府具体授权",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/0/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "中央人民政府具体授权",
             "polarity": "positive",
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/0/root"
           }
         ],
-        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -477509,12 +477322,12 @@
         "action_key": "续签或修改原有的民用航空运输协定和协议",
         "action_text": "续签或修改原有的民用航空运输协定和协议",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a133-p0-root-290"
@@ -477539,25 +477352,19 @@
         "action_key": "谈判签订新的民用航空运输协定，为指定航空公司提供航线以及过境和技术停降权利",
         "action_text": "谈判签订新的民用航空运输协定，为指定航空公司提供航线以及过境和技术停降权利",
         "consequence": "",
-        "stage": [
-          {
-            "text": "在香港特别行政区注册并以香港为主要营业地的航空公司",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/2/二"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "在香港特别行政区注册并以香港为主要营业地的航空公司",
             "polarity": "positive",
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/2/二"
           }
         ],
-        "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a133-p0-root-290"
         ],
@@ -477581,12 +477388,12 @@
         "action_key": "同没有签订民用航空运输协定的外国或地区谈判签订临时协议",
         "action_text": "同没有签订民用航空运输协定的外国或地区谈判签订临时协议",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a133-p0-root-290"
@@ -477611,23 +477418,13 @@
         "action_key": "规定不涉及往返、经停中国内地而只往返、经停香港的定期航班",
         "action_text": "规定不涉及往返、经停中国内地而只往返、经停香港的定期航班",
         "consequence": "",
-        "stage": [
-          {
-            "text": "不涉及往返、经停中国内地",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/4/root"
-          },
-          {
-            "text": "只往返、经停香港",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/4/root"
-          }
-        ],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "民用航空运输协定或临时协议",
-        "stage": [
+        "stage": "general",
+        "conditions": [
           {
             "text": "不涉及往返、经停中国内地",
             "polarity": "positive",
@@ -477639,7 +477436,6 @@
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/4/root"
           }
         ],
-        "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a133-p0-root-290"
         ],
@@ -477663,12 +477459,12 @@
         "action_key": "授权香港特别行政区政府从事民用航空运输协定和临时协议执行事项",
         "action_text": "授权香港特别行政区政府从事民用航空运输协定和临时协议执行事项",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "中央人民政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [],
         "time_scope": "",
@@ -477691,12 +477487,12 @@
         "action_key": "同其他当局商谈并签订执行本法第一百三十三条所指民用航空运输协定和临时协议的各项安排",
         "action_text": "同其他当局商谈并签订执行本法第一百三十三条所指民用航空运输协定和临时协议的各项安排",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a134-p0-root-295"
@@ -477721,12 +477517,12 @@
         "action_key": "对在香港特别行政区注册并以香港为主要营业地的航空公司签发执照",
         "action_text": "对在香港特别行政区注册并以香港为主要营业地的航空公司签发执照",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a134-p0-root-295"
@@ -477751,12 +477547,12 @@
         "action_key": "依照本法第一百三十三条所指民用航空运输协定和临时协议指定航空公司",
         "action_text": "依照本法第一百三十三条所指民用航空运输协定和临时协议指定航空公司",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a134-p0-root-295"
@@ -477781,12 +477577,12 @@
         "action_key": "对外国航空公司除往返、经停中国内地的航班以外的其他航班签发许可证",
         "action_text": "对外国航空公司除往返、经停中国内地的航班以外的其他航班签发许可证",
         "consequence": "",
-        "stage": [],
+        "stage": "general",
         "priority": ""
       },
       "corrected_applicability": {
         "actor_role": "香港特别行政区政府",
-        "stage": [],
+        "stage": "general",
         "conditions": [],
         "exceptions": [
           "external-audit-2c909fdd678bf17901678bf5c6680131-a134-p0-root-295"
@@ -556022,7 +555818,7 @@
             "paragraph": 39,
             "item": "",
             "start": 453,
-            "end": 471,
+            "end": 470,
             "quote": "超标10－12分贝\n每月2800元",
             "region": "table"
           },
@@ -864309,6 +864105,18 @@
       "evidence": "《刑事诉讼法》第106条（data/normalized/criminal-procedure-law-2012.json L1387-1389；inventory criminal-procedure-law-2012-a106-p0-root-365，span 0-18）。“本法下列用语的含意是：”只是第106条定义列表的结构引导句，不独立设立规范；后续六个“是指”定义项才应成例，故拒绝本行。 原quote与normalized条文及inventory span逐字一致，region=main、table={}。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf73b09063b",
       "slice": "norm-c133"
+    },
+    {
+      "norm_id": "criminal-procedure-law-2012-a111-p0-root-391",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": null,
+      "confidence": "high",
+      "evidence": "与root-389经修正后模板、适用性、span和后果完全相同，属于重复主干；保留root-389，拒绝root-391。root-392继承已改指root-389。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf73b09063b",
+      "slice": "norm-c134"
     },
     {
       "norm_id": "criminal-procedure-law-2012-a118-p1-root-426",

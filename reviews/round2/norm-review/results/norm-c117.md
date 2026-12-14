@@ -118,8 +118,8 @@
 | 28 | `criminal-law-2020-a111-p0-root-311` | corrected | penalty / 未标明 / 为境外的机构、组织、人员窃取、刺探、收买、非法提供国家秘密或者情报 / general | high | 第111条为一般主体犯罪，境外机构、组织、人员是行为对象；actor改为未标明，动作与刑罚分离。 |
 | 29 | `criminal-law-2020-a111-p0-root-312` | corrected | penalty / 未标明 / 为境外的机构、组织、人员窃取、刺探、收买、非法提供国家秘密或者情报 / general | high | 第111条情节特别严重档应继承root-311，原actor=机构错误，时间范围应保留十年以上有期徒刑。 |
 | 30 | `criminal-law-2020-a111-p0-root-313` | corrected | penalty / 未标明 / 为境外的机构、组织、人员窃取、刺探、收买、非法提供国家秘密或者情报 / general | high | 第111条情节较轻档应继承root-311，原actor=机构错误；非监禁刑留在consequence，time_scope仅记五年以下有期徒刑。 |
-| 31 | `criminal-law-2020-a112-p0-root-314` | corrected | penalty / 未标明 / 战时供给敌人武器装备、军用物资资敌 / general | high | 第112条战时资敌为一般主体犯罪，敌人是行为对象；改为penalty/未标明并保留战时条件。 |
-| 32 | `criminal-law-2020-a112-p0-root-315` | corrected | penalty / 未标明 / 战时供给敌人武器装备、军用物资资敌 / general | high | 第112条情节较轻档应继承root-314，原继承正确但模态、动作和刑期边界需修正。 |
+| 31 | `criminal-law-2020-a112-p0-root-314` | corrected | penalty / 未标明 / 供给敌人武器装备、军用物资资敌 / general | high | 第112条战时资敌为一般主体犯罪，敌人是行为对象；改为penalty/未标明并保留战时条件。 |
+| 32 | `criminal-law-2020-a112-p0-root-315` | corrected | penalty / 未标明 / 供给敌人武器装备、军用物资资敌 / general | high | 第112条情节较轻档应继承root-314，原继承正确但模态、动作和刑期边界需修正。 |
 | 33 | `criminal-law-2020-a113-p0-root-316` | corrected | penalty / 未标明 / 实施本章上述危害国家安全罪行 / general | high | 第113条死刑规则是刑罚裁量规范，不是许可；主体为未标明的本章犯罪人。四项排除条文应进入exceptions，不得留在正向条件中。 |
 | 34 | `criminal-law-2020-a113-p1-root-317` | corrected | penalty / 未标明 / 犯本章之罪 / general | high | 第113条没收财产是本章犯罪的可选附加刑，不是许可或刑罚执行行为；改为penalty/未标明、stage=general。 |
 | 35 | `criminal-law-2020-a114-p0-root-318` | corrected | penalty / 未标明 / 放火、决水、爆炸以及投放毒害性、放射性、传染病病原体等物质或者以其他危险方法危害公共安全 / general | high | 第114条是危险方法危害公共安全尚未造成严重后果的刑罚规范；actor未标明，动作与刑罚分离，条件保留尚未造成严重后果。 |

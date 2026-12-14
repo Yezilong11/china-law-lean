@@ -19,7 +19,7 @@
 | needs_legal_review | 0 |
 | **合计** | **100** |
 
-置信度：high **92**、medium **8**、low **0**。100条 corrected 均给出完整 corrected_template/applicability；`corrected_quote` 非空 **1** 条（row-419 重建跨段完整表格行）。
+置信度：high **91**、medium **9**、low **0**。100条 corrected 均给出完整 corrected_template/applicability；`corrected_quote` 非空 **1** 条（row-419 重建跨段完整表格行）。
 
 本片没有 confirmed_correct：每个保留实例至少在 modality、actor_role、action_key、stage、conditions、exceptions、time_scope、inherited_from 或 consequence 中存在实质问题；**并非引文错误**。没有纯结构噪声或重复残片，故 rejected=0；全部规范含义可依现行文本确定，故 needs_legal_review=0。
 
@@ -73,7 +73,7 @@
 
 ## 六、置信度与法律复核
 
-- 本轮 **无 needs_legal_review**。medium 共 8 条，均为复合规则表示、省略主体或制定主体/效果归属的表示口径，不是实体法疑义：root-349、366、369、379、380、382、军官条例root-1、root-2。
+- 本轮 **无 needs_legal_review**。medium 共 9 条，均为复合规则表示、省略主体或制定主体/效果归属的表示口径，不是实体法疑义：root-349、366、369、379、380、381、382、军官条例root-1、root-2。
 - high 条目均可由 normalized 原文、inventory span 和相邻条款直接支持；row-419 的完整行由 normalized 连续原文重建，quote 校验通过。
 - 原引文100/100准确，99条 corrected_quote=null；18个表格实例全部复核，未修改 inventory、黄金集、源码或 Lean 文件。
 
@@ -118,7 +118,7 @@
 | 33 | `external-audit-2c909fdd678bf17901678bf5d0280195-a145-p20-root-378` | 145/p20 | corrected | procedure | 未标明 | 由选举法规定具体选举办法 | high | 本条是选举法适用指引，不是个人义务；原 actor=个人 错误，条件错抄选举委员会投票句。 |
 | 34 | `external-audit-2c909fdd678bf17901678bf5d0280195-a145-p21-root-379` | 145/p21 | corrected | procedure | 澳门特别行政区 | 依照《全国人民代表大会关于澳门特别行政区第一届政府、立法会和司法机关产生办法的决定》产生第一任行政长官 | medium | 这是第一任行政长官产生办法的适用指引；原 actor=全国人民代表大会 把决定机关误作程序主体，动作含项号。 |
 | 35 | `external-audit-2c909fdd678bf17901678bf5d0280195-a145-p22-root-380` | 145/p22 | corrected | duty | 澳门特别行政区 | 修改行政长官产生办法，须经立法会全体议员三分之二多数通过、行政长官同意，并报全国人民代表大会常务委员会批准 | medium | 这是附三重程序要件的修改义务；原 actor=全国人民代表大会 错误，动作漏“修改”对象，时间范围仅保留年名。 |
-| 36 | `external-audit-2c909fdd678bf17901678bf5d0280195-a145-p25-root-381` | 145/p25 | corrected | procedure | 澳门特别行政区 | 依照《全国人民代表大会关于澳门特别行政区第一届政府、立法会和司法机关产生办法的决定》产生澳门特别行政区第一届立法会 | high | 这是第一届立法会产生办法的适用指引；原 actor=全国人民代表大会 错绑，动作含项号。 |
+| 36 | `external-audit-2c909fdd678bf17901678bf5d0280195-a145-p25-root-381` | 145/p25 | corrected | procedure | 澳门特别行政区 | 依照《全国人民代表大会关于澳门特别行政区第一届政府、立法会和司法机关产生办法的决定》产生澳门特别行政区第一届立法会 | medium | 这是第一届立法会产生办法的适用指引；原 actor=全国人民代表大会 错绑，动作含项号；程序承担者由澳门特区上下文补足。 |
 | 37 | `external-audit-2c909fdd678bf17901678bf5d0280195-a145-p40-root-382` | 145/p40 | corrected | procedure | 澳门特别行政区政府；澳门特别行政区立法会 | 由政府提出并经立法会通过选举法，规定议员具体选举办法 | medium | 本条包含政府提出和立法会通过两个程序环节；原 other/政府 不完整，动作含项号。本行保留复合程序，工程侧可再拆。 |
 | 38 | `external-audit-2c909fdd678bf17901678bf5d0280195-a145-p41-root-383` | 145/p41 | corrected | duty | 澳门特别行政区 | 修改立法会产生办法，须经立法会全体议员三分之二多数通过、行政长官同意，并报全国人民代表大会常务委员会备案 | high | 这是立法会产生办法的修改义务；原 actor=政府 过粗，动作遗漏“修改”对象，应与行政长官办法的“批准”相区分。 |
 | 39 | `external-audit-2c909fdd678bf17901678bf5d0280195-a145-p44-root-384` | 145/p44 | corrected | effect | 澳门特别行政区 | 自一九九九年十二月二十日起，在当地公布或立法实施附件三所列全国性法律 | high | 这是附件三纳入与施行规则，不是以“法律”为主体的 other；原条件“下列”应具体化为附件三所列法律。 |

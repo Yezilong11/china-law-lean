@@ -21,8 +21,8 @@
 
 | confidence | 数量 |
 |---|---:|
-| high | 96 |
-| medium | 4 |
+| high | 95 |
+| medium | 5 |
 | low | 0 |
 
 修正字段数量（仅统计 corrected，同一实例可计多字段）：
@@ -41,7 +41,7 @@
 | consequence | 0 |
 | priority | 0 |
 
-修正后模态分布：definition=6、duty=78、effect=1、other=1、permission=5、procedure=2、prohibition=5、purpose=1。
+修正后模态分布：definition=6、duty=77、effect=1、other=1、permission=5、power=1、procedure=2、prohibition=5、purpose=1。
 修正后阶段分布：decision=3、execution=45、general=21、investigation=7、pre_decision=4、service=19。
 
 ## 三、主要结论
@@ -83,7 +83,7 @@
 ## 五、引文调整与置信度限制
 
 - 收窄 `corrected_quote` 的实例共 **8** 条，行号：39, 40, 49, 50, 55, 56, 94, 95。均为同一 original span 内不同主体/动作的拆分，新引文仍是 normalized 条文连续原文。
-- medium 共4条：第29条义务主体未明示；第37条报告引领句主体未明示；第40条返还、补偿义务的主体由前款征用关系推定。四者原文和上下文均支持当前处理，无实体法争议。
+- medium 共5条：《医疗废物管理条例》第56条军队卫生主管部门的规范制定权限；《防治船舶污染海洋环境管理条例》第29条义务主体未明示、第37条报告引领句主体未明示、第40条返还与补偿义务的主体由前款征用关系推定。五者原文和上下文均支持当前处理，无实体法争议。
 - 无 `needs_legal_review`。本片未发现需要外部法律意见才能确定的实体法疑义。
 
 ## 六、100条逐条覆盖索引
@@ -93,7 +93,7 @@
 | # | norm_id | 判定 | 修正后模态/主体/阶段 | confidence | 核心理由 |
 |---:|---|---|---|---|---|
 | 1 | `external-audit-ff8080816f3cbb3c016f40dea19f087a-a55-p0-root-150` | corrected | procedure / 未标明 / execution | high | 第55条是将特定活动产生的危害性废物纳入本条例管理的转致适用规则，不是监管调查程序；条文未明示单一行为主体，保留未标明，阶段应为管理执行。 |
-| 2 | `external-audit-ff8080816f3cbb3c016f40dea19f087a-a56-p0-root-151` | corrected | duty / 中国人民解放军卫生主管部门 / general | high | 第56条由军队卫生主管部门承担制定管理办法的法定职责，不能标为中立other；军队医疗卫生机构是规制对象，不是制定主体。 |
+| 2 | `external-audit-ff8080816f3cbb3c016f40dea19f087a-a56-p0-root-151` | corrected | power / 中国人民解放军卫生主管部门 / general | medium | 第56条由军队卫生主管部门参照本条例制定管理办法，属于规范制定权限配置，不能标为中立other；军队医疗卫生机构是规制对象，不是制定主体。 |
 | 3 | `external-audit-ff8080816f3cbb3c016f40dea19f087a-a57-p0-root-152` | corrected | effect / 未标明 / general | high | 第57条是施行日期法律效果，不是other；动作去除条号，公布之日起这一时间口径应进入time_scope。 |
 | 4 | `external-audit-ff8080816f3cbb3c016f40df32460884-a1-p0-root-1` | corrected | purpose / 国务院 / general | high | 第1条是立法目的和依据，purpose可保留；行政法规立法主体为国务院，目的全文不应进入action_key。 |
 | 5 | `external-audit-ff8080816f3cbb3c016f40df32460884-a2-p0-root-2` | corrected | procedure / 未标明 / general | high | 第2条是适用范围规则，procedure和未标明主体可保留；action_key去除条号，适用事项已进入动作，不再自指为条件。 |

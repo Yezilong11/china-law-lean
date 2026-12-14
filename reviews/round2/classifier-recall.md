@@ -10,7 +10,7 @@
 - 修复前（当前仓库 HEAD 分类器）：TP=700、TN=1028、FP=137、FN=257；精确率 **0.8363**、召回率 **0.7315**、准确率 0.8143、F1 0.7804。
 - 修复后：TP=875、TN=1012、FP=153、FN=82；精确率 **0.8512**、召回率 **0.9143**、准确率 0.8893、F1 0.8816。
 - 是否达到“召回 ≥ 90%、精确 ≥ 80%”：**是**。召回 91.43% ≥ 90%，精确 85.12% ≥ 80%。
-- 修复 175 条 FN（68.1%），新增 16 条 FP（全部为 `model_artifact`）；无 FN 回归（原 TP 未变为 false，原 TN 未因规则新增而改变判定超过上述 FP 范围）。
+- 修复 175 条 FN（68.1%），新增 16 条 FP（全部为 `model_artifact`）；无 FN 回归（原 700 条 TP 全部保持 true，新增漏报 0 条）。
 - 参考历史基线：TP=809、TN=966、FP=191、FN=156；精确 0.809、召回 0.8383。本次修复后召回与精确均高于历史基线。
 
 ### 修改前后混淆矩阵
@@ -80,7 +80,7 @@
 
 ## 四、类别区分结果
 
-修复后各预测类别的 TP 分布（其余类别均为 0 预测或仅出现在 FP/TN）：
+修复后出现 TP 的预测类别分布（`judicial_interpretation` 与 `named_local_rule` 在本批未产生预测）：
 
 | 类别 | TP |
 |---|---:|
@@ -206,8 +206,10 @@
 ```text
 python tools/evaluate_external_policy.py
 # {"old_labels": {"tp": 875, "tn": 1012, "fp": 153, "fn": 82, "precision": 0.851167, "recall": 0.914316, ...}}
+python -m pytest tests/test_external_policy.py -q
+# 29 passed
 python -m pytest -q
-# 98 passed
+# 102 passed
 ```
 
 ## 八、局限

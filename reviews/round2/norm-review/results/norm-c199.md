@@ -22,8 +22,8 @@
 
 | 判定 | 数量 | 占比 |
 |---|---:|---:|
-| confirmed_correct | 4 | 4% |
-| corrected | 70 | 70% |
+| confirmed_correct | 1 | 1% |
+| corrected | 73 | 73% |
 | rejected | 26 | 26% |
 | needs_legal_review | 0 | 0% |
 | **合计** | **100** | **100%** |
@@ -104,7 +104,7 @@
 | 3 | `external-audit-ff8080816f3cbb3c016f40ee9ee50c0f-a14-p0-root-37` | corrected | high | duty / 企业 / execution |
 | 4 | `external-audit-ff8080816f3cbb3c016f40ee9ee50c0f-a14-p1-root-38` | corrected | high | duty / 安全生产许可证颁发管理机关 / investigation |
 | 5 | `external-audit-ff8080816f3cbb3c016f40ee9ee50c0f-a14-p1-root-39` | corrected | high | duty / 安全生产许可证颁发管理机关 / investigation |
-| 6 | `external-audit-ff8080816f3cbb3c016f40ee9ee50c0f-a15-p0-root-40` | confirmed_correct | high | 原字段确认正确 |
+| 6 | `external-audit-ff8080816f3cbb3c016f40ee9ee50c0f-a15-p0-root-40` | corrected | high | prohibition / 安全生产许可证颁发管理机关工作人员 / investigation |
 | 7 | `external-audit-ff8080816f3cbb3c016f40ee9ee50c0f-a15-p0-root-41` | corrected | high | prohibition / 安全生产许可证颁发管理机关工作人员 / investigation |
 | 8 | `external-audit-ff8080816f3cbb3c016f40ee9ee50c0f-a16-p0-root-42` | corrected | high | power / 监察机关 / investigation |
 | 9 | `external-audit-ff8080816f3cbb3c016f40ee9ee50c0f-a17-p0-root-43` | corrected | high | right / 任何单位或者个人 / general |
@@ -128,7 +128,7 @@
 | 27 | `external-audit-ff8080816f3cbb3c016f40ee9ee50c0f-a23-p0-root-61` | corrected | high | power / 安全生产许可证颁发管理机关 / decision |
 | 28 | `external-audit-ff8080816f3cbb3c016f40ee9ee50c0f-a24-p0-root-62` | corrected | high | other / 未标明 / general |
 | 29 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a1-p0-root-1` | corrected | high | purpose / 未标明 / general |
-| 30 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a2-p0-root-2` | corrected | high | procedure / 在中华人民共和国管辖海域从事石油勘探开发的企业、事业单位、作业者和个人 / general |
+| 30 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a2-p0-root-2` | corrected | high | procedure / 企业、事业单位、作业者和个人 / general |
 | 31 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a3-p0-root-3` | corrected | high | definition / 未标明 / general |
 | 32 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a4-p0-root-4` | corrected | high | duty / 企业或作业者 / general |
 | 33 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a4-p0-root-5` | corrected | high | procedure / 城乡建设环境保护部会同国家海洋局和石油工业部 / decision |
@@ -186,7 +186,7 @@
 | 85 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a18-p7-七-57` | rejected | high | 并入：external-audit-ff8080816f3cbb3c016f40f31d430d8b-a18-p0-root-50 |
 | 86 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a19-p0-root-58` | corrected | high | duty / 企业和作业者 / general |
 | 87 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a19-p1-root-59` | corrected | high | duty / 作业者 / general |
-| 88 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a20-p0-root-60` | confirmed_correct | high | 原字段确认正确 |
+| 88 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a20-p0-root-60` | corrected | high | right / 主管部门的公务人员或指派的人员 / investigation |
 | 89 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a20-p0-root-61` | rejected | high | 并入：external-audit-ff8080816f3cbb3c016f40f31d430d8b-a20-p0-root-60 |
 | 90 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a20-p1-一-62` | corrected | high | right / 主管部门的公务人员或指派的人员 / investigation |
 | 91 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a20-p2-二-63` | corrected | high | right / 主管部门的公务人员或指派的人员 / investigation |
@@ -195,7 +195,7 @@
 | 94 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a20-p5-五-66` | corrected | high | right / 主管部门的公务人员或指派的人员 / investigation |
 | 95 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a20-p6-六-67` | rejected | high | 并入：external-audit-ff8080816f3cbb3c016f40f31d430d8b-a20-p0-root-60 |
 | 96 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a21-p0-root-68` | corrected | high | duty / 主管部门 / execution |
-| 97 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a21-p0-root-69` | confirmed_correct | high | 原字段确认正确 |
+| 97 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a21-p0-root-69` | corrected | high | duty / 公务人员或指派的人员 / execution |
 | 98 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a21-p1-root-70` | corrected | high | duty / 被检查者 / investigation |
 | 99 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a22-p0-root-71` | corrected | high | procedure / 受到海洋石油勘探开发污染损害并要求赔偿的单位和个人 / general |
 | 100 | `external-audit-ff8080816f3cbb3c016f40f31d430d8b-a22-p0-root-72` | corrected | medium | duty / 受损害一方 / general |

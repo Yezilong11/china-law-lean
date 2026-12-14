@@ -2,7 +2,7 @@
 
 ## 一、范围、依据与结论
 
-- 复核对象：[norm-c231.jsonl](<china-law-lean/reviews/round2/norm-review/slices-compact/norm-c231.jsonl>) 全部 **100** 个实例，覆盖《废弃电器电子产品回收处理管理条例》第15—35条（37条）与《中华人民共和国商标法实施条例》第1—13条（63条）。
+- 复核对象：[norm-c231.jsonl](<china-law-lean/reviews/round2/norm-review/slices-compact/norm-c231.jsonl>) 全部 **100** 个实例，覆盖《废弃电器电子产品回收处理管理条例》第15—35条（37个实例）与《中华人民共和国商标法实施条例》第1—13条（63个实例）。
 - 原文依据：逐条读取 [废弃电器电子产品回收处理管理条例](<china-law-lean/data/normalized/external-audit-ff8080816f3e9784016f424f1b4a04d9.json>) 与 [商标法实施条例](<china-law-lean/data/normalized/external-audit-ff8080816f3e9784016f424ff3ad04e9.json>)。程序校验确认 **100/100 原 quote 与对应条文及 inventory span 逐字一致**；仅合并枚举条件时将 corrected_quote 扩展至完整条文。
 - 库存核对：已解析 [inventory_v2.json](<china-law-lean/data/semantic/inventory_v2.json>)（schema_version=3），100/100 norm_id 均存在；compact 字段与 inventory 一致。全部实例为 `region=main`、`table={}`，两文档均无 skipped_fragments。
 - 专家意见：已读取 [major-defects.md](<china-law-lean/reviews/legal-experts/major-defects.md>)/[major-defects.json](<china-law-lean/reviews/legal-experts/major-defects.json>) 与 [skipped-fragments.md](<china-law-lean/reviews/legal-experts/skipped-fragments.md>)/[skipped-fragments.json](<china-law-lean/reviews/legal-experts/skipped-fragments.json>)。major 两项针对劳动合同法、立法法，不直接涉及本切片；沿用其“主体不得由规制对象替代、动作不得为条号/连接词残片、触发条件不得丢失、枚举条件不得独立升格”的口径。skipped-fragments 的15个文档不含本切片两文档，无需恢复隔离碎片。
@@ -38,38 +38,38 @@
 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a23-p2-二-45 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a23-p0-root-43 | 本项只是第23条资格申请条件之一，无独立行为模态；已并入root-43的conditions，原继承root-44不成立。 |
 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a23-p3-三-46 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a23-p0-root-43 | 本项只是第23条资格申请条件之一，无独立行为模态；已并入root-43的conditions，原继承root-45不成立。 |
 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a23-p4-四-47 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a23-p0-root-43 | 本项只是第23条资格申请条件之一，无独立行为模态；已并入root-43的conditions；专业技术人员是条件内容，不是义务主体。 |
-| external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p1-一-22 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p0-root-20 | 本项只是第7条回避情形之一，无独立行为规范；已并入root-57的duty与root-58的permission条件。 |
-| external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p2-二-23 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p0-root-20 | 本项只是第7条回避情形之一，无独立行为规范；已并入root-57的duty与root-58的permission条件。 |
-| external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p3-三-24 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p0-root-20 | 本项只是第7条回避情形之一，无独立行为规范；已并入root-57的duty与root-58的permission条件。 |
-| external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p1-一-44 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p0-root-43 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-80的conditions。 |
-| external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p2-二-45 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p0-root-43 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-80的conditions。 |
-| external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p3-三-46 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p0-root-43 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-80的conditions。 |
-| external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p4-四-47 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p0-root-43 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-80的conditions。 |
-| external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p5-五-48 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p0-root-43 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-80的conditions。 |
+| external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p1-一-22 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p0-root-20 | 本项只是第7条回避情形之一，无独立行为规范；已并入root-20的duty与root-21的permission条件。 |
+| external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p2-二-23 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p0-root-20 | 本项只是第7条回避情形之一，无独立行为规范；已并入root-20的duty与root-21的permission条件。 |
+| external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p3-三-24 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p0-root-20 | 本项只是第7条回避情形之一，无独立行为规范；已并入root-20的duty与root-21的permission条件。 |
+| external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p1-一-44 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p0-root-43 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-43的conditions。 |
+| external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p2-二-45 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p0-root-43 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-43的conditions。 |
+| external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p3-三-46 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p0-root-43 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-43的conditions。 |
+| external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p4-四-47 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p0-root-43 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-43的conditions。 |
+| external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p5-五-48 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p0-root-43 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-43的conditions。 |
 
 ## 四、重点修复
 
 - **主体错绑**：废弃电器条例第20、22、27—34条及商标条例第4、5、10条的主体错位；特别纠正“国务院/政府/国家/部门/法律文件/快递企业”等非实际规范主体。
 - **模态与阶段**：处罚条目由 procedure/permission/other 改为 penalty；日期、视为送达、期限排除、施行日期改为 effect；许可申请、审查、调查、送达分别标 pre_decision、review/decision、investigation、service。
 - **条件与例外**：第22条资格禁止的第34条例外、第9条提交日期第18条例外、邮戳/收寄日证据但书、第10条实际收到日/电子系统日期但书、第12条第二款特别计算均已结构化。
-- **枚举合并**：第23条四项资格条件、第7条三项回避情形、第11条五类不计入期限期间分别并入主干，拒绝9个独立碎片。
+- **枚举合并**：第23条四项资格条件、第7条三项回避情形、第11条五类不计入期限期间分别并入主干，拒绝12个独立碎片。
 - **动作残片**：清除条号、项号、以“并/的/该团体”等结尾的残片；第13条三维标志、图样形式/尺寸、声音标志等动作补全。
 - **继承纠正**：第23条枚举链、第12条特别有效期对节假日顺延的错误继承、第13条不指定颜色/颜色组合/声音标志对前种标志的错误继承均已修正或清除。
 
 ## 五、建议回归断言
 
-1. 第23条 root-43 必须含四项资格条件，root-44—47不得独立成规范；第7条 root-57/58必须各含三项回避情形，root-59—61拒绝；第11条 root-80必须含五类期间，root-81—85拒绝。
+1. 第23条 root-43 必须含四项资格条件，root-44—47不得独立成规范；第7条 root-20/21必须各含三项回避情形，root-22—24拒绝；第11条 root-43必须含五类期间，root-44—48拒绝。
 2. 第17条 root-35模态为duty、time_scope=不少于3年，不得为prohibition/少于3年。
 3. 第22条 root-42 exceptions必须含本条例第三十四条；root-41三项准入条件不得合并成整句条件。
 4. 第27—32条处罚主体必须是生产者/收货人/代理人、单位个人或处理企业，不得为处罚机关；第31、32条可以罚款仍为penalty。
 5. 商标条例第9条日期规则均为effect，第18条例外与邮戳/收寄日证据但书不得丢失；第10条送达主体必须为商标局或商标评审委员会。
 6. 第12条 root-87/88不得把一月/一日当time_scope；root-90不得继承root-89节假日顺延。
 7. 第13条 root-94继承root-92而非root-56；root-99/100不得继承前种标志规则；root-96/98/100不得自引用。
-8. 全部原quote保持与normalized逐字一致；三处合并主干的corrected_quote必须仍为对应条文连续子串。
+8. 全部原quote保持与normalized逐字一致；四处合并主干的corrected_quote必须仍为对应条文连续子串。
 
 ## 六、逐条覆盖索引
 
-完整修正模板、适用条件、继承、证据与官方链接见同目录 [norm-c231.jsonl](<china-law-lean/reviews/round2/norm-review/results/norm-c231.jsonl>。
+完整修正模板、适用条件、继承、证据与官方链接见同目录 [norm-c231.jsonl](<china-law-lean/reviews/round2/norm-review/results/norm-c231.jsonl>)。
 
 | # | norm_id | 条/款/项 | verdict | 模态/主体/阶段 | 核心判断 |
 |---:|---|---|---|---|---|
@@ -91,17 +91,17 @@
 | 16 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a23-p3-三-46 | 23/p3/三 | rejected | 拒绝独立实例 | 本项只是第23条资格申请条件之一，无独立行为模态；已并入root-43的conditions，原继承root-45不成立。 |
 | 17 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a23-p4-四-47 | 23/p4/四 | rejected | 拒绝独立实例 | 本项只是第23条资格申请条件之一，无独立行为模态；已并入root-43的conditions；专业技术人员是条件内容，不是义务主体。 |
 | 18 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a24-p0-root-48 | 24/p0 | corrected | duty/申请废弃电器电子产品处理资格的单位或者个人/pre_decision | 申请义务主体不是未标明；补申请资格条件，阶段为许可申请。 |
-| 19 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a24-p0-root-49 | 24/p0 | corrected | duty/受理申请的生态环境主管部门/decision | 60日期限起算点是收到完整申请材料；动作补审查对象与两类决定，主体为受理机关。 |
+| 19 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a24-p0-root-49 | 24/p0 | corrected | duty/受理申请的设区的市级人民政府生态环境主管部门/decision | 60日期限起算点是收到完整申请材料；动作补审查对象与两类决定，主体为受理机关。 |
 | 20 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a25-p0-root-50 | 25/p0 | corrected | duty/县级以上地方人民政府生态环境主管部门/investigation | 原主体遗漏生态环境主管部门；监督检查阶段应为investigation。 |
 | 21 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a26-p0-root-51 | 26/p0 | corrected | right/任何单位和个人/general | 检举权主体是任何单位和个人，不是仅个人；补违法行为条件。 |
 | 22 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a26-p0-root-52 | 26/p0 | corrected | duty/有关部门/investigation | 保密与处理义务主体是有关部门；补收到检举条件，阶段为调查处理。 |
-| 23 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a27-p0-root-53 | 27/p0 | corrected | penalty/电器电子产品生产者、进口电器电子产品的收货人或者其代理人/execution | 受罚主体应包括生产者、进口收货人及其代理人；违法行为与责令改正、罚款后果分字段，去条号。 |
+| 23 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a27-p0-root-53 | 27/p0 | corrected | penalty/电器电子产品生产者、进口电器电子产品的收货人或者其代理人/execution | 受罚主体应包括生产者、进口收货人及其代理人；违法行为与责令改正、罚款后果分字段，去条号；time_scope保留限期改正的期限属性。 |
 | 24 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a28-p0-root-54 | 28/p0 | corrected | penalty/单位和个人/execution | 政府是处罚机关而非受罚主体；主体为单位和个人，违法行为与处罚后果分离。 |
-| 25 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a29-p0-root-55 | 29/p0 | corrected | penalty/单位和个人/execution | 本条是行政处罚规范，不是程序；国家是技术工艺淘汰属性，不是主体，去条号并分离后果。 |
-| 26 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a29-p0-root-56 | 29/p0 | corrected | penalty/单位和个人/execution | 情节严重档继承root-55的违法行为；处罚主体是市级生态环境主管部门，规范模态为penalty。 |
+| 25 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a29-p0-root-55 | 29/p0 | corrected | penalty/单位和个人/execution | 本条是行政处罚规范，不是程序；国家是技术工艺淘汰属性，不是主体，去条号并分离后果；time_scope保留限期改正的期限属性。 |
+| 26 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a29-p0-root-56 | 29/p0 | corrected | penalty/具有废弃电器电子产品处理资格的处理企业/execution | 情节严重档继承root-55的违法行为；暂停、撤销处理资格只能适用于有资格的处理企业，处罚主体是市级生态环境主管部门，规范模态为penalty。 |
 | 27 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a30-p0-root-57 | 30/p0 | corrected | penalty/单位和个人/execution | 政府是处罚机关，不是行为主体；污染处理行为与援引处罚后果分字段，模态为penalty。 |
-| 28 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a31-p0-root-58 | 31/p0 | corrected | penalty/处理企业/execution | 主体是违法的处理企业，部门是处罚机关；可以罚款不改变整条penalty性质，四类违法行为完整保留。 |
-| 29 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a32-p0-root-59 | 32/p0 | corrected | penalty/处理企业/execution | 主体是处理企业；两类违法行为与处罚后果分离，继承第16条日常监测义务语境。 |
+| 28 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a31-p0-root-58 | 31/p0 | corrected | penalty/处理企业/execution | 主体是违法的处理企业，部门是处罚机关；可以罚款不改变整条penalty性质，四类违法行为完整保留；time_scope保留限期改正的期限属性。 |
+| 29 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a32-p0-root-59 | 32/p0 | corrected | penalty/处理企业/execution | 主体是处理企业；两类违法行为与处罚后果分离，继承第16条日常监测义务语境；time_scope保留限期改正的期限属性。 |
 | 30 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a33-p0-root-60 | 33/p0 | corrected | liability/有关行政主管部门的工作人员/general | 工作人员是责任主体；触发行为、犯罪条件与刑责后果分层，去条号。 |
 | 31 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a33-p0-root-61 | 33/p0 | corrected | liability/有关行政主管部门的工作人员/general | 本分句是同一违法行为不构成犯罪时的处分责任，应继承root-60主体与行为，不能把刑责条件混入本行。 |
 | 32 | external-audit-ff8080816f3e9784016f424f1b4a04d9-a34-p0-root-62 | 34/p0 | corrected | permission/未标明/pre_decision | 条文未明示设立申请主体，保留未标明；省级政府是批准机关，设立许可条件单列。 |
@@ -113,7 +113,7 @@
 | 38 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a1-p0-root-1 | 1/p0 | corrected | purpose/国务院/general | 行政法规制定主体是国务院；商标法是立法依据，不是主体；去条号并提取制定本条例。 |
 | 39 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a2-p0-root-2 | 2/p0 | corrected | effect/未标明/general | 本句是商品商标规范向服务商标的适用扩展，改为effect并去条号；适用对象作为条件。 |
 | 40 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a3-p0-root-3 | 3/p0 | corrected | duty/商标持有人/review | 商标持有人是义务主体，不是未标明；请求驰名保护是适用条件，阶段为审查。 |
-| 41 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a3-p0-root-4 | 3/p0 | corrected | duty/商标局、商标评审委员会/review | 认定主体是商标局、商标评审委员会；审查需要与证据材料是认定依据，不能误承商标持有人的请求条件。 |
+| 41 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a3-p0-root-4 | 3/p0 | corrected | duty/商标局、商标评审委员会/review | 认定主体是商标局、商标评审委员会；审查需要与证据材料是认定依据，不能误承商标持有人的请求条件，故清除root-3继承。 |
 | 42 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a4-p0-root-5 | 4/p0 | corrected | permission/未标明/service | 去条号；地理标志是可申请注册的客体，不是主体，申请注册阶段为service。 |
 | 43 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a4-p1-root-6 | 4/p1 | corrected | permission/商品符合使用该地理标志条件的自然人、法人或者其他组织/general | 原主体错为控制组织；要求使用权属于符合条件的自然人、法人或其他组织，控制组织允许义务写入consequence，工程上宜另拆duty。 |
 | 44 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a4-p1-root-7 | 4/p1 | corrected | permission/商品符合使用该地理标志条件的自然人、法人或者其他组织/general | 要求参加权主体是符合条件的自然人、法人或其他组织，不是组织；动作截断处补全。 |
@@ -131,9 +131,9 @@
 | 56 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a6-p1-root-19 | 6/p1 | corrected | effect/商标注册申请人或者办理其他商标事宜的当事人/service | 未附送产生视为未提交的法律效果，改为effect；条件保留外文材料与未附送两项。 |
 | 57 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p0-root-20 | 7/p0 | corrected | duty/商标局、商标评审委员会工作人员/review | 回避义务主体是商标局、商标评审委员会工作人员；三类回避情形全部合并，阶段为review。 |
 | 58 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p0-root-21 | 7/p0 | corrected | permission/当事人或者利害关系人/review | 要求回避权主体是当事人或者利害关系人；三类情形完整合并，阶段为review。 |
-| 59 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p1-一-22 | 7/p1/一 | rejected | 拒绝独立实例 | 本项只是第7条回避情形之一，无独立行为规范；已并入root-57的duty与root-58的permission条件。 |
-| 60 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p2-二-23 | 7/p2/二 | rejected | 拒绝独立实例 | 本项只是第7条回避情形之一，无独立行为规范；已并入root-57的duty与root-58的permission条件。 |
-| 61 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p3-三-24 | 7/p3/三 | rejected | 拒绝独立实例 | 本项只是第7条回避情形之一，无独立行为规范；已并入root-57的duty与root-58的permission条件。 |
+| 59 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p1-一-22 | 7/p1/一 | rejected | 拒绝独立实例 | 本项只是第7条回避情形之一，无独立行为规范；已并入root-20的duty与root-21的permission条件。 |
+| 60 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p2-二-23 | 7/p2/二 | rejected | 拒绝独立实例 | 本项只是第7条回避情形之一，无独立行为规范；已并入root-20的duty与root-21的permission条件。 |
+| 61 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a7-p3-三-24 | 7/p3/三 | rejected | 拒绝独立实例 | 本项只是第7条回避情形之一，无独立行为规范；已并入root-20的duty与root-21的permission条件。 |
 | 62 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a8-p0-root-25 | 8/p0 | corrected | duty/以数据电文方式提交商标注册申请等有关文件的申请人/service | 义务主体是提交申请的申请人；数据电文提交是适用条件，阶段为service。 |
 | 63 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a9-p0-root-26 | 9/p0 | corrected | effect/当事人/service | 本条是提交日期法律效果，不是other；第18条例外应入exceptions，直接递交条件单列。 |
 | 64 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a9-p0-root-27 | 9/p0 | corrected | effect/当事人/service | 邮寄日期规则为effect；补提交对象与邮寄条件，第18条例外入exceptions。 |
@@ -153,11 +153,11 @@
 | 78 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a10-p1-root-41 | 10/p1 | corrected | effect/商标局或者商标评审委员会/service | 数据电文送达的15日拟制为effect；电子系统进入日证明是例外，主体为送达机关。 |
 | 79 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a10-p1-root-42 | 10/p1 | corrected | permission/商标局或者商标评审委员会/service | 公告送达权主体是商标局或者商标评审委员会；无法送达是条件，30日视为送达作为后果。 |
 | 80 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p0-root-43 | 11/p0 | corrected | effect/商标局、商标评审委员会/review | 本条是审查审理期限排除效果，不是other；五类期间全部合并，阶段为review。 |
-| 81 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p1-一-44 | 11/p1/一 | rejected | 拒绝独立实例 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-80的conditions。 |
-| 82 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p2-二-45 | 11/p2/二 | rejected | 拒绝独立实例 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-80的conditions。 |
-| 83 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p3-三-46 | 11/p3/三 | rejected | 拒绝独立实例 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-80的conditions。 |
-| 84 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p4-四-47 | 11/p4/四 | rejected | 拒绝独立实例 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-80的conditions。 |
-| 85 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p5-五-48 | 11/p5/五 | rejected | 拒绝独立实例 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-80的conditions。 |
+| 81 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p1-一-44 | 11/p1/一 | rejected | 拒绝独立实例 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-43的conditions。 |
+| 82 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p2-二-45 | 11/p2/二 | rejected | 拒绝独立实例 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-43的conditions。 |
+| 83 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p3-三-46 | 11/p3/三 | rejected | 拒绝独立实例 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-43的conditions。 |
+| 84 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p4-四-47 | 11/p4/四 | rejected | 拒绝独立实例 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-43的conditions。 |
+| 85 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a11-p5-五-48 | 11/p5/五 | rejected | 拒绝独立实例 | 本项只是第11条不计入期限的期间之一，无独立行为规范；已并入root-43的conditions。 |
 | 86 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a12-p0-root-49 | 12/p0 | corrected | effect/未标明/general | 期限起算规则为effect；本条第二款特别规定是例外，原整句条件拆分为适用范围与例外。 |
 | 87 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a12-p0-root-50 | 12/p0 | corrected | effect/未标明/general | 一月是计算单位而非time_scope；年/月期限届满规则为effect，条件单列。 |
 | 88 | external-audit-ff8080816f3e9784016f424ff3ad04e9-a12-p0-root-51 | 12/p0 | corrected | effect/未标明/general | 一日是届满日规则而非time_scope；补年/月期限前提，继承root-87。 |
@@ -178,5 +178,5 @@
 
 - JSONL：100行；norm_id 与输入切片顺序、集合完全一致；无重复、无遗漏。
 - 字段：每行含 norm_id、verdict、corrected_template、corrected_applicability、corrected_quote、confidence、evidence、official_url；需要时含 corrected_inherited_from。
-- 原文：100/100 原quote与normalized及inventory span一致；3条 corrected_quote扩展均为完整条文连续原文。
+- 原文：100/100 原quote与normalized及inventory span一致；4条 corrected_quote扩展均为完整条文连续原文。
 - 保护范围：仅写入本报告与 norm-c231.jsonl，未修改 inventory、黄金集、源码。

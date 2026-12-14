@@ -55,7 +55,7 @@
 3. **阶段**：22 条需要由 execution/investigation 改为 general，序号为 4(execution→general)、5(execution→general)、22(execution→general)、28(investigation→general)、29(investigation→general)、30(investigation→general)、31(investigation→general)、32(investigation→general)、33(investigation→general)、45(execution→general)、46(execution→general)、50(execution→general)、51(execution→general)、66(execution→general)、72(execution→general)、73(execution→general)、74(execution→general)、85(execution→general)、86(execution→general)、87(execution→general)、99(execution→general)、100(execution→general)。
 4. **动作与条件**：清除条号/项号、整句和刑罚拼接；加重档补齐基本行为、数量、结果或情节；第347、351、358条主规则补入全部枚举条件。
 5. **时间**：59 条需要由“三年|五年”等粗粒度标记改为“三年以下”“三年以上十年以下”“十年以上有期徒刑或者无期徒刑”等精确边界，序号为 1、2、3、4、5、6、7、8、9、10、11、12、13、14、15、16、17、18、22、28、29、30、34、35、36、37、38、41、42、46、50、52、53、54、55、57、58、59、65、66、72、73、74、75、76、77、78、79、83、84、85、86、88、89、90、93、94、99、100。
-6. **继承**：30 条需要纠正，序号为 3、4、8、15、17、30、31、35、39、40、42、43、44、55、56、59、60、61、66、72、74、77、79、86、90、91、94、95、98、100。典型包括345条各款错误链式继承、347条单位条款遗漏四档、351条枚举父规则、358条特别严重档、364条第二款引用、367条两款排除规定应分别继承定义主干而非相互继承。
+6. **继承**：30 条需要纠正，序号为 3、4、8、15、17、30、31、35、39、40、42、43、44、55、56、59、60、61、66、72、74、77、79、86、90、91、94、95、98、100。典型包括345条各款错误链式继承、347条单位条款遗漏四档、358条特别严重档、364条第二款引用、367条两款排除规定应分别继承定义主干而非相互继承；第351条枚举项合并问题见上节。
 7. **quote/table**：100/100 quote 精确匹配；全部 region=main、table={}。无需 corrected_quote，也无表格 metadata 修复。
 
 ## 六、需仲裁清单

@@ -176,7 +176,7 @@ class PositiveRegressionTests(unittest.TestCase):
         self.assertEqual(self.evaluation["external_advisory"]["labelled_positives"], 957)
 
     def test_corpus_detector_stack_is_clean(self) -> None:
-        self.assertGreater(len(self.norms), 26000)
+        self.assertGreater(len(self.norms), 24000)
         self.assertEqual(self.corpus_defects, [], f"unexpected corpus defects: {self.corpus_defects[:5]}")
         self.assertEqual(self.evaluation["corpus_audit"]["defect_findings_total"], 0)
 

@@ -1049,8 +1049,10 @@
   },
   "tests": {
     "command": "python -m pytest -q",
-    "passed": 98,
-    "failed": 0
+    "passed": 102,
+    "failed": 0,
+    "target_file": "tests/test_external_policy.py",
+    "target_passed": 29
   },
   "gold_labels_modified": false
 }

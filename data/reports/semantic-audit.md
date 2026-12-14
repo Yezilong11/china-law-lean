@@ -4,7 +4,7 @@
 
 - 文档：107
 - 条文：9069
-- 规范实例：26878
+- 规范实例：24835
 - 定义：485
 
 ## 数据一致性
@@ -17,7 +17,7 @@
 
 ## 外部法依赖
 
-- 候选：1078
+- 候选：1265
 
 ## 40 个冻结负例回归
 
@@ -32,7 +32,7 @@
 - gold_articles: 1260
 - linked_articles: 1211
 - civil_code_text_matches: 1260
-- norms_on_linked_articles: 2882
+- norms_on_linked_articles: 2663
 - definitions: 52
 
 ## 结论

@@ -8,7 +8,7 @@
 - 引文与跨度：**100/100** 输入引文与 normalized 条文及 inventory `span.quote` 逐字一致，偏移切片无 mismatch；4条因合并清单/但书而扩展 `corrected_quote`，扩展引文亦为对应条文连续子串。
 - 区域与表格：100条均为 `region=main`、`table={}`。当前 inventory 的 `company-law-2018.skipped_fragments=[]`；专家报告统计的该公司法5个历史表号误隔离不在本片第71—95条，本片无碎片恢复或表格元数据问题。
 - 官方法源：[国家法律法规数据库《中华人民共和国公司法》（2018）](https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1cc98ad81134)。本报告按仓内官方快照复核历史版本，不用2023年新法内容回填。
-- 本轮只写入本目录的 `norm-c079.jsonl` 与 `norm-c079.md`，未修改 inventory、黄金集、源码或 normalized 原文。
+- 本轮只写入本目录的 [norm-c079.jsonl](<reviews/round2/norm-review/results/norm-c079.jsonl>) 与 [norm-c079.md](<reviews/round2/norm-review/results/norm-c079.md>)，未修改 inventory、黄金集、源码或 normalized 原文。
 
 ## 二、结论汇总
 

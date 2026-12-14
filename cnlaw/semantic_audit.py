@@ -75,20 +75,41 @@ def conditions_contradict(left: dict, right: dict) -> bool:
             if "培训" in at and "培训" in bt and "合格" in at and "合格" in bt:
                 if ("不合格" in at) != ("不合格" in bt):
                     return True
+            if ("违法事实不清" in at or "证据不足" in at) and "有违法行为" in bt:
+                return True
+            if ("违法事实不清" in bt or "证据不足" in bt) and "有违法行为" in at:
+                return True
+            if ("未经验收" in at or "验收不合格" in at) and "竣工经验收合格" in bt:
+                return True
+            if ("未经验收" in bt or "验收不合格" in bt) and "竣工经验收合格" in at:
+                return True
+            if at == "其他案件" and bt != "其他案件" or bt == "其他案件" and at != "其他案件":
+                return True
+            if "解除婚姻关系" in at and "调解书" in bt or "解除婚姻关系" in bt and "调解书" in at:
+                return True
+            if "仲裁裁决被人民法院裁定不予执行" in at and any(token in bt for token in ("仲裁条款", "仲裁协议", "涉外仲裁机构裁决")):
+                return True
+            if "仲裁裁决被人民法院裁定不予执行" in bt and any(token in at for token in ("仲裁条款", "仲裁协议", "涉外仲裁机构裁决")):
+                return True
+            if "只有被告人供述" in at and "没有被告人供述" in bt or "只有被告人供述" in bt and "没有被告人供述" in at:
+                return True
+            if "中断使用3年以上" in at and "连续使用至" in bt or "中断使用3年以上" in bt and "连续使用至" in at:
+                return True
     return False
 
 
 def _condition_article_exception(norm: dict, other_article: int) -> bool:
-    for condition in norm["applicability"]["conditions"]:
-        text = condition["text"]
-        if "除" not in text:
-            continue
-        for match in re.finditer(r"第([一二三四五六七八九十百千零〇两0-9]+)条", text):
-            try:
-                if chinese_to_int(match.group(1)) == other_article:
-                    return True
-            except ValueError:
+    for field in ("conditions", "exceptions"):
+        for condition in norm["applicability"][field]:
+            text = condition["text"]
+            if field == "conditions" and "除" not in text:
                 continue
+            for match in re.finditer(r"第([一二三四五六七八九十百千零〇两0-9]+)条", text):
+                try:
+                    if chinese_to_int(match.group(1)) == other_article:
+                        return True
+                except ValueError:
+                    continue
     return False
 
 
@@ -98,7 +119,7 @@ def exception_blocks(left: dict, right: dict) -> bool:
     for norm, other, other_text in ((left, right, right_text), (right, left, left_text)):
         for exc in norm["applicability"]["exceptions"]:
             token = condition_atom(exc)
-            if len(token) >= 4 and token in re.sub(r"\s", "", other_text):
+            if len(token) >= 4 and token in re.sub(r"[\s，,。；;：:（）()]", "", other_text):
                 return True
             if "法律规定可以" in token and other["template"]["modality"] == Modality.PERMISSION.value:
                 return True
@@ -122,6 +143,10 @@ def can_apply_together(left: dict, right: dict) -> bool:
     if left["template"]["stage"] != right["template"]["stage"]:
         return False
     if conditions_contradict(left, right):
+        return False
+    if any("非经法定程序" in c["text"] for c in left["applicability"]["conditions"]):
+        return False
+    if any("非经法定程序" in c["text"] for c in right["applicability"]["conditions"]):
         return False
     if exception_blocks(left, right):
         return False
@@ -252,7 +277,12 @@ def audit() -> dict:
             if norm["id"] in norm_ids:
                 data_findings.append(finding("data_consistency", "duplicate_norm_id", "error", doc_id, span["article"], norm["id"]))
             norm_ids.add(norm["id"])
-            exact_key = (span["document"], span["article"], span["suffix"], span["paragraph"], span["item"], span["start"], span["end"], norm["template"]["modality"], norm["template"]["action_key"])
+            exact_key = (
+                span["document"], span["article"], span["suffix"], span["paragraph"], span["item"],
+                span["start"], span["end"], norm["template"]["id"],
+                json.dumps(norm["applicability"], ensure_ascii=False, sort_keys=True),
+                norm["template"].get("consequence", ""),
+            )
             if exact_key in exact_norms:
                 data_findings.append(finding("data_consistency", "exact_duplicate_norm", "error", doc_id, span["article"], norm["id"]))
             exact_norms.add(exact_key)

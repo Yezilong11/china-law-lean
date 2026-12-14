@@ -13,6 +13,28 @@ SUMMARY = ROOT / "reviews" / "round2" / "norm-review-summary.json"
 OUT = ROOT / "reviews" / "round2" / "norm-correction-application.json"
 
 
+def normalize_applicability(value: dict | None, norm: dict) -> dict | None:
+    if value is None:
+        return None
+    span = norm["span"]
+    scope = (
+        f"{span['document']}#{span['article']}{span.get('suffix', '')}"
+        f"/p{span['paragraph']}/{span.get('item') or 'root'}"
+        f":{span['start']}-{span['end']}"
+    )
+    for field, polarity in (("conditions", "positive"), ("exceptions", "exception")):
+        normalized = []
+        for item in value.get(field, []):
+            if isinstance(item, str):
+                normalized.append({"text": item, "polarity": polarity, "scope": scope})
+            else:
+                normalized.append(item)
+        value[field] = normalized
+    if isinstance(value.get("time_scope"), list):
+        value["time_scope"] = "|".join(str(item) for item in value["time_scope"] if str(item))
+    return value
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--apply", action="store_true")
@@ -43,7 +65,7 @@ def main() -> None:
             if review.get("corrected_template") is not None:
                 norm["template"] = review["corrected_template"]
             if review.get("corrected_applicability") is not None:
-                norm["applicability"] = review["corrected_applicability"]
+                norm["applicability"] = normalize_applicability(review["corrected_applicability"], norm)
             if review.get("corrected_quote") is not None:
                 quote = review["corrected_quote"]
                 ndoc = normalized[norm["span"]["document"]]
@@ -58,7 +80,7 @@ def main() -> None:
                 norm["span"]["end"] = start + len(quote)
                 norm["span"]["quote"] = quote
             if "corrected_inherited_from" in review:
-                norm["inherited_from"] = review["corrected_inherited_from"]
+                norm["inherited_from"] = review["corrected_inherited_from"] or []
             if review.get("corrected_table") is not None:
                 norm["table"] = review["corrected_table"]
             norm["quote_sha256"] = hashlib.sha256(norm["span"]["quote"].encode("utf-8")).hexdigest()

@@ -4,7 +4,7 @@
 
 ## 一、范围、依据与校验
 
-- 原文依据：[criminal-law-2020.json](<data/normalized/criminal-law-2020.json#L6682-L6877>) 与 [criminal-procedure-law-2012.json](<data/normalized/criminal-procedure-law-2012.json#L22-L411>) 对应条文。
+- 原文依据：[criminal-law-2020.json](<data/normalized/criminal-law-2020.json#L6682-L6874>) 与 [criminal-procedure-law-2012.json](<data/normalized/criminal-procedure-law-2012.json#L22-L411>) 对应条文。
 - 库存依据：[inventory_v2.json](<data/semantic/inventory_v2.json>) 中100个同名实例的 template、applicability、span、inherited_from、table。
 - 已读取 [major-defects.md](<reviews/legal-experts/major-defects.md>)、[major-defects.json](<reviews/legal-experts/major-defects.json>)、[skipped-fragments.md](<reviews/legal-experts/skipped-fragments.md>)、[skipped-fragments.json](<reviews/legal-experts/skipped-fragments.json>)。两项 major 缺陷针对劳动合同法、立法法，不直接涉及本片；本片沿用其“对象不得替代主体、动作不得为条号/连接词残片、触发条件不得丢失、枚举条件不得独立升格”的口径。
 - 100/100 `norm_id` 唯一且存在于 inventory；100/100 quote 与 normalized 条文连续子串及 inventory span 逐字一致。因此所有 `corrected_quote=null`，无引文错误。100/100 `table={}`；仅3个 `region=appendix` 实例，均因与正文重复而拒绝。

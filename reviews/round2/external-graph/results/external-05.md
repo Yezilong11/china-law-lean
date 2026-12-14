@@ -13,9 +13,9 @@
 
 | source_kind | 数量 |
 |---|---:|
-| law | 96 |
-| unknown | 14 |
+| law | 107 |
 | administrative_regulation | 5 |
+| unknown | 3 |
 | foreign_law | 2 |
 | judicial_interpretation | 1 |
 | department_normative_document | 1 |
@@ -26,8 +26,8 @@
 | corpus_presence | 数量 |
 |---|---:|
 | out_of_corpus | 99 |
-| unknown | 11 |
-| in_corpus | 10 |
+| unknown | 12 |
+| in_corpus | 9 |
 
 ### 3. temporal_status
 
@@ -42,23 +42,23 @@
 
 | relationship | 数量 |
 |---|---:|
-| application | 92 |
-| reservation | 13 |
+| application | 52 |
+| authority | 31 |
+| reservation | 15 |
+| reference | 13 |
 | interpretation | 7 |
-| reference | 5 |
 | incorporation | 2 |
-| authority | 1 |
 
 ### 5. confidence
 
 | confidence | 数量 |
 |---|---:|
-| high | 97 |
-| medium | 23 |
+| high | 89 |
+| medium | 31 |
 
 ### 6. 语料内跨文档依赖
 
-共 10 条，均按“外部规范依赖（跨文档）”处理，未改判为内部引用：
+共 9 条，均按“外部规范依赖（跨文档）”处理，未改判为内部引用：
 
 - `external-03:EXT-0162`：《中华人民共和国民事诉讼法》
 - `external-04:EXT-0031`：《中华人民共和国民事诉讼法》
@@ -69,7 +69,6 @@
 - `external-04:EXT-0132`：《中华人民共和国邮政法》
 - `external-04:EXT-0136`：《中华人民共和国税收征收管理法》
 - `external-04:EXT-0152`：《中华人民共和国立法法》
-- `external-04:EXT-0176`：
 
 ## 二、无法定位清单
 
@@ -100,8 +99,12 @@
 - `external-04:EXT-0177 / external-05:EXT-0076`：“本法分则和其他法律另有规定”中“本法分则”为内部引用，“其他法律”未具名；外部保留成立但无法定位，需确认是否保留 reservation 标签。
 - `external-04:EXT-0002 / EXT-0007`：“法律、行政法规和公司章程”中章程属自治文件；法律、行政法规为泛指，董事/监事职务规则主要在公司法内部，按政策可能降为 generic_mention。
 - `external-04:EXT-0078 / EXT-0129`：宪法第33条为权利义务概括宣示，按 external-policy 第14步应属 generic_mention；需确认是否继续作为外部依赖统计。
-- `external-04:EXT-0039 / EXT-0045 / EXT-0014 / external-03:EXT-0188`：均为未具名“法律/行政法规另有规定”的保留；外部依赖成立但目标不可定位，需确认是否统一标 target_status=unresolved 并计入指标。
-- `external-04:EXT-0013 / EXT-0099 / EXT-0151`：注册资本最低限额、民族乡权限等保留指向未具名或需结合多部法律；需确认是否按 generic_authority 计入。
+- `external-04:EXT-0109 / EXT-0111 / EXT-0165 / EXT-0167 / EXT-0093 / EXT-0103 / EXT-0145 / EXT-0156`：独立审判/检察、审计独立条款按 external-policy 第六节可能应改判 generic_mention；本表已降为 reference/medium，仅保留文本对应关系，需协调者确认是否仍计入外部依赖总量。
+- `external-04:EXT-0107 / EXT-0163`：公开审判条款中的“法律规定的特别情况”属真正的法律保留，本表标 reservation；需确认是否与独立审判类条款区分处理。
+- `external-04:EXT-0039 / EXT-0045 / EXT-0014`：均为未具名“法律/行政法规另有规定”的保留；外部依赖成立但目标不可定位，需确认是否统一标 target_status=unresolved 并计入指标。
+- `external-03:EXT-0188`：公司法第14条“法律规定公司不得成为……连带责任的出资人的，从其规定”仅能部分对应《合伙企业法》第3条（该条只禁止特定公司成为普通合伙人）；需确认是否按 partial target 保留。
+- `external-03:EXT-0193 / external-04:EXT-0063`：国务院注册资本规定第2条主要解决存量公司出资期限过渡，无法覆盖“实缴、最低限额”全部保留事项；需确认是否按 partial target 保留。
+- `external-04:EXT-0013`：股份有限公司注册资本最低限额的保留未具名，需结合商业银行法、保险法等行业法律；需确认是否按 generic_authority 计入。
 - `external-03:EXT-0163 / external-04:EXT-0032`：“证券交易所交易规则”属自律规范，非法定法源类型；需协调者决定是否登记为 normative_list、department_normative_document 或直接标 unknown。
 - `external-03:EXT-0176 / external-04:EXT-0056`：“外国法律”未指明国别，只能确认 foreign_law 类别，无法定位；需确认外国法是否纳入本项目法源图谱。
 - `external-04:EXT-0186`：刑法第86条援引的公安部令第23号已于2016年废止，现由《社区矫正法》承接；存在“文本仍引用旧规、现行法已替代”的衔接问题，需仲裁如何标注 temporal_status。

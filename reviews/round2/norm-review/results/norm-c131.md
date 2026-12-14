@@ -36,12 +36,12 @@
 | action_text | 65 |
 | stage | 52 |
 | conditions | 68 |
-| exceptions | 2 |
-| time_scope | 11 |
-| priority | 17 |
-| consequence | 0 |
-| inherited_from | 34 |
-| quote | 94 |
+| exceptions | 3 |
+| time_scope | 14 |
+| priority | 0 |
+| consequence | 1 |
+| inherited_from | 35 |
+| quote | 0 |
 | table | 0 |
 
 ## 三、主要缺陷与工程修复清单

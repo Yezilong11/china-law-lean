@@ -138,11 +138,11 @@
 | 74 | `external-audit-ff8080816f3cbb3c016f41168ef4165f-a21-p1-root-70` | corrected | high | 《中国人民解放军实施《中华人民共和国执业医师法》办法》第21条第2款；quote与normalized条文逐字一致。赔偿责任主体是所聘用的地方非医师，不是政府；条件应保留非医师行医与患者损害，不能继承前项处罚动作作为条件。 |
 | 75 | `external-audit-ff8080816f3cbb3c016f41168ef4165f-a21-p1-root-71` | corrected | high | 《中国人民解放军实施《中华人民共和国执业医师法》办法》第21条第2款；quote与normalized条文逐字一致。刑事责任主体是所聘用的地方非医师；条件为构成犯罪，不是政府，也不是前面全部处罚动作的堆叠。 |
 | 76 | `external-audit-ff8080816f3cbb3c016f41168ef4165f-a22-p0-root-72` | corrected | high | 《中国人民解放军实施《中华人民共和国执业医师法》办法》第22条；quote与normalized条文逐字一致。这是适用范围规范，主体为中国人民武装警察部队的医师工作，不是未标明；procedure可用，table为空。 |
-| 77 | `external-audit-ff8080816f3cbb3c016f41168ef4165f-a23-p0-root-73` | corrected | high | 《中国人民解放军实施《中华人民共和国执业医师法》办法》第23条；quote与normalized条文逐字一致。施行规范应标为effect；time_scope应保留“公布之日”，不能留空。 |
+| 77 | `external-audit-ff8080816f3cbb3c016f41168ef4165f-a23-p0-root-73` | corrected | high | 《中国人民解放军实施《中华人民共和国执业医师法》办法》第23条；quote与normalized条文逐字一致。施行规范应标为effect；time_scope应保留“公布之日”，并按normalized的published字段补为2000年9月14日，不能留空。 |
 | 78 | `external-audit-ff8080816f3cbb3c016f41202fec18bf-a1-p0-root-1` | confirmed_correct | high | 《畜禽规模养殖污染防治条例》第1条；quote与normalized条文逐字一致。模态、主体、动作、阶段、条件/例外、时效、继承及table={}均与条文和inventory一致。 |
 | 79 | `external-audit-ff8080816f3cbb3c016f41202fec18bf-a2-p0-root-2` | corrected | high | 《畜禽规模养殖污染防治条例》第2条；quote与normalized条文逐字一致。适用范围规范的主体是畜禽养殖场、养殖小区，不是未标明；适用对象为养殖污染防治。 |
 | 80 | `external-audit-ff8080816f3cbb3c016f41202fec18bf-a2-p1-root-3` | corrected | medium | 《畜禽规模养殖污染防治条例》第2条第2款；quote与normalized条文逐字一致。规模标准确定条款主体原文未明，保留未标明；两项考虑因素应进入conditions。与上一款适用范围无继承关系。 |
-| 81 | `external-audit-ff8080816f3cbb3c016f41202fec18bf-a2-p2-root-4` | corrected | high | 《畜禽规模养殖污染防治条例》第2条第3款；quote与normalized条文逐字一致。这是适用范围排除，不是上一款规模标准确定规范的条件；应清空错误inherited_from，conditions改为牧区放牧养殖污染防治。 |
+| 81 | `external-audit-ff8080816f3cbb3c016f41202fec18bf-a2-p2-root-4` | corrected | high | 《畜禽规模养殖污染防治条例》第2条第3款；quote与normalized条文逐字一致。这是适用范围排除，不是上一款规模标准确定规范的条件；适用主体原文未明，保留未标明，conditions改为牧区放牧养殖污染防治，并清空错误inherited_from。 |
 | 82 | `external-audit-ff8080816f3cbb3c016f41202fec18bf-a3-p0-root-5` | confirmed_correct | high | 《畜禽规模养殖污染防治条例》第3条；quote与normalized条文逐字一致。模态、主体、动作、阶段、条件/例外、时效、继承及table={}均与条文和inventory一致。 |
 | 83 | `external-audit-ff8080816f3cbb3c016f41202fec18bf-a4-p0-root-6` | confirmed_correct | high | 《畜禽规模养殖污染防治条例》第4条；quote与normalized条文逐字一致。模态、主体、动作、阶段、条件/例外、时效、继承及table={}均与条文和inventory一致。 |
 | 84 | `external-audit-ff8080816f3cbb3c016f41202fec18bf-a5-p0-root-7` | corrected | high | 《畜禽规模养殖污染防治条例》第5条；quote与normalized条文逐字一致。“负责”表明法定监管职责，主体为县级以上人民政府环境保护主管部门，不是一般other。 |

@@ -3,7 +3,7 @@
 ## 一、范围、依据与总体结论
 
 - 复核对象：[norm-c147.jsonl](<reviews/round2/norm-review/slices-compact/norm-c147.jsonl>) 全部 **100** 个实例，编号尾号698—797，覆盖《中华人民共和国刑事诉讼法》（2018）第204条第三项至第235条。
-- 原文依据：[criminal-procedure-law-2018.json](<data/normalized/criminal-procedure-law-2018.json>) 第204—235条（L2734—3167），并读取第158、196条核对转致。100/100原引文均为对应条文逐字连续子串，且与inventory span一致；本片无 `corrected_quote` 非空行。
+- 原文依据：[criminal-procedure-law-2018.json](<data/normalized/criminal-procedure-law-2018.json>) 第204—235条（L2734—3170），并读取第158、196条核对转致。100/100原引文均为对应条文逐字连续子串，且与inventory span一致；本片无 `corrected_quote` 非空行。
 - 库存依据：[inventory_v2.json](<data/semantic/inventory_v2.json>) 当前 `schema_version=3`、文档数107、规范总数 **26,878**；目标文档规范1,048条、定义9条、`skipped_fragments=[]`。100/100 `norm_id` 唯一匹配，compact与inventory的template、applicability、span、inherited_from、table一致。
 - 专家材料：已读取 [major-defects.md](<reviews/legal-experts/major-defects.md>)、[major-defects.json](<reviews/legal-experts/major-defects.json>)、[skipped-fragments.md](<reviews/legal-experts/skipped-fragments.md>)、[skipped-fragments.json](<reviews/legal-experts/skipped-fragments.json>)。两项major分别针对劳动合同法赔偿责任和立法法第111条审查规范，不直接涉及本片；本片沿用其“不得把对象当主体、不得留下条号/连接词残片、不得丢失触发条件、权限不得误作义务、枚举条件不得串联”的口径。
 - 碎片核对：本法在当前inventory中无skipped fragments；本片100条均为 `region=main`、`table={}`，不涉及附件/税率表/事故表恢复。
@@ -32,7 +32,7 @@
 | actor_role | 62 |
 | action_key | 67 |
 | stage | 50 |
-| conditions | 92 |
+| conditions | 93 |
 | exceptions | 0 |
 | time_scope | 18 |
 | inherited_from | 44 |

@@ -26,11 +26,11 @@
 3. **动作残片**：清除条号、项号、主体复述和“并处”等连接残片；第21条原 action_key=“并处”已补全为对直接责任人警告/罚款及并处。
 4. **条件、例外、期间**：第30条四项渎职行为、第20条各处罚目行为均展开到父规则 conditions；第20条第四项但书进入 exceptions；附件一第一项及附件二第一项但书完整恢复。5年、30个工作日、15天、两个月等期间补足起算点。
 5. **继承关系**：同条并列范围项、不同主体义务、被拒结构句不再作为继承目标。附件一各项继承第十一条主禁止 root-28；附件二各项继承第十一条特别许可证 root-30 与附件二类别主干 root-73。
-6. **拆分/合并/拒绝**：第二条“倾倒”定义前后两片段合并；第30条四项、第20条各处罚分项并入父规则后拒绝独立实例；第3、20、31条纯引导句拒绝。第5、21条等复合规范保留完整动作并在 evidence 标注工程拆分建议。
+6. **拆分/合并/拒绝**：第二条“倾倒”定义前后两片段合并；第30条四项、第20条各处罚分项并入父规则后拒绝独立实例；第3、20、31条纯引导句拒绝。危险废物第26、27条及海洋倾废第13、15、17条等复合规范保留完整动作并在 evidence 标注工程拆分建议。
 
 ## 三、需工程修复清单
 
-- **复合主体/动作拆分**：危险废物第27条 root-83（强制罚款+酌定吊证）；海洋倾废第13条 root-36（监视监督 duty+随航 permission）、第15条 root-43（举证 duty+确认/责令 procedure）、第17条 root-47（处罚+民事赔偿）。当前 corrected_template 用复合字段避免丢文，后续应生成关联子实例。
+- **复合主体/动作拆分**：危险废物第26、27条 root-80/root-82（责令改正+警告）、root-83（强制罚款+酌定吊证）；海洋倾废第13条 root-36（监视监督 duty+随航 permission）、第15条 root-43（举证 duty+确认/责令 procedure）、第17条 root-47（处罚+民事赔偿）。当前 corrected_template 用复合字段避免丢文，后续应生成关联子实例。
 - **定义合并**：海洋倾废第2条 root-2 的 corrected_quote 已扩展为完整第一段，root-3 拒绝；应用修正时需按新 quote 重算 span。
 - **清单展开**：第30条 root-86/87 的 conditions 使用四个分项 source scope；第20条 root-53/root-59 使用各分项 source scope。被拒分项不再作为独立规范，但 scope 仍指向 normalized 原片段。
 - **附件规范**：附件一 root-68—72 全部按 prohibition 恢复，root-68 的但书例外完整保留；附件二 root-73—79 按 duty 恢复，并引用第24条 p20 的无害/迅速无害转化但书。
@@ -66,9 +66,9 @@
 | # | norm_id | 条/款 | verdict | confidence | 关键依据 |
 |---:|---|---:|---|---|---|
 | 1 | `external-audit-ff8080816f3cbb3c016f40f93dba0f16-a25-p1-root-79` | 第25条/p1 | corrected | medium | 原actor_role把县级以上地方人民政府当作刑事责任主体；本条责任主体是实施第十五条第四款违法行为的单位或者个人。条件应分解为违法行为与构成犯罪，原引文准确。 normalized第25条；inventory原span 144-159，原quote逐字一致，region=main，table={}。 |
-| 2 | `external-audit-ff8080816f3cbb3c016f40f93dba0f16-a26-p0-root-80` | 第26条/p0 | corrected | high | 处罚主体应为县级以上地方人民政府环境保护主管部门，不是泛称政府；modal应为penalty，stage应为execution。action_key去除条号和整句复述，条件仅保留违反第十八条。 normalized第26条；inventory原span 0-50，原quote逐字一致，region=main，table={}。 |
+| 2 | `external-audit-ff8080816f3cbb3c016f40f93dba0f16-a26-p0-root-80` | 第26条/p0 | corrected | high | 处罚主体应为县级以上地方人民政府环境保护主管部门，不是泛称政府；modal应为penalty，stage应为execution。action_key去除条号和整句复述，条件仅保留违反第十八条。责令限期改正与警告宜在工程层拆为关联两条。 normalized第26条；inventory原span 0-50，原quote逐字一致，region=main，table={}。 |
 | 3 | `external-audit-ff8080816f3cbb3c016f40f93dba0f16-a26-p0-root-81` | 第26条/p0 | corrected | high | 原actor错为地方政府；本条处罚机关是原发证机关。逾期不改正是追加处罚条件，应继承第80号实例的违法与责令改正语境。 normalized第26条；inventory原span 50-79，原quote逐字一致，region=main，table={}。 |
-| 4 | `external-audit-ff8080816f3cbb3c016f40f93dba0f16-a27-p0-root-82` | 第27条/p0 | corrected | high | 处罚主体应为县级以上地方人民政府环境保护主管部门；action_key不应含条号，stage由general改为execution，条件仅保留违反第二十条。 normalized第27条；inventory原span 0-50，原quote逐字一致，region=main，table={}。 |
+| 4 | `external-audit-ff8080816f3cbb3c016f40f93dba0f16-a27-p0-root-82` | 第27条/p0 | corrected | high | 处罚主体应为县级以上地方人民政府环境保护主管部门；action_key不应含条号，stage由general改为execution，条件仅保留违反第二十条。责令限期改正与警告宜在工程层拆为关联两条。 normalized第27条；inventory原span 0-50，原quote逐字一致，region=main，table={}。 |
 | 5 | `external-audit-ff8080816f3cbb3c016f40f93dba0f16-a27-p0-root-83` | 第27条/p0 | corrected | medium | 原实例只保留可以暂扣/吊销，漏掉并处1万元以上5万元以下罚款；主体亦漏处罚机关。此处以复合penalty保留强制罚款与酌定吊证，工程上宜拆为两条。 normalized第27条；inventory原span 50-97，原quote逐字一致，region=main，table={}。 |
 | 6 | `external-audit-ff8080816f3cbb3c016f40f93dba0f16-a28-p0-root-84` | 第28条/p0 | corrected | high | 原actor未标明且action含条号；处罚机关明示为原发证机关。两项择一触发条件应分别保留，stage改为execution。 normalized第28条；inventory原span 0-65，原quote逐字一致，region=main，table={}。 |
 | 7 | `external-audit-ff8080816f3cbb3c016f40f93dba0f16-a29-p0-root-85` | 第29条/p0 | corrected | high | 禁止主体法条已明示，不能未标明；5年应单列time_scope，条件只保留被吊销或收缴许可证。 normalized第29条；inventory原span 0-48，原quote逐字一致，region=main，table={}。 |
@@ -115,7 +115,7 @@
 | 48 | `external-audit-ff8080816f3cbb3c016f40fe730c106d-a11-p0-root-27` | 第11条/p0 | corrected | high | 可以修订附件是权限，不是other；action_key去除主体和条件残片，三项因素进入conditions。 normalized第11条；inventory原span 52-97，原quote逐字一致，region=main，table={}。 |
 | 49 | `external-audit-ff8080816f3cbb3c016f40fe730c106d-a11-p1-root-28` | 第11条/p1 | corrected | high | 禁止主体法条未明示，保留未标明；原条件错误继承附件修订权限。主规则应保留附件一禁止对象，并把第50号实例的紧急许可证设置为例外。 normalized第11条；inventory原span 98-125，原quote逐字一致，region=main，table={}。 |
 | 50 | `external-audit-ff8080816f3cbb3c016f40fe730c106d-a11-p1-root-29` | 第11条/p1 | corrected | high | 这是附件一禁止的紧急例外权限，不是other；国家海洋局是批准机关而非倾倒主体。四项条件须完整，priority=exception并继承主禁止规则。 normalized第11条；inventory原span 125-183，原quote逐字一致，region=main，table={}。 |
-| 51 | `external-audit-ff8080816f3cbb3c016f40fe730c106d-a11-p2-root-30` | 第11条/p2 | corrected | high | 义务主体法条未明示，不能标国家；duty正确，阶段应为许可决定前pre_decision，事先要求写入time_scope。 normalized第11条；inventory原span 184-216，原quote逐字一致，region=main，table={}。 |
+| 51 | `external-audit-ff8080816f3cbb3c016f40fe730c106d-a11-p2-root-30` | 第11条/p2 | corrected | high | 义务主体法条未明示，不能标国家；duty正确，阶段应为许可决定前pre_decision，事先要求写入time_scope。附件二第一项的无害/迅速无害转化但书适用于本规则，已补入exceptions。 normalized第11条；inventory原span 184-216，原quote逐字一致，region=main，table={}。 |
 | 52 | `external-audit-ff8080816f3cbb3c016f40fe730c106d-a11-p3-root-31` | 第11条/p3 | corrected | high | 义务主体法条未明示，不能标国家；duty正确，阶段应为pre_decision，事先要求写入time_scope。 normalized第11条；inventory原span 217-254，原quote逐字一致，region=main，table={}。 |
 | 53 | `external-audit-ff8080816f3cbb3c016f40fe730c106d-a12-p0-root-32` | 第12条/p0 | corrected | high | 义务主体是获准倾倒单位，不是部门；模态应为duty，装载时通知属service，条件与时间不应混入动作。 normalized第12条；inventory原span 0-38，原quote逐字一致，region=main，table={}。 |
 | 54 | `external-audit-ff8080816f3cbb3c016f40fe730c106d-a12-p1-root-33` | 第12条/p1 | corrected | high | 核实是调查核验程序，不是other；stage由service改为investigation，动作补“按许可证所载事项”，继承装载通知语境。 normalized第12条；inventory原span 39-55，原quote逐字一致，region=main，table={}。 |

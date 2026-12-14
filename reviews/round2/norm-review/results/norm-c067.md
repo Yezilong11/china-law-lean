@@ -123,7 +123,7 @@
 3. 第263条“费用由被执行人承担”、第273条“费用由当事人承担”、第261条“由院长签发公告”本稿以consequence保留；如要求一模态一动作，应另拆费用义务/签发程序。
 4. 第256、260、261条“由在场人/被交付人签名或者盖章”涉及其他主体的随附程序，本稿保留在复合动作中；严格拆分时可另建签名盖章义务。
 5. 第250条root-761/762引用slice外root-760作为期间语境；须与c066对root-760的修正保持一致。
-6. medium共7条：`793、800、836、838、841、845、858`中的实际名单见JSONL；均为省略主体或程序模态建模口径，非实体法疑义。
+6. medium共7条：root-793、root-800、root-836、root-838、root-841、root-845、root-858；均为省略主体或程序模态建模口径，非实体法疑义。
 7. **需仲裁清单：无**。本片没有需要外部法律仲裁才能确定的条文要件；如汇总层对procedure/effect或法院省略主体有不同本体约定，可按上述medium条目统一。
 
 ## 八、建议回归断言
@@ -202,14 +202,14 @@
 | 55 | `civil-procedure-law-2023-a265-p0-root-815` | 265 | corrected | high | duty / 被执行人 / 继续履行义务 / execution | 第265条“应当继续履行义务”的主体是被执行人，不是人民法院；条件正确，stage=execution，并引用第253—255条主措施实例作为语境继承。 |
 | 56 | `civil-procedure-law-2023-a265-p0-root-816` | 265 | corrected | high | permission / 债权人 / 随时请求人民法院执行 / execution | 第265条请求执行权限主体是债权人，不是人民法院；条件正确，time_scope补“随时”，继承root-815的继续履行语境。 |
 | 57 | `civil-procedure-law-2023-a266-p0-root-817` | 266 | corrected | high | permission / 人民法院 / 对其采取或者通知有关单位协助采取限制出境，在征信系统记录、通过媒体公布不履行义务信息以及法律规定的其他措施 / execution | 第266条权限主体正确；条件末尾“人民法院”应删除。限制出境、征信记录、媒体公布等属执行措施，stage由service改execution。 |
-| 58 | `civil-procedure-law-2023-a267-p0-root-818` | 267 | corrected | high | duty / 人民法院 / 裁定中止执行 / decision | 第267条主干是法院应当裁定中止执行的义务；原条件仅“有下列情形之一”过泛。本行扩展引文并吸收第（一）至（五）项，五项成员819—823不再独立成例。 |
+| 58 | `civil-procedure-law-2023-a267-p0-root-818` | 267 | corrected | high | duty / 人民法院 / 裁定中止执行 / decision | 第267条主干是法院应当裁定中止执行的义务；原条件仅“有下列情形之一”过泛。本行扩展引文并吸收第（一）至（五）项，五项成员819—823不再独立成例；各项为或选关系，条件文本保留“有下列情形之一”。 |
 | 59 | `civil-procedure-law-2023-a267-p1-一-819` | 267 | rejected | high | 并入 `civil-procedure-law-2023-a267-p0-root-818` | 第267条第（一）项“申请人表示可以延期执行”只是中止执行触发情形，不是独立规范；并入root-818的完整中止执行义务。 |
 | 60 | `civil-procedure-law-2023-a267-p2-二-820` | 267 | rejected | high | 并入 `civil-procedure-law-2023-a267-p0-root-818` | 第267条第（二）项案外人异议只是中止执行触发情形，不是独立规范；并入root-818的完整中止执行义务。 |
 | 61 | `civil-procedure-law-2023-a267-p3-三-821` | 267 | rejected | high | 并入 `civil-procedure-law-2023-a267-p0-root-818` | 第267条第（三）项公民死亡等待继承人只是中止执行触发情形，不是独立规范；并入root-818的完整中止执行义务。 |
 | 62 | `civil-procedure-law-2023-a267-p4-四-822` | 267 | rejected | high | 并入 `civil-procedure-law-2023-a267-p0-root-818` | 第267条第（四）项组织终止未确定承受人只是中止执行触发情形，不是独立规范；并入root-818的完整中止执行义务。 |
 | 63 | `civil-procedure-law-2023-a267-p5-五-823` | 267 | rejected | high | 并入 `civil-procedure-law-2023-a267-p0-root-818` | 第267条第（五）项“人民法院认为应当中止执行的其他情形”是兜底触发情形，不是独立的“中止执行的其他情形”动作；并入root-818。 |
 | 64 | `civil-procedure-law-2023-a267-p6-root-824` | 267 | corrected | high | duty / 人民法院 / 恢复执行 / execution | 第267条末句“恢复执行”是法院在中止情形消失后的义务，不是other整句；条件与动作分离，继承root-818的中止执行规范。 |
-| 65 | `civil-procedure-law-2023-a268-p0-root-825` | 268 | corrected | high | duty / 人民法院 / 裁定终结执行 / decision | 第268条主干是法院裁定终结执行的义务，原other及含条号动作错误。本行扩展引文并吸收第（一）至（六）项，826—831不再独立成例。 |
+| 65 | `civil-procedure-law-2023-a268-p0-root-825` | 268 | corrected | high | duty / 人民法院 / 裁定终结执行 / decision | 第268条主干是法院裁定终结执行的义务，原other及含条号动作错误。本行扩展引文并吸收第（一）至（六）项，826—831不再独立成例；各项为或选关系，条件文本保留“有下列情形之一”。 |
 | 66 | `civil-procedure-law-2023-a268-p1-一-826` | 268 | rejected | high | 并入 `civil-procedure-law-2023-a268-p0-root-825` | 第268条第（一）项申请人撤销申请只是终结执行触发情形，不是独立规范；并入root-825。 |
 | 67 | `civil-procedure-law-2023-a268-p2-二-827` | 268 | rejected | high | 并入 `civil-procedure-law-2023-a268-p0-root-825` | 第268条第（二）项法律文书被撤销只是终结执行触发情形，不是法律主体的独立规范；并入root-825。 |
 | 68 | `civil-procedure-law-2023-a268-p3-三-828` | 268 | rejected | high | 并入 `civil-procedure-law-2023-a268-p0-root-825` | 第268条第（三）项公民死亡且无遗产、无义务承担人只是终结执行触发情形；并入root-825。 |
@@ -229,14 +229,14 @@
 | 82 | `civil-procedure-law-2023-a276-p1-root-842` | 276 | corrected | high | permission / 人民法院 / 管辖 / pre_decision | 第276条第二款是其他适当联系下的管辖规则，actor_role=机构过泛；条件正确，stage由execution改pre_decision，继承root-841。 |
 | 83 | `civil-procedure-law-2023-a277-p0-root-843` | 277 | corrected | high | permission / 人民法院 / 管辖 / pre_decision | 第277条是协议管辖规则，主体、动作、条件正确；stage由general改pre_decision。 |
 | 84 | `civil-procedure-law-2023-a278-p0-root-844` | 278 | corrected | high | effect / 当事人 / 应诉答辩或者提出反诉 / pre_decision | 第278条是应诉答辩或反诉产生管辖权的法律拟制；动作主体仍是当事人，原actor_role=当事人并无不当，但other、含条号整句动作及general阶段错误。条件保留未提出管辖异议，动作与“视为人民法院有管辖权”效果分离，stage归pre_decision。 |
-| 85 | `civil-procedure-law-2023-a279-p0-root-845` | 279 | corrected | medium | procedure / 人民法院 / 对下列民事案件行使专属管辖 / pre_decision | 第279条是专属管辖的强制性程序配置，不是含条号的other；本行扩展引文并吸收三项案件范围，846—848并入。以procedure表示管辖配置，置信度medium。 |
+| 85 | `civil-procedure-law-2023-a279-p0-root-845` | 279 | corrected | medium | procedure / 人民法院 / 对下列民事案件行使专属管辖 / pre_decision | 第279条是专属管辖的强制性程序配置，不是含条号的other；本行扩展引文并吸收三项案件范围，846—848并入；三类案件为专属管辖范围成员，条件文本保留清单关系。以procedure表示管辖配置，置信度medium。 |
 | 86 | `civil-procedure-law-2023-a279-p1-一-846` | 279 | rejected | high | 并入 `civil-procedure-law-2023-a279-p0-root-845` | 第279条第（一）项只是专属管辖的案件范围，不是法人独立行为规范；并入root-845。 |
 | 87 | `civil-procedure-law-2023-a279-p2-二-847` | 279 | rejected | high | 并入 `civil-procedure-law-2023-a279-p0-root-845` | 第279条第（二）项只是专属管辖的案件范围，不是法人独立行为规范；并入root-845。 |
 | 88 | `civil-procedure-law-2023-a279-p3-三-848` | 279 | rejected | high | 并入 `civil-procedure-law-2023-a279-p0-root-845` | 第279条第（三）项只是专属管辖的案件范围，不是企业独立行为规范；并入root-845。 |
 | 89 | `civil-procedure-law-2023-a280-p0-root-849` | 280 | corrected | high | permission / 人民法院 / 受理 / pre_decision | 第280条“可以受理”的权限主体是人民法院，不是当事人；动作补为受理，条件保留平行诉讼与本院管辖权，stage归pre_decision。 |
 | 90 | `civil-procedure-law-2023-a280-p0-root-850` | 280 | corrected | high | permission / 人民法院 / 裁定不予受理 / pre_decision | 第280条法院不予受理权限正确；原条件末尾“人民法院”为残留，三项法定条件应分别保留，stage归pre_decision。 |
 | 91 | `civil-procedure-law-2023-a280-p0-root-851` | 280 | corrected | high | duty / 人民法院 / 裁定驳回起诉 / decision | 第280条“已经受理的，裁定驳回起诉”是法院在已受理情况下的法定后果，不是other整句；条件补足前句三项限制并继承root-850。 |
-| 92 | `civil-procedure-law-2023-a281-p0-root-852` | 281 | corrected | high | permission / 人民法院 / 裁定中止诉讼 / decision | 第281条主干是法院中止诉讼权限，原priority=exception错误，动作混入但书，条件仅“有下列情形之一”错误。本行扩展引文并吸收两项例外，853—854并入；主规则priority留空。 |
+| 92 | `civil-procedure-law-2023-a281-p0-root-852` | 281 | corrected | high | permission / 人民法院 / 裁定中止诉讼 / decision | 第281条主干是法院中止诉讼权限，原priority=exception错误，动作混入但书，条件仅“有下列情形之一”错误。本行扩展引文并吸收两项例外，853—854并入；两项例外为或选关系，例外文本保留“有下列情形之一”；主规则priority留空。 |
 | 93 | `civil-procedure-law-2023-a281-p1-一-853` | 281 | rejected | high | 并入 `civil-procedure-law-2023-a281-p0-root-852` | 第281条第（一）项是中止诉讼权限的例外情形，不是当事人独立规范；并入root-852的exceptions。 |
 | 94 | `civil-procedure-law-2023-a281-p2-二-854` | 281 | rejected | high | 并入 `civil-procedure-law-2023-a281-p0-root-852` | 第281条第（二）项是中止诉讼权限的例外情形，不是法院独立规范；并入root-852的exceptions。 |
 | 95 | `civil-procedure-law-2023-a281-p3-root-855` | 281 | corrected | high | duty / 人民法院 / 恢复诉讼 / review | 第281条恢复诉讼义务主体、动作正确；原条件末尾“人民法院”为残留，须保留外国法院行为或期限条件与书面申请，并继承root-852。 |

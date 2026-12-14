@@ -201,4 +201,4 @@
 
 本片100条全部完成复核：确认正确 **3** 条，修正 **95** 条，拒绝 **2** 条，需法律复核 **0** 条。所有引文准确、无表格问题；主要风险集中在主体识别、模态泛化、条件误继承和复合规范粒度。
 
-本次仅写入 `reviews/round2/norm-review/results/norm-c214.jsonl` 与本报告，未修改 inventory、黄金集、源码或其他复核文件。
+本次在仓库内仅写入 `reviews/round2/norm-review/results/norm-c214.jsonl` 与本报告，未修改 inventory、黄金集、源码或其他复核文件。

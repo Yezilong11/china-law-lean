@@ -121,7 +121,11 @@ def detect_duplicate_norm_spans(norms: list[dict]) -> list[dict]:
         span = norm["span"]
         key = (
             span["document"], span["article"], span["suffix"], span["paragraph"], span["item"],
-            span["start"], span["end"], norm["template"]["modality"], norm["template"]["action_key"],
+            span["start"], span["end"], norm["template"]["id"],
+            tuple(sorted((c["text"], c["polarity"], c["scope"]) for c in norm["applicability"]["conditions"])),
+            tuple(sorted((c["text"], c["polarity"], c["scope"]) for c in norm["applicability"]["exceptions"])),
+            norm["template"].get("consequence", ""),
+            norm["applicability"].get("time_scope", ""),
         )
         if key in seen:
             findings.append(finding(

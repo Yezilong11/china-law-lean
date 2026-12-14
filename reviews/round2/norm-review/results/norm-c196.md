@@ -3,8 +3,8 @@
 ## 一、范围、依据与结论
 
 - 复核对象：[norm-c196.jsonl](<../slices-compact/norm-c196.jsonl>) 全部 **100** 个实例，norm_id 尾号 **2—101**，对应《乡村医生从业管理条例》第2—39条中本切片包含的全部分句、款项和枚举项。
-- 原文依据：[external-audit-ff8080816f3cbb3c016f40e3cfa70969.json](<../../../data/normalized/external-audit-ff8080816f3cbb3c016f40e3cfa70969.json>)。程序校验确认 **100/100 quote 与对应条文逐字连续一致**；compact切片与 [inventory_v2.json](<../../../data/semantic/inventory_v2.json>) 的模态、主体、动作、阶段、条件文本、例外、期间、继承、引文和table字段 **100/100一致**。
-- 专家材料：已读取 [major-defects.md](<../../../reviews/legal-experts/major-defects.md>)/[major-defects.json](<../../../reviews/legal-experts/major-defects.json>) 与 [skipped-fragments.md](<../../../reviews/legal-experts/skipped-fragments.md>)/[skipped-fragments.json](<../../../reviews/legal-experts/skipped-fragments.json>)。major两项针对劳动合同法、立法法，不直接涉及本片；沿用其“不得以规制对象冒充主体、不得以条号/连接词/整句残片充当动作、触发条件不得丢失、枚举条件不得独立升格”的口径。skipped-fragments的15份文档不含本片文档，inventory中本片 `skipped_fragments=0`。
+- 原文依据：[external-audit-ff8080816f3cbb3c016f40e3cfa70969.json](<../../../../data/normalized/external-audit-ff8080816f3cbb3c016f40e3cfa70969.json>)。程序校验确认 **100/100 quote 与对应条文逐字连续一致**；compact切片与 [inventory_v2.json](<../../../../data/semantic/inventory_v2.json>) 的模态、主体、动作、阶段、条件文本、例外、期间、继承、引文和table字段 **100/100一致**。
+- 专家材料：已读取 [major-defects.md](<../../../../reviews/legal-experts/major-defects.md>)/[major-defects.json](<../../../../reviews/legal-experts/major-defects.json>) 与 [skipped-fragments.md](<../../../../reviews/legal-experts/skipped-fragments.md>)/[skipped-fragments.json](<../../../../reviews/legal-experts/skipped-fragments.json>)。major两项针对劳动合同法、立法法，不直接涉及本片；沿用其“不得以规制对象冒充主体、不得以条号/连接词/整句残片充当动作、触发条件不得丢失、枚举条件不得独立升格”的口径。skipped-fragments的15份文档不含本片文档，inventory中本片 `skipped_fragments=0`。
 - 版本边界：仅复核仓内 normalized 文本（`version=2026-12-10`，metadata记载2003-08-05公布、现行有效），不把后续规范倒灌入本版本。
 - 官方来源：国家法律法规数据库《乡村医生从业管理条例》<https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f40e3cfa70969>。
 - 本轮只写本报告和 [norm-c196.jsonl](<norm-c196.jsonl>)，未修改inventory、黄金集、源码或normalized原文。
@@ -45,7 +45,7 @@
 | conditions | 69 |
 | exceptions | 0 |
 | time_scope | 12 |
-| inherited_from | 34 |
+| inherited_from | 35 |
 | consequence | 7 |
 | priority | 2 |
 | quote | 8 |
@@ -53,12 +53,12 @@
 
 修正后模态分布（仅82条corrected）：duty=43、effect=3、other=6、penalty=4、permission=7、power=3、procedure=4、prohibition=5、right=7。
 
-修正后阶段分布（仅82条corrected）：decision=13、execution=24、general=34、investigation=6、pre_decision=4、review=1。
+修正后阶段分布（仅82条corrected）：decision=12、execution=24、general=34、investigation=6、pre_decision=5、review=1。
 
 ## 四、重点修复
 
 - **主体错绑**：第3、9、13、16、19—22、30—35、37—39条中“机构/政府/部门/国家/人员/法律/乡村医生”等泛称或对象错绑，分别补全为国务院卫生行政主管部门、县级人民政府卫生行政主管部门、原注册部门、原发证部门、设区的市级以上地方人民政府、乡镇人民政府以及村民委员会等实际主体。
-- **模态与阶段**：第9条注册制度、第16条证书有效期、第18条注销、第35条考核内容等other/procedure重新定性；第14、31、38、39条等错误execution/general改为decision；执业行为统一为execution，调查考核为investigation，再次考核申请为review。
+- **模态与阶段**：第9条注册制度、第16条证书有效期、第18条注销、第35条考核内容等other/procedure重新定性，第31条培训与经费安排由other改为duty；第14、38、39条等错误execution/general改为decision；执业行为统一为execution，调查考核为investigation，再次考核申请为review。
 - **动作残片**：清除第3、7、9、31、32、34、35条action_key中的条号；补足第20条“办理……注册”、第26条“处置使用过的一次性医疗器械和卫生材料”、第38条“责令限期改正”等行为对象。
 - **条件污染与遗漏**：第6、31、32条存在前款条件错误继承；第10、14、18、38条“下列”占位展开为完整择一条件；第27条转诊的两项触发、第30条公共卫生服务补助条件、第36条六个月申请期间等予以恢复。
 - **时间与继承**：第11条六个月起算点、第13/16条15日期限、第16条有效期满前3个月、第31/34条每2年一次、第38条3—6个月幅度均精确化；仅保留真实前款语境，删除错误条件继承。
@@ -111,7 +111,7 @@
 
 | # | norm_id | 条/款/项 | verdict | confidence | 核心判断 |
 |---:|---|---|---|---|---|
-| 1 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a2-p0-root-2` | 2/p0 | corrected | high | 适用范围条款的义务承载者是符合条件的乡村医生，不是泛称“机构”；三项资格与执业语境应进入conditions，action_key不应保留条号和整句。 |
+| 1 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a2-p0-root-2` | 2/p0 | corrected | high | 适用范围条款的义务承载者是符合条件的乡村医生，不是泛称“机构”；资格与执业语境应进入conditions，action_key不应保留条号和整句。 |
 | 2 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a2-p1-root-3` | 2/p1 | corrected | high | 本款是明确的适用范围排除规则，主体是村医疗卫生机构中的执业医师或者执业助理医师；应标exception优先级，不能把“机构”当作主体，也不应把整句重复写入conditions。 |
 | 3 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a3-p0-root-4` | 3/p0 | corrected | high | “负责全国乡村医生的管理工作”配置的是行政管理职权，不是other；主体应完整写为国务院卫生行政主管部门，conditions不应重复整句。 |
 | 4 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a3-p1-root-5` | 3/p1 | corrected | high | 本款配置县级以上地方人民政府卫生行政主管部门的行政管理职权；原主体漏掉“卫生行政主管部门”，整句自指条件应删除。 |
@@ -134,12 +134,12 @@
 | 21 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a11-p1-root-22` | 11/p1 | corrected | high | “不得申请”禁止的是乡村医生申请注册，不是部门；应继承前款再次培训考试流程，保留两种禁止触发情形。 |
 | 22 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a11-p2-root-23` | 11/p2 | corrected | high | 六个月期限约束本条培训、考试，责任主体承县级卫生行政主管部门；time_scope应保留“本条例施行后”起算点，conditions不再放主体或整句。 |
 | 23 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a12-p0-root-24` | 12/p0 | corrected | high | 主体是条例公布后进入村医疗卫生机构从事相关服务的人员，不是泛称“人员”；“本条例公布之日起”是时间适用边界。 |
-| 24 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a12-p1-root-25` | 12/p1 | corrected | medium | 本款是前款资格要求的地区例外许可；批准主体从句省略，由同款“具体办法由省、自治区、直辖市人民政府制定”可 contextual 确定为省级人民政府，故置信度为medium。 |
+| 24 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a12-p1-root-25` | 12/p1 | corrected | medium | 本款是前款资格要求的地区例外许可；批准主体从句省略，由同款“具体办法由省、自治区、直辖市人民政府制定”可在语境上确定为省级人民政府，故置信度为medium。 |
 | 25 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a12-p1-root-26` | 12/p1 | corrected | high | “具体办法由省级人民政府制定”是制定义务，不是other；适用语境承前款地区例外，不应把整句条件重复入conditions。 |
 | 26 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a13-p0-root-27` | 13/p0 | corrected | high | 申请主体是符合条件的人员，不是泛称“人员”；动作必须保留拟聘用证明、学历证明证书和受理机关，阶段为注册决定前。 |
 | 27 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a13-p1-root-28` | 13/p1 | corrected | high | 审核、准予注册和发证主体是县级卫生行政主管部门；15日期限起算点为受理申请之日，符合条件应独立成条件，阶段为decision。 |
 | 28 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a13-p1-root-29` | 13/p1 | corrected | high | 不予注册并书面说明理由是对机关的法定作为义务，不是other；同款15日审核期限覆盖本分支，conditions应只保留申请与不符合条件。 |
-| 29 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a14-p0-root-30` | 14/p0 | corrected | high | “不予注册”是注册机关作出的法律效果，乡村医生是条件承载者而非动作主体；条文省略注册机关，actor_role保留“未标明”，三项情形合并为本条择一条件。 |
+| 29 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a14-p0-root-30` | 14/p0 | corrected | high | “不予注册”是注册机关作出的法律效果，乡村医生是条件承载者而非动作主体；注册机关由第13条县级卫生行政主管部门执业注册职责确定，三项情形合并为本条择一条件。 |
 | 30 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a14-p1-一-31` | 14/p1/一 | rejected | high | 第（一）项只是不予注册的民事行为能力情形，无独立动作或法律效果；拒绝独立实例并合并入 external-audit-ff8080816f3cbb3c016f40e3cfa70969-a14-p0-root-30。 |
 | 31 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a14-p2-二-32` | 14/p2/二 | rejected | high | 第（二）项只是刑罚执行完毕后不满2年的注册禁止情形，stage不是刑罚execution；拒绝独立实例并合并入 external-audit-ff8080816f3cbb3c016f40e3cfa70969-a14-p0-root-30。 |
 | 32 | `external-audit-ff8080816f3cbb3c016f40e3cfa70969-a14-p3-三-33` | 14/p3/三 | rejected | high | 第（三）项只是吊证处罚后不满2年的注册禁止情形，无独立程序动作；拒绝独立实例并合并入 external-audit-ff8080816f3cbb3c016f40e3cfa70969-a14-p0-root-30。 |

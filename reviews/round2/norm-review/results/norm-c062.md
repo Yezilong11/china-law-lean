@@ -15,8 +15,8 @@
 
 | verdict | 数量 | 占比 |
 |---|---:|---:|
-| confirmed_correct | 5 | 5% |
-| corrected | 85 | 85% |
+| confirmed_correct | 3 | 3% |
+| corrected | 87 | 87% |
 | rejected | 10 | 10% |
 | needs_legal_review | 0 | 0% |
 | **合计** | **100** | **100%** |
@@ -66,7 +66,7 @@
 | 替代条件清单合并 | `a109-p0-root-305`及`306—308` | 三类案件并入先予执行权限，扩展主干引文；三个成员行拒绝独立成例。 |
 | 累积条件清单合并 | `a110-p0-root-309`及`310—311` | 两项并入必须先予执行裁定满足的累积条件，扩展主干引文；两个成员行拒绝独立成例。 |
 | 处罚事由清单保留 | `a114`六项、`a117`四项 | 每项均有独立可检验的禁止行为，保留为具体prohibition并继承主干，不合并、不拒绝。 |
-| 合并 | 0 | 未将不同主体、不同动作或不同法定事由合并成一条；仅合并无独立动作的纯条件清单。 |
+| 不当合并 | 0 | 未将不同主体、不同动作或不同法定事由合并成一条；仅合并无独立动作的纯条件清单。 |
 | 拒绝 | 10 | 1条重复退化抽取＋9条纯条件清单成员；全部在证据中指明并入主干。 |
 
 ## 四、主要工程修复清单
@@ -89,7 +89,7 @@
 2. 第100条root-279是署名、盖章、送达复合程序；如需分别验证审判人员、书记员与法院动作，可继续拆分。
 3. 第113条root-320、第114条root-323/331、第115条root-333、第116条root-336的追究刑事责任，本稿以行为人为liability主体；若schema要求制裁机关字段，应另增enforcer而不改变责任主体。
 4. 第117条root-337同时含责令履行义务与可罚款，本行以duty承载前置义务、罚款入consequence；后续可新增独立罚款permission。
-5. 第111条root-315、第119条root-354的继续执行效果未明示效果主体，暂记未标明；第121条root-360未明示收费办法制定机关，暂记未标明。以上均为medium。
+5. medium共5条：第100条root-279的复合程序承载，第111条root-315、第119条root-354的未明示效果主体，第117条root-337的复合模态承载，以及第121条root-360未明示收费办法制定机关。
 6. 第101、109、110条纯条件成员已并入主干并拒绝；若下游必须保留逐项证据，应在主干conditions中保留各项，而非把成员伪装成独立动作。
 
 ## 六、与两份历史缺陷报告的交叉核对
@@ -105,7 +105,7 @@
 | 2 | `civil-procedure-law-2023-a93-p0-root-262` | 93 | corrected | high | procedure / 人民法院 / 通过其所在监所转交 / service | 第93条（normalized L1265）：监禁人员送达的转交途径是其所在监所；行为主体是送达法院，不是受送达人或监所。原动作含条号并复述全句。 |
 | 3 | `civil-procedure-law-2023-a93-p1-root-263` | 93 | corrected | high | procedure / 人民法院 / 通过其所在强制性教育机构转交 / service | 第93条（normalized L1265）：强制性教育机构只是转交途径，不是送达行为主体；actor=机构错误。动作补足转交语境，条件只保留受送达人状态。 |
 | 4 | `civil-procedure-law-2023-a94-p0-root-264` | 94 | corrected | high | duty / 代为转交的机关、单位 / 立即交受送达人签收 / service | 第94条（normalized L1279）：义务主体是代为转交的机关、单位；立即交付签收与送达日期确定是两个字段。原actor未标明，动作混入日期效果。 |
-| 5 | `civil-procedure-law-2023-a95-p0-root-265` | 95 | corrected | high | duty / 人民法院 / 公告送达 / service | 第95条（normalized L1293）：满足下落不明或其他方式无法送达时，公告送达是法定兜底程序；原procedure过弱，动作含条号，两个 alternative 条件应分开。 |
+| 5 | `civil-procedure-law-2023-a95-p0-root-265` | 95 | corrected | high | duty / 人民法院 / 公告送达 / service | 第95条（normalized L1293）：满足下落不明或其他方式无法送达时，公告送达是法定兜底程序；原procedure过弱，动作含条号，两个替代条件应分开。 |
 | 6 | `civil-procedure-law-2023-a95-p0-root-266` | 95 | corrected | high | effect / 未标明 / 视为送达 / service | 第95条（normalized L1293）：这是公告期间届满的送达效果，不是程序动作；time_scope应保留发出公告之日起三十日，并继承公告送达规则root-265。 |
 | 7 | `civil-procedure-law-2023-a95-p1-root-267` | 95 | corrected | high | duty / 人民法院 / 在案卷中记明公告送达的原因和经过 / service | 第95条（normalized L1293）：记明原因和经过是法院的案卷记录义务；其条件是采用公告送达，不是已经经过三十日。原inherited_from错指root-266，应回到root-265。 |
 | 8 | `civil-procedure-law-2023-a96-p0-root-268` | 96 | corrected | high | duty / 人民法院 / 分清是非，进行调解 / review | 第96条（normalized L1307）：本条是法院在自愿、事实清楚基础上分清是非并调解的审判程序义务，不是other；阶段应为调解/审判review，条件须保留自愿与事实清楚。 |
@@ -143,7 +143,7 @@
 | 40 | `civil-procedure-law-2023-a106-p0-root-300` | 106 | corrected | high | procedure / 人民法院 / 采取查封、扣押、冻结或者法律规定的其他方法进行财产保全 / execution | 第106条（normalized L1437）：“法律”是财产保全方法的规范来源，不是行为主体；本条是法院采取法定保全方法的执行程序，原other及整句动作不准确。 |
 | 41 | `civil-procedure-law-2023-a106-p0-root-301` | 106 | confirmed_correct | high | 维持原实例 | 第106条（normalized L1437）：法院保全财产后立即通知被保全财产的人，duty/人民法院、动作、service阶段及条件均正确。 |
 | 42 | `civil-procedure-law-2023-a106-p1-root-302` | 106 | corrected | high | prohibition / 人民法院 / 重复查封、冻结 / execution | 第106条（normalized L1437）：禁止重复查封、冻结属于保全执行措施，不是service；条件正确，继承root-300的保全方法规则。 |
-| 43 | `civil-procedure-law-2023-a107-p0-root-303` | 107 | confirmed_correct | high | 维持原实例 | 第107条（normalized L1450）：财产纠纷案件被申请人提供担保时法院应裁定解除保全，duty/人民法院、动作、decision阶段及条件均正确。 |
+| 43 | `civil-procedure-law-2023-a107-p0-root-303` | 107 | corrected | high | duty / 人民法院 / 裁定解除保全 / decision | 第107条（normalized L1450）：解除保全义务的主体、动作和decision阶段正确，但原conditions末尾残留“人民法院”；应拆为财产纠纷案件与被申请人提供担保两项。 |
 | 44 | `civil-procedure-law-2023-a108-p0-root-304` | 108 | corrected | high | duty / 申请人 / 赔偿被申请人因保全所遭受的损失 / execution | 第108条（normalized L1463）：赔偿责任主体是申请人，不是未标明；原general阶段不能体现保全责任，应归execution，条件只保留申请有错误。 |
 | 45 | `civil-procedure-law-2023-a109-p0-root-305` | 109 | corrected | high | permission / 人民法院 / 裁定先予执行 / decision | 第109条（normalized L1476）：三项是法院依申请裁定先予执行的替代案件范围，不是独立other动作；本行扩展完整引文，root-306至308拒绝独立成例并并入。 |
 | 46 | `civil-procedure-law-2023-a109-p1-一-306` | 109 | rejected | high | 拒绝独立实例 | 第109条（normalized L1476）：仅列第109条第（一）项追索费用的案件范围，是先予执行权限的替代条件；已并入root-305完整规则。 |
@@ -159,7 +159,7 @@
 | 56 | `civil-procedure-law-2023-a112-p0-root-316` | 112 | rejected | high | 拒绝独立实例 | 第112条（normalized L1515）：与root-317同span、同一“可以拘传”规范；本行把拘传条件误作action并标为duty，属重复且退化抽取，拒绝独立实例。 |
 | 57 | `civil-procedure-law-2023-a112-p0-root-317` | 112 | corrected | high | permission / 人民法院 / 拘传 / execution | 第112条（normalized L1515）：“可以拘传”是法院权限，不是duty；三项法定前提须全部保留，阶段为强制措施execution。root-316的重复误抽取已拒绝。 |
 | 58 | `civil-procedure-law-2023-a113-p0-root-318` | 113 | corrected | high | duty / 诉讼参与人和其他人 / 遵守法庭规则 / review | 第113条（normalized L1528）：义务主体原文明确为诉讼参与人和其他人，不是未标明；遵守法庭规则发生于审判review阶段，动作正确。 |
-| 59 | `civil-procedure-law-2023-a113-p1-root-319` | 113 | confirmed_correct | high | 维持原实例 | 第113条（normalized L1528）：法院对违反法庭规则的人可以训诫、责令退出法庭或者罚款、拘留，permission/人民法院、动作、execution阶段及条件均正确。 |
+| 59 | `civil-procedure-law-2023-a113-p1-root-319` | 113 | corrected | high | permission / 人民法院 / 予以训诫，责令退出法庭或者予以罚款、拘留 / execution | 第113条（normalized L1528）：处罚权限的主体、动作和execution阶段正确，但原conditions“人民法院对违反法庭规则的人”是缺少谓语的残片；条件应改为有人违反法庭规则。 |
 | 60 | `civil-procedure-law-2023-a113-p2-root-320` | 113 | corrected | high | liability / 严重扰乱法庭秩序的行为人 / 依法追究刑事责任 / execution | 第113条（normalized L1528）：刑事责任承受者是严重扰乱法庭秩序的行为人，不是人民法院；原conditions复述全句，应只保留违法情形，动作与 consequence 分离。 |
 | 61 | `civil-procedure-law-2023-a113-p2-root-321` | 113 | corrected | high | penalty / 人民法院 / 予以罚款、拘留 / execution | 第113条（normalized L1528）：情节较轻时罚款、拘留是法院适用的轻缓处罚；条件不应复述全句，动作只保留处罚，继承root-320的严重扰乱法庭秩序语境。 |
 | 62 | `civil-procedure-law-2023-a114-p0-root-322` | 114 | corrected | high | permission / 人民法院 / 予以罚款、拘留 / execution | 第114条（normalized L1541）：主干是法院按情节裁量罚款、拘留的权限；“下列”必须具体化为六项行为之一，具体行为由root-324至329分别承载。 |

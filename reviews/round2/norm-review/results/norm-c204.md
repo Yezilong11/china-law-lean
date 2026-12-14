@@ -1,6 +1,10 @@
 # norm-c204 规范实例复核报告
 ## 一、范围、依据与结论
-- 复核对象：[norm-c204.jsonl](<reviews/round2/norm-review/slices-compact/norm-c204.jsonl>) 全部 **100** 个实例：电力安全事故应急处置和调查处理条例第28—37条93个，放射性废物安全管理条例第1—4条7个。- 原文依据：[电力条例 normalized](<data/normalized/external-audit-ff8080816f3cbb3c016f41037d6c116b.json>)、[放射性废物条例 normalized](<data/normalized/external-audit-ff8080816f3cbb3c016f41099ee712ca.json>)；库存依据：[inventory_v2.json](<data/semantic/inventory_v2.json>)。100/100 原 quote 与 inventory span 及 normalized 条文连续子串一致；仅 row-155 因合并换行单元格提供 corrected_quote。- 已读取 [major-defects.md](<reviews/legal-experts/major-defects.md>)、[major-defects.json](<reviews/legal-experts/major-defects.json>)、[skipped-fragments.md](<reviews/legal-experts/skipped-fragments.md>)、[skipped-fragments.json](<reviews/legal-experts/skipped-fragments.json>)。major 两项针对劳动合同法、立法法，不直接涉及本片；本片按同型原则复核了对象冒充主体、条件残片、动作截断、错误继承和复合后果。skipped-fragments 明确要求恢复电力安全事故等级表及表内定义，本片54个表格区域实例均按规范/定义保留并校正。- 官方来源：[电力安全事故应急处置和调查处理条例](https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41037d6c116b)、[放射性废物安全管理条例](https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41099ee712ca)。- 本轮仅写 [norm-c204.jsonl](<reviews/round2/norm-review/results/norm-c204.jsonl>) 与本报告，未修改 inventory、黄金集、源码或 normalized 数据。
+- 复核对象：[norm-c204.jsonl](<reviews/round2/norm-review/slices-compact/norm-c204.jsonl>) 全部 **100** 个实例：电力安全事故应急处置和调查处理条例第28—37条93个，放射性废物安全管理条例第1—4条7个。
+- 原文依据：[电力条例 normalized](<data/normalized/external-audit-ff8080816f3cbb3c016f41037d6c116b.json>)、[放射性废物条例 normalized](<data/normalized/external-audit-ff8080816f3cbb3c016f41099ee712ca.json>)；库存依据：[inventory_v2.json](<data/semantic/inventory_v2.json>)。100/100 原 quote 与 inventory span 及 normalized 条文连续子串一致；仅 row-155 因合并换行单元格提供 corrected_quote。
+- 已读取 [major-defects.md](<reviews/legal-experts/major-defects.md>)、[major-defects.json](<reviews/legal-experts/major-defects.json>)、[skipped-fragments.md](<reviews/legal-experts/skipped-fragments.md>)、[skipped-fragments.json](<reviews/legal-experts/skipped-fragments.json>)。major 两项针对劳动合同法、立法法，不直接涉及本片；本片按同型原则复核了对象冒充主体、条件残片、动作截断、错误继承和复合后果。skipped-fragments 明确要求恢复电力安全事故等级表及表内定义，本片54个表格区域实例全部复核，其中53个保留并校正、1个换行碎片拒绝。
+- 官方来源：[电力安全事故应急处置和调查处理条例](https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41037d6c116b)、[放射性废物安全管理条例](https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f41099ee712ca)。
+- 本轮仅写 [norm-c204.jsonl](<reviews/round2/norm-review/results/norm-c204.jsonl>) 与本报告，未修改 inventory、黄金集、源码或 normalized 数据。
 ## 二、裁决统计
 | verdict | 数量 |
 |---|---:|
@@ -30,10 +34,16 @@
 | quote | 1 |
 
 ## 三、主要缺陷与处理
-1. **主体错绑**：第28条“公安机关”、第30条“国家”、第32条泛称“机构/组织”、第34条“人员”均非规范主体；分别恢复电力企业、有关人员、主要负责人、有关机关、事故调查机关。定义条中的“国家”“电力调度机构”是定义参照，不是 actor。2. **模态重分层**：施行与表注改 effect；治安处罚改 penalty；第28条六项行为按继承的处罚规则保留；第32/33条行为按 liability 继承处分与刑事责任；表内“允许”不触发 permission。3. **动作与条件分离**：清除条号、项号、序号及“下列”占位；第28—33条分项继承共同主干，不把整句处罚重复入 conditions；第34条拆出等级冲突、人员伤亡、特别法等要件。4. **例外与时间**：第34条后句作为前句例外并标 priority=exception；第31条5年禁任期补起算点；第28/30条“上一年”补足；第37条施行日期改为完整起算表达式；表内持续时间进入 time_scope。5. **表格重建**：54个 region=table 实例提供 corrected_table。阈值行补 accident_level 与单一 section；row-154/155 是同一换行单元格，拒绝154并由155承载完整引文；原表头数组、错误大修/小修 section 均纠正。6. **拆分/合并/拒绝**：第28条人员罚款与附条件处分暂保留复合后果，建议引擎侧另派生处分子实例；第34条特别法规则独立成例并作为例外；row-154 拒绝；其余分项保留并继承主干。
+1. **主体错绑**：第28条“公安机关”、第30条“国家”、第32条泛称“机构/组织”、第34条“人员”均非规范主体；分别恢复电力企业、有关人员、主要负责人、有关机关、事故调查机关。定义条中的“国家”“电力调度机构”是定义参照，不是 actor。
+2. **模态重分层**：施行与表注改 effect；治安处罚改 penalty；第28条六项行为按继承的处罚规则保留；第32/33条行为按 liability 继承处分与刑事责任；表内“允许”不触发 permission。
+3. **动作与条件分离**：清除条号、项号、序号及“下列”占位；第28—33条分项继承共同主干，不把整句处罚重复入 conditions；第34条拆出等级冲突、人员伤亡、特别法等要件。
+4. **例外与时间**：第34条后句作为前句例外并标 priority=exception；第31条5年禁任期补起算点；第28/30条“上一年”补足；第37条施行日期改为完整起算表达式；表内持续时间进入 time_scope。
+5. **表格重建**：54个 region=table 实例全部复核，其中53个提供 corrected_table。阈值行补 accident_level 与单一 section；row-154/155 是同一换行单元格，拒绝154并由155承载完整引文；原表头数组、错误大修/小修 section 均纠正。
+6. **拆分/合并/拒绝**：第28条人员罚款与附条件处分暂保留复合后果，建议引擎侧另派生处分子实例；第34条特别法规则独立成例并作为例外；row-154 拒绝；其余分项保留并继承主干。
 ## 四、表格校正口径
 | 行号范围 | 事故等级 | section |
-|---|---|---|| 139—143 | 特别重大事故 | 造成电网减供负荷的比例 |
+|---|---|---|
+| 139—143 | 特别重大事故 | 造成电网减供负荷的比例 |
 | 144—145 | 特别重大事故 | 造成城市供电用户停电的比例 |
 | 146—152 | 重大事故 | 造成电网减供负荷的比例 |
 | 153—156 | 重大事故 | 造成城市供电用户停电的比例 |
@@ -50,7 +60,8 @@
 所有阈值行继承 root-133（构成规则）与 root-134（以上/以下端点口径）；表内定义 root-135—138 用于解释电网负荷、减供负荷、全厂停电和机组停运，但不冒充行为主体。
 ## 五、100条逐条裁决索引
 | # | norm_id | 条/款/项 | verdict | confidence | 核心修正或确认/拒绝理由 |
-|---:|---|---|---|---|---|| 1 | `external-audit-ff8080816f3cbb3c016f41037d6c116b-a28-p0-root-94` | 28/p0 | corrected | high | penalty / 电力企业 / 对电力企业处100万元以上500万元以下的罚款 / execution |
+|---:|---|---|---|---|---|
+| 1 | `external-audit-ff8080816f3cbb3c016f41037d6c116b-a28-p0-root-94` | 28/p0 | corrected | high | penalty / 电力企业 / 对电力企业处100万元以上500万元以下的罚款 / execution |
 | 2 | `external-audit-ff8080816f3cbb3c016f41037d6c116b-a28-p0-root-95` | 28/p0 | corrected | medium | penalty / 主要负责人、直接负责的主管人员和其他直接责任人员 / 对主要负责人直接负责的主管人员和其他直接责任人员处其上一年年收入60%至100%的罚款 / execution |
 | 3 | `external-audit-ff8080816f3cbb3c016f41037d6c116b-a28-p0-root-96` | 28/p0 | corrected | high | penalty / 电力企业有关人员 / 依法给予治安管理处罚 / execution |
 | 4 | `external-audit-ff8080816f3cbb3c016f41037d6c116b-a28-p0-root-97` | 28/p0 | corrected | high | liability / 电力企业及其有关人员 / 依法追究刑事责任 / execution |
@@ -152,11 +163,16 @@
 | 100 | `external-audit-ff8080816f3cbb3c016f41099ee712ca-a4-p0-root-7` | 4/p0 | confirmed_correct | high | 确认正确：duty / 未标明 / 坚持减量化、无害化和妥善处置、永久安全的原则 / general |
 
 ## 六、范围外缺口与工程建议
-- 第37条 normalized 第59段“发电机组因安全故障停止运行超过行业标准规定的大修时间两周，并导致电网减供负荷”和第74段对应“小修时间两周”条款，是事故等级表的实质性阈值，但当前 inventory 既无对应 norm 也无 skipped_fragment，且不在本片100条中。本轮不新增实例、不修改 inventory，建议另行恢复并继承 root-133/134/138。- 第28条 root-95 同时包含人员罚款与“属于国家工作人员的”处分。本行以 penalty 为主模态并保留附条件复合后果；若建模要求一个实例一个模态，应新增 liability 子实例，而不能丢失处分。- 第34条 root-127 的 actor 为按上下文推定的“事故调查机关”，confidence=medium；第35/36条未明示主体，保留“未标明”，建议由法律/建模小组确认阶段枚举。- 第37条附表所有“以上/以下”必须统一应用 root-134：以上含本数，以下不含本数；不得把区间端点按自然语言直觉另行扩张。
+- 第37条 normalized 第59段“发电机组因安全故障停止运行超过行业标准规定的大修时间两周，并导致电网减供负荷”和第74段对应“小修时间两周”条款，是事故等级表的实质性阈值，但当前 inventory 既无对应 norm 也无 skipped_fragment，且不在本片100条中。本轮不新增实例、不修改 inventory，建议另行恢复并继承 root-133/134/138。
+- 第28条 root-95 同时包含人员罚款与“属于国家工作人员的”处分。本行以 penalty 为主模态并保留附条件复合后果；若建模要求一个实例一个模态，应新增 liability 子实例，而不能丢失处分。
+- 第34条 root-127 的 actor 为按上下文推定的“事故调查机关”，confidence=medium；第35/36条未明示主体，保留“未标明”，建议由法律/建模小组确认阶段枚举。
+- 第37条附表所有“以上/以下”必须统一应用 root-134：以上含本数，以下不含本数；不得把区间端点按自然语言直觉另行扩张。
 ## 七、与两份历史缺陷报告的交叉核对
 ### 7.1 major-defects
 本片无劳动合同法第80—95条或立法法第111条实例，不存在直接重叠；但复现了同型问题：处罚/调查对象被当作主体（第28条公安机关）、条件从句中的情态词被误作许可（表定义“允许”）、动作在连接词或主语处截断（第34/38条定义）、前句触发行为未进入分项条件（第28—33条）。本报告已按“主体+触发行为+后果+阶段”重建。
 ### 7.2 skipped-fragments
 skipped-fragments 将电力事故条例95个碎片列为55个应恢复规范、6个应恢复定义、34个结构噪声，并明确要求恢复第37条表注、以上/以下口径和表内定义。本片54个表格区域实例对应已进入 inventory 的表注、定义与48个阈值碎片；其中row-154/155需合并。剩余31个 skipped_fragments 经核对均为附注标记、表头、续表、竖排拆字或表下列用语小标题，可继续隔离。
 ## 八、校验与限制
-- 程序校验：输入/输出各100行，norm_id 全覆盖且无重复；98条 corrected 的模板ID唯一；corrected_inherited_from 无自引用、均指向已存在 norm_id；row-155 的 corrected_quote 是 normalized 第37条连续子串；所有 corrected_template.action_key 无条号前缀。- 置信度：high 95条，medium 5条，low 0条。medium 集中于第28条复合后果、第34条推定调查主体、第35/36条未明示主体及放射性废物条例第1条立法主体。- 限制：仅复核分配切片，不把范围外缺口倒灌为本次第101条；未修改 inventory、黄金集、源码。所有修正以同目录 JSONL 为准。
+- 程序校验：输入/输出各100行，norm_id 全覆盖且无重复；98条 corrected 的模板ID唯一；corrected_inherited_from 无自引用、均指向已存在 norm_id；row-155 的 corrected_quote 是 normalized 第37条连续子串；所有 corrected_template.action_key 无条号前缀。
+- 置信度：high 95条，medium 5条，low 0条。medium 集中于第28条复合后果、第34条推定调查主体、第35/36条未明示主体及放射性废物条例第1条立法主体。
+- 限制：仅复核分配切片，不把范围外缺口倒灌为本次第101条；未修改 inventory、黄金集、源码。所有修正以同目录 JSONL 为准。

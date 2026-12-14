@@ -173,7 +173,7 @@
 | 80 | `d2/a6-p0-root-10` | 6 | corrected | high | 审批主体是设区的市级人民政府生态环境主管部门，不是泛称政府；动作补足“审批”对象，资格审批阶段宜为decision并继承root-9制度语境。 |
 | 81 | `d2/a7-p0-root-11` | 7 | corrected | high | 动作去条号并限于建立基金，基金用途入consequence；conditions不再重复整句，主体国家正确。 |
 | 82 | `d2/a7-p0-root-12` | 7 | corrected | high | 义务主体遗漏进口电器电子产品收货人及其代理人；主体短语不应同时充当conditions，动作与execution阶段正确。 |
-| 83 | `d2/a7-p1-root-13` | 7 | corrected | medium | 原生产者主体及条件是错误继承；本款主体是财政部门及会同部门，动作应恢复预算管理和办法制订两项内容，阶段改为general。若需更细粒度可拆为预算义务与规范制订义务。 |
+| 83 | `d2/a7-p1-root-13` | 7 | corrected | medium | 原生产者主体及条件是错误承接；本款主体是财政部门及会同部门，动作应恢复预算管理和办法制订两项内容，阶段改为general。若需更细粒度可拆为预算义务与规范制订义务。 |
 | 84 | `d2/a7-p2-root-14` | 7 | corrected | medium | 听取意见的义务主体是前款规范制订机关，不是生产者；继承root-13补足省略主体，条件保留制订征收标准和补贴标准。 |
 | 85 | `d2/a8-p0-root-15` | 8 | corrected | high | 鼓励支持政策可保留other；动作去条号并完整保留科研、标准、示范推广和应用，conditions清空。 |
 | 86 | `d2/a9-p0-root-16` | 9 | corrected | high | “国家禁止进口”是物品属性，不是行为主体；条文未明示进口人，保留未标明。动作补足禁止对象，条件保留禁止进口属性。 |
@@ -196,5 +196,5 @@
 
 - JSONL 共100行，`norm_id` 100/100唯一且与输入顺序一致；每条均含 `norm_id, verdict, corrected_template, corrected_applicability, corrected_quote, corrected_inherited_from, confidence, evidence, official_url`。
 - 91个 corrected 行的模板与 applicability 成对且字段完整；9个 rejected 行的修正对象为 null。所有非空继承目标均存在于 inventory，且无自引用。
-- `corrected_template.id` 已按新模态、主体、阶段、条件、例外和原 span 重建，100/100唯一；conditions/exceptions 的 scope 指向实际来源实例。
+- 91个 `corrected_template.id` 已按新模态、主体、阶段、条件、例外和原 span 重建并全部唯一；conditions/exceptions 的 scope 指向实际来源实例。
 - 本轮只复核分配的100个实例，不推断全库错误率；未修改 inventory、黄金集、源码或 Lean 文件。所有拆分建议均记录在 evidence/本报告，未直接向 inventory 写入新实例。

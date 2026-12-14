@@ -192,7 +192,7 @@
 ## 校验说明
 
 - 输出JSONL共100行，norm_id与输入顺序完全一致，100/100唯一且全覆盖。
-- 79个corrected均包含完整template和applicability；模板id按文档、模态、主体、阶段、priority、条件scope和动作确定性重建。
+- 79个corrected均包含完整template和applicability；模板id按文档、模态、主体、阶段、条件/例外签名和动作依inventory生成规则确定性重建。
 - 所有corrected_inherited_from均已使用完整norm_id，目标存在于inventory且不含自引用。
 - 4条扩展引文（86、106、107、160）均为normalized对应条文的逐字连续子串；其余输入引文原本即准确。
 - 所有official_url均取自normalized文档的官方来源元数据。

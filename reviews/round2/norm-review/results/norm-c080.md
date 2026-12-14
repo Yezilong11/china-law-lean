@@ -23,7 +23,7 @@
 ## 三、主要缺陷与处理
 
 1. **主体错配**：第97、103、106、108—112、117—119、124条等多处把股东、董事、监事会、秘书等具体主体标为“公司”“企业”“法律”或“未标明”，均按条文主语/职责主体改正。
-2. **模态与阶段**：表决权、累积投票制定义、股份凭证定义等由other/permission改为right/definition；会议通知保持service，组织权限与责任规则以general表示，替代履职规则保留execution语义于条件/继承而不伪造新阶段。
+2. **模态与阶段**：表决权、累积投票制定义、股份凭证定义等由other/permission改为right/definition；会议通知、提案通知保持service，组织权限与责任规则以general表示，替代履职规则以execution表示。
 3. **动作残片与条号污染**：清除“第X条”“一/二/也/代理人/出席会议的董事”等残片；补全第110条会议频率、第126条同段认购价额义务。
 4. **条件、例外与继承**：删除定义、法律效果和整句自指条件；第103条无表决权与特别决议、第112条异议免责、第119条章程未尽事项分别进入priority/exceptions；转引条款继承对应第37、45、46、49、52、53、54条规范。
 5. **拆分、合并与拒绝**：第100条六项临时会议条件并入root-383，拒绝384—389六个清单成员；第104条root-407与root-408同span同规则，拒绝动作残片root-407；第106、107、112、117、119、124条同句多主体/多动作以corrected_quote分句并保留完整适用条件。
@@ -59,7 +59,7 @@
 | 24 | `company-law-2018-a102-p1-root-400` | company-law-2018 / 102 | corrected | high | duty / 提出临时提案的股东 / 确保临时提案的内容属于股东大会职权范围，并有明确议题和具体决议事项 |
 | 25 | `company-law-2018-a102-p2-root-401` | company-law-2018 / 102 | corrected | high | prohibition / 股东大会 / 对前两款通知中未列明的事项作出决议 |
 | 26 | `company-law-2018-a102-p3-root-402` | company-law-2018 / 102 | corrected | high | duty / 无记名股票持有人 / 将股票交存于公司 |
-| 27 | `company-law-2018-a103-p0-root-403` | company-law-2018 / 103 | corrected | high | right / 股东 / 行使表决权 |
+| 27 | `company-law-2018-a103-p0-root-403` | company-law-2018 / 103 | corrected | high | right / 股东 / 按每一股份一表决权行使表决权 |
 | 28 | `company-law-2018-a103-p0-root-404` | company-law-2018 / 103 | corrected | high | other / 公司 / 本公司股份没有表决权 |
 | 29 | `company-law-2018-a103-p1-root-405` | company-law-2018 / 103 | corrected | high | procedure / 股东大会 / 作出决议 |
 | 30 | `company-law-2018-a103-p1-root-406` | company-law-2018 / 103 | corrected | high | procedure / 股东大会 / 作出决议 |
@@ -88,7 +88,7 @@
 | 53 | `company-law-2018-a110-p2-root-429` | company-law-2018 / 110 | corrected | high | permission / 董事会 / 另定召集董事会的通知方式和通知时限 |
 | 54 | `company-law-2018-a111-p0-root-430` | company-law-2018 / 111 | corrected | high | procedure / 董事会 / 举行董事会会议 |
 | 55 | `company-law-2018-a111-p0-root-431` | company-law-2018 / 111 | corrected | high | procedure / 董事会 / 作出决议 |
-| 56 | `company-law-2018-a111-p1-root-432` | company-law-2018 / 111 | corrected | high | procedure / 董事 / 行使表决权 |
+| 56 | `company-law-2018-a111-p1-root-432` | company-law-2018 / 111 | corrected | high | procedure / 董事 / 按一人一票行使表决权 |
 | 57 | `company-law-2018-a112-p0-root-433` | company-law-2018 / 112 | corrected | high | duty / 董事 / 本人出席董事会会议 |
 | 58 | `company-law-2018-a112-p0-root-434` | company-law-2018 / 112 | corrected | medium | permission / 董事 / 书面委托其他董事代为出席，委托书中载明授权范围 |
 | 59 | `company-law-2018-a112-p1-root-435` | company-law-2018 / 112 | corrected | high | duty / 董事会 / 对会议所议事项的决定作成会议记录 |
