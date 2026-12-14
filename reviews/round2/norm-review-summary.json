@@ -465910,7 +465910,7 @@
       "confidence": "high",
       "evidence": "第293条第二句主体是人民法院，模态为应当；条件只保留未委托辩护人的事实，删除条件尾部的人民法院。通知法律援助机构指派律师是法院的复合程序义务，不另拆出法律援助机构主体。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a294-p0-root-999",
@@ -465938,7 +465938,7 @@
       "confidence": "high",
       "evidence": "第294条第一句动作是将判决书送达被告人及其近亲属、辩护人，属于送达阶段；判决书是送达对象，不能据以把阶段标为decision。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a294-p0-root-1000",
@@ -465972,7 +465972,7 @@
       "confidence": "high",
       "evidence": "第294条第二句有权上诉的主体是被告人或者其近亲属，不是人民法院；上一级人民法院是上诉受理机关。上诉属于二审救济阶段。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a294-p0-root-1001",
@@ -466006,7 +466006,7 @@
       "confidence": "high",
       "evidence": "第294条第三句可以上诉的主体是辩护人，须经被告人或者其近亲属同意；人民法院不是行为主体，阶段应为上诉救济。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a294-p1-root-1002",
@@ -466040,7 +466040,7 @@
       "confidence": "high",
       "evidence": "第294条第四句人民检察院认为判决确有错误时应向上一级人民法院抗诉；主体、动作和条件正确，抗诉阶段应为review而非decision。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a295-p0-root-1003",
@@ -466079,7 +466079,7 @@
       "confidence": "high",
       "evidence": "第295条第一句人民法院应当重新审理；将在审理过程中及自动投案或者被抓获拆为两个可验证条件，并删除条件尾部的主体人民法院。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a295-p1-root-1004",
@@ -466113,7 +466113,7 @@
       "confidence": "high",
       "evidence": "第295条第二款第一句是在生效裁判后到案时交付执行刑罚，核心动作和阶段均为执行；条件删除主体人民法院。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a295-p1-root-1005",
@@ -466147,7 +466147,7 @@
       "confidence": "high",
       "evidence": "第295条第二款第二句的告知义务不能截成告知罪犯；必须保留告知内容，即有权对判决、裁定提出异议。交付执行刑罚前是时间条件并进入time_scope。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a295-p1-root-1006",
@@ -466183,7 +466183,7 @@
       "confidence": "high",
       "evidence": "第295条第二款第二句嵌入罪犯对判决、裁定提出异议的权利；主体是罪犯而非人民法院。该权利与告知义务共享交付执行刑罚前的时段，继承root-1005的时段上下文。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a295-p1-root-1007",
@@ -466217,7 +466217,7 @@
       "confidence": "high",
       "evidence": "第295条第二款第三句主体和重新审理义务正确；条件只保留罪犯提出异议这一触发事实，删除尾部人民法院。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a295-p2-root-1008",
@@ -466251,7 +466251,7 @@
       "confidence": "high",
       "evidence": "第295条第三款是对生效裁判财产处理的错误纠正，返还、赔偿属于执行/裁判后财产纠错阶段，不是新的decision；人民法院为本案程序中的责任主体。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a296-p0-root-1009",
@@ -466300,7 +466300,7 @@
       "confidence": "high",
       "evidence": "第296条可以缺席审理并依法作出判决；四项累积条件分别为严重疾病无法出庭、中止超过六个月、仍无法出庭、申请或同意恢复审理。六个月是门槛期间，time_scope补足为超过六个月。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a297-p0-root-1010",
@@ -466340,7 +466340,7 @@
       "confidence": "high",
       "evidence": "第297条第一款前段是被告人死亡时裁定终止审理；原action把但书整段吞入。但书是无罪证据经缺席审理确认后依法判决的例外，应进入exceptions并提高例外优先级。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a297-p0-root-1011",
@@ -466386,7 +466386,7 @@
       "confidence": "high",
       "evidence": "第297条第一款但书是独立的例外分支义务：死亡且有无罪证据并经缺席审理确认无罪时，应依法作出判决。基础死亡条件继承root-1010，不能只保留被告人死亡。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a297-p1-root-1012",
@@ -466425,7 +466425,7 @@
       "confidence": "high",
       "evidence": "第297条第二款可以缺席审理并依法作出判决；动作补连接词并，条件应分别保留审判监督程序重新审判和被告人死亡，删除尾部主体人民法院。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a298-p0-root-1014",
@@ -466469,7 +466469,7 @@
       "confidence": "high",
       "evidence": "第298条第一句人民检察院可以提出没收违法所得申请；三项条件应分别保留重大犯罪案件、逃匿通缉一年不能到案或者死亡、依法应当追缴违法所得及其他涉案财产。一年仅约束逃匿分支，time_scope补足为通缉一年后；申请发生在裁定前。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a298-p1-root-1015",
@@ -466505,7 +466505,7 @@
       "confidence": "high",
       "evidence": "第298条第二款的前款规定情形指向同条第一款；root-1013已拒绝，故继承root-1014所保留的完整适用条件。公安机关写出意见书并移送人民检察院是裁定前程序，主体和动作正确。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a298-p2-root-1016",
@@ -466541,7 +466541,7 @@
       "confidence": "high",
       "evidence": "第298条第三款的申请人是第一款的人民检察院，不是公安机关；申请义务及材料清单正确。主体和申请前提继承root-1014，阶段为没收裁定前。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a298-p3-root-1017",
@@ -466575,7 +466575,7 @@
       "confidence": "high",
       "evidence": "第298条第四款人民法院在必要的时候可以查封、扣押、冻结申请没收的财产；主体、权限和动作正确，条件删除重复主体人民法院。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a299-p0-root-1018",
@@ -466609,7 +466609,7 @@
       "confidence": "high",
       "evidence": "第299条第一句是没收违法所得申请的地域管辖与合议庭审理规则，不是penalty；没收是对象，不是处罚。主体应具体到犯罪地或居住地的中级人民法院，法院审理阶段为decision。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a299-p1-root-1019",
@@ -466643,7 +466643,7 @@
       "confidence": "high",
       "evidence": "第299条第二款第一句人民法院受理申请后应当发出公告；主体、义务和动作正确，条件删除重复主体人民法院。公告属于程序通知，阶段为service。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a299-p1-root-1020",
@@ -466679,7 +466679,7 @@
       "confidence": "high",
       "evidence": "第299条第二款第二句公告期间为六个月是期限规范；适用前提受理申请继承前句root-1019，公告期处于没收裁定前。other模态与六个月time_scope可保留。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a299-p1-root-1021",
@@ -466715,7 +466715,7 @@
       "confidence": "high",
       "evidence": "第299条第二款第三句前段有权申请参加诉讼的主体是近亲属和其他利害关系人，不是人民法院；动作尾部的也残片删除。主体不是条件，公告期间前提继承root-1020，属于裁定前阶段。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a299-p1-root-1022",
@@ -466751,7 +466751,7 @@
       "confidence": "high",
       "evidence": "第299条第二款第三句后段可以委托诉讼代理人参加诉讼；主体同为近亲属和其他利害关系人，不是人民法院。权限模态和动作正确，公告期间前提继承root-1020，属于裁定前阶段。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a299-p2-root-1023",
@@ -466785,7 +466785,7 @@
       "confidence": "high",
       "evidence": "第299条第三款第一句规定公告期满后的审理程序，不是处罚；原penalty和整句consequence均无依据。动作去掉重复主体，公告期满后作为条件，法院审理阶段为decision。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a299-p2-root-1024",
@@ -466819,7 +466819,7 @@
       "confidence": "high",
       "evidence": "第299条第三款第二句利害关系人参加诉讼时人民法院应当开庭审理；义务和主体正确，条件删除尾部人民法院，法院开庭审理阶段为decision。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a300-p0-root-1025",
@@ -466864,7 +466864,7 @@
       "confidence": "high",
       "evidence": "第300条第一句对查证属实的违法所得及其他涉案财产应裁定没收；依法返还被害人是但书例外，必须进入exceptions，不能只塞在条件中。法院主体已由actor_role表达，条件只保留审理与查证前提。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a300-p0-root-1026",
@@ -466905,7 +466905,7 @@
       "confidence": "high",
       "evidence": "第300条第一句后段以不属于应当追缴的财产为触发条件，应驳回申请并解除查封、扣押、冻结；原条件错继承为属于违法所得。共同主体人民法院经审理继承root-1025。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a300-p1-root-1027",
@@ -466984,7 +466984,7 @@
           "table": {}
         }
       ],
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a301-p0-root-1028",
@@ -467023,7 +467023,7 @@
       "confidence": "high",
       "evidence": "第301条第一句在审理过程中在逃嫌疑人、被告人自动投案或者被抓获时，人民法院应当终止审理；条件拆分并删除尾部主体。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a302-p0-root-1030",
@@ -467074,7 +467074,7 @@
       "confidence": "high",
       "evidence": "第302条的精神病人是强制医疗对象，不是行为主体；依第303条第一款由人民法院决定。四项实质条件应分别保留，动作补对象，主体继承root-1031，强制医疗决定阶段为decision。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a303-p0-root-1031",
@@ -467108,7 +467108,7 @@
       "confidence": "high",
       "evidence": "第303条第一款是强制医疗决定权配置，应用power而非一般程序；action_key去掉条号和整句重复，条件只保留本章规定前提，阶段为决定。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a303-p1-root-1032",
@@ -467142,7 +467142,7 @@
       "confidence": "high",
       "evidence": "第303条第二款第一句公安机关发现精神病人符合强制医疗条件时，应写出强制医疗意见书并移送人民检察院；主体、义务和复合动作正确，但意见书移送发生在法院决定前，阶段应为pre_decision。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a303-p1-root-1033",
@@ -467176,7 +467176,7 @@
       "confidence": "high",
       "evidence": "第303条第二款第二句人民检察院应向人民法院提出强制医疗申请；主体、义务和动作正确，条件删除尾部重复主体人民检察院，申请阶段为pre_decision。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a303-p2-root-1035",
@@ -467215,7 +467215,7 @@
       "confidence": "high",
       "evidence": "第303条第三款公安机关在人民法院决定强制医疗前可以采取临时保护性约束措施；条件删除尾部主体，相对时点进入time_scope。该措施明确位于决定前，阶段应为pre_decision。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a304-p0-root-1036",
@@ -467249,7 +467249,7 @@
       "confidence": "high",
       "evidence": "第304条第一款人民法院受理强制医疗申请后应组成合议庭审理；义务、主体和动作正确，条件删除重复主体人民法院。审理旨在决定是否强制医疗，阶段为pre_decision。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a304-p1-root-1037",
@@ -467283,7 +467283,7 @@
       "confidence": "high",
       "evidence": "第304条第二款第一句的适用条件是审理强制医疗案件，不是继承上一款的受理申请后；条件删除重复主体人民法院，通知法定代理人到场的义务和动作正确。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a304-p1-root-1038",
@@ -467317,7 +467317,7 @@
       "confidence": "high",
       "evidence": "第304条第二款第二句人民法院应通知法律援助机构指派律师提供法律帮助；条件删除尾部重复主体人民法院，义务和动作正确。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a305-p0-root-1039",
@@ -467356,7 +467356,7 @@
       "confidence": "high",
       "evidence": "第305条第一款人民法院审理后认为被申请人或被告人符合强制医疗条件，应在一个月以内作出决定；义务、主体和动作正确，条件删除重复主体人民法院，time_scope由一个月补足为一个月以内。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a305-p1-root-1040",
@@ -467390,7 +467390,7 @@
       "confidence": "high",
       "evidence": "第305条第二款可以申请复议的主体是被强制医疗的人、被害人及其法定代理人、近亲属，不是人民法院；上一级人民法院是复议机关。申请复议属于review阶段。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a306-p0-root-1041",
@@ -467418,7 +467418,7 @@
       "confidence": "high",
       "evidence": "第306条前句定期诊断评估的义务主体是强制医疗机构，不能泛称机构；duty模态和动作正确。定期是动作频率要求，不虚构成固定time_scope。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a306-p0-root-1042",
@@ -467454,7 +467454,7 @@
       "confidence": "high",
       "evidence": "第306条前句后段提出解除意见并报法院批准的主体承接强制医疗机构；条件为已无人身危险性且不需继续强制医疗，主体继承root-1041。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a306-p1-root-1043",
@@ -467482,7 +467482,7 @@
       "confidence": "high",
       "evidence": "第306条后句有权申请解除强制医疗的主体是被强制医疗的人及其近亲属，不是机构；主体不是条件，right模态和动作正确。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a307-p0-root-1044",
@@ -467510,7 +467510,7 @@
       "confidence": "high",
       "evidence": "第307条人民检察院对强制医疗决定和执行实行监督；这是检察监督权，应用power。action_key去掉条号，原条件只是整句重复而非适用条件。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a308-p0-root-1045",
@@ -467544,7 +467544,7 @@
       "confidence": "high",
       "evidence": "第308条第一款是军队内部刑事案件的侦查权配置，应用power而非other；主体为军队保卫部门，条件为军队内部发生的刑事案件，阶段为侦查。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a308-p1-root-1046",
@@ -467578,7 +467578,7 @@
       "confidence": "high",
       "evidence": "第308条第二款配置中国海警局对海上刑事案件的侦查权，应用power；履行海上维权执法职责是职责背景，不另立无模态义务。主体、动作、条件及侦查阶段应分别纠正。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a308-p2-root-1047",
@@ -467612,7 +467612,7 @@
       "confidence": "high",
       "evidence": "第308条第三款是监狱对罪犯在监狱内犯罪案件的侦查权配置，应用power而非other；主体为监狱，阶段为侦查，条件只保留监狱内犯罪事实。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "criminal-procedure-law-2018-a308-p3-root-1048",
@@ -467646,7 +467646,7 @@
       "confidence": "high",
       "evidence": "data/normalized/criminal-procedure-law-2018.json 第308条；data/semantic/inventory_v2.json 实例 criminal-procedure-law-2018-a308-p3-root-1048 span 86-118，原quote与条文连续原文及quote_sha256一致。第三百零八条第四款是三类机关办理刑事案件时适用刑事诉讼法的跨程序规则，不是仅属execution的办案行为；主体须列明军队保卫部门、中国海警局、监狱，办理刑事案件为条件，阶段改general。 原字段差异=actor_role、action_key、stage、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a1-p0-root-1",
@@ -467674,7 +467674,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第1条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a1-p0-root-1 span 0-27，原quote与条文连续原文及quote_sha256一致。第一条是香港特别行政区宪法地位的定性句，不是可由未标明主体实施的禁止规范；“不可分离”是地位属性，原action_key“分离的部分”割裂了否定语境。改为definition，主体为香港特别行政区，删除条号。 原字段差异=modality、actor_role、action_key、action_text。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a2-p0-root-2",
@@ -467708,7 +467708,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第2条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a2-p0-root-2 span 0-58，原quote与条文连续原文及quote_sha256一致。第二条配置全国人民代表大会的授权及香港特别行政区的高度自治权，宜用power而非procedure；授权动作为核心，所列四项权力作为授予后果，依照本法规定作为条件。 原字段差异=modality、action_key、action_text、consequence、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a3-p0-root-3",
@@ -467742,7 +467742,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第3条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a3-p0-root-3 span 0-40，原quote与条文连续原文及quote_sha256一致。第三条界定行政机关和立法会的组成，不是行政机关单方实施的程序；被组成的机关是定义主体，香港永久性居民是组成人员，依照本法有关规定为条件。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a4-p0-root-4",
@@ -467776,7 +467776,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第4条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a4-p0-root-4 span 0-35，原quote与条文连续原文及quote_sha256一致。第四条对香港特别行政区设定权利自由保障职责，宜用duty；原actor未标明，action_key含条号且条件整句自指。依法作为约束条件保留。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a5-p0-root-5",
@@ -467804,7 +467804,7 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第5条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a5-p0-root-5 span 0-47，原quote与条文连续原文及quote_sha256一致。第五条是制度与生活方式五十年不变的法律效果，同时含“不实行”的禁止性内容和“保持”的肯定性内容；本行以effect承载复合保障，五十年进入time_scope，不变作为后果。工程上可再拆为禁止实行与保持效果两例。 原字段差异=modality、actor_role、action_key、action_text、consequence、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a6-p0-root-6",
@@ -467838,7 +467838,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第6条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a6-p0-root-6 span 0-21，原quote与条文连续原文及quote_sha256一致。第六条设定香港特别行政区保护私有财产权的职责，宜用duty；主体补为香港特别行政区，动作去条号，依法保留为约束条件。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a7-p0-root-7",
@@ -467872,7 +467872,7 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第7条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a7-p0-root-7 span 0-85，原quote与条文连续原文及quote_sha256一致。第七条的核心是香港特别行政区政府对土地和自然资源的管理、使用、开发、出租或批给权力；国家所有是权属前提，收入归政府支配是法律后果。原actor只标国家、动作含条号并吞并全句。工程上可将国家所有、政府权力、收入归属分别成例。 原字段差异=modality、actor_role、action_key、action_text、consequence、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a8-p0-root-8",
@@ -467917,7 +467917,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第8条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a8-p0-root-8 span 0-65，原quote与条文连续原文及quote_sha256一致。第八条是香港原有法律保留的法律效果，不是以“法律”为行为人的other；原有法律范围作为条件，抵触本法或经立法机关修改是两个并列例外，均应进入exceptions。 原字段差异=modality、actor_role、action_key、action_text、priority、conditions、exceptions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a9-p0-root-9",
@@ -467945,7 +467945,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第9条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a9-p0-root-9 span 0-50，原quote与条文连续原文及quote_sha256一致。第九条“还可使用英文”是对三类机关的语言使用许可，不是other；英文的正式语文地位作为独立法律效果保留。“除使用中文外”是追加性语境，不是排除英文的例外。 原字段差异=modality、actor_role、action_key、action_text、consequence、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a10-p0-root-10",
@@ -467973,7 +467973,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第10条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a10-p0-root-10 span 0-45，原quote与条文连续原文及quote_sha256一致。第十条第一款配置香港特别行政区使用区旗、区徽的许可，宜用permission；悬挂国旗国徽与使用区旗区徽是并列要求，不是例外关系。动作去条号并保留完整追加语境。 原字段差异=modality、actor_role、action_key、action_text。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a10-p1-root-11",
@@ -468003,7 +468003,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第10条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a10-p1-root-11 span 46-68，原quote与条文连续原文及quote_sha256一致。第十条第二款界定区旗形制，属于definition而非other；主体为区旗，删除整句自指条件，并继承第一款区旗使用规则10。 原字段差异=modality、actor_role、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a10-p2-root-12",
@@ -468033,7 +468033,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第10条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a10-p2-root-12 span 69-120，原quote与条文连续原文及quote_sha256一致。第十条第三款界定区徽形制，属于definition；主体为区徽，动作保留完整图案与文字说明，删除自指条件。区徽定义应直接继承第一款使用规则10，而非中间区旗定义11。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a11-p0-root-13",
@@ -468067,7 +468067,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第11条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a11-p0-root-13 span 0-98，原quote与条文连续原文及quote_sha256一致。第十一条第一款规定香港特别行政区制度和政策的宪法及本法依据，不是术语定义；以other承载该宪法性依据规则，主体为香港特别行政区，宪法第三十一条为条件，动作去条号并保留完整范围。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a11-p1-root-14",
@@ -468095,7 +468095,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第11条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a11-p1-root-14 span 99-128，原quote与条文连续原文及quote_sha256一致。第十一条第二款的禁止主体是香港特别行政区立法机关，不是作为规范对象的“法律”；禁止动作应完整表达为制定抵触本法的法律，原条件残句“均”删除。 原字段差异=actor_role、action_key、action_text、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a12-p0-root-15",
@@ -468123,7 +468123,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第12条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a12-p0-root-15 span 0-48，原quote与条文连续原文及quote_sha256一致。第十二条定性香港特别行政区的行政区域地位及与中央人民政府的关系，属于definition；政府不是该地位句的行为主体，动作去条号并删除整句自指条件。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a13-p0-root-16",
@@ -468151,7 +468151,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第13条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a13-p0-root-16 span 0-31，原quote与条文连续原文及quote_sha256一致。第十三条第一款为中央人民政府配置外交事务管理职责，宜用duty而非other；主体具体化为中央人民政府，动作去条号，外交事务范围保留在动作中。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a13-p1-root-17",
@@ -468179,7 +468179,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第13条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a13-p1-root-17 span 32-56，原quote与条文连续原文及quote_sha256一致。第十三条第二款规定外交部在港设立机构处理外交事务的组织程序；行为主体是中华人民共和国外交部，不是泛称机构，动作去整句自指条件。 原字段差异=modality、actor_role、action_key、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a13-p2-root-18",
@@ -468215,7 +468215,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第13条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a13-p2-root-18 span 57-88，原quote与条文连续原文及quote_sha256一致。第十三条第三款是中央人民政府授权香港特别行政区处理对外事务的权力配置，宜用power；香港特别行政区是授权对象，依照本法为条件，并继承第一款外交事务职责语境16。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p0-root-19",
@@ -468243,7 +468243,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p0-root-19 span 0-26，原quote与条文连续原文及quote_sha256一致。第十四条第一款为中央人民政府配置防务管理职责，宜用duty；动作去条号，主体具体化为中央人民政府，不再使用泛称政府。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p1-root-20",
@@ -468271,7 +468271,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p1-root-20 span 27-53，原quote与条文连续原文及quote_sha256一致。第十四条第二款为香港特别行政区政府配置维持社会治安职责，宜用duty；主体与动作完整，删除整句自指条件。 原字段差异=modality、actor_role、action_key、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p2-root-21",
@@ -468299,7 +468299,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p2-root-21 span 54-92，原quote与条文连续原文及quote_sha256一致。第十四条第三款首句是驻军不干预地方事务的禁止规范，原other误判；禁止主体是驻军而非政府，动作保留干预对象，不需要另设条件。 原字段差异=modality、actor_role、action_key、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p2-root-22",
@@ -468333,7 +468333,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p2-root-22 span 92-132，原quote与条文连续原文及quote_sha256一致。第十四条第三款第二句“可”赋予香港特别行政区政府必要时请求驻军协助的许可，不是other；必要时为实质条件，中央人民政府是请求接收方，动作去重复主体。 原字段差异=modality、actor_role、action_key、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p3-root-23",
@@ -468361,7 +468361,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p3-root-23 span 133-164，原quote与条文连续原文及quote_sha256一致。第十四条第四款第一分支是驻军人员遵守全国性法律的义务；原动作截成“遵守全国性的法律外还”并把上一句请求驻军条件错误继承。本分支只承载全国性法律义务。 原字段差异=actor_role、action_key、action_text、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p3-root-24",
@@ -468391,7 +468391,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p3-root-24 span 133-164，原quote与条文连续原文及quote_sha256一致。第十四条第四款第二分支是驻军人员遵守香港特别行政区法律的义务；主体不是法律，原请求驻军条件必须删除。“除……外，还”表示累积义务而非例外，保留与root-23的分例并继承其加法语境。 原字段差异=actor_role、action_text、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p4-root-25",
@@ -468419,7 +468419,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p4-root-25 span 165-179，原quote与条文连续原文及quote_sha256一致。第十四条第五款设定中央人民政府负担驻军费用的义务，宜用duty；费用承担不以前款“必要时请求驻军”为条件，原跨句条件删除。 原字段差异=modality、actor_role、action_key、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a15-p0-root-26",
@@ -468453,7 +468453,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第15条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a15-p0-root-26 span 0-45，原quote与条文连续原文及quote_sha256一致。第十五条配置中央人民政府依第四章任命行政长官和主要官员的权力，宜用power；任命属于决定阶段，第四章规定为条件，动作去条号。 原字段差异=modality、actor_role、action_key、action_text、stage、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a16-p0-root-27",
@@ -468487,7 +468487,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第16条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a16-p0-root-27 span 0-46，原quote与条文连续原文及quote_sha256一致。第十六条配置香港特别行政区行政管理权，不是未标明主体的procedure；自行处理行政事务为动作，依照本法有关规定为条件，享有行政管理权作为权力后果。 原字段差异=modality、actor_role、action_key、action_text、consequence、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p0-root-28",
@@ -468515,7 +468515,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p0-root-28 span 0-18，原quote与条文连续原文及quote_sha256一致。第十七条第一款是香港特别行政区立法权配置，宜用power而非other；主体补为香港特别行政区，动作去条号。 原字段差异=modality、actor_role、action_key、action_text。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p1-root-29",
@@ -468543,25 +468543,31 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p1-root-29 span 19-54，原quote与条文连续原文及quote_sha256一致。第十七条第二款首句是立法机关将制定的法律报备案的义务，不是以法律为主体的duty；主体改为立法机关，备案动作补完整对象，阶段为record_review。 原字段差异=actor_role、action_key、action_text、stage、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p1-root-30",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区立法机关制定的法律:record_review:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p1/root:54-66::::备案不影响该法律的生效",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:未标明:record_review:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p1/root:54-66:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p1/root:54-66:香港特别行政区立法机关制定的法律报全国人民代表大会常务委员会备案:::不影响该法律的生效",
         "modality": "effect",
-        "actor_role": "香港特别行政区立法机关制定的法律",
-        "action_key": "备案不影响该法律的生效",
+        "actor_role": "未标明",
+        "action_key": "不影响该法律的生效",
         "action_text": "备案不影响该法律的生效。",
         "consequence": "",
         "stage": "record_review",
         "priority": ""
       },
       "corrected_applicability": {
-        "actor_role": "香港特别行政区立法机关制定的法律",
+        "actor_role": "未标明",
         "stage": "record_review",
-        "conditions": [],
+        "conditions": [
+          {
+            "text": "香港特别行政区立法机关制定的法律报全国人民代表大会常务委员会备案",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#17/p1/root:54-66"
+          }
+        ],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -468571,9 +468577,9 @@
         "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p1-root-29"
       ],
       "confidence": "high",
-      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p1-root-30 span 54-66，原quote与条文连续原文及quote_sha256一致。第十七条第二款第二句是备案对法律生效的法律效果，不是procedure；主体为已制定的法律，动作保留备案与生效的关系，并继承备案义务29。 原字段差异=modality、actor_role、stage、conditions、inherited_from。",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p1-root-30 span 54-66，原quote与条文连续原文及quote_sha256一致。第十七条第二款第二句是备案对法律生效的法律效果，不是procedure；本句无独立行为主体，actor保留未标明，已制定法律报备案作为条件，动作保留不影响生效的效果，并继承备案义务29。 原字段差异=modality、actor_role、action_key、stage、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-31",
@@ -468584,7 +468590,7 @@
         "actor_role": "全国人民代表大会常务委员会",
         "action_key": "将有关法律发回",
         "action_text": "全国人民代表大会常务委员会在征询其所属的香港特别行政区基本法委员会后，如认为香港特别行政区立法机关制定的任何法律不符合本法关于中央管理的事务及中央和香港特别行政区的关系的条款，可将有关法律发回。",
-        "consequence": "不作修改",
+        "consequence": "不修改有关法律",
         "stage": "record_review",
         "priority": ""
       },
@@ -468612,15 +468618,15 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-31 span 67-170，原quote与条文连续原文及quote_sha256一致。第十七条第三款首句配置全国人大常委会发回法律的权力，宜用power；征询程序与认定不符合相关条款是两项条件，发回为动作，不作修改是权力边界而非独立例外。阶段为备案审查。 原字段差异=modality、action_key、action_text、consequence、stage、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-32",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:经全国人民代表大会常务委员会发回的法律:record_review:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:170-194:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:170-194:经全国人民代表大会常务委员会发回:::立即失效",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:未标明:record_review:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:170-194:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:170-194:经全国人民代表大会常务委员会发回的法律:::立即失效",
         "modality": "effect",
-        "actor_role": "经全国人民代表大会常务委员会发回的法律",
+        "actor_role": "未标明",
         "action_key": "立即失效",
         "action_text": "经全国人民代表大会常务委员会发回的法律立即失效。",
         "consequence": "",
@@ -468628,11 +468634,11 @@
         "priority": ""
       },
       "corrected_applicability": {
-        "actor_role": "经全国人民代表大会常务委员会发回的法律",
+        "actor_role": "未标明",
         "stage": "record_review",
         "conditions": [
           {
-            "text": "经全国人民代表大会常务委员会发回",
+            "text": "经全国人民代表大会常务委员会发回的法律",
             "polarity": "positive",
             "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:170-194"
           }
@@ -468646,17 +468652,17 @@
         "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-31"
       ],
       "confidence": "high",
-      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-32 span 170-194，原quote与条文连续原文及quote_sha256一致。第十七条第三款第二句是发回行为的法律效果，不是全国人大常委会自身的other行为；主体为被发回的法律，发回为条件，立即为时间范围，并继承发回权31。 原字段差异=modality、actor_role、action_key、stage、conditions、time_scope、inherited_from。",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-32 span 170-194，原quote与条文连续原文及quote_sha256一致。第十七条第三款第二句是发回行为的法律效果，不是全国人大常委会自身的other行为；本句无独立行为主体，actor保留未标明，被发回法律作为条件，立即为时间范围，并继承发回权31。 原字段差异=modality、actor_role、action_key、stage、conditions、time_scope、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-33",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:该法律的失效:record_review:exception:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:194-223::exception:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:194-223:香港特别行政区的法律另有规定::无溯及力",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:未标明:record_review:exception:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:194-223:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:194-223:该法律的失效:exception:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:194-223:香港特别行政区的法律另有规定::无溯及力",
         "modality": "effect",
-        "actor_role": "该法律的失效",
+        "actor_role": "未标明",
         "action_key": "无溯及力",
         "action_text": "该法律的失效，除香港特别行政区的法律另有规定外，无溯及力。",
         "consequence": "",
@@ -468664,9 +468670,15 @@
         "priority": "exception"
       },
       "corrected_applicability": {
-        "actor_role": "该法律的失效",
+        "actor_role": "未标明",
         "stage": "record_review",
-        "conditions": [],
+        "conditions": [
+          {
+            "text": "该法律的失效",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:194-223"
+          }
+        ],
         "exceptions": [
           {
             "text": "香港特别行政区的法律另有规定",
@@ -468682,9 +468694,9 @@
         "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-32"
       ],
       "confidence": "high",
-      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-33 span 194-223，原quote与条文连续原文及quote_sha256一致。第十七条第三款第三句是失效不溯及既往的法律效果；香港特别行政区法律另有规定是但书例外，原例外文本残损须修正。本句继承发回法律立即失效32，时间范围明确为不溯及既往。 原字段差异=modality、actor_role、action_key、stage、conditions、exceptions、time_scope、inherited_from。",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-33 span 194-223，原quote与条文连续原文及quote_sha256一致。第十七条第三款第三句是失效不溯及既往的法律效果，无独立行为主体；香港特别行政区法律另有规定是但书例外，原例外文本残损须修正。本句以法律失效为条件并继承发回法律立即失效32，时间范围明确为不溯及既往。 原字段差异=modality、actor_role、action_key、stage、conditions、exceptions、time_scope、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a18-p0-root-34",
@@ -468712,7 +468724,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第18条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a18-p0-root-34 span 0-55，原quote与条文连续原文及quote_sha256一致。第十八条第一款界定香港特别行政区实行的法律范围，属于definition/applicability规则，不是以法律为行为人的other；主体为香港特别行政区，动作去条号并保留三类法律渊源。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a18-p1-root-35",
@@ -468746,7 +468758,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第18条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a18-p1-root-35 span 56-84，原quote与条文连续原文及quote_sha256一致。第十八条第二款首句设定全国性法律不在香港实施的适用效果，附件三列名法律是明确例外；不是法律主体的other，动作去条号并把例外从整句条件中分离。 原字段差异=modality、actor_role、action_key、priority、conditions、exceptions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a18-p1-root-36",
@@ -468782,7 +468794,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第18条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a18-p1-root-36 span 84-115，原quote与条文连续原文及quote_sha256一致。第十八条第二款第二句规定附件三法律的当地公布或立法实施程序，主体是香港特别行政区而非法律；附件三列名为条件，属于对上一句不实施规则的例外分支，阶段为decision。 原字段差异=modality、actor_role、action_key、stage、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a18-p2-root-37",
@@ -468821,7 +468833,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第18条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a18-p2-root-37 span 116-227，原quote与条文连续原文及quote_sha256一致。第十八条第三款配置全国人大常委会增减附件三法律的权力，宜用power；征询委员会和特区政府意见、列入法律的国防外交及非自治范围限制均为条件，不能把整句作为自指条件。 原字段差异=modality、action_key、action_text、stage、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a18-p3-root-38",
@@ -468855,7 +468867,7 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第18条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a18-p3-root-38 span 228-334，原quote与条文连续原文及quote_sha256一致。第十八条第四款包含全国人大常委会决定战争状态或紧急状态、中央人民政府发布命令实施全国性法律两个规范层。本行以中央人民政府的permission为主规范，把两种前置换成一个析取条件，动作不再混入决定主体。工程上宜另拆全国人大常委会的两项决定权。 原字段差异=modality、actor_role、action_key、stage、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a19-p0-root-39",
@@ -468883,7 +468895,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第19条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a19-p0-root-39 span 0-25，原quote与条文连续原文及quote_sha256一致。第十九条第一款配置香港特别行政区独立司法权和终审权，宜用power；主体补为香港特别行政区，动作去条号。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a19-p1-root-40",
@@ -468917,7 +468929,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第19条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a19-p1-root-40 span 26-83，原quote与条文连续原文及quote_sha256一致。第十九条第二款是香港特别行政区法院的审判权配置，宜用power；原有法律制度和原则对审判权的限制是“除……外”的例外，应进入exceptions，不能以法律为主体。 原字段差异=modality、actor_role、action_key、action_text、priority、conditions、exceptions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a19-p2-root-41",
@@ -468947,7 +468959,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第19条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a19-p2-root-41 span 84-109，原quote与条文连续原文及quote_sha256一致。第十九条第三款首句是对法院管辖权的排除，宜用prohibition；主体是法院，国家行为是排除对象，原条件错抄第二款一般审判权。该禁令继承一般审判权40作为例外语境。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a19-p2-root-42",
@@ -468981,7 +468993,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第19条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a19-p2-root-42 span 109-176，原quote与条文连续原文及quote_sha256一致。第十九条第三款第二句是法院在审理中取得证明文件的义务，不是以国家为主体的other；法院为主体，审理中遇国家行为事实问题为条件，文件约束力作为后果，阶段为decision。 原字段差异=modality、actor_role、action_key、action_text、consequence、stage、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a19-p2-root-43",
@@ -469017,7 +469029,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第19条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a19-p2-root-43 span 176-203，原quote与条文连续原文及quote_sha256一致。第十九条第三款第三句的义务主体是行政长官，不是国家；取得中央人民政府证明书是发出证明文件的前置条件，时间范围与阶段均应体现发出前，并继承法院所需证明文件42。 原字段差异=actor_role、action_text、stage、conditions、time_scope、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a20-p0-root-44",
@@ -469051,7 +469063,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第20条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a20-p0-root-44 span 0-52，原quote与条文连续原文及quote_sha256一致。第二十条是香港特别行政区享有额外授予权力的授权规范，宜用power；全国人大、全国人大常委会和中央人民政府是授权主体而非本条行为主体，授予范围为条件。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a21-p0-root-45",
@@ -469085,7 +469097,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第21条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a21-p0-root-45 span 0-33，原quote与条文连续原文及quote_sha256一致。第二十一条第一款确认香港居民中的中国公民参与国家事务管理的权利，宜用right；主体不能泛称公民，动作去条号，依法为条件。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a21-p1-root-46",
@@ -469121,7 +469133,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第21条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a21-p1-root-46 span 34-111，原quote与条文连续原文及quote_sha256一致。第二十一条第二款规定全国人大代表的选举程序，选举主体是香港居民中的中国公民，不是全国人大；名额和产生办法为条件，代表参加最高国家权力机关工作为后果，阶段为decision并继承参与国家事务权利45。 原字段差异=modality、actor_role、action_key、action_text、consequence、stage、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a22-p0-root-47",
@@ -469149,7 +469161,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第22条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a22-p0-root-47 span 0-52，原quote与条文连续原文及quote_sha256一致。第二十二条第一款禁止中央各部门和各省、自治区、直辖市干预特区自治事务；禁止模态正确，但actor不能只标部门，须保留完整并列主体，动作已准确。 原字段差异=actor_role、action_text。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a22-p1-root-48",
@@ -469183,7 +469195,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第22条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a22-p1-root-48 span 53-109，原quote与条文连续原文及quote_sha256一致。第二十二条第二款设定在港设立机构须获特区政府同意和中央人民政府批准的义务；义务主体是中央各部门及地方行政区，不是待设机构，批准阶段为decision。 原字段差异=actor_role、action_text、stage、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a22-p2-root-49",
@@ -469213,7 +469225,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第22条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a22-p2-root-49 span 110-160，原quote与条文连续原文及quote_sha256一致。第二十二条第三款义务主体包括在港设立的一切机构及其人员，不能只标人员；遵守特区法律的动作正确，条件残句删除，并继承在港设立机构语境48。 原字段差异=actor_role、action_text、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c150b"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a62-p3-三-150",
@@ -515662,7 +515674,7 @@
       "confidence": "high",
       "evidence": "第298条第一款的应当追缴是依照刑法应追缴财产这一实体要件，不是本款独立的程序义务；本款真正的规范是人民检察院可以向人民法院提出没收违法所得申请，由root-1014表示。root-1013主体未标明、动作残破且与root-1014重复，应拒绝。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
+      "slice": "norm-c150"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a160-p26-一-374",

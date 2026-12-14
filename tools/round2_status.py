@@ -17,7 +17,13 @@ def count_jsonl(path: Path) -> int:
 
 def main() -> None:
     external = sorted((BASE / "external-graph" / "results").glob("external-*.jsonl"))
-    norms = sorted((BASE / "norm-review" / "results").glob("norm-c*.jsonl"))
+    norms = []
+    for path in sorted((BASE / "norm-review" / "results").glob("norm-c*.jsonl")):
+        if path.stem.startswith("norm-c") and len(path.stem) > len("norm-c000"):
+            base_name = path.stem[:len("norm-c000")]
+            if (BASE / "norm-review" / "results" / f"{base_name}.jsonl").exists():
+                continue
+        norms.append(path)
     external_rows = sum(count_jsonl(path) for path in external)
     norm_rows = sum(count_jsonl(path) for path in norms)
     print(json.dumps({

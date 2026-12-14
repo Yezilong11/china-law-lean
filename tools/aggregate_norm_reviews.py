@@ -15,6 +15,10 @@ def main() -> None:
     rows = []
     errors = []
     for path in sorted((BASE / "results").glob("norm-c*.jsonl")):
+        if path.stem.startswith("norm-c") and len(path.stem) > len("norm-c000"):
+            base_name = path.stem[:len("norm-c000")]
+            if (BASE / "results" / f"{base_name}.jsonl").exists():
+                continue
         for line_no, line in enumerate(path.read_text(encoding="utf-8-sig").splitlines(), 1):
             if not line.strip():
                 continue
