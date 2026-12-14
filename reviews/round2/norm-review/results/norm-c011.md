@@ -1,0 +1,84 @@
+# norm-c011 规范复核
+
+- 总数：100
+
+- corrected: 74
+- rejected: 23
+- confirmed_correct: 3
+
+## 需工程修复
+
+- administrative-punishment-law-2021-a59-p0-root-190: 原条件“下列”是无内容占位；本条是行政机关制作处罚决定书时的整体内容义务，六项应合并入主干，而非拆成六个主体不明的 other/penalty/procedure 实例。stage=decision 正确。
+- administrative-punishment-law-2021-a59-p7-root-197: 原条件错误继承第（六）项“行政机关名称和作出决定的日期”；盖章义务的前提是制作处罚决定书，且动作应明确印章所属机关。
+- administrative-punishment-law-2021-a60-p0-root-198: 动作是作出决定，stage 应为 decision 而非 investigation；九十日期限应完整写入 time_scope，并补立案条件。第六十条但书“法律、法规、规章另有规定的，从其规定”应并入本实例 exceptions。
+- administrative-punishment-law-2021-a61-p0-root-200: 交付决定书属 service 而非 decision；义务主体由上下文补为行政机关，时间“宣告后当场”应入 time_scope。
+- administrative-punishment-law-2021-a61-p0-root-201: 主体、动作和七日时限正确；stage 应为 service，条件删除句末主体“行政机关”，仅保留“当事人不在场”。
+- administrative-punishment-law-2021-a61-p1-root-202: 许可模态正确；送达属 service，条件不应混入主体“行政机关”。
+- administrative-punishment-law-2021-a62-p0-root-203: 禁止模态和主体正确；触发条件应标 negative，且但书“当事人明确放弃陈述或者申辩权利的除外”须并入本实例 exceptions，不能孤立成其他规范。
+- administrative-punishment-law-2021-a63-p0-root-205: 原 action_key 把第二动作“当事人要求听证的，行政机关”拼入告知义务；应只保留“告知当事人有要求听证的权利”，六类听证适用范围合并入条件。
+- administrative-punishment-law-2021-a63-p0-root-206: 组织听证义务正确；除拟作出法定种类处罚外，还须以“当事人要求听证”为累积条件，六类范围应具体化而非保留“下列”。
+- administrative-punishment-law-2021-a63-p7-root-213: 这是听证费用负担的法律效果，不是 procedure；条件应落在当事人要求并实际组织听证，动作不再重复整句。
+- administrative-punishment-law-2021-a64-p0-root-214: 原主体“未标明”应依上下文补为行政机关；动作应明确为依照第六十四条程序组织听证，而非残片“依照以下程序组织”。
+- administrative-punishment-law-2021-a64-p1-一-215: 原 action_key 缺“听证申请”这一行为对象，条件残留序号“（一）”；五日时限完整写入 time_scope。
+- administrative-punishment-law-2021-a64-p2-二-216: 原条件错误继承第（一）项“当事人要求听证的”；通知义务的直接前提是举行听证，七日前的时点应入 time_scope。
+- administrative-punishment-law-2021-a64-p3-三-217: 原主体“国家”是把保密对象当主体；公开听证的组织主体应为行政机关。国家秘密、商业秘密、个人隐私的保密但书应进入 exceptions，而非整句重复为 conditions。
+- administrative-punishment-law-2021-a64-p4-四-218: 听证主持发生在 pre_decision 而非 investigation；主体应明确为行政机关指定的非本案调查人员，动作只保留“主持听证”。
+- administrative-punishment-law-2021-a64-p4-四-219: 权利主体、动作和条件正确；回避申请属于听证程序，stage 应为 pre_decision 而非 investigation。
+- administrative-punishment-law-2021-a64-p5-五-220: 原 action_key 残留连接词“也”，条件错误继承上一项回避利害关系；亲自参加听证是独立许可，无该限制条件。
+- administrative-punishment-law-2021-a64-p5-五-221: 许可模态和动作正确；原条件错误继承“主持人与本案有直接利害关系”，应删除。
+- administrative-punishment-law-2021-a64-p6-六-222: 本项含“视为放弃听证权利”的法律效果和“行政机关终止听证”的程序动作；合并为一个复合程序规范，主体应为行政机关，触发条件单独列出，法律效果放 consequence。
+- administrative-punishment-law-2021-a64-p7-七-223: 原主体“人员”过泛且遗漏当事人；本项是两个并列主体的听证行为，合并保留完整动作，stage 应为 pre_decision。
+- administrative-punishment-law-2021-a64-p8-八-224: 制作笔录义务主体依听证程序上下文补为行政机关；原条件错误继承第（七）项举证质证，应改为“举行听证”。
+- administrative-punishment-law-2021-a64-p8-八-225: 交笔录核对签名盖章的义务主体按听证程序上下文为听证主持人；原主体“人员”过泛，条件错误继承第（七）项，且动作应保留“交……核对无误后”。
+- administrative-punishment-law-2021-a64-p8-八-226: 原主体“当事人”是条件中的拒绝人，不是注明义务主体；应为听证主持人，动作简化为在笔录中注明拒绝签字或盖章的情况。
+- administrative-punishment-law-2021-a65-p0-root-227: 动作和主体正确；stage 应为 decision 而非 pre_decision，条件删除主体“行政机关”。
+- administrative-punishment-law-2021-a66-p0-root-228: 履行处罚决定属 execution；原 stage=decision 不准，条件不应混入主体，决定书载明期限应入 time_scope。
+- administrative-punishment-law-2021-a66-p1-root-229: 许可模态正确；四项累积条件应分别结构化，动作补全“罚款”对象，避免把主体和程序条件混成一长串。
+- administrative-punishment-law-2021-a67-p0-root-230: 罚缴分离是罚款收缴执行制度的组织义务，stage 应为 execution；主体应完整限定为作出罚款决定的行政机关，条件字段不必重复主体。
+- administrative-punishment-law-2021-a67-p1-root-231: 原主体仅“执法人员”遗漏行政机关；罚缴分离及自行收款禁止属 execution。第六十八、六十九条当场收缴是但书例外，应进入 exceptions。
+- administrative-punishment-law-2021-a67-p2-root-232: 原条件错误继承上款罚缴分离但书；缴纳罚款属 execution，十五日期限应完整入 time_scope。
+- administrative-punishment-law-2021-a67-p2-root-233: 主体、动作和阶段正确；原条件错误继承第六十七条第二款当场收缴例外，与银行收受罚款义务无关，应删除。
+- administrative-punishment-law-2021-a68-p0-root-234: 当场收缴是执行阶段权限，不是 decision；两项择一条件应合并入主干，quote 扩展为完整条文，避免把条件成员误作 penalty/other 独立规范。
+- administrative-punishment-law-2021-a69-p0-root-237: 许可模态和主体正确；stage 应为 execution，条件拆为地区、已作罚款决定、缴纳困难、当事人提出四项累积要件，并删除重复主体。
+- administrative-punishment-law-2021-a70-p0-root-238: 义务主体、动作正确；条件不应重复主体，保留“当场收缴罚款”，并补实施时点。
+- administrative-punishment-law-2021-a70-p0-root-239: 权利主体和动作正确；条件删除句末主体，明确为当场收缴时未出具统一专用票据。
+- administrative-punishment-law-2021-a71-p0-root-242: 原条件“在水上当场收缴的罚款”错误缩窄了主体范围；行政机关上交义务适用于收到执法人员交来的罚款，二日期限保留。
+- administrative-punishment-law-2021-a72-p0-root-243: 原主体“当事人”是触发条件中的不履行人，不是采取措施的主体；应为作出行政处罚决定的行政机关，stage=execution，条件去掉“下列”占位。
+- administrative-punishment-law-2021-a72-p1-一-244: 本项是第七十二条第（一）项执行措施，包含加处罚款和上限两个规则；原 prohibition/当事人错把被制裁人当采取措施主体。合并为行政机关 permission，后果写 consequence。
+- administrative-punishment-law-2021-a72-p2-二-245: 原主体“法律”是执行依据，不是行为主体；本项为行政机关依法律规定采取的强制执行措施，modality 应为 permission，条件继承第七十二条主干。
+- administrative-punishment-law-2021-a72-p3-三-246: 原 other/法律均不准；本项是行政机关依法律规定采取其他强制执行方式的权限，应继承主干逾期不履行条件。
+- administrative-punishment-law-2021-a72-p4-四-247: 人民法院是申请对象，不是申请主体；主体应为作出行政处罚决定的行政机关，动作保留“申请人民法院强制执行”，并继承逾期不履行条件。
+- administrative-punishment-law-2021-a72-p5-root-248: 本条是申请强制执行期限的起算效果，不是 penalty；动作、条件与 time_scope 应分离，主体为批准延期或分期缴纳的行政机关。
+- administrative-punishment-law-2021-a73-p0-root-249: 本条是复议诉讼期间不停止执行的法律效果，不是 procedure；主体应为执行机关而非申请人，主规则 priority 不应标 exception，但书完整保留。
+- administrative-punishment-law-2021-a73-p1-root-250: 许可模态和主体正确；暂缓执行申请属 execution，条件拆为限制人身自由处罚不服与已申请复议或诉讼两项。
+- administrative-punishment-law-2021-a73-p1-root-251: 原主体“法律”是条件来源，不是义务主体；依第七十三条第二款上下文，暂缓执行义务主体为作出限制人身自由处罚决定的机关。
+- administrative-punishment-law-2021-a73-p2-root-252: 本条是加处罚款数额计算的法律效果，不是 penalty；条件只保留申请复议或诉讼，期间写入 time_scope。
+- administrative-punishment-law-2021-a74-p0-root-254: 处理没收非法财物的义务主体依执行上下文为行政机关；原 action_key 是“除外”残片，条件截断为“除依法”。销毁物品但书应完整进入 exceptions，并清除指向被拒绝实例253的继承。
+- administrative-punishment-law-2021-a74-p1-root-255: 原 action_key 把后一禁止句主体拼入上缴义务；主体依执行上下文补为行政机关，动作只保留全部上缴国库，并清除错误继承254。
+- administrative-punishment-law-2021-a74-p1-root-256: 原主体仅“个人”遗漏“任何行政机关”；禁止对象应完整覆盖罚款、没收违法所得及拍卖款项，继承同句255的款项上下文。
+- administrative-punishment-law-2021-a74-p2-root-257: 原主体“个人”没有原文依据；条文只禁止将款项与行政机关及其工作人员考核考评挂钩，未明示挂钩行为主体，故保留“未标明”。stage 应为 execution 而非 decision。
+- administrative-punishment-law-2021-a74-p2-root-259: 禁止模态和主体正确；stage 应为 execution，原条件“除依法”截断，应把“依法应当退还、退赔”完整写入 exceptions。
+- administrative-punishment-law-2021-a75-p0-root-261: 原主体“政府”遗漏“县级以上”层级；评议考核与监督检查是贯穿行政处罚实施全过程的监督义务，stage 应为 general，“定期”写入 time_scope。
+- administrative-punishment-law-2021-a75-p1-root-262: 主体和动作正确；社会监督适用于行政处罚实施全过程，stage 应为 general 而非 investigation，并补“实施行政处罚”条件。
+- administrative-punishment-law-2021-a75-p1-root-263: 原主体遗漏“其他组织”；申诉检举是社会监督权利，stage 应为 general，条件删除主体。
+- administrative-punishment-law-2021-a75-p1-root-264: 原 action_key 把“发现有错误的”拼入审查动作，且条件遗漏申诉检举事项；依上下文，审查义务针对申诉或检举，stage=general。
+- administrative-punishment-law-2021-a75-p1-root-265: 改正义务正确；条件应为“审查发现有错误”，并继承264的审查上下文，而非重复申诉检举条件。
+- administrative-punishment-law-2021-a76-p0-root-266: 本条是违法实施行政处罚的法律责任，不是 procedure；五类违法情形应合并为择一条件，责令改正与人员处分作为法律后果。若进一步细化，人员处分应另拆实例。
+- administrative-punishment-law-2021-a76-p6-root-272: 本条是第七十六条责任规则的延伸适用，不是 procedure；应继承266的责令改正与处分后果，条件只保留符合立案标准而不及时立案。
+- administrative-punishment-law-2021-a77-p0-root-273: 权利主体正确；原条件句末混入主体“当事人”，动作“拒绝”的对象依上下文为相关处罚财物交付或缴纳，故保留原动作但在证据中说明上下文。
+- administrative-punishment-law-2021-a77-p0-root-274: 原 action_key 把检举后的上级机关收缴销毁和人员处分拼入当事人权利；本实例只保留检举权，后续 supervisory 后果应另拆实例。
+- administrative-punishment-law-2021-a78-p0-root-275: 本条是两类违法行为的法律责任，不是 penalty；责任主体应同时覆盖行政机关和财政部门，原 action_key 整句拼接，条件应只保留违法触发行为。
+- administrative-punishment-law-2021-a79-p0-root-276: 本条是截留私分罚款财物的法律责任，不是 penalty；动作应从整句中抽取追缴与处分，条件只保留违法行为。
+- administrative-punishment-law-2021-a79-p0-root-277: 刑事责任主体依前句“直接负责的主管人员和其他直接责任人员”及上下文补全；原条件把追缴、处分和刑责全部重复入 conditions，且遗漏“情节严重构成犯罪”与违法行为的继承。
+- administrative-punishment-law-2021-a79-p1-root-278: 本条是执法人员职务违法构成犯罪后的刑事责任，不是 penalty；动作只保留追究刑事责任，条件分别保留违法行为和构成犯罪。
+- administrative-punishment-law-2021-a79-p1-root-279: 本条是同一违法行为不构成犯罪时的处分责任；应继承278的触发行为，条件保留“情节轻微不构成犯罪”，删除重复的刑事责任后果。
+- administrative-punishment-law-2021-a80-p0-root-280: 本条是使用或损毁查封扣押财物造成损失的法律责任，stage 应为 execution；本实例保留行政机关赔偿，人员处分写入 consequence 并建议另拆，不应把两种主体后果混为一个 duty 动作。
+- administrative-punishment-law-2021-a81-p0-root-281: 本条是违法检查或执行措施造成损害的法律责任；本实例保留行政机关赔偿，人员处分写入 consequence 并建议另拆，条件补全违法措施与损害结果。
+- administrative-punishment-law-2021-a81-p0-root-282: 刑事责任主体依本条前句责任人员上下文补全；原 conditions 混入赔偿、处分和刑责后果，应只保留违法检查/执行、损害结果和情节严重构成犯罪。
+- administrative-punishment-law-2021-a82-p0-root-283: 本条是应当移送刑事案件而不移交的法律责任，不是 duty；动作抽取责令改正与处分，条件保留不移交和以罚代刑两项触发行为。
+- administrative-punishment-law-2021-a82-p0-root-284: 刑事责任主体依前句责任人员上下文补全；原 conditions 混入责令改正、处分和刑责后果，应只保留违法触发行为与“情节严重构成犯罪”。
+- administrative-punishment-law-2021-a83-p0-root-285: 本条是应当制止处罚而不作为的法律责任，不是 duty；stage 应为 execution，条件保留不予制止处罚及损害结果，处分作为后果。
+- administrative-punishment-law-2021-a83-p0-root-286: 刑事责任主体依前句责任人员上下文补全；原 conditions 混入处分和刑责后果，应只保留违法不作为、损害结果和“情节严重构成犯罪”。
+- administrative-punishment-law-2021-a84-p0-root-287: 本条是涉外行政处罚的适用范围条款，不是 duty；主体应完整覆盖外国人、无国籍人和外国组织，补“应当给予行政处罚”条件，主规则 priority 不应标 exception。
+- administrative-punishment-law-2021-a85-p0-root-288: 定义模态正确；原 action_key 残留条号，conditions 重复整句定义。应删除定义条件，把工作日及不含法定节假日的口径写入 time_scope。
+- administrative-punishment-law-2021-a86-p0-root-289: 施行日期是法律生效效果，modality 应为 effect 而非 other；action_key 去除条号，time_scope 保留完整生效日期。
