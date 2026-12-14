@@ -236,6 +236,18 @@ def command_gold_verify() -> None:
         raise SystemExit(1)
 
 
+def command_external_graph(args: argparse.Namespace) -> None:
+    from .external_graph import query_graph
+    result = query_graph(
+        review_key=args.review_key,
+        document=args.document,
+        source_kind=args.source_kind,
+        temporal_status=args.temporal_status,
+        confidence=args.confidence,
+    )
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="China Law Lean verification pipeline")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -263,11 +275,19 @@ def main() -> None:
     report_parser = sub.add_parser("semantic-report", help="generate a browsable HTML semantic audit report")
     report_parser.add_argument("--output", type=Path)
     sub.add_parser("gold-verify", help="validate the complete gold candidate dataset")
+    graph_parser = sub.add_parser("external-graph", help="query the external dependency source graph")
+    graph_parser.add_argument("--review-key")
+    graph_parser.add_argument("--document")
+    graph_parser.add_argument("--source-kind")
+    graph_parser.add_argument("--temporal-status")
+    graph_parser.add_argument("--confidence")
     args = parser.parse_args()
     if args.command == "semantic-query":
         command_semantic_query(args)
     elif args.command == "semantic-report":
         command_semantic_report(args)
+    elif args.command == "external-graph":
+        command_external_graph(args)
     else:
         {"fetch": command_fetch, "normalize": command_normalize, "check": command_check,
          "generate": command_generate, "verify": command_verify, "norms": command_norms,

@@ -93,6 +93,16 @@ v3 的主要改进是：外部引用分类、模板键纳入主体/条件/阶段
 
 报告：[`data/reports/semantic-audit.md`](data/reports/semantic-audit.md)
 
+外部法依赖图谱：957 个依赖已全部裁决，涵盖 712 个法律、44 个行政法规、41 个条约、24 个地方性法规等；可查询：
+
+```bash
+python -m cnlaw.cli external-graph --source-kind treaty
+python -m cnlaw.cli external-graph --temporal-status repealed
+python -m cnlaw.cli external-graph --review-key external-01:EXT-0009
+```
+
+图谱数据：[`data/semantic/external-graph.json`](data/semantic/external-graph.json)
+
 可浏览报告：[`reviews/semantic-audit.html`](reviews/semantic-audit.html)
 
 黄金集：[`data/semantic/gold/summary.json`](data/semantic/gold/summary.json)
