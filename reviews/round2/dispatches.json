@@ -29,7 +29,8 @@
       "slice": "external-04",
       "terminal": "term_24a79344-360c-49a1-bb4a-a1fb7599b524",
       "count": 120,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "norms-001",
@@ -42,89 +43,118 @@
       "slice": "external-05",
       "terminal": "term_6e549ee3-2122-43bf-af07-0fbe32f6e660",
       "count": 120,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "external-06",
       "terminal": "term_ad8cd6a0-a636-440c-9eba-ab78c0600065",
       "count": 120,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "external-07",
       "terminal": "term_2e946dd4-7e2c-4df9-9c56-b87ee8c07cb4",
       "count": 120,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "external-08",
       "terminal": "term_56693bf0-753b-4f71-973e-6bda05d675b6",
       "count": 117,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "classifier-recall",
       "terminal": "term_bffaaa7a-c555-4390-934a-f3fec603e93d",
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "real-cases",
       "terminal": "term_351171ff-d2d9-451a-958a-d335509e9bef",
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "norms-002",
       "terminal": "term_261ea3a6-aa4f-4679-80a0-875f4df71ae4",
       "count": 200,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "norm-c001",
       "terminal": "term_9b682a24-0552-431f-9938-704a258ee0e4",
       "count": 100,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "norm-c002",
       "terminal": "term_63d497bc-a63b-4cf7-91a8-4997e922d68e",
       "count": 100,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "norm-c003",
       "terminal": "term_d0d63407-e118-4c0d-9700-0a1b634445c0",
       "count": 100,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "norm-c004",
       "terminal": "term_3456f76a-1d01-467b-947b-3c484171bb21",
       "count": 100,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "norm-c005",
       "terminal": "term_68e69382-a17f-4cc6-a80c-df667f891547",
       "count": 100,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "norm-c006",
       "terminal": "term_c30fffef-33c2-4550-863a-d44fd3feaf79",
       "count": 100,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "norm-c007",
       "terminal": "term_4178d838-5d7d-4bf5-86fa-4beb1c39d967",
       "count": 100,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     },
     {
       "slice": "norm-c008",
       "terminal": "term_fbe1fb3d-2e55-4d54-b78b-2814a81883bd",
       "count": 100,
-      "status": "running"
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
+    },
+    {
+      "slice": "norm-c009",
+      "terminal": "term_6b8065c0-3b95-428f-b70e-974e2bd1c61a",
+      "count": 100,
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
+    },
+    {
+      "slice": "norm-c010",
+      "terminal": "term_24f9d847-0956-45d5-b230-b6888351d2bc",
+      "count": 100,
+      "status": "provider_subscription_ended",
+      "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
     }
   ]
 }
