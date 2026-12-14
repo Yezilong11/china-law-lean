@@ -26,7 +26,7 @@
 | low | 0 |
 
 - 需重算 quote 对应 span/quote_sha256 的拆分实例：**10** 条。
-- `corrected_template.id` 与 conditions/exceptions 的 scope 已按 corrected_quote 在条文中的实际偏移生成；未收窄 quote 的修正沿用原 span 区间。
+- `corrected_template.id` 与 conditions/exceptions 的 scope 以本实例 corrected_quote 的实际偏移为准；跨句条件的 scope 指向实际包含该条件的来源实例（如 root-1909→root-1908、root-1943→root-1942）。未收窄 quote 的修正沿用原 span 区间。
 
 ## 拒绝与合并决定
 
@@ -144,12 +144,12 @@
 | 76 | `civil-code-2020-a845-p0-root-1976` | 845 | corrected | high | 去条号；清空重复条件；阶段改一般 |
 | 77 | `civil-code-2020-a845-p1-root-1977` | 845 | confirmed_correct | high | 确认正确 |
 | 78 | `civil-code-2020-a845-p2-root-1978` | 845 | confirmed_correct | high | 确认正确 |
-| 79 | `civil-code-2020-a846-p0-root-1979` | 846 | corrected | high | 动作去也残片；阶段改为履行 |
+| 79 | `civil-code-2020-a846-p0-root-1979` | 846 | corrected | high | 动作去也残片 |
 | 80 | `civil-code-2020-a846-p0-root-1980` | 846 | confirmed_correct | high | 确认正确 |
-| 81 | `civil-code-2020-a846-p1-root-1981` | 846 | corrected | high | 动作去也残片；阶段改为履行 |
+| 81 | `civil-code-2020-a846-p1-root-1981` | 846 | corrected | high | 动作去也残片 |
 | 82 | `civil-code-2020-a846-p1-root-1982` | 846 | confirmed_correct | high | 确认正确 |
-| 83 | `civil-code-2020-a846-p1-root-1983` | 846 | corrected | high | 条件改为约定提成支付；阶段改为履行 |
-| 84 | `civil-code-2020-a846-p2-root-1984` | 846 | corrected | high | 条件去主体；阶段改为履行 |
+| 83 | `civil-code-2020-a846-p1-root-1983` | 846 | corrected | high | 条件改为约定提成支付 |
+| 84 | `civil-code-2020-a846-p2-root-1984` | 846 | corrected | high | 条件去主体 |
 | 85 | `civil-code-2020-a847-p0-root-1985` | 847 | corrected | high | 补全复合主体；条件去主体重复 |
 | 86 | `civil-code-2020-a847-p0-root-1986` | 847 | corrected | high | other改权利；主体改完成人；条件去整句重复 |
 | 87 | `civil-code-2020-a847-p1-root-1987` | 847 | corrected | high | other改定义；主体与阶段改一般；清空条件 |

@@ -36,9 +36,9 @@
 | action_key | 31 | `root-122`、`root-125`、`root-128`、`root-134`、`root-137`、`root-138`、`root-140`、`root-142`、`root-143`、`root-150`、`root-151`、`root-152`、`root-153`、`root-156`、`root-159`、`root-160`、`root-162`、`root-166`、`root-171`、`root-174`、`root-176`、`root-177`、`root-179`、`root-190`、`root-196`、`root-197`、`root-198`、`root-199`、`root-211`、`root-213`、`root-214` |
 | stage | 24 | `root-125`、`root-127`、`root-144`、`root-145`、`root-147`、`root-162`、`root-163`、`root-164`、`root-165`、`root-166`、`root-167`、`root-170`、`root-171`、`root-174`、`root-176`、`root-177`、`root-183`、`root-195`、`root-196`、`root-197`、`root-201`、`root-203`、`root-213`、`root-215` |
 | conditions | 65 | `root-122`、`root-123`、`root-125`、`root-128`、`root-129`、`root-131`、`root-133`、`root-134`、`root-136`、`root-137`、`root-138`、`root-139`、`root-140`、`root-141`、`root-142`、`root-143`、`root-144`、`root-146`、`root-147`、`root-149`、`root-150`、`root-151`、`root-152`、`root-153`、`root-154`、`root-156`、`root-157`、`root-158`、`root-159`、`root-160`、`root-162`、`root-163`、`root-164`、`root-165`、`root-166`、`root-168`、`root-170`、`root-171`、`root-172`、`root-174`、`root-176`、`root-177`、`root-179`、`root-180`、`root-181`、`root-185`、`root-186`、`root-188`、`root-189`、`root-190`、`root-191`、`root-192`、`root-193`、`root-194`、`root-195`、`root-197`、`root-198`、`root-199`、`root-200`、`root-202`、`root-203`、`root-205`、`root-213`、`root-214`、`root-215` |
-| exceptions | 10 | `root-125`、`root-147`、`root-154`、`root-159`、`root-160`、`root-164`、`root-165`、`root-174`、`root-205`、`root-211` |
+| exceptions | 11 | `root-125`、`root-147`、`root-154`、`root-159`、`root-160`、`root-164`、`root-165`、`root-172`、`root-174`、`root-205`、`root-211` |
 | time_scope | 8 | `root-149`、`root-150`、`root-163`、`root-168`、`root-170`、`root-198`、`root-199`、`root-202` |
-| priority | 10 | `root-125`、`root-147`、`root-154`、`root-159`、`root-160`、`root-164`、`root-165`、`root-174`、`root-205`、`root-211` |
+| priority | 11 | `root-125`、`root-147`、`root-154`、`root-159`、`root-160`、`root-164`、`root-165`、`root-172`、`root-174`、`root-205`、`root-211` |
 | quote | 1 | `root-125` |
 | inherited_from | 0 | 无 |
 | table | 0 | 无 |
@@ -64,7 +64,7 @@
 ### 3.3 条件、例外与枚举项
 
 - `root-131` 漏掉两类听证触发条件；`root-136–144` 多处把“下列”当作条件，未落实听证程序前提。
-- `root-147/154/159/160/174/205/211` 的但书或公共利益例外未进入主干；对应孤立例外实例 `root-148/155/161/175/212` 应拒绝。
+- `root-147/154/159/160/172/174/205/211` 的但书或公共利益例外未进入主干；对应孤立例外实例 `root-148/155/161/173/175/212` 应拒绝。
 - `root-149/176` 错误继承上一款但书；`root-186` 错误继承上一款“监督检查时”条件。
 - `root-206–210`、`root-216–221` 是撤销/注销的择一条件项，不应独立升格为规范；已分别并入 `root-205`、`root-215`。
 
@@ -79,7 +79,7 @@
 ### P0：规范身份与主体
 
 1. **拒绝 21 个非独立实例**：`root-124`、`root-126`、`root-130`、`root-135`、`root-148`、`root-155`、`root-161`、`root-173`、`root-175`、`root-206`、`root-207`、`root-208`、`root-209`、`root-210`、`root-212`、`root-216`、`root-217`、`root-218`、`root-219`、`root-220`、`root-221`。
-2. **合并例外**：`root-126→125`；`root-148→147`；`root-155→154`；`root-161→159/160`；`root-175→174`；`root-212→205/211`。
+2. **合并例外**：`root-126→125`；`root-148→147`；`root-155→154`；`root-161→159/160`；`root-173→172`；`root-175→174`；`root-212→205/211`。
 3. **合并枚举条件**：`root-206–210→205`；`root-216–221→215`。纯标题 `root-135` 直接拒绝，不合并。
 4. **主体绑定修复**：`root-122`、`root-123`、`root-125`、`root-128`、`root-134`、`root-139`、`root-140`、`root-141`、`root-142`、`root-143`、`root-145`、`root-147`、`root-150`、`root-158`、`root-159`、`root-160`、`root-162`、`root-163`、`root-164`、`root-165`、`root-166`、`root-177`、`root-180`、`root-182`、`root-185`、`root-189`、`root-195`、`root-200`、`root-201`、`root-205`、`root-214`。
 5. **复合规则拆条**：
@@ -92,7 +92,7 @@
 6. **模态修正**：`root-128`、`root-141`、`root-150`、`root-158`、`root-160`、`root-162`、`root-190`、`root-214`。
 7. **阶段修正**：`root-125`、`root-127`、`root-144`、`root-145`、`root-147`、`root-162`、`root-163`、`root-164`、`root-165`、`root-166`、`root-167`、`root-170`、`root-171`、`root-174`、`root-176`、`root-177`、`root-183`、`root-195`、`root-196`、`root-197`、`root-201`、`root-203`、`root-213`、`root-215`。
 8. **条件重建**：`root-122`、`root-123`、`root-125`、`root-128`、`root-129`、`root-131`、`root-133`、`root-134`、`root-136`、`root-137`、`root-138`、`root-139`、`root-140`、`root-141`、`root-142`、`root-143`、`root-144`、`root-146`、`root-147`、`root-149`、`root-150`、`root-151`、`root-152`、`root-153`、`root-154`、`root-156`、`root-157`、`root-158`、`root-159`、`root-160`、`root-162`、`root-163`、`root-164`、`root-165`、`root-166`、`root-168`、`root-170`、`root-171`、`root-172`、`root-174`、`root-176`、`root-177`、`root-179`、`root-180`、`root-181`、`root-185`、`root-186`、`root-188`、`root-189`、`root-190`、`root-191`、`root-192`、`root-193`、`root-194`、`root-195`、`root-197`、`root-198`、`root-199`、`root-200`、`root-202`、`root-203`、`root-205`、`root-213`、`root-214`、`root-215`。
-9. **例外补录**：`root-125`、`root-147`、`root-154`、`root-159`、`root-160`、`root-164`、`root-165`、`root-174`、`root-205`、`root-211`。
+9. **例外补录**：`root-125`、`root-147`、`root-154`、`root-159`、`root-160`、`root-164`、`root-165`、`root-172`、`root-174`、`root-205`、`root-211`。
 10. **time_scope 补录**：`root-149`、`root-150`、`root-163`、`root-168`、`root-170`、`root-198`、`root-199`、`root-202`。
 11. **action_key 去残片**：`root-122`、`root-125`、`root-128`、`root-134`、`root-137`、`root-138`、`root-140`、`root-142`、`root-143`、`root-150`、`root-151`、`root-152`、`root-153`、`root-156`、`root-159`、`root-160`、`root-162`、`root-166`、`root-171`、`root-174`、`root-176`、`root-177`、`root-179`、`root-190`、`root-196`、`root-197`、`root-198`、`root-199`、`root-211`、`root-213`、`root-214`。
 
@@ -111,7 +111,7 @@
 6. 第四十八条回避申请和听证参与主体为申请人、利害关系人；根据笔录作决定 stage=decision。
 7. 第五十条延续申请主体为被许可人，例外只作用于申请期限；逾期未决为 effect，不得继承上款但书。
 8. 第五十三条复议诉讼为 right/申请人/review；第五十四条考试组织主体为行政机关或者行业组织，附加禁止不得标 exception。
-9. 第五十五条检验义务为 pre_decision，根据结果作决定应另立 decision 实例；第五十六条当场登记 stage=decision。
+9. 第五十五条检验义务为 pre_decision，根据结果作决定应另立 decision 实例；第五十六条当场登记 stage=decision；第五十七条数量限制决定须保留法律、行政法规另有规定例外。
 10. 第五十八条禁止收费范围须含实施许可与监督检查，格式文本免费规则不得继承第一款但书。
 11. 第五十九条截留挪用私分主体必须为任何机关或者个人；第六十一条查阅记录权利主体必须为公众。
 12. 第六十二条如实提供材料义务主体必须为被许可人；第六十三条三项禁止均须带实施监督检查范围。

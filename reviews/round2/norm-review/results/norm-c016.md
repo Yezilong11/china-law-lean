@@ -33,11 +33,11 @@
 | action_key | 74 |
 | stage | 17 |
 | conditions | 88 |
-| exceptions | 5 |
+| exceptions | 7 |
 | time_scope | 28 |
 | inherited_from | 37 |
 | consequence | 50 |
-| priority | 1 |
+| priority | 3 |
 
 ## 三、主要法律语义问题
 
@@ -155,9 +155,9 @@
 | 40 | `civil-code-2020-a186-p0-root-440` | 186 | corrected | high | 选择权主体是受损害方，不是泛称当事人；原条件混入主体。应保留一方违约与损害对方人身、财产权益两个要件，权利模态和动作可保留。 |
 | 41 | `civil-code-2020-a187-p0-root-441` | 187 | corrected | medium | 本句是不同责任并存的法律效果，不是单一 liability；原 actor=未标明、条件为空、动作混入条号和前提。应改 effect 并补“同一行为”条件。 |
 | 42 | `civil-code-2020-a187-p0-root-442` | 187 | corrected | high | 本句是财产不足支付时的责任顺位效果；原条件重复整句，且未继承 root-441 的责任并存前提。应改 effect、actor=民事主体并继承 root-441。 |
-| 43 | `civil-code-2020-a188-p0-root-443` | 188 | corrected | high | 三年是请求保护的诉讼时效期间，不是人民法院的义务；原 actor=人民法院错误，action_key 残留条号，条件重复整句。改 actor=权利人、stage=review，time_scope=三年。 |
+| 43 | `civil-code-2020-a188-p0-root-443` | 188 | corrected | high | 三年是请求保护的诉讼时效期间，不是人民法院的义务；原 actor=人民法院错误，action_key 残留条号，条件重复整句。改 actor=权利人、stage=review、time_scope=三年，并将 root-444 的法律另有规定并入 exceptions。 |
 | 44 | `civil-code-2020-a188-p0-root-444` | 188 | rejected | high | “法律另有规定的，依照其规定”是第188条第一款三年期间的外部例外，应并入 root-443 的 exceptions；原 actor=法律、独立 procedure 实例不具独立规范内容。 |
-| 45 | `civil-code-2020-a188-p1-root-445` | 188 | corrected | high | 原条件在“知道或者”处截断；这是时效起算规则，不是权利人义务。改 procedure、清空重复条件并完整记录起算时间。 |
+| 45 | `civil-code-2020-a188-p1-root-445` | 188 | corrected | high | 原条件在“知道或者”处截断；这是时效起算规则，不是权利人义务。改 procedure、清空重复条件并完整记录起算时间，将 root-446 的法律另有规定并入 exceptions。 |
 | 46 | `civil-code-2020-a188-p1-root-446` | 188 | rejected | high | “法律另有规定的，依照其规定”是第188条第二款起算规则的外部例外，应并入 root-445 的 exceptions；原 actor=法律、独立 procedure 实例应拒绝。 |
 | 47 | `civil-code-2020-a188-p1-root-447` | 188 | corrected | medium | 本句复合“超过二十年不予保护”的效果与“特殊情况下依申请延长”的许可，应拆成两条；本实例保留延长许可，条件补足超过二十年、特殊情况、权利人申请，原整句例外重复应删除。 |
 | 48 | `civil-code-2020-a189-p0-root-448` | 189 | corrected | high | 本条是分期债务时效起算效果，不是执行动作；原 stage=execution、actor=当事人虽可接受，但 action_key 含条号、条件重复、time_scope 为空。 |
