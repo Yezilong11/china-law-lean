@@ -57,13 +57,13 @@
 
 ### P0：主体与规则身份
 
-- 责任主体与制裁主体分离：304、305、307—315、317、319、339等不得继续以人民法院作为刑事责任主体；328、329的处罚权限主体应为人民法院，对象分别为个人、单位。
+- 责任主体与制裁主体分离：304、307—315、317、319、339等不得继续以人民法院作为刑事责任主体；305保留人民法院为罚款、拘留的制裁主体；328、329的处罚权限主体应为人民法院，对象分别为个人、单位。
 - 列表项主体继承：308—313、321—324应分别为诉讼参与人/其他人、有协助义务单位；352—355应为原告；363—369、395—398应为人民法院。
 - 拒绝同span残片：300→301、368→369、392→393；345—348→344。
 
 ### P1：模态、阶段与条件
 
-- 将`other`泛化改为effect/procedure/duty/power等：330、331、337、339、343、356、362、376、380—382、386、394、398等。
+- 将`other`泛化改为effect/procedure/duty/power/liability等：330、331、337、339、343、356、362、376、380—382、386、394、398等。
 - 阶段校正：送达371、375为service；起诉/受理340—370主要为pre_decision；异议审查379为review；处罚执行303—339相关实例为execution；开庭公开399为review。
 - 清除“下列”“除外”等占位条件，补全真实触发：306、320、344、351、355、365、367、370、393等。
 - 清理错误继承：335改接333而非334；374接373；375清除法人信息条件；388—391接委托调查语境；395—398直接接394。
@@ -89,7 +89,7 @@
 | 8 | 第124条第（二）项“不得起诉”是独立禁止还是仲裁协议条件 | 364按人民法院告知程序，仲裁协议及不得起诉作为条件内容 | 364 |
 | 9 | 第124条第（七）项禁止主体为原告还是法院 | 370按原告禁止重复起诉，法院不予受理作为consequence | 370 |
 
-以上争点均已给出可落地的暂定修正，置信度为medium；没有实例被留作needs_legal_review。
+以上争点均已给出可落地的暂定修正；涉及暂定建模口径的实例多标为medium，拒绝项仍为high。没有实例被留作needs_legal_review。
 
 ## 六、已确认正确清单
 
@@ -103,10 +103,10 @@
 | norm_id | 理由 |
 |---|---|
 | `civil-procedure-law-2017-a109-p0-root-300` | 第109条：“必须到庭的被告，经两次传票传唤，无正当理由拒不到庭”是拘传权限的触发条件，不是独立义务；本实例与301同span重复，应拒绝并保留301为完整权限规范。 |
-| `civil-procedure-law-2017-a119-p1-一-345` | 第119条第（1）项：“原告是与本案有直接利害关系的公民、法人和其他组织”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
-| `civil-procedure-law-2017-a119-p2-二-346` | 第119条第（2）项：“有明确的被告”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
-| `civil-procedure-law-2017-a119-p3-三-347` | 第119条第（3）项：“有具体的诉讼请求和事实、理由”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
-| `civil-procedure-law-2017-a119-p4-四-348` | 第119条第（4）项：“属于人民法院受理民事诉讼的范围和受诉人民法院管辖”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
+| `civil-procedure-law-2017-a119-p1-一-345` | 第119条第（一）项：“原告是与本案有直接利害关系的公民、法人和其他组织”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
+| `civil-procedure-law-2017-a119-p2-二-346` | 第119条第（二）项：“有明确的被告”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
+| `civil-procedure-law-2017-a119-p3-三-347` | 第119条第（三）项：“有具体的诉讼请求和事实、理由”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
+| `civil-procedure-law-2017-a119-p4-四-348` | 第119条第（四）项：“属于人民法院受理民事诉讼的范围和受诉人民法院管辖”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
 | `civil-procedure-law-2017-a124-p6-六-368` | 第124条第（六）项：action_key“起诉的案件在”是条件残片，且与369同span；应拒绝，由369承载完整不予受理程序规范。 |
 | `civil-procedure-law-2017-a132-p0-root-392` | 第132条：action_key“共同进行诉讼的当事人没有参加诉讼的人民法院”是条件加主体残片，与393同span；应拒绝并保留393。 |
 
@@ -122,12 +122,12 @@
 | `civil-procedure-law-2017-a110-p2-root-305` | corrected | penalty / 人民法院 / 予以罚款、拘留 / execution | high | 第110条第三款：“情节较轻”是罚款、拘留的适用条件，并承接同句严重扰乱法庭秩序行为；原条件整句自指，缺前句行为语境。 |
 | `civil-procedure-law-2017-a111-p0-root-306` | corrected | permission / 人民法院 / 根据情节轻重予以罚款、拘留 / execution | high | 第111条主干：罚款、拘留权限主体是人民法院；原conditions仅“下列”占位，应落到六项行为择一触发。 |
 | `civil-procedure-law-2017-a111-p0-root-307` | corrected | liability / 诉讼参与人或者其他人 / 依法追究刑事责任 / execution | high | 第111条主干：刑事责任主体是实施列举行为的诉讼参与人或者其他人，不是人民法院；条件应保留违法行为与“构成犯罪”，不能把罚款权限结果作为刑责条件。 |
-| `civil-procedure-law-2017-a111-p1-一-308` | corrected | prohibition / 诉讼参与人或者其他人 / 伪造、毁灭重要证据，妨碍人民法院审理案件 / execution | high | 第111条第（1）项：该项是受制裁的特定行为，不是以人民法院为行为主体的other/procedure；应去除序号，主体为实施该行为者，并继承主干罚款、拘留及刑责后果。 |
-| `civil-procedure-law-2017-a111-p2-二-309` | corrected | prohibition / 诉讼参与人或者其他人 / 以暴力、威胁、贿买方法阻止证人作证或者指使、贿买、胁迫他人作伪证 / execution | high | 第111条第（2）项：该项是受制裁的特定行为，不是以人民法院为行为主体的other/procedure；应去除序号，主体为实施该行为者，并继承主干罚款、拘留及刑责后果。 |
-| `civil-procedure-law-2017-a111-p3-三-310` | corrected | prohibition / 诉讼参与人或者其他人 / 隐藏、转移、变卖、毁损已被查封、扣押的财产或者已被清点并责令其保管的财产，转移已被冻结的财产 / execution | high | 第111条第（3）项：该项是受制裁的特定行为，不是以人民法院为行为主体的other/procedure；应去除序号，主体为实施该行为者，并继承主干罚款、拘留及刑责后果。 |
-| `civil-procedure-law-2017-a111-p4-四-311` | corrected | prohibition / 诉讼参与人或者其他人 / 对司法工作人员、诉讼参加人、证人、翻译人员、鉴定人、勘验人、协助执行的人进行侮辱、诽谤、诬陷、殴打或者打击报复 / execution | high | 第111条第（4）项：该项是受制裁的特定行为，不是以人民法院为行为主体的other/procedure；应去除序号，主体为实施该行为者，并继承主干罚款、拘留及刑责后果。 |
-| `civil-procedure-law-2017-a111-p5-五-312` | corrected | prohibition / 诉讼参与人或者其他人 / 以暴力、威胁或者其他方法阻碍司法工作人员执行职务 / execution | high | 第111条第（5）项：该项是受制裁的特定行为，不是以人民法院为行为主体的other/procedure；应去除序号，主体为实施该行为者，并继承主干罚款、拘留及刑责后果。 |
-| `civil-procedure-law-2017-a111-p6-六-313` | corrected | prohibition / 负有履行生效判决、裁定义务的当事人 / 拒不履行人民法院已经发生法律效力的判决、裁定 / execution | high | 第111条第（6）项：该项是受制裁的特定行为，不是以人民法院为行为主体的other/procedure；应去除序号，主体为实施该行为者，并继承主干罚款、拘留及刑责后果。 |
+| `civil-procedure-law-2017-a111-p1-一-308` | corrected | prohibition / 诉讼参与人或者其他人 / 伪造、毁灭重要证据，妨碍人民法院审理案件 / execution | high | 第111条第（一）项：该项是受制裁的特定行为，不是以人民法院为行为主体的other/procedure；应去除序号，主体为实施该行为者，并继承主干罚款、拘留及刑责后果。 |
+| `civil-procedure-law-2017-a111-p2-二-309` | corrected | prohibition / 诉讼参与人或者其他人 / 以暴力、威胁、贿买方法阻止证人作证或者指使、贿买、胁迫他人作伪证 / execution | high | 第111条第（二）项：该项是受制裁的特定行为，不是以人民法院为行为主体的other/procedure；应去除序号，主体为实施该行为者，并继承主干罚款、拘留及刑责后果。 |
+| `civil-procedure-law-2017-a111-p3-三-310` | corrected | prohibition / 诉讼参与人或者其他人 / 隐藏、转移、变卖、毁损已被查封、扣押的财产或者已被清点并责令其保管的财产，转移已被冻结的财产 / execution | high | 第111条第（三）项：该项是受制裁的特定行为，不是以人民法院为行为主体的other/procedure；应去除序号，主体为实施该行为者，并继承主干罚款、拘留及刑责后果。 |
+| `civil-procedure-law-2017-a111-p4-四-311` | corrected | prohibition / 诉讼参与人或者其他人 / 对司法工作人员、诉讼参加人、证人、翻译人员、鉴定人、勘验人、协助执行的人进行侮辱、诽谤、诬陷、殴打或者打击报复 / execution | high | 第111条第（四）项：该项是受制裁的特定行为，不是以人民法院为行为主体的other/procedure；应去除序号，主体为实施该行为者，并继承主干罚款、拘留及刑责后果。 |
+| `civil-procedure-law-2017-a111-p5-五-312` | corrected | prohibition / 诉讼参与人或者其他人 / 以暴力、威胁或者其他方法阻碍司法工作人员执行职务 / execution | high | 第111条第（五）项：该项是受制裁的特定行为，不是以人民法院为行为主体的other/procedure；应去除序号，主体为实施该行为者，并继承主干罚款、拘留及刑责后果。 |
+| `civil-procedure-law-2017-a111-p6-六-313` | corrected | prohibition / 负有履行生效判决、裁定义务的当事人 / 拒不履行人民法院已经发生法律效力的判决、裁定 / execution | high | 第111条第（六）项：该项是受制裁的特定行为，不是以人民法院为行为主体的other/procedure；应去除序号，主体为实施该行为者，并继承主干罚款、拘留及刑责后果。 |
 | `civil-procedure-law-2017-a111-p7-root-314` | corrected | permission / 人民法院 / 对其主要负责人或者直接责任人员予以罚款、拘留 / execution | high | 第111条第二款：罚款、拘留权限主体是人民法院，对象是单位主要负责人或直接责任人员；条件应保留单位有前款行为之一，并继承主干。 |
 | `civil-procedure-law-2017-a111-p7-root-315` | corrected | liability / 单位的主要负责人或者直接责任人员 / 依法追究刑事责任 / execution | high | 第111条第二款：刑事责任主体是单位主要负责人或直接责任人员，不是人民法院；条件应保留单位违法行为与构成犯罪，删除罚款、拘留结果。 |
 | `civil-procedure-law-2017-a112-p0-root-316` | corrected | duty / 人民法院 / 驳回其请求，并根据情节轻重予以罚款、拘留 / decision | medium | 第112条：义务主体是人民法院；原条件末尾混入主体。同句兼含驳回请求（decision）与罚款、拘留（execution），受一实例一行限制暂作复合义务，建议工程拆为两条。 |
@@ -135,10 +135,10 @@
 | `civil-procedure-law-2017-a113-p0-root-318` | corrected | duty / 人民法院 / 根据情节轻重予以罚款、拘留 / execution | high | 第113条：主体、义务模态与动作正确；条件应删除末尾“人民法院”主体残留，完整保留恶意串通及逃避履行义务两项要件。 |
 | `civil-procedure-law-2017-a113-p0-root-319` | corrected | liability / 实施恶意串通逃避履行义务行为的被执行人及他人 / 依法追究刑事责任 / execution | high | 第113条：刑事责任主体是实施恶意串通逃避履行义务的被执行人及他人，不是人民法院；应承接完整违法行为并增加“构成犯罪”。 |
 | `civil-procedure-law-2017-a114-p0-root-320` | corrected | duty / 人民法院 / 责令有协助义务的单位履行协助义务 / execution | medium | 第114条主干：“除责令其履行协助义务外”是强制前置义务，“并可以予以罚款”才是许可；原实例仅保留许可且条件为“下列”。本行先承载责令履行义务，另建议新增permission实例承载罚款。 |
-| `civil-procedure-law-2017-a114-p1-一-321` | corrected | prohibition / 有义务协助调查、执行的单位 / 拒绝或者妨碍人民法院调查取证 / investigation | high | 第114条第（1）项：该项是有协助义务单位的受制裁行为，不是人民法院的other；去序号并保留完整行为，主体改单位，阶段按调查或执行区分。 |
-| `civil-procedure-law-2017-a114-p2-二-322` | corrected | prohibition / 有义务协助调查、执行的单位 / 接到人民法院协助执行通知书后拒不协助查询、扣押、冻结、划拨、变价财产 / execution | high | 第114条第（2）项：该项是有协助义务单位的受制裁行为，不是人民法院的other；去序号并保留完整行为，主体改单位，阶段按调查或执行区分。 |
-| `civil-procedure-law-2017-a114-p3-三-323` | corrected | prohibition / 有义务协助调查、执行的单位 / 接到人民法院协助执行通知书后拒不协助扣留被执行人的收入、办理有关财产权证照转移手续、转交有关票证、证照或者其他财产 / execution | high | 第114条第（3）项：该项是有协助义务单位的受制裁行为，不是人民法院的other；去序号并保留完整行为，主体改单位，阶段按调查或执行区分。 |
-| `civil-procedure-law-2017-a114-p4-四-324` | corrected | prohibition / 有义务协助调查、执行的单位 / 其他拒绝协助执行 / execution | high | 第114条第（4）项：该项是有协助义务单位的受制裁行为，不是人民法院的other；去序号并保留完整行为，主体改单位，阶段按调查或执行区分。 |
+| `civil-procedure-law-2017-a114-p1-一-321` | corrected | prohibition / 有义务协助调查、执行的单位 / 拒绝或者妨碍人民法院调查取证 / investigation | high | 第114条第（一）项：该项是有协助义务单位的受制裁行为，不是人民法院的other；去序号并保留完整行为，主体改单位，阶段按调查或执行区分。 |
+| `civil-procedure-law-2017-a114-p2-二-322` | corrected | prohibition / 有义务协助调查、执行的单位 / 接到人民法院协助执行通知书后拒不协助查询、扣押、冻结、划拨、变价财产 / execution | high | 第114条第（二）项：该项是有协助义务单位的受制裁行为，不是人民法院的other；去序号并保留完整行为，主体改单位，阶段按调查或执行区分。 |
+| `civil-procedure-law-2017-a114-p3-三-323` | corrected | prohibition / 有义务协助调查、执行的单位 / 接到人民法院协助执行通知书后拒不协助扣留被执行人的收入、办理有关财产权证照转移手续、转交有关票证、证照或者其他财产 / execution | high | 第114条第（三）项：该项是有协助义务单位的受制裁行为，不是人民法院的other；去序号并保留完整行为，主体改单位，阶段按调查或执行区分。 |
+| `civil-procedure-law-2017-a114-p4-四-324` | corrected | prohibition / 有义务协助调查、执行的单位 / 其他拒绝协助执行 / execution | high | 第114条第（四）项：该项是有协助义务单位的受制裁行为，不是人民法院的other；去序号并保留完整行为，主体改单位，阶段按调查或执行区分。 |
 | `civil-procedure-law-2017-a114-p5-root-325` | corrected | permission / 人民法院 / 对其主要负责人或者直接责任人员予以罚款 / execution | high | 第114条第二款：罚款权限主体是人民法院，对象是单位主要负责人或直接责任人员；条件应保留“单位有前款行为之一”，并继承主干。 |
 | `civil-procedure-law-2017-a114-p5-root-326` | corrected | permission / 人民法院 / 予以拘留 / execution | medium | 第114条第二款：拘留权限以“仍不履行协助义务”为条件；原文省略了拘留对象，按同款语境通常理解为单位主要负责人或直接责任人员，建议法律/建模小组确认对象字段。 |
 | `civil-procedure-law-2017-a114-p5-root-327` | corrected | permission / 人民法院 / 向监察机关或者有关机关提出予以纪律处分的司法建议 / execution | high | 第114条第二款：司法建议权限主体是人民法院；条件应为“仍不履行协助义务”，不能仅写“对仍不履行协助义务的”而不说明适用事件。 |
@@ -159,15 +159,15 @@
 | `civil-procedure-law-2017-a118-p1-root-342` | corrected | permission / 当事人 / 按照规定向人民法院申请缓交、减交或者免交 / pre_decision | high | 第118条第二款：权限主体、动作与困难条件正确；stage应由review改为诉讼费用申请所在的起诉/受理前阶段。 |
 | `civil-procedure-law-2017-a118-p2-root-343` | corrected | power / 未标明 / 另行制定收取诉讼费用的办法 / general | medium | 第118条第三款：这是授权另行制定收费办法的规范，不是当事人的程序动作；条文未明示制定机关，actor保留“未标明”，modality改为power。 |
 | `civil-procedure-law-2017-a119-p0-root-344` | corrected | duty / 原告 / 具备起诉条件 / pre_decision | medium | 第119条：起诉条件义务主体是原告；原action仅“符合下列条件”、条件仅“下列”。四项均为起诉要件而非独立行为规范，故并入主干并扩展引文；345—348拒绝独立成例。 |
-| `civil-procedure-law-2017-a119-p1-一-345` | rejected | 拒绝独立实例；去向见证据 | high | 第119条第（1）项：“原告是与本案有直接利害关系的公民、法人和其他组织”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
-| `civil-procedure-law-2017-a119-p2-二-346` | rejected | 拒绝独立实例；去向见证据 | high | 第119条第（2）项：“有明确的被告”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
-| `civil-procedure-law-2017-a119-p3-三-347` | rejected | 拒绝独立实例；去向见证据 | high | 第119条第（3）项：“有具体的诉讼请求和事实、理由”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
-| `civil-procedure-law-2017-a119-p4-四-348` | rejected | 拒绝独立实例；去向见证据 | high | 第119条第（4）项：“属于人民法院受理民事诉讼的范围和受诉人民法院管辖”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
+| `civil-procedure-law-2017-a119-p1-一-345` | rejected | 拒绝独立实例；去向见证据 | high | 第119条第（一）项：“原告是与本案有直接利害关系的公民、法人和其他组织”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
+| `civil-procedure-law-2017-a119-p2-二-346` | rejected | 拒绝独立实例；去向见证据 | high | 第119条第（二）项：“有明确的被告”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
+| `civil-procedure-law-2017-a119-p3-三-347` | rejected | 拒绝独立实例；去向见证据 | high | 第119条第（三）项：“有具体的诉讼请求和事实、理由”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
+| `civil-procedure-law-2017-a119-p4-四-348` | rejected | 拒绝独立实例；去向见证据 | high | 第119条第（四）项：“属于人民法院受理民事诉讼的范围和受诉人民法院管辖”只是起诉要件，不是独立义务或行为；已并入344的conditions及完整引文，避免同条重复。 |
 | `civil-procedure-law-2017-a120-p0-root-349` | corrected | duty / 原告 / 向人民法院递交起诉状并按照被告人数提出副本 / pre_decision | high | 第120条第一款：递交起诉状义务主体是原告，原“未标明”错误；阶段为起诉/受理前。 |
 | `civil-procedure-law-2017-a120-p1-root-350` | corrected | permission / 原告 / 口头起诉 / pre_decision | medium | 第120条第二款：可以口头起诉的权限主体是原告；原action把人民法院记入笔录、告知对方当事人的义务混入。本行承载原告权限，法院义务建议另拆实例。 |
 | `civil-procedure-law-2017-a121-p0-root-351` | corrected | duty / 原告 / 在起诉状中记明法定事项 / pre_decision | high | 第121条主干：记明义务主体是原告，原“未标明”且条件仅“下列”；action应明确在起诉状中记明事项。 |
-| `civil-procedure-law-2017-a121-p1-一-352` | corrected | duty / 原告 / 在起诉状中记明原告的姓名、性别、年龄、民族、职业、工作单位、住所、联系方式以及法人或者其他组织的名称、住所和法定代表人或者主要负责人的姓名、职务、联系方式 / pre_decision | high | 第121条第（一）项：这是原告对起诉状内容的具体义务，不是以法人为主体的other；去序号并补“在起诉状中记明”，继承主干。 |
-| `civil-procedure-law-2017-a121-p2-二-353` | corrected | duty / 原告 / 在起诉状中记明被告的姓名、性别、工作单位、住所等信息以及法人或者其他组织的名称、住所等信息 / pre_decision | high | 第121条第（二）项：记载被告信息的义务主体是原告，不是法人；去序号并补动作，继承起诉状记载主干。 |
+| `civil-procedure-law-2017-a121-p1-一-352` | corrected | duty / 原告 / 在起诉状中记明原告的身份信息：自然人的姓名、性别、年龄、民族、职业、工作单位、住所、联系方式，或者法人、其他组织的名称、住所和法定代表人或者主要负责人的姓名、职务、联系方式 / pre_decision | high | 第121条第（一）项：这是原告对起诉状内容的具体义务，不是以法人为主体的other；去序号并补“在起诉状中记明”，继承主干。 |
+| `civil-procedure-law-2017-a121-p2-二-353` | corrected | duty / 原告 / 在起诉状中记明被告的身份信息：自然人的姓名、性别、工作单位、住所等信息，或者法人、其他组织的名称、住所等信息 / pre_decision | high | 第121条第（二）项：记载被告信息的义务主体是原告，不是法人；去序号并补动作，继承起诉状记载主干。 |
 | `civil-procedure-law-2017-a121-p3-三-354` | corrected | duty / 原告 / 在起诉状中记明诉讼请求和所根据的事实与理由 / pre_decision | high | 第121条第（三）项：该是原告诉请内容的具体记载义务，原other/法人错误；去序号并继承主干。 |
 | `civil-procedure-law-2017-a121-p4-四-355` | corrected | duty / 原告 / 在起诉状中记明证据和证据来源以及证人姓名和住所 / pre_decision | high | 第121条第（四）项：证据记载义务主体是原告；原conditions仅“下列”且主体误为法人，应去序号、补动作并继承主干。 |
 | `civil-procedure-law-2017-a122-p0-root-356` | corrected | duty / 人民法院 / 先行调解 / pre_decision | high | 第122条：先行调解是人民法院在适宜调解时的程序义务，不是当事人的other；条件与“当事人拒绝调解”例外应分离，删除条号和整句自指。 |
@@ -184,13 +184,13 @@
 | `civil-procedure-law-2017-a124-p5-五-367` | corrected | procedure / 人民法院 / 告知原告申请再审 / pre_decision | high | 第124条第（五）项：主体是人民法院，不是“法律”；动作去序号，生效力裁判后再起诉为条件，准许撤诉裁定除外应入exceptions。 |
 | `civil-procedure-law-2017-a124-p6-六-368` | rejected | 拒绝独立实例；去向见证据 | high | 第124条第（六）项：action_key“起诉的案件在”是条件残片，且与369同span；应拒绝，由369承载完整不予受理程序规范。 |
 | `civil-procedure-law-2017-a124-p6-六-369` | corrected | procedure / 人民法院 / 对在不得起诉期限内起诉的案件不予受理 / decision | high | 第124条第（六）项：这是人民法院对期限内起诉不予受理的程序规范，不是以“法律”为主体的prohibition；保留法定禁诉期与期间内起诉两项条件。 |
-| `civil-procedure-law-2017-a124-p7-七-370` | corrected | prohibition / 原告 / 对特定案件在六个月内无新情况、新理由又起诉 / pre_decision | medium | 第124条第（七）项：该条限制的是原告在特定期限内无新情况、新理由重复起诉，不是“法律”作为主体；动作保留案件类型条件，后果为不予受理。 |
+| `civil-procedure-law-2017-a124-p7-七-370` | corrected | prohibition / 原告 / 在六个月内无新情况、新理由又起诉 / pre_decision | medium | 第124条第（七）项：该条限制的是原告在特定期限内无新情况、新理由重复起诉，不是“法律”作为主体；条件保留案件类型，后果为不予受理。 |
 | `civil-procedure-law-2017-a125-p0-root-371` | corrected | duty / 人民法院 / 在立案之日起五日内将起诉状副本发送被告 / service | high | 第125条首句：发送起诉状副本是人民法院的送达义务；原action尾部多出“被告”，time_scope混入被告答辩期，阶段应为service。 |
 | `civil-procedure-law-2017-a125-p0-root-372` | corrected | duty / 被告 / 在收到之日起十五日内提出答辩状 / pre_decision | high | 第125条首句：答辩义务主体是被告，不是人民法院；time_scope只保留收到之日起十五日，并继承起诉状副本送达语境。 |
 | `civil-procedure-law-2017-a125-p0-root-373` | corrected | duty / 被告 / 在答辩状中记明被告的姓名、性别、年龄、民族、职业、工作单位、住所、联系方式 / pre_decision | high | 第125条第二句：答辩状记载义务主体是被告；原actor=人民法院错误，动作应明确在答辩状中记明。 |
 | `civil-procedure-law-2017-a125-p0-root-374` | corrected | duty / 被告 / 在答辩状中记明法人或者其他组织的名称、住所和法定代表人或者主要负责人的姓名、职务、联系方式 / pre_decision | high | 第125条第二句：这是被告答辩状内容义务的延续，不是以法人为主体的other；主体为被告，条件明确法人或其他组织被告。 |
 | `civil-procedure-law-2017-a125-p0-root-375` | corrected | duty / 人民法院 / 在收到答辩状之日起五日内将答辩状副本发送原告 / service | high | 第125条第三句：发送答辩状副本是人民法院送达义务；原错误继承法人信息条件，应清空conditions并保留完整时间范围。 |
-| `civil-procedure-law-2017-a125-p1-root-376` | corrected | procedure / 人民法院 / 被告不提出答辩状的不影响审理 / investigation | high | 第125条第二款：这是被告不答辩不影响法院审理的程序效果，不是other；条件只保留不提出答辩状，动作保留完整效果。 |
+| `civil-procedure-law-2017-a125-p1-root-376` | corrected | procedure / 人民法院 / 不影响审理 / investigation | high | 第125条第二款：这是被告不答辩不影响法院审理的程序效果，不是other；条件只保留不提出答辩状，完整效果放入consequence。 |
 | `civil-procedure-law-2017-a126-p0-root-377` | confirmed_correct | 维持原实例 | high | 第126条：人民法院对决定受理案件负有告知诉讼权利义务的义务，条件、动作、pre_decision阶段与quote均正确。 |
 | `civil-procedure-law-2017-a127-p0-root-378` | corrected | duty / 当事人 / 在提交答辩状期间提出管辖权异议 / pre_decision | high | 第127条首句：提出管辖异议的义务主体是当事人，不是人民法院；time_scope应明确提交答辩状期间，阶段为受理后准备阶段。 |
 | `civil-procedure-law-2017-a127-p0-root-379` | corrected | duty / 人民法院 / 审查当事人提出的管辖权异议 / review | high | 第127条第二款：审查义务主体是人民法院；原action仅“审查”缺对象，阶段应为异议审查。 |
@@ -211,7 +211,7 @@
 | `civil-procedure-law-2017-a133-p0-root-394` | corrected | procedure / 人民法院 / 分别情形处理受理的案件 / pre_decision | high | 第133条主干：这是人民法院对受理案件分别处理的程序规范，不是other；去条号并明确受理案件语境。 |
 | `civil-procedure-law-2017-a133-p1-一-395` | corrected | permission / 人民法院 / 转入督促程序 / pre_decision | high | 第133条第（一）项：转入督促程序权限主体是人民法院，不是当事人；条件保留无争议与符合督促程序条件，继承主干。 |
 | `civil-procedure-law-2017-a133-p2-二-396` | corrected | duty / 人民法院 / 采取调解方式及时解决纠纷 / pre_decision | high | 第133条第（二）项：“可以调解”是条件，不是权限谓语；主句要求人民法院采取调解方式解决纠纷，故为duty而非permission，主体也不是当事人。 |
-| `civil-procedure-law-2017-a133-p3-三-397` | corrected | procedure / 人民法院 / 确定适用简易程序或者普通程序 / pre_decision | high | 第133条第（三）项：程序确定主体是人民法院，不是当事人；去序号并保留根据案件情况条件。 |
+| `civil-procedure-law-2017-a133-p3-三-397` | corrected | procedure / 人民法院 / 根据案件情况确定适用简易程序或者普通程序 / pre_decision | high | 第133条第（三）项：程序确定主体是人民法院，不是当事人；去序号，将“根据案件情况”并入动作而非伪条件。 |
 | `civil-procedure-law-2017-a133-p4-四-398` | corrected | procedure / 人民法院 / 通过要求当事人交换证据等方式明确争议焦点 / pre_decision | high | 第133条第（四）项：明确争议焦点是人民法院的审前程序，不是当事人的other；去序号并保留需要开庭审理条件。 |
 | `civil-procedure-law-2017-a134-p0-root-399` | corrected | duty / 人民法院 / 公开进行 / review | high | 第134条第一款：公开审理义务主体是人民法院；原conditions混入但书，exceptions仅截取“法律另有规定的以外，应当公开进行”。应拆分三项例外，阶段归入开庭审理。 |
 
