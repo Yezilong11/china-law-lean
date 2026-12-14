@@ -4,7 +4,7 @@
 
 把多智能体候选复核结果固化为可复现、可仲裁、可用于回归测试的数据集。
 
-当前完整规模：3,161 个候选、2,194 个负例、967 个正例或外部复核例。
+当前完整规模：3,161 个候选、2,204 个负例、957 个正例或外部复核例。已应用 `external-policy-1.0.0` 的 35 条仲裁建议。
 
 ## 文件
 
@@ -12,6 +12,7 @@
 - `data/semantic/gold/regression_negatives.jsonl`：`model_artifact` 与 `not_issue` 负例。
 - `data/semantic/gold/regression_positives.jsonl`：`confirmed_issue`、`ambiguity` 与 `external_law_dependency` 正例或待外部复核例。
 - `data/semantic/gold/summary.json`：覆盖与分布统计。
+- `data/semantic/gold/adjudication-log.json`：35 条外部政策仲裁记录。
 
 ## 裁决状态
 

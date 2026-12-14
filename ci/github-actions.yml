@@ -31,6 +31,8 @@ jobs:
         run: python tools/aggregate_orca_reviews.py
       - name: Build gold dataset
         run: python tools/build_gold_dataset.py
+      - name: Apply external policy adjudications
+        run: python tools/apply_external_policy_relabels.py
       - name: Verify gold dataset
         run: python -m cnlaw.cli gold-verify
       - name: Build HTML semantic report

@@ -1,0 +1,124 @@
+{
+  "source": "reviews/legal-experts/major-defects.json",
+  "inventory": "data/semantic/inventory_v2.json",
+  "schema_version": 3,
+  "summary": {
+    "total": 16,
+    "passed": 16,
+    "failed": []
+  },
+  "assertions": [
+    {
+      "id": "A01",
+      "dimension": "主体/动作",
+      "assertion": "第111条第一款抽出主动审查和专项审查两个权限实例，主体含全国人民代表大会专门委员会和常务委员会工作机构。",
+      "passed": true,
+      "detail": "permissions=2 actor=全国人民代表大会专门委员会、常务委员会工作机构"
+    },
+    {
+      "id": "A02",
+      "dimension": "主体",
+      "assertion": "第111条第二款两个实例主体均为国务院备案审查工作机构，不得为政府、地方性法规或泛称机构。",
+      "passed": true,
+      "detail": "p1_actors=['国务院备案审查工作机构']"
+    },
+    {
+      "id": "A03",
+      "dimension": "动作",
+      "assertion": "第111条action_key不得为根据、并、对等残片，也不得以并结尾。",
+      "passed": true,
+      "detail": "bad_actions=[]"
+    },
+    {
+      "id": "A04",
+      "dimension": "动作/条件",
+      "assertion": "第111条专项审查模态为permission且条件含根据需要，不得因需要判为duty。",
+      "passed": true,
+      "detail": "special=[('permission', '报送备案 根据需要'), ('permission', '报送备案 根据需要')]"
+    },
+    {
+      "id": "A05",
+      "dimension": "阶段",
+      "assertion": "第111条所有实例标识备案审查阶段，不得为general、execution或立法审议阶段。",
+      "passed": true,
+      "detail": "stages=['record_review']"
+    },
+    {
+      "id": "A06",
+      "dimension": "对象",
+      "assertion": "第111条第一款审查对象含行政法规，第二款审查对象不含行政法规。",
+      "passed": true,
+      "detail": "p0_active=True p1_active=True"
+    },
+    {
+      "id": "A07",
+      "dimension": "主体",
+      "assertion": "劳动合同法第80、81、84、89条民事赔偿责任主体为用人单位，不得为劳动者。",
+      "passed": true,
+      "detail": "80:['用人单位']; 81:['用人单位']; 84:['用人单位']; 89:['用人单位']"
+    },
+    {
+      "id": "A08",
+      "dimension": "主体/条件",
+      "assertion": "第88条赔偿责任主体为用人单位，条件保留各项违法用工行为，不得仅有给劳动者造成损害的。",
+      "passed": true,
+      "detail": "actor=用人单位 cond=用人单位有下列情形之一的，依法给予行政处罚 构成犯罪的，依法追究刑事责任 给劳动者造成损害的 （一）以暴力、威胁或者非法限制人身自由的手段强迫劳动的 （二）违章"
+    },
+    {
+      "id": "A09",
+      "dimension": "主体/条件",
+      "assertion": "第90条赔偿责任主体为劳动者，条件含违法解除、违反保密义务或违反竞业限制。",
+      "passed": true,
+      "detail": "actor=劳动者 cond=劳动者违反本法规定解除劳动合同 或者违反劳动合同中约定的保密义务或者竞业限制 给用人单位造成损失的 劳动者违反本法规定解除劳动合同，或者违反劳动合同中约定的保密"
+    },
+    {
+      "id": "A10",
+      "dimension": "主体/条件",
+      "assertion": "第86条赔偿责任主体为有过错的一方，条件含劳动合同被确认无效且给对方造成损害。",
+      "passed": true,
+      "detail": "actor=有过错的一方 cond=劳动合同依照本法第二十六条规定被确认无效 给对方造成损害的 劳动合同依照本法第二十六条规定被确认无效，给对方造成损害的，有过错的一方"
+    },
+    {
+      "id": "A11",
+      "dimension": "主体/动作",
+      "assertion": "第95条赔偿责任主体含劳动行政部门和其他有关主管部门及其工作人员，行政处分与刑事责任另例，不得标为用人单位。",
+      "passed": true,
+      "detail": "actor=劳动行政部门和其他有关主管部门及其工作人员"
+    },
+    {
+      "id": "A12",
+      "dimension": "主体/条件",
+      "assertion": "第93条支付报酬、经济补偿、赔偿金主体为该单位或者其出资人，不得为劳动者。",
+      "passed": true,
+      "detail": "actors=['该单位或者其出资人']"
+    },
+    {
+      "id": "A13",
+      "dimension": "模板键",
+      "assertion": "九处承担赔偿责任不得共用同一模板键；第80与89条触发行为不同也必须分键。",
+      "passed": true,
+      "detail": "count=9 unique=9"
+    },
+    {
+      "id": "A14",
+      "dimension": "模板键",
+      "assertion": "承担赔偿责任进入consequence或责任类型字段，不能作为不含主体、触发行为和阶段的唯一规则身份。",
+      "passed": true,
+      "detail": "sample=tpl:labor-contract-law-2012:liability:用人单位:general:positive:"
+    },
+    {
+      "id": "A15",
+      "dimension": "动作/阶段",
+      "assertion": "同一条文的行政责令改正与民事赔偿分别成例，不得相互继承为同一模态。",
+      "passed": true,
+      "detail": "80:admin=['procedure'] liab=['liability']; 81:admin=['procedure'] liab=['liability']; 84:admin=['penalty', 'procedure'] liab=['liability']; 89:admin=['procedure'] liab=['liability']"
+    },
+    {
+      "id": "A16",
+      "dimension": "模板键",
+      "assertion": "第111条两款主体不同其实例模板键不得相同，同款主动审查与专项审查模板键也不得相同。",
+      "passed": true,
+      "detail": "p0=2 p1=2 total=4"
+    }
+  ]
+}

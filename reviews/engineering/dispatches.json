@@ -1,0 +1,12 @@
+{
+  "run_id": "run_4af7243c9360",
+  "agent": "opencode",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "coordinator_terminal": "term_835b6b07-11cc-45a8-9c6a-373a49d77353",
+  "dispatches": [
+    {"task": "external-policy-impl", "dispatch_id": "ctx_2bf07a7cce86", "task_id": "task_76d34dacbcbe", "state": "in_progress"},
+    {"task": "major-defects-impl", "dispatch_id": "ctx_8e192e944ed1", "task_id": "task_4ae2835a97fb", "state": "in_progress"},
+    {"task": "positive-regression", "dispatch_id": "ctx_fbca92368371", "task_id": "task_764d552f25d9", "state": "in_progress"},
+    {"task": "skipped-fragments-impl", "dispatch_id": "ctx_7fadab008170", "task_id": "task_5c775a78213f", "state": "in_progress"}
+  ]
+}

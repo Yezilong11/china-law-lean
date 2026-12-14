@@ -1,0 +1,215 @@
+{
+  "policy": "external-policy-1.0.0",
+  "applied": [
+    {
+      "review_key": "external-01:EXT-0012",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "generic_application"
+    },
+    {
+      "review_key": "external-01:EXT-0013",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "generic_application"
+    },
+    {
+      "review_key": "external-01:EXT-0143",
+      "from": "external_law_dependency",
+      "to": "not_issue",
+      "category": "generic_mention"
+    },
+    {
+      "review_key": "external-01:EXT-0144",
+      "from": "external_law_dependency",
+      "to": "not_issue",
+      "category": "generic_mention"
+    },
+    {
+      "review_key": "external-01:EXT-0175",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "generic_application"
+    },
+    {
+      "review_key": "external-02:EXT-0129",
+      "from": "external_law_dependency",
+      "to": "not_issue",
+      "category": "generic_mention"
+    },
+    {
+      "review_key": "external-02:EXT-0172",
+      "from": "external_law_dependency",
+      "to": "not_issue",
+      "category": "generic_mention"
+    },
+    {
+      "review_key": "external-02:EXT-0130",
+      "from": "external_law_dependency",
+      "to": "not_issue",
+      "category": "generic_mention"
+    },
+    {
+      "review_key": "external-02:EXT-0173",
+      "from": "external_law_dependency",
+      "to": "not_issue",
+      "category": "generic_mention"
+    },
+    {
+      "review_key": "external-02:EXT-0138",
+      "from": "external_law_dependency",
+      "to": "not_issue",
+      "category": "generic_mention"
+    },
+    {
+      "review_key": "external-02:EXT-0183",
+      "from": "external_law_dependency",
+      "to": "not_issue",
+      "category": "generic_mention"
+    },
+    {
+      "review_key": "external-05:EXT-0184",
+      "from": "model_artifact",
+      "to": "external_law_dependency",
+      "category": "generic_application"
+    },
+    {
+      "review_key": "external-05:EXT-0185",
+      "from": "model_artifact",
+      "to": "not_issue",
+      "category": "generic_mention"
+    },
+    {
+      "review_key": "external-10:EXT-0137",
+      "from": "model_artifact",
+      "to": "external_law_dependency",
+      "category": "reservation"
+    },
+    {
+      "review_key": "external-11:EXT-0008",
+      "from": "not_issue",
+      "to": "external_law_dependency",
+      "category": "reservation"
+    },
+    {
+      "review_key": "external-11:EXT-0014",
+      "from": "external_law_dependency",
+      "to": "not_issue",
+      "category": "legislative_basis"
+    },
+    {
+      "review_key": "external-11:EXT-0016",
+      "from": "external_law_dependency",
+      "to": "not_issue",
+      "category": "legislative_basis"
+    },
+    {
+      "review_key": "external-11:EXT-0021",
+      "from": "external_law_dependency",
+      "to": "not_issue",
+      "category": "legislative_basis"
+    },
+    {
+      "review_key": "external-11:EXT-0027",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "normative_list"
+    },
+    {
+      "review_key": "external-11:EXT-0089",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "authority"
+    },
+    {
+      "review_key": "external-11:EXT-0114",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "authority"
+    },
+    {
+      "review_key": "external-11:EXT-0001",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "normative_list"
+    },
+    {
+      "review_key": "external-11:EXT-0002",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "normative_list"
+    },
+    {
+      "review_key": "external-11:EXT-0030",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "treaty"
+    },
+    {
+      "review_key": "external-04:EXT-0045",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "reservation"
+    },
+    {
+      "review_key": "external-01:EXT-0152",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "reservation"
+    },
+    {
+      "review_key": "external-01:EXT-0174",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "reservation"
+    },
+    {
+      "review_key": "external-01:EXT-0179",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "reservation"
+    },
+    {
+      "review_key": "external-03:EXT-0125",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "generic_application"
+    },
+    {
+      "review_key": "external-03:EXT-0183",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "generic_application"
+    },
+    {
+      "review_key": "external-01:EXT-0015",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "reservation"
+    },
+    {
+      "review_key": "external-05:EXT-0001",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "generic_application"
+    },
+    {
+      "review_key": "external-05:EXT-0002",
+      "from": "external_law_dependency",
+      "to": "external_law_dependency",
+      "category": "generic_application"
+    },
+    {
+      "review_key": "external-01:EXT-0049",
+      "from": "ambiguity",
+      "to": "model_artifact",
+      "category": "model_artifact"
+    },
+    {
+      "review_key": "external-01:EXT-0072",
+      "from": "ambiguity",
+      "to": "model_artifact",
+      "category": "model_artifact"
+    }
+  ]
+}

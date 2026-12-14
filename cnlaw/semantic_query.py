@@ -24,6 +24,7 @@ def query(document: str | None = None, article: int | None = None, suffix: str |
     matches = []
     definitions = []
     skipped = []
+    evidence = []
     for doc in inventory["documents"]:
         if document and doc["document"] != document:
             continue
@@ -53,6 +54,12 @@ def query(document: str | None = None, article: int | None = None, suffix: str |
             if suffix is not None and fragment["suffix"] != suffix:
                 continue
             skipped.append(fragment)
+        for item in doc.get("evidence", []):
+            if article is not None and item["article"] != article:
+                continue
+            if suffix is not None and item["suffix"] != suffix:
+                continue
+            evidence.append(item)
     return {
         "schema_version": inventory["schema_version"],
         "query": {"document": document, "article": article, "suffix": suffix,
@@ -61,6 +68,7 @@ def query(document: str | None = None, article: int | None = None, suffix: str |
         "norms": matches,
         "definitions": definitions,
         "skipped_fragments": skipped,
+        "evidence_fragments": evidence,
     }
 
 
@@ -86,6 +94,9 @@ def format_text(result: dict) -> str:
     if result["skipped_fragments"]:
         lines.append("## 已隔离碎片")
         lines.extend(json.dumps(d, ensure_ascii=False, indent=2) for d in result["skipped_fragments"])
+    if result.get("evidence_fragments"):
+        lines.append("## 证据成员")
+        lines.extend(json.dumps(d, ensure_ascii=False, indent=2) for d in result["evidence_fragments"])
     return "\n".join(lines)
 
 

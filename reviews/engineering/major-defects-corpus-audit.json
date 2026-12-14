@@ -1,0 +1,132 @@
+{
+  "term_article_hits": {
+    "备案审查": 2,
+    "报送备案": 10,
+    "主动审查": 2,
+    "专项审查": 1,
+    "可以根据": 78,
+    "并可以": 47
+  },
+  "real_fragment_actions": 0,
+  "need_only_duty": 0,
+  "review_capable_norms": 7,
+  "review_not_record_review": [],
+  "object_as_subject_norms": 23,
+  "object_as_subject_detail": [
+    [
+      "administrative",
+      11,
+      "行政法规"
+    ],
+    [
+      "administrative",
+      12,
+      "地方性法规"
+    ],
+    [
+      "civil",
+      300,
+      "法律"
+    ],
+    [
+      "constitution",
+      99,
+      "法律"
+    ],
+    [
+      "constitution",
+      100,
+      "行政法规"
+    ],
+    [
+      "external",
+      17,
+      "法律"
+    ],
+    [
+      "external",
+      64,
+      "法律"
+    ],
+    [
+      "legislation",
+      68,
+      "行政法规"
+    ],
+    [
+      "legislation",
+      72,
+      "地方性法规"
+    ],
+    [
+      "legislation",
+      75,
+      "行政法规"
+    ],
+    [
+      "legislation",
+      81,
+      "地方性法规"
+    ],
+    [
+      "legislation",
+      98,
+      "地方性法规"
+    ],
+    [
+      "legislation",
+      98,
+      "地方政府规章"
+    ],
+    [
+      "legislation",
+      98,
+      "行政法规"
+    ],
+    [
+      "legislation",
+      98,
+      "行政法规、地方性法规"
+    ],
+    [
+      "legislation",
+      99,
+      "法律"
+    ],
+    [
+      "legislation",
+      104,
+      "法律"
+    ],
+    [
+      "legislation",
+      109,
+      "地方性法规"
+    ],
+    [
+      "legislation",
+      109,
+      "地方政府规章"
+    ],
+    [
+      "legislation",
+      109,
+      "行政法规"
+    ],
+    [
+      "legislation",
+      109,
+      "行政法规、地方性法规"
+    ],
+    [
+      "legislation",
+      110,
+      "法律"
+    ],
+    [
+      "legislation",
+      119,
+      "法律"
+    ]
+  ]
+}

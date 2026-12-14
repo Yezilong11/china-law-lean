@@ -110,6 +110,7 @@ class NormInstance:
     inherited_from: list[str] = field(default_factory=list)
     source: str = "heuristic_v2"
     review_status: str = "pending"
+    table: dict[str, Any] = field(default_factory=dict)
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -128,6 +129,7 @@ class NormInstance:
             "inherited_from": self.inherited_from,
             "source": self.source,
             "review_status": self.review_status,
+            "table": self.table,
         }
 
 

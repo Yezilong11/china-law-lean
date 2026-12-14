@@ -44,8 +44,9 @@ class SemanticV3ExtractionTests(unittest.TestCase):
     def test_appendix_fragments_are_skipped(self) -> None:
         text = "第一条　行政机关应当依法履行职责。\n附件一　某表\n税目　税率\n甲　10%"
         result = extract_document(sample_document(text))
-        self.assertEqual(len(result["norms"]), 1)
-        self.assertGreaterEqual(len(result["skipped_fragments"]), 2)
+        self.assertEqual(len(result["norms"]), 2)
+        self.assertGreaterEqual(len(result["skipped_fragments"]), 1)
+        self.assertTrue(any(norm.get("table") for norm in result["norms"]))
 
     def test_definition_term_after_所称(self) -> None:
         self.assertEqual(definition_term("前款所称生产，是指制造消耗臭氧层物质的活动"), "生产")
@@ -72,7 +73,8 @@ class SemanticV3AuditTests(unittest.TestCase):
         self.assertEqual(report["data_consistency"]["count"], 0)
         self.assertEqual(report["heuristic_review"]["count"], 0)
         self.assertEqual(report["negative_regression"]["passed"], 40)
-        self.assertEqual(report["scope"]["skipped_fragments"], 1009)
+        self.assertEqual(report["scope"]["skipped_fragments"], 108)
+        self.assertEqual(report["scope"]["evidence_fragments"], 76)
 
 
 if __name__ == "__main__":

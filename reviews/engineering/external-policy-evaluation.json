@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "policy_version": "external-policy-1.0.0",
+  "adjudication_policy": "external-policy-1.0.0",
+  "harness": "classify_reference over each candidate evidence span; expected=verdict==external_law_dependency",
+  "gold_candidates": 2122,
+  "historical_baseline": {
+    "confusion": {
+      "tp": 809,
+      "tn": 966,
+      "fp": 191,
+      "fn": 156
+    },
+    "precision": 0.809,
+    "recall": 0.8383419689119171,
+    "accuracy": 0.8364750235626767,
+    "note": "Gold labels contain cross-slice policy inconsistency for generic legal mentions; metrics are a conservative reference, not ground truth legal accuracy."
+  },
+  "old_labels": {
+    "description": "Pre-existing gold verdicts, scored with the new policy classifier.",
+    "tp": 700,
+    "tn": 1028,
+    "fp": 137,
+    "fn": 257,
+    "precision": 0.83632,
+    "recall": 0.731452,
+    "accuracy": 0.814326,
+    "f1": 0.780379,
+    "total": 2122,
+    "named_dependency_recall": 0.734835,
+    "named_dependency_total": 577,
+    "generic_precision": 0.773987,
+    "generic_predicted": 469,
+    "basis_mention_false_negatives": {
+      "mention": 47,
+      "basis": 25
+    },
+    "corpus_presence_distribution": {
+      "unknown": 592,
+      "not_applicable": 1285,
+      "in_corpus": 86,
+      "out_of_corpus": 159
+    }
+  },
+  "new_policy_labels": {
+    "description": "Gold verdicts with expert relabel suggestions applied in memory, scored with the new policy classifier.",
+    "relabels_applied": 35,
+    "tp": 700,
+    "tn": 1028,
+    "fp": 137,
+    "fn": 257,
+    "precision": 0.83632,
+    "recall": 0.731452,
+    "accuracy": 0.814326,
+    "f1": 0.780379,
+    "total": 2122,
+    "named_dependency_recall": 0.734835,
+    "named_dependency_total": 577,
+    "generic_precision": 0.773987,
+    "generic_predicted": 469,
+    "basis_mention_false_negatives": {
+      "mention": 47,
+      "basis": 25
+    },
+    "corpus_presence_distribution": {
+      "unknown": 592,
+      "not_applicable": 1285,
+      "in_corpus": 86,
+      "out_of_corpus": 159
+    }
+  },
+  "relabel_detail": [
+    {
+      "review_key": "external-01:EXT-0012",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "generic_application",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-01:EXT-0013",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "generic_application",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-01:EXT-0015",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "reservation",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-01:EXT-0049",
+      "gold_verdict": "model_artifact",
+      "policy_label": "model_artifact",
+      "predicted_category": "certificate_form",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-01:EXT-0072",
+      "gold_verdict": "model_artifact",
+      "policy_label": "model_artifact",
+      "predicted_category": "certificate_form",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-01:EXT-0143",
+      "gold_verdict": "not_issue",
+      "policy_label": "not_issue",
+      "predicted_category": "generic_mention",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-01:EXT-0144",
+      "gold_verdict": "not_issue",
+      "policy_label": "not_issue",
+      "predicted_category": "generic_mention",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-01:EXT-0152",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "reservation",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-01:EXT-0174",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "reservation",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-01:EXT-0175",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "generic_application",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-01:EXT-0179",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "reservation",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-02:EXT-0129",
+      "gold_verdict": "not_issue",
+      "policy_label": "not_issue",
+      "predicted_category": "generic_mention",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-02:EXT-0130",
+      "gold_verdict": "not_issue",
+      "policy_label": "not_issue",
+      "predicted_category": "generic_mention",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-02:EXT-0138",
+      "gold_verdict": "not_issue",
+      "policy_label": "not_issue",
+      "predicted_category": "generic_mention",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-02:EXT-0172",
+      "gold_verdict": "not_issue",
+      "policy_label": "not_issue",
+      "predicted_category": "generic_mention",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-02:EXT-0173",
+      "gold_verdict": "not_issue",
+      "policy_label": "not_issue",
+      "predicted_category": "generic_mention",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-02:EXT-0183",
+      "gold_verdict": "not_issue",
+      "policy_label": "not_issue",
+      "predicted_category": "generic_mention",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-03:EXT-0125",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "reservation",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-03:EXT-0183",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "reservation",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-04:EXT-0045",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "reservation",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-05:EXT-0001",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "generic_application",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-05:EXT-0002",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "generic_application",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-05:EXT-0184",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "generic_application",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-05:EXT-0185",
+      "gold_verdict": "not_issue",
+      "policy_label": "not_issue",
+      "predicted_category": "generic_mention",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-10:EXT-0137",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "reservation",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-11:EXT-0001",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "normative_list",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-11:EXT-0002",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "normative_list",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-11:EXT-0008",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "reservation",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-11:EXT-0014",
+      "gold_verdict": "not_issue",
+      "policy_label": "not_issue",
+      "predicted_category": "legislative_basis",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-11:EXT-0016",
+      "gold_verdict": "not_issue",
+      "policy_label": "not_issue",
+      "predicted_category": "legislative_basis",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-11:EXT-0021",
+      "gold_verdict": "not_issue",
+      "policy_label": "not_issue",
+      "predicted_category": "legislative_basis",
+      "predicted_is_external": false
+    },
+    {
+      "review_key": "external-11:EXT-0027",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "normative_list",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-11:EXT-0030",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "treaty",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-11:EXT-0089",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "authority",
+      "predicted_is_external": true
+    },
+    {
+      "review_key": "external-11:EXT-0114",
+      "gold_verdict": "external_law_dependency",
+      "policy_label": "external_law_dependency",
+      "predicted_category": "authority",
+      "predicted_is_external": true
+    }
+  ],
+  "gold_labels_modified": false
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "detector_module": "cnlaw/semantic_detectors.py",
+  "core_auditor_touched": false,
+  "positive_suite": {
+    "total": 36,
+    "by_family": {
+      "amount_bound_inversion": 4,
+      "dangling_internal_reference": 4,
+      "definition_conflict": 4,
+      "definition_cycle": 3,
+      "duplicate_norm": 4,
+      "duty_prohibition_conflict": 4,
+      "external_dependency": 5,
+      "permission_prohibition_conflict": 4,
+      "time_bound_inversion": 4
+    },
+    "detected_by_family": {
+      "amount_bound_inversion": 4,
+      "dangling_internal_reference": 4,
+      "definition_conflict": 4,
+      "definition_cycle": 3,
+      "duplicate_norm": 4,
+      "duty_prohibition_conflict": 4,
+      "external_dependency": 5,
+      "permission_prohibition_conflict": 4,
+      "time_bound_inversion": 4
+    },
+    "detected": 36,
+    "missed": [],
+    "recall": 1.0
+  },
+  "defect_detector_confusion": {
+    "positives": 36,
+    "negatives": 2204,
+    "tp": 36,
+    "fn": 0,
+    "tn": 2204,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "accuracy": 1.0,
+    "note": "缺陷检测栈（冲突/重复/定义冲突/定义循环/金额/期限/悬空引用）对 36 个合成真阳性与当前全部 2204 个已裁决负例的混淆矩阵（负例集随外部政策集成增长）。"
+  },
+  "negative_regression": {
+    "total": 2204,
+    "by_rule": {
+      "applicable_modal_conflict": 18,
+      "definition_conflict": 1,
+      "external_reference": 1165,
+      "repeated_norm_template": 1020
+    },
+    "defect_reproduced": 0,
+    "defect_reproduced_ids": [],
+    "passed": true
+  },
+  "external_advisory": {
+    "status": "post_external_policy_integration",
+    "policy": "external-policy-1.0.0",
+    "relabels_applied": 35,
+    "labelled_positives": 957,
+    "labelled_negatives": 1165,
+    "tp": 130,
+    "fn": 827,
+    "fp": 39,
+    "tn": 1126,
+    "precision": 0.7692,
+    "recall": 0.1358,
+    "reproduced_in_regression": 39,
+    "note": "external_reference 属 advisory 复核候选，而非缺陷判定。协调者已应用 external-policy-1.0.0 的 35 条改判，本组指标基于更新后的黄金集（negative_regression_cases=2204、positive_cases=957）复跑。"
+  },
+  "corpus_audit": {
+    "norms": 26320,
+    "definitions": 196,
+    "modal_conflicts": 0,
+    "duplicate_norms": 0,
+    "definition_conflicts": 0,
+    "definition_cycles": 0,
+    "amount_bound_inversions": 0,
+    "time_bound_inversions": 0,
+    "dangling_internal_references": 0,
+    "defect_findings_total": 0,
+    "external_candidates": 1064
+  }
+}

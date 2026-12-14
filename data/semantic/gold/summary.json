@@ -4,16 +4,17 @@
   "reviewed": 3161,
   "missing": 0,
   "by_verdict": {
-    "ambiguity": 2,
-    "external_law_dependency": 965,
-    "model_artifact": 1534,
-    "not_issue": 660
+    "external_law_dependency": 957,
+    "model_artifact": 1533,
+    "not_issue": 671
   },
   "by_adjudication_status": {
-    "accepted": 2192,
-    "needs_external_review": 967,
+    "accepted": 2202,
+    "needs_external_review": 957,
     "needs_human_review": 2
   },
-  "negative_regression_cases": 2194,
-  "positive_cases": 967
+  "negative_regression_cases": 2204,
+  "positive_cases": 957,
+  "adjudication_policy": "external-policy-1.0.0",
+  "relabels_applied": 35
 }

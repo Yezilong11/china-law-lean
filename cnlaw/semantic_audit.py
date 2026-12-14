@@ -233,6 +233,7 @@ def audit() -> dict:
             continue
         article_map = {(a.number, a.suffix): a for a in source.articles}
         stats["skipped_fragments"] += len(doc_inv.get("skipped_fragments", []))
+        stats["evidence_fragments"] += len(doc_inv.get("evidence", []))
         for article in source.articles:
             stats["articles"] += 1
             covered.add((source.id, article.number, article.suffix))
@@ -244,8 +245,6 @@ def audit() -> dict:
                 data_findings.append(finding("data_consistency", "unknown_article", "error", doc_id, span["article"], f"unknown article {span['article']}{span['suffix']}"))
                 continue
             quote = span["quote"]
-            if span.get("region", "main") != "main":
-                continue
             if article.text[span["start"]:span["end"]] != quote:
                 data_findings.append(finding("data_consistency", "span_mismatch", "error", doc_id, span["article"], f"span does not match article text: {span['start']}-{span['end']}"))
             if hashlib.sha256(quote.encode("utf-8")).hexdigest() != norm["quote_sha256"]:
@@ -260,8 +259,29 @@ def audit() -> dict:
             template_instances[norm["template"]["id"]].append(norm)
             reference = classify_reference(quote)
             if reference.is_external:
-                evidence = f"{reference.category}: {reference.reason}; sources={list(reference.sources)}; {quote[:160]}"
-                external_findings.append(finding("external_law_dependency", "external_reference", "review", doc_id, span["article"], norm["id"], evidence))
+                evidence = (
+                    f"{reference.category}: {reference.reason}; "
+                    f"function={reference.dependency_function}; "
+                    f"source_kind={reference.source_kind}; "
+                    f"corpus_presence={reference.corpus_presence}; "
+                    f"target_status={reference.target_status}; "
+                    f"all_categories={list(reference.all_categories)}; "
+                    f"sources={list(reference.sources)}; {quote[:160]}"
+                )
+                item = finding("external_law_dependency", "external_reference", "review", doc_id, span["article"], norm["id"], evidence)
+                item.update({
+                    "category": reference.category,
+                    "dependency_function": reference.dependency_function,
+                    "source_kind": reference.source_kind,
+                    "corpus_presence": reference.corpus_presence,
+                    "target_status": reference.target_status,
+                    "all_categories": list(reference.all_categories),
+                    "sources": list(reference.sources),
+                    "reason": reference.reason,
+                })
+                if reference.exception_scope is not None:
+                    item["exception_scope"] = reference.exception_scope
+                external_findings.append(item)
 
         for definition in doc_inv["definitions"]:
             all_definitions.append(definition)
@@ -279,6 +299,8 @@ def audit() -> dict:
 
     for template_id, norms in template_instances.items():
         if len(norms) < 2:
+            continue
+        if any(norm.get("table") for norm in norms):
             continue
         spans = {(n["span"]["document"], n["span"]["article"], n["span"]["suffix"], n["span"]["paragraph"], n["span"]["item"], n["span"]["start"], n["span"]["end"]) for n in norms}
         articles = {(n["span"]["article"], n["span"]["suffix"]) for n in norms}
@@ -363,6 +385,7 @@ def audit() -> dict:
             "norms": stats["norms"],
             "definitions": len(all_definitions),
             "skipped_fragments": stats["skipped_fragments"],
+            "evidence_fragments": stats["evidence_fragments"],
         },
         "data_consistency": {
             "count": len(data_findings),

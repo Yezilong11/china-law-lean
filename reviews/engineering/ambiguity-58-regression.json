@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "adjudication_policy": "external-policy-1.0.0",
+  "issue": {
+    "review_keys": [
+      "external-01:EXT-0049",
+      "external-01:EXT-0072"
+    ],
+    "law": "中华人民共和国行政许可法",
+    "article": 58
+  },
+  "adjudication": {
+    "verdict": "model_artifact",
+    "severity": "minor",
+    "confidence": "high",
+    "reason": "语言形式存在例外射程疑问，但实体法解释排除覆盖；第二款为独立、无例外的禁止，外部依赖仅存在于第一款。"
+  },
+  "exception_scope": {
+    "exception_id": "a58-p1-external-law-or-admin-regulation",
+    "source_paragraph": "58.1",
+    "source_span": "但是，法律、行政法规另有规定的，依照其规定",
+    "kind": "external_exception",
+    "external_source_types": [
+      "法律",
+      "行政法规"
+    ],
+    "targets": [
+      "implementation_of_administrative_licensing",
+      "supervision_and_inspection_of_licensed_matters"
+    ],
+    "target_fee_type": "implementation_and_inspection_fees",
+    "applies_to_paragraphs": [
+      "58.1"
+    ],
+    "does_not_apply_to_paragraphs": [
+      "58.2",
+      "58.3"
+    ],
+    "inheritance": "paragraph_local_only",
+    "confidence": "high"
+  },
+  "versions": [
+    {
+      "document": "administrative-licensing-law-2003",
+      "paragraph_count": 3,
+      "first_paragraph_exception_present": true,
+      "first_paragraph_external": true,
+      "second_paragraph_external": false,
+      "second_paragraph_inherits_exception": false,
+      "third_paragraph_external": false,
+      "second_paragraph_quotes": [
+        "行政机关提供行政许可申请书格式文本，不得收费。"
+      ],
+      "paragraphs": [
+        {
+          "norm_id": "administrative-licensing-law-2003-a58-p0-root-174",
+          "paragraph": 1,
+          "quote": "第五十八条　行政机关实施行政许可和对行政许可事项进行监督检查，不得收取任何费用。",
+          "exceptions": [],
+          "inherited_from": [],
+          "classification": {
+            "category": "no_reference_span",
+            "is_external": false,
+            "all_categories": [
+              "no_reference_span"
+            ],
+            "dependency_function": "none",
+            "corpus_presence": "not_applicable"
+          }
+        },
+        {
+          "norm_id": "administrative-licensing-law-2003-a58-p0-root-175",
+          "paragraph": 1,
+          "quote": "但是，法律、行政法规另有规定的，依照其规定。",
+          "exceptions": [
+            "但是，法律、行政法规另有规定的，依照其规定"
+          ],
+          "inherited_from": [],
+          "classification": {
+            "category": "reservation",
+            "is_external": true,
+            "all_categories": [
+              "reservation"
+            ],
+            "dependency_function": "application",
+            "corpus_presence": "unknown"
+          }
+        },
+        {
+          "norm_id": "administrative-licensing-law-2003-a58-p1-root-176",
+          "paragraph": 2,
+          "quote": "行政机关提供行政许可申请书格式文本，不得收费。",
+          "exceptions": [],
+          "inherited_from": [],
+          "classification": {
+            "category": "certificate_form",
+            "is_external": false,
+            "all_categories": [
+              "certificate_form"
+            ],
+            "dependency_function": "none",
+            "corpus_presence": "not_applicable"
+          }
+        },
+        {
+          "norm_id": "administrative-licensing-law-2003-a58-p2-root-177",
+          "paragraph": 3,
+          "quote": "行政机关实施行政许可所需经费应当列入本行政机关的预算，由本级财政予以保障，按照批准的预算予以核拨。",
+          "exceptions": [],
+          "inherited_from": [],
+          "classification": {
+            "category": "no_reference_span",
+            "is_external": false,
+            "all_categories": [
+              "no_reference_span"
+            ],
+            "dependency_function": "none",
+            "corpus_presence": "not_applicable"
+          }
+        }
+      ]
+    },
+    {
+      "document": "administrative-licensing-law-2019",
+      "paragraph_count": 3,
+      "first_paragraph_exception_present": true,
+      "first_paragraph_external": true,
+      "second_paragraph_external": false,
+      "second_paragraph_inherits_exception": false,
+      "third_paragraph_external": false,
+      "second_paragraph_quotes": [
+        "行政机关提供行政许可申请书格式文本，不得收费。"
+      ],
+      "paragraphs": [
+        {
+          "norm_id": "administrative-licensing-law-2019-a58-p0-root-178",
+          "paragraph": 1,
+          "quote": "第五十八条　行政机关实施行政许可和对行政许可事项进行监督检查，不得收取任何费用。",
+          "exceptions": [],
+          "inherited_from": [],
+          "classification": {
+            "category": "no_reference_span",
+            "is_external": false,
+            "all_categories": [
+              "no_reference_span"
+            ],
+            "dependency_function": "none",
+            "corpus_presence": "not_applicable"
+          }
+        },
+        {
+          "norm_id": "administrative-licensing-law-2019-a58-p0-root-179",
+          "paragraph": 1,
+          "quote": "但是，法律、行政法规另有规定的，依照其规定。",
+          "exceptions": [
+            "但是，法律、行政法规另有规定的，依照其规定"
+          ],
+          "inherited_from": [],
+          "classification": {
+            "category": "reservation",
+            "is_external": true,
+            "all_categories": [
+              "reservation"
+            ],
+            "dependency_function": "application",
+            "corpus_presence": "unknown"
+          }
+        },
+        {
+          "norm_id": "administrative-licensing-law-2019-a58-p1-root-180",
+          "paragraph": 2,
+          "quote": "行政机关提供行政许可申请书格式文本，不得收费。",
+          "exceptions": [],
+          "inherited_from": [],
+          "classification": {
+            "category": "certificate_form",
+            "is_external": false,
+            "all_categories": [
+              "certificate_form"
+            ],
+            "dependency_function": "none",
+            "corpus_presence": "not_applicable"
+          }
+        },
+        {
+          "norm_id": "administrative-licensing-law-2019-a58-p2-root-181",
+          "paragraph": 3,
+          "quote": "行政机关实施行政许可所需经费应当列入本行政机关的预算，由本级财政予以保障，按照批准的预算予以核拨。",
+          "exceptions": [],
+          "inherited_from": [],
+          "classification": {
+            "category": "no_reference_span",
+            "is_external": false,
+            "all_categories": [
+              "no_reference_span"
+            ],
+            "dependency_function": "none",
+            "corpus_presence": "not_applicable"
+          }
+        }
+      ]
+    }
+  ],
+  "assertions": [
+    {
+      "document": "administrative-licensing-law-2003",
+      "first_paragraph_has_external_reservation": true,
+      "second_paragraph_no_external_dependency": true,
+      "second_paragraph_no_inherited_exception": true,
+      "third_paragraph_no_external_dependency": true
+    },
+    {
+      "document": "administrative-licensing-law-2019",
+      "first_paragraph_has_external_reservation": true,
+      "second_paragraph_no_external_dependency": true,
+      "second_paragraph_no_inherited_exception": true,
+      "third_paragraph_no_external_dependency": true
+    }
+  ],
+  "version_text_identical": true,
+  "passed": true
+}
