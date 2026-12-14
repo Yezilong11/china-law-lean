@@ -15,35 +15,35 @@
 
 | verdict | 数量 | 占比 |
 |---|---:|---:|
-| confirmed_correct | 5 | 5% |
-| corrected | 93 | 93% |
+| confirmed_correct | 6 | 6% |
+| corrected | 92 | 92% |
 | rejected | 2 | 2% |
 | needs_legal_review | 0 | 0% |
 | **合计** | **100** | **100%** |
 
 置信度：high=100，medium=0，low=0。原引文100/100准确，故所有 `corrected_quote` 均为 `null`；2条拒绝均为重复碎片，未扩展引文。
 
-### 修正后模态分布（93条 corrected）
+### 修正后模态分布（92条 corrected）
 
 | modality | 数量 |
 |---|---:|
-| duty | 42 |
+| duty | 41 |
 | permission | 31 |
 | prohibition | 4 |
 | procedure | 10 |
 | right | 3 |
 | effect | 3 |
 
-### 修正后阶段分布（93条 corrected）
+### 修正后阶段分布（92条 corrected）
 
 | stage | 数量 |
 |---|---:|
 | review | 38 |
-| decision | 18 |
+| decision | 17 |
 | service | 7 |
 | execution | 30 |
 
-### 修正字段分布（仅统计93条 corrected，可多字段兼计）
+### 修正字段分布（仅统计92条 corrected，可多字段兼计）
 
 | 字段 | 修正数 | 主要问题 |
 |---|---:|---|
@@ -55,7 +55,7 @@
 | exceptions | 4 | 但书仅存“除外”或主规则误标exception |
 | time_scope | 32 | 期限、起算点、持续期间遗漏或误挂 |
 | inherited_from | 41 | 列表未继承、错误串联、自引用、重复碎片继承 |
-| consequence | 11 | 备案、失效、无效、签名等随附效果未与动作分离 |
+| consequence | 10 | 备案、失效、无效、签名等随附效果未与动作分离 |
 | priority | 3 | 含但书的主规则被误标为exception |
 
 ## 三、拆分、合并与拒绝决定
@@ -87,6 +87,7 @@
 | `civil-procedure-law-2017-a203-p0-root-604` | 第203条首句：当事人申请再审时提交再审申请书等材料，duty、当事人、动作、review阶段及条件均符合原文；引文与table无误。 |
 | `civil-procedure-law-2017-a210-p0-root-631` | 第210条：检察院因履行法律监督职责提出检察建议或抗诉的需要，可以向当事人或案外人调查核实；permission、人民检察院、动作、条件、investigation阶段及无继承均正确。 |
 | `civil-procedure-law-2017-a212-p0-root-634` | 第212条：检察院决定对判决、裁定、调解书提出抗诉时制作抗诉书，duty、人民检察院、动作、条件、decision阶段均正确。 |
+| `civil-procedure-law-2017-a221-p1-root-656` | 第221条第二款：法院收到利害关系人申报后应裁定终结公示催告程序并通知申请人和支付人，duty、人民法院、复合动作、条件及decision阶段均正确。 |
 | `civil-procedure-law-2017-a228-p2-root-679` | 第228条第三款：人民法院根据需要可以设立执行机构，permission、人民法院、动作、执行阶段及条件均符合原文；无异常继承。 |
 | `civil-procedure-law-2017-a235-p0-root-695` | 第235条：人民检察院有权对民事执行活动实行法律监督，right、人民检察院、动作、execution阶段、无条件及无继承均正确。 |
 
@@ -157,7 +158,7 @@
 | 54 | `civil-procedure-law-2017-a220-p0-root-653` | corrected | high | duty / 支付人 / 停止支付 / service | 第220条首句义务主体是支付人，不是人民法院；动作只保留停止支付，原动作中的“至公示催告程序终结”移入time_scope。 |
 | 55 | `civil-procedure-law-2017-a220-p1-root-654` | corrected | high | effect / 未标明 / 转让票据权利 / review | 第220条第二款是票据权利转让行为无效的法律效果，不是other；原文未明示转让主体，actor保留未标明，动作只取转让行为，无效效果放入consequence。 |
 | 56 | `civil-procedure-law-2017-a221-p0-root-655` | corrected | high | duty / 利害关系人 / 向人民法院申报 / review | 第221条首句义务主体明示为利害关系人，原未标明错误；动作补足向法院申报，time_scope保留公示催告期间，stage=review。 |
-| 57 | `civil-procedure-law-2017-a221-p1-root-656` | corrected | high | duty / 人民法院 / 裁定终结公示催告程序，并通知申请人和支付人 / decision | 第221条第二款主体、复合动作、条件及decision阶段均基本正确；仅将条件中的主体重复删去，使applicability条件与actor_role一致。 |
+| 57 | `civil-procedure-law-2017-a221-p1-root-656` | confirmed_correct | high | 维持原实例 | 第221条第二款：法院收到利害关系人申报后应裁定终结公示催告程序并通知申请人和支付人，duty、人民法院、复合动作、条件及decision阶段均正确。 |
 | 58 | `civil-procedure-law-2017-a221-p2-root-657` | corrected | high | permission / 申请人或者申报人 / 向人民法院起诉 / review | 第221条第三款起诉主体是申请人或者申报人，不是人民法院；原条件“收到申报后”过窄，应继承root-656的终结语境，stage=review。 |
 | 59 | `civil-procedure-law-2017-a222-p0-root-658` | corrected | high | duty / 人民法院 / 根据申请人的申请，作出判决，宣告票据无效 / decision | 第222条首句主体和动作正确；条件应明确“公示催告期间没有人申报”，删除句末主体残留，阶段decision保留。 |
 | 60 | `civil-procedure-law-2017-a222-p0-root-659` | corrected | high | duty / 人民法院 / 公告判决，并通知支付人 / service | 第222条“判决应当公告，并通知支付人”是判决作出后的公告通知义务，stage应由decision改为service；条件应继承root-658的无效判决语境。 |
@@ -182,7 +183,7 @@
 | 79 | `civil-procedure-law-2017-a228-p1-root-678` | corrected | high | duty / 执行员 / 将执行情况制作笔录 / execution | 第228条“制作笔录”义务主体是执行员，签名/盖章是在场人员的行为；本行主actor取执行员、动作只取制作笔录，签名效果放入consequence，并改继承root-676而非无必要的root-677。 |
 | 80 | `civil-procedure-law-2017-a228-p2-root-679` | confirmed_correct | high | 维持原实例 | 第228条第三款：人民法院根据需要可以设立执行机构，permission、人民法院、动作、执行阶段及条件均符合原文；无异常继承。 |
 | 81 | `civil-procedure-law-2017-a229-p0-root-680` | corrected | high | permission / 人民法院 / 委托当地人民法院代为执行 / execution | 第229条首句委托执行主体是正在办理执行的人民法院，原未标明不当；动作、条件及execution阶段正确。 |
-| 82 | `civil-procedure-law-2017-a229-p0-root-681` | corrected | high | duty / 受委托人民法院 / 开始执行 / execution | 第229条第二句主体应精确为受委托法院；动作只保留开始执行，十五日单列，“不得拒绝”作为随附法律效果，并继承root-680委托执行语境。 |
+| 82 | `civil-procedure-law-2017-a229-p0-root-681` | corrected | high | duty / 受委托人民法院 / 开始执行 / execution | 第229条第二句主体应精确为受委托法院；动作只保留开始执行，十五日单列，并继承root-680委托执行语境；“不得拒绝”由root-682独立表示，避免重复。 |
 | 83 | `civil-procedure-law-2017-a229-p0-root-682` | corrected | high | prohibition / 受委托人民法院 / 拒绝受托执行 / execution | 第229条“不得拒绝”是独立禁止规范，保留拆分；主体为受委托法院，动作补足拒绝对象。原time_scope=十五日属于开始执行期限，不宜机械套用于拒绝，故清空并由root-681继承期限语境。 |
 | 84 | `civil-procedure-law-2017-a229-p0-root-683` | corrected | high | duty / 受委托人民法院 / 将执行结果及时函复委托人民法院 / execution | 第229条执行完毕后的函复义务主体是受委托法院，不是泛称法院；动作正确，“及时”应入time_scope，并继承root-681受托执行语境。 |
 | 85 | `civil-procedure-law-2017-a229-p0-root-684` | corrected | high | duty / 受委托人民法院 / 将执行情况函告委托人民法院 / execution | 第229条三十日未执行完毕的函告义务主体是受委托法院；原条件末尾“也”为残片，应补足收到委托函件起算点，时间与条件分别保留。 |
@@ -204,8 +205,8 @@
 
 ## 八、校验结论
 
-- 覆盖：输入100条、输出100条，`norm_id` 一一对应且无重复；verdict分布为 confirmed_correct=5、corrected=93、rejected=2、needs_legal_review=0。
-- 字段：93条corrected均含完整 `corrected_template` 与 `corrected_applicability`；5条confirmed和2条rejected的修正模板、适用性、引文均为null。所有corrected的模板ID在93条内唯一。
+- 覆盖：输入100条、输出100条，`norm_id` 一一对应且无重复；verdict分布为 confirmed_correct=6、corrected=92、rejected=2、needs_legal_review=0。
+- 字段：92条corrected均含完整 `corrected_template` 与 `corrected_applicability`；6条confirmed和2条rejected的修正模板、适用性、引文均为null。所有corrected的模板ID在92条内唯一。
 - 引文：100/100原引文与normalized条文及inventory span一致，quote SHA-256全部通过；`corrected_quote`均为null。
 - 继承：所有修正后的继承目标均存在于inventory；不存在自引用。root-647的自引用已通过拒绝消除。
 - 区域与表格：100/100为main、空table；本法inventory无skipped_fragments。
