@@ -95,6 +95,12 @@
       "terminal": "term_d0d63407-e118-4c0d-9700-0a1b634445c0",
       "count": 100,
       "status": "running"
+    },
+    {
+      "slice": "norm-c004",
+      "terminal": "term_3456f76a-1d01-467b-947b-3c484171bb21",
+      "count": 100,
+      "status": "running"
     }
   ]
 }

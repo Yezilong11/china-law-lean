@@ -5,6 +5,30 @@
 - 中置信度：63
 - 低置信度：0
 
+## 统计表
+
+| 维度 | 类别 | 数量 |
+|---|---|---|
+| source_kind | law | 55 |
+| source_kind | administrative_regulation | 2 |
+| source_kind | department_rule | 5 |
+| source_kind | treaty | 1 |
+| source_kind | unknown | 54 |
+| corpus_presence | in_corpus | 13 |
+| corpus_presence | out_of_corpus | 45 |
+| corpus_presence | unknown | 59 |
+| temporal_status | in_force | 46 |
+| temporal_status | amended | 6 |
+| temporal_status | repealed | 8 |
+| temporal_status | superseded | 2 |
+| temporal_status | unknown | 55 |
+| relationship | application | 89 |
+| relationship | authority | 11 |
+| relationship | reservation | 9 |
+| relationship | reference | 8 |
+| confidence | high | 54 |
+| confidence | medium | 63 |
+
 ## 分布
 
 ### source_kind
@@ -20,8 +44,8 @@
 - unknown: 59
 
 ### temporal_status
-- in_force: 48
-- amended: 4
+- in_force: 46
+- amended: 6
 - repealed: 8
 - superseded: 2
 - unknown: 55
@@ -34,12 +58,14 @@
 
 ## 无法定位清单
 
+以下包括三类情形：法源未具名（概括援引）、法源已定位但引用未指明具体条款、法源已废止且未定位官方原文页。
+
 - external-11:EXT-0052: 被引法未指明具体条款，仅按主题定位至重整程序，未强行对应单一条号。
 - external-11:EXT-0084: 国务院组织法未集中规定“行政法规决定程序”，仅能按第八条、第九条主题对应，具体条号存在解释空间。
 - external-11:EXT-0089: 两个法源均未在引用中指明具体条款，条号系按变通权限主题对应；语料状态为混合（宪法 in_corpus、民族区域自治法 out_of_corpus）。
 - external-11:EXT-0108: 国务院组织法未集中规定“行政法规决定程序”，仅能按第八条、第九条主题对应。
 - external-11:EXT-0114: 两个法源均未在引用中指明具体条款；语料状态为混合（宪法 in_corpus、民族区域自治法 out_of_corpus）。
-- external-07:EXT-0126: 被引法未指明条款；现行对应法为医师法，具体条号需按医师法重新定位。
+- external-07:EXT-0126: 被引法未指明条款；条号按考试与注册主题对应；现行对应法为医师法，具体条号需按医师法重新定位。
 - external-07:EXT-0127: 引用未指明具体条款；条号按医疗广告内容与审查主题对应。
 - external-07:EXT-0128: 引用未指明具体条款；条号按制剂许可与生产许可主题对应。
 - external-07:EXT-0129: 引用未指明具体条款；条号按传承活动义务主题对应。
@@ -52,16 +78,12 @@
 - external-07:EXT-0092: 引用未指明具体条款；条号按遗产范围主题对应，现行规范需映射民法典继承编。
 - external-07:EXT-0093: 未指明具体法律；合同约定部分不构成外部法源。
 - external-07:EXT-0094: 引用未指明具体条款；仅按章程与公司设立主题对应。
-- external-07:EXT-0095: 引用条号对应旧文本；现行2023年修订文本条号已变为第一百七十八条，需在依赖映射中标注。
 - external-07:EXT-0098: 引用未指明具体条款；仅按保险公司组织适用主题对应。
 - external-07:EXT-0100: 引用未指明具体条款；仅按证券投资活动守法义务主题对应。
 - external-07:EXT-0101: 引用未指明具体条款；仅按注册资本主题对应。
 - external-07:EXT-0102: 引用未指明具体条款；仅按注册资本下限主题对应。
-- external-07:EXT-0103: 重复候选；建议在语义层与 EXT-0102 合并。
 - external-07:EXT-0104: 未指明具体国务院规定；不能确定具体法源。
 - external-07:EXT-0105: 未指明具体法律、行政法规；不能确定具体法源。
-- external-07:EXT-0112: 引用未指明具体条款；条号按海上保险合同一般规定对应，且已发生2025年修订后的条号迁移。
-- external-07:EXT-0113: 重复候选；建议在语义层与 EXT-0112 合并；条号已因2025年修订迁移。
 - external-07:EXT-0114: 未指明具体法律、行政法规；不能确定具体法源。
 - external-07:EXT-0115: 未指明具体法律、行政法规；不能确定具体法源。
 - external-07:EXT-0037: 未指明具体法律；不能确定具体法源。
@@ -96,9 +118,7 @@
 - external-07:EXT-0047: 未指明具体法律、行政法规；不能确定具体法源。
 - external-07:EXT-0049: 未指明具体国务院规定或部门规定；不能确定具体法源。
 - external-07:EXT-0050: 未指明具体法律、行政法规；不能确定具体法源。
-- external-07:EXT-0051: 重复候选；建议与 EXT-0050 合并；未指明具体法律、行政法规。
 - external-07:EXT-0052: 未指明具体法律、行政法规；不能确定具体法源。
-- external-07:EXT-0053: 重复候选；建议与 EXT-0052 合并；未指明具体法律、行政法规。
 - external-07:EXT-0054: 未指明具体法律、行政法规；不能确定具体法源。
 - external-07:EXT-0055: 未指明具体法律、行政法规；不能确定具体法源。
 - external-07:EXT-0056: 未指明具体法律、行政法规；不能确定具体法源。
@@ -144,9 +164,6 @@
 - external-07:EXT-0183: 引用未指明具体条款；条号按侵权责任主题对应。
 - external-07:EXT-0184: 引用未指明具体条款；条号按侵权责任主题对应。
 - external-07:EXT-0185: 引用未指明具体条款；条号按罪名主题对应。
-- external-07:EXT-0186: 引用条号对应旧文本；现行2020年修正文本条号已变为第五十四条，需在依赖映射中标注。
-- external-07:EXT-0187: 引用条号对应旧文本；现行条号已变为第五十六条，需在依赖映射中标注。
-- external-07:EXT-0188: 引用条号对应旧文本；现行条号已变为第五十七条，需在依赖映射中标注。
 
 ## 需要协调者仲裁的候选
 
@@ -162,9 +179,16 @@
 - external-07:EXT-0114: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
 - external-07:EXT-0115: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
 - external-07:EXT-0037: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
-- external-07:EXT-0038: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
+- external-07:EXT-0005: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
 - external-07:EXT-0146: 混合语料状态（部分法源 in_corpus、部分 out_of_corpus），corpus_presence 单值字段需仲裁是否允许 mixed。
+- external-07:EXT-0020: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
+- external-07:EXT-0044: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
+- external-07:EXT-0045: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
+- external-07:EXT-0055: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
+- external-07:EXT-0063: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
 - external-07:EXT-0156: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
+- external-07:EXT-0075: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
+- external-07:EXT-0079: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
 - external-07:EXT-0200: 属法律保留/概括授权但未具名，是否在总指标中保留为 true 需按项目口径仲裁（external-policy 第12、13步倾向保留）。
 - external-07:EXT-0004: 混合语料状态（部分法源 in_corpus、部分 out_of_corpus），corpus_presence 单值字段需仲裁是否允许 mixed。
 - external-07:EXT-0197: 纪律条令属中央军委军事法规，source_kind 枚举无对应项；本表暂记 department_rule，建议单列 military_regulation 或统一归入 unknown。
