@@ -8,3 +8,7 @@ dist/
 *.egg-info/
 .DS_Store
 reviews/orca/work/
+reviews/round2/logs/
+reviews/round2/external-graph/slices/
+reviews/round2/norm-review/slices/
+reviews/round2/specs/norms-*.md

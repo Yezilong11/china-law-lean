@@ -12,6 +12,17 @@ ROOT = Path(__file__).resolve().parents[1]
 AGGREGATE = ROOT / "reviews" / "semantic-candidate-review.json"
 INVENTORY = ROOT / "data" / "semantic" / "inventory_v2.json"
 OUT = ROOT / "data" / "semantic" / "gold"
+CLOSURES = ROOT / "reviews" / "round2" / "major-closure.json"
+
+
+def closed_fixed_keys() -> set[str]:
+    if not CLOSURES.exists():
+        return set()
+    report = json.loads(CLOSURES.read_text(encoding="utf-8"))
+    return {
+        key for key, status in report.get("conclusion", {}).items()
+        if status == "closed_fixed"
+    }
 
 
 def load_inventory() -> tuple[dict, dict, dict]:
@@ -69,6 +80,7 @@ def build(allow_partial: bool) -> dict:
     rows = []
     negatives = []
     positives = []
+    closed_keys = closed_fixed_keys()
     for result in report["results"]:
         refs = affected_refs(result, norms, templates, definitions)
         row = {
@@ -86,7 +98,9 @@ def build(allow_partial: bool) -> dict:
             "evidence": result["evidence"],
             "reasoning": result["reasoning"],
             "recommendation": result["recommendation"],
-            "adjudication_status": adjudication_status(result),
+            "adjudication_status": (
+                "closed_fixed" if result["review_key"] in closed_keys else adjudication_status(result)
+            ),
             "reviewer": "orca-opencode-deepseek-v4.1-flash",
             **refs,
         }

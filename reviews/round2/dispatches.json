@@ -1,0 +1,35 @@
+{
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "max",
+  "launcher": "Orca terminal + opencode run --variant max",
+  "tasks": [
+    {
+      "slice": "external-01",
+      "terminal": "term_c6265c16-13ea-46d2-be0a-1ea2476944d0",
+      "count": 120
+    },
+    {
+      "slice": "external-02",
+      "terminal": "term_c9016534-257f-461c-9f22-d3c4fe776b09",
+      "count": 120
+    },
+    {
+      "slice": "external-03",
+      "terminal": "term_65d93a6c-bb96-4a22-8b5b-432ff431efef",
+      "count": 120
+    },
+    {
+      "slice": "major-closure",
+      "terminal": "term_24a79344-360c-49a1-bb4a-a1fb7599b524",
+      "count": 2,
+      "status": "completed",
+      "result": "reviews/round2/major-closure.json"
+    },
+    {
+      "slice": "external-04",
+      "terminal": "term_24a79344-360c-49a1-bb4a-a1fb7599b524",
+      "count": 120,
+      "status": "running"
+    }
+  ]
+}

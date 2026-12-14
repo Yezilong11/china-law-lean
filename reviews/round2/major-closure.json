@@ -1,0 +1,536 @@
+{
+  "schema_version": 1,
+  "task": "major-closure",
+  "generated_at": "2026-12-14",
+  "repository": "E:\\法律+AI计划\\05-Lean的形式化\\china-law-lean",
+  "scope": {
+    "records": [
+      "repeat-06:REP-0001",
+      "repeat-06:REP-0019"
+    ],
+    "sources_required": [
+      "data/semantic/gold/candidates.jsonl",
+      "reviews/legal-experts/major-defects.md/json",
+      "reviews/engineering/major-defects-implementation.md",
+      "tests/test_major_defects_regression.py",
+      "data/semantic/inventory_v2.json",
+      "cnlaw/semantic_extract.py"
+    ]
+  },
+  "inventory": {
+    "path": "data/semantic/inventory_v2.json",
+    "schema_version": 3,
+    "documents": 107,
+    "norms": 26878,
+    "definitions": 485,
+    "note": "历史报告中的 26617/26320 为旧库存数字；当前区域模块合并后为 26878 条，本复核以当前 inventory 为准。"
+  },
+  "method": [
+    "逐条读取候选、历史法务复核、工程实现报告与回归测试。",
+    "对当前 inventory 中 labor-contract-law-2012 第80/81/84/86/88/89/90/93/95条与 legislation-law-2023 第111条抽取实际规范实例，核对主体、动作、模态、条件、阶段、后果与模板键。",
+    "用当前 cnlaw/semantic_extract.py 对 data/normalized 原文重新抽取，并将相关规范与已提交 inventory 逐字段比较。",
+    "分别对已提交 inventory 与内存重抽取结果运行16条回归断言。",
+    "仅更新两条候选的 adjudication_status/reasoning/recommendation，重建黄金集汇总与回归正负例，并运行 gold-verify 与全量测试。"
+  ],
+  "fresh_extraction_comparison": {
+    "labor-contract-law-2012": {
+      "fresh": 25,
+      "committed": 25,
+      "identical_semantics": true,
+      "fresh_only": 0,
+      "committed_only": 0
+    },
+    "legislation-law-2023": {
+      "fresh": 4,
+      "committed": 4,
+      "identical_semantics": true,
+      "fresh_only": 0,
+      "committed_only": 0
+    }
+  },
+  "records": [
+    {
+      "review_key": "repeat-06:REP-0001",
+      "historical_defect": "劳动合同法九处“承担赔偿责任”共用过粗模板，触发违法行为未进入条件，且责任主体多处错标。",
+      "conclusion": "closed_fixed",
+      "semantic_evidence": [
+        {
+          "article": 80,
+          "norm_ids": [
+            "labor-contract-law-2012-a80-p0-root-259"
+          ],
+          "actor": "用人单位",
+          "trigger": "用人单位直接涉及劳动者切身利益的规章制度违反法律、法规规定",
+          "harm": "给劳动者造成损害",
+          "modality": "liability",
+          "consequence": "承担赔偿责任"
+        },
+        {
+          "article": 81,
+          "norm_ids": [
+            "labor-contract-law-2012-a81-p0-root-261"
+          ],
+          "actor": "用人单位",
+          "trigger": "劳动合同文本未载明必备条款或未交付劳动者",
+          "harm": "给劳动者造成损害",
+          "modality": "liability",
+          "consequence": "承担赔偿责任"
+        },
+        {
+          "article": 84,
+          "norm_ids": [
+            "labor-contract-law-2012-a84-p1-root-268"
+          ],
+          "actor": "用人单位",
+          "trigger": "违法以担保或者其他名义向劳动者收取财物",
+          "harm": "给劳动者造成损害",
+          "modality": "liability",
+          "consequence": "承担赔偿责任"
+        },
+        {
+          "article": 86,
+          "norm_ids": [
+            "labor-contract-law-2012-a86-p0-root-277"
+          ],
+          "actor": "有过错的一方",
+          "trigger": "劳动合同依照本法第二十六条规定被确认无效",
+          "harm": "给对方造成损害",
+          "modality": "liability",
+          "consequence": "承担赔偿责任"
+        },
+        {
+          "article": 88,
+          "norm_ids": [
+            "labor-contract-law-2012-a88-p0-root-281"
+          ],
+          "actor": "用人单位",
+          "trigger": "第（一）至（四）项违法用工情形",
+          "harm": "给劳动者造成损害",
+          "modality": "liability",
+          "consequence": "承担赔偿责任"
+        },
+        {
+          "article": 89,
+          "norm_ids": [
+            "labor-contract-law-2012-a89-p0-root-287"
+          ],
+          "actor": "用人单位",
+          "trigger": "未向劳动者出具解除或者终止劳动合同的书面证明",
+          "harm": "给劳动者造成损害",
+          "modality": "liability",
+          "consequence": "承担赔偿责任"
+        },
+        {
+          "article": 90,
+          "norm_ids": [
+            "labor-contract-law-2012-a90-p0-root-288"
+          ],
+          "actor": "劳动者",
+          "trigger": "违法解除劳动合同，或者违反保密义务或者竞业限制",
+          "harm": "给用人单位造成损失",
+          "modality": "liability",
+          "consequence": "承担赔偿责任"
+        },
+        {
+          "article": 93,
+          "norm_ids": [
+            "labor-contract-law-2012-a93-p0-root-296",
+            "labor-contract-law-2012-a93-p0-root-297"
+          ],
+          "actor": "该单位或者其出资人",
+          "trigger": "不具备合法经营资格、劳动者已经付出劳动",
+          "harm": "给劳动者造成损害",
+          "modality": "duty / liability",
+          "consequence": "支付劳动报酬、经济补偿、赔偿金 / 承担赔偿责任"
+        },
+        {
+          "article": 95,
+          "norm_ids": [
+            "labor-contract-law-2012-a95-p0-root-299",
+            "labor-contract-law-2012-a95-p0-root-300",
+            "labor-contract-law-2012-a95-p0-root-301"
+          ],
+          "actor": "劳动行政部门和其他有关主管部门及其工作人员",
+          "trigger": "玩忽职守、不履行法定职责或者违法行使职权",
+          "harm": "给劳动者或者用人单位造成损害",
+          "modality": "liability",
+          "consequence": "承担赔偿责任（行政处分、刑事责任另例）"
+        }
+      ],
+      "assertions": {
+        "ids": [
+          "A07",
+          "A08",
+          "A09",
+          "A10",
+          "A11",
+          "A12",
+          "A13",
+          "A14",
+          "A15"
+        ],
+        "passed": 9,
+        "failed": 0,
+        "results": [
+          {
+            "id": "A07",
+            "passed": true,
+            "detail": "80:['用人单位']; 81:['用人单位']; 84:['用人单位']; 89:['用人单位']"
+          },
+          {
+            "id": "A08",
+            "passed": true,
+            "detail": "actor=用人单位 cond=用人单位有下列情形之一的，依法给予行政处罚 构成犯罪的，依法追究刑事责任 给劳动者造成损害的 （一）以暴力、威胁或者非法限制人身自由的手段强迫劳动的 （二）违章指挥或者强令冒险作业危及劳动者人身安全的 （三）侮辱、体罚、殴打、非法搜查或者拘禁劳动者的 （四）劳动条件恶劣、环境污染严重，给劳动者身心健康造成严重损害的"
+          },
+          {
+            "id": "A09",
+            "passed": true,
+            "detail": "actor=劳动者 cond=劳动者违反本法规定解除劳动合同 或者违反劳动合同中约定的保密义务或者竞业限制 给用人单位造成损失的 劳动者违反本法规定解除劳动合同，或者违反劳动合同中约定的保密义务或者竞业限制，给用人单位造成损失的"
+          },
+          {
+            "id": "A10",
+            "passed": true,
+            "detail": "actor=有过错的一方 cond=劳动合同依照本法第二十六条规定被确认无效 给对方造成损害的 劳动合同依照本法第二十六条规定被确认无效，给对方造成损害的，有过错的一方"
+          },
+          {
+            "id": "A11",
+            "passed": true,
+            "detail": "actor=劳动行政部门和其他有关主管部门及其工作人员 cons=第九十五条　劳动行政部门和其他有关主管部门及其工作人员玩忽职守、不履行法定职责，或者违法行使职权，给劳动者或者用人单位造成损害的，应当承担赔偿责任 对直接负责的主管人员和其他直接责任人员，依法给予行政处分 构成犯罪的，依法追究刑事责任"
+          },
+          {
+            "id": "A12",
+            "passed": true,
+            "detail": "actors=['该单位或者其出资人']"
+          },
+          {
+            "id": "A13",
+            "passed": true,
+            "detail": "count=9 unique=9"
+          },
+          {
+            "id": "A14",
+            "passed": true,
+            "detail": "n=9"
+          },
+          {
+            "id": "A15",
+            "passed": true,
+            "detail": "80:['procedure']|['liability']; 81:['procedure']|['liability']; 84:['penalty', 'procedure']|['liability']; 89:['procedure']|['liability']"
+          }
+        ]
+      },
+      "residual_risks": [
+        "第84条第3款作为独立 procedure 实例，actor_role 仍为劳动者（对象作主体），不属于本记录的9个赔偿责任实例。",
+        "第88条（二）至（四）项作为 other 分项实例，个别 actor_role 仍按句中名词标为劳动者；赔偿主规则已正确。",
+        "部分 liability 条件字段含程序性附句或重复合并条件（如第86、90、95条），但触发行为、损害/损失与责任主体三项核心语义均在。"
+      ],
+      "candidate_update": {
+        "review_key": "repeat-06:REP-0001",
+        "verdict": "model_artifact",
+        "confidence": "high",
+        "severity": "major",
+        "adjudication_status": "closed_fixed",
+        "reasoning": "复核结论 closed_fixed：当前 inventory_v2.json（schema v3，26878 条规范）中，第80、81、84、86、88、89、90、93、95条的9个承担赔偿责任实例均为独立 template.id，action_key 为「赔偿·<触发行为>」而非通用后果，承担赔偿责任保留在 consequence；责任主体分别为用人单位（80/81/84/88/89）、有过错的一方（86）、劳动者（90）、该单位或者其出资人（93）、劳动行政部门和其他有关主管部门及其工作人员（95）；条件字段已包含各条触发违法行为与损害/损失要件，第88条并并入（一）至（四）项。用当前 cnlaw/semantic_extract.py 对 normalized 原文重抽取，相关25条规范与 inventory 逐字段一致，断言 A07–A15 全部通过，说明历史缺陷已在抽取层修复而非靠压缩候选掩盖。",
+        "recommendation": "关闭该记录（closed_fixed）；第84条第3款、第88条（二）至（四）项等外围 other 实例的主体归属可作为独立 minor 项继续清理，不影响本记录所涉通用责任模板缺陷的关闭。"
+      }
+    },
+    {
+      "review_key": "repeat-06:REP-0019",
+      "historical_defect": "立法法第111条动作被截成介词“根据”，审查主体被标为地方性法规/政府，专项审查因“需要”被判为 duty，备案审查阶段缺失。",
+      "conclusion": "closed_fixed",
+      "semantic_evidence": [
+        {
+          "paragraph": 1,
+          "norm_id": "legislation-law-2023-a111-p0-root-299",
+          "actor": "全国人民代表大会专门委员会、常务委员会工作机构",
+          "action": "对报送备案的行政法规、地方性法规、自治条例和单行条例等进行主动审查",
+          "modality": "permission",
+          "stage": "record_review",
+          "conditions": [
+            "报送备案"
+          ],
+          "object_includes_administrative_regulation": true
+        },
+        {
+          "paragraph": 1,
+          "norm_id": "legislation-law-2023-a111-p0-root-300",
+          "actor": "全国人民代表大会专门委员会、常务委员会工作机构",
+          "action": "根据需要进行专项审查",
+          "modality": "permission",
+          "stage": "record_review",
+          "conditions": [
+            "报送备案",
+            "根据需要"
+          ],
+          "object_includes_administrative_regulation": null
+        },
+        {
+          "paragraph": 2,
+          "norm_id": "legislation-law-2023-a111-p1-root-301",
+          "actor": "国务院备案审查工作机构",
+          "action": "对报送备案的地方性法规、自治条例和单行条例、部门规章和省级政府规章进行主动审查",
+          "modality": "permission",
+          "stage": "record_review",
+          "conditions": [
+            "报送备案"
+          ],
+          "object_includes_administrative_regulation": false
+        },
+        {
+          "paragraph": 2,
+          "norm_id": "legislation-law-2023-a111-p1-root-302",
+          "actor": "国务院备案审查工作机构",
+          "action": "根据需要进行专项审查",
+          "modality": "permission",
+          "stage": "record_review",
+          "conditions": [
+            "报送备案",
+            "根据需要"
+          ],
+          "object_includes_administrative_regulation": null
+        }
+      ],
+      "assertions": {
+        "ids": [
+          "A01",
+          "A02",
+          "A03",
+          "A04",
+          "A05",
+          "A06",
+          "A16"
+        ],
+        "passed": 7,
+        "failed": 0,
+        "results": [
+          {
+            "id": "A01",
+            "passed": true,
+            "detail": "permissions=2 actor=全国人民代表大会专门委员会、常务委员会工作机构"
+          },
+          {
+            "id": "A02",
+            "passed": true,
+            "detail": "p1_actors=['国务院备案审查工作机构']"
+          },
+          {
+            "id": "A03",
+            "passed": true,
+            "detail": "bad=[]"
+          },
+          {
+            "id": "A04",
+            "passed": true,
+            "detail": "special=[('permission', '报送备案 根据需要'), ('permission', '报送备案 根据需要')]"
+          },
+          {
+            "id": "A05",
+            "passed": true,
+            "detail": "stages=['record_review']"
+          },
+          {
+            "id": "A06",
+            "passed": true,
+            "detail": "p0=True p1=True"
+          },
+          {
+            "id": "A16",
+            "passed": true,
+            "detail": "p0=2 p1=2 total=4"
+          }
+        ]
+      },
+      "residual_risks": [
+        "专项审查 action_key 为“根据需要进行专项审查”，其中“根据需要”已单列为条件；可后续规范为“进行专项审查”，不影响语义正确性。",
+        "同类备案审查条款的存量风险继续按 reviews/engineering/major-defects-corpus-audit.json 跟踪。"
+      ],
+      "candidate_update": {
+        "review_key": "repeat-06:REP-0019",
+        "verdict": "model_artifact",
+        "confidence": "high",
+        "severity": "major",
+        "adjudication_status": "closed_fixed",
+        "reasoning": "复核结论 closed_fixed：当前 inventory 中立法法第111条共4个规范实例，均 stage=record_review、modality=permission。第一款主体为「全国人民代表大会专门委员会、常务委员会工作机构」，第二款主体为「国务院备案审查工作机构」；每款分别抽出主动审查与专项审查实例，条件含「报送备案」，专项审查另含「根据需要」，无 根据/并/对 动作残片，专项审查未因「需要」误判为 duty。第一款主动审查对象含行政法规，第二款不含行政法规；4个 template.id 互不相同。用当前 cnlaw/semantic_extract.py 重抽取，4条规范与 inventory 逐字段一致，断言 A01–A06、A16 全部通过。",
+        "recommendation": "关闭该记录（closed_fixed）；建议将专项审查 action_key 进一步规范为「进行专项审查」（「根据需要」已单列为条件），并继续按 corpus-audit 清单清理同类备案审查条款；不影响本记录关闭。"
+      }
+    }
+  ],
+  "regression_assertions": {
+    "total": 16,
+    "passed": 16,
+    "failed": 0,
+    "fresh_extraction_passed": 16,
+    "committed_inventory_passed": 16,
+    "results": [
+      {
+        "id": "A01",
+        "passed": true,
+        "detail": "permissions=2 actor=全国人民代表大会专门委员会、常务委员会工作机构"
+      },
+      {
+        "id": "A02",
+        "passed": true,
+        "detail": "p1_actors=['国务院备案审查工作机构']"
+      },
+      {
+        "id": "A03",
+        "passed": true,
+        "detail": "bad=[]"
+      },
+      {
+        "id": "A04",
+        "passed": true,
+        "detail": "special=[('permission', '报送备案 根据需要'), ('permission', '报送备案 根据需要')]"
+      },
+      {
+        "id": "A05",
+        "passed": true,
+        "detail": "stages=['record_review']"
+      },
+      {
+        "id": "A06",
+        "passed": true,
+        "detail": "p0=True p1=True"
+      },
+      {
+        "id": "A07",
+        "passed": true,
+        "detail": "80:['用人单位']; 81:['用人单位']; 84:['用人单位']; 89:['用人单位']"
+      },
+      {
+        "id": "A08",
+        "passed": true,
+        "detail": "actor=用人单位 cond=用人单位有下列情形之一的，依法给予行政处罚 构成犯罪的，依法追究刑事责任 给劳动者造成损害的 （一）以暴力、威胁或者非法限制人身自由的手段强迫劳动的 （二）违章指挥或者强令冒险作业危及劳动者人身安全的 （三）侮辱、体罚、殴打、非法搜查或者拘禁劳动者的 （四）劳动条件恶劣、环境污染严重，给劳动者身心健康造成严重损害的"
+      },
+      {
+        "id": "A09",
+        "passed": true,
+        "detail": "actor=劳动者 cond=劳动者违反本法规定解除劳动合同 或者违反劳动合同中约定的保密义务或者竞业限制 给用人单位造成损失的 劳动者违反本法规定解除劳动合同，或者违反劳动合同中约定的保密义务或者竞业限制，给用人单位造成损失的"
+      },
+      {
+        "id": "A10",
+        "passed": true,
+        "detail": "actor=有过错的一方 cond=劳动合同依照本法第二十六条规定被确认无效 给对方造成损害的 劳动合同依照本法第二十六条规定被确认无效，给对方造成损害的，有过错的一方"
+      },
+      {
+        "id": "A11",
+        "passed": true,
+        "detail": "actor=劳动行政部门和其他有关主管部门及其工作人员 cons=第九十五条　劳动行政部门和其他有关主管部门及其工作人员玩忽职守、不履行法定职责，或者违法行使职权，给劳动者或者用人单位造成损害的，应当承担赔偿责任 对直接负责的主管人员和其他直接责任人员，依法给予行政处分 构成犯罪的，依法追究刑事责任"
+      },
+      {
+        "id": "A12",
+        "passed": true,
+        "detail": "actors=['该单位或者其出资人']"
+      },
+      {
+        "id": "A13",
+        "passed": true,
+        "detail": "count=9 unique=9"
+      },
+      {
+        "id": "A14",
+        "passed": true,
+        "detail": "n=9"
+      },
+      {
+        "id": "A15",
+        "passed": true,
+        "detail": "80:['procedure']|['liability']; 81:['procedure']|['liability']; 84:['penalty', 'procedure']|['liability']; 89:['procedure']|['liability']"
+      },
+      {
+        "id": "A16",
+        "passed": true,
+        "detail": "p0=2 p1=2 total=4"
+      }
+    ]
+  },
+  "gold_dataset": {
+    "candidates": 3161,
+    "reviewed": 3161,
+    "missing": 0,
+    "by_verdict": {
+      "external_law_dependency": 957,
+      "model_artifact": 1533,
+      "not_issue": 671
+    },
+    "by_adjudication_status": {
+      "accepted": 2202,
+      "closed_fixed": 2,
+      "needs_external_review": 957
+    },
+    "negative_regression_cases": 2204,
+    "positive_cases": 957,
+    "adjudication_policy": "external-policy-1.0.0",
+    "relabels_applied": 35,
+    "changed_records": [
+      {
+        "review_key": "repeat-06:REP-0001",
+        "fields": [
+          "adjudication_status",
+          "reasoning",
+          "recommendation"
+        ],
+        "adjudication_status_before": "needs_human_review",
+        "adjudication_status_after": "closed_fixed"
+      },
+      {
+        "review_key": "repeat-06:REP-0019",
+        "fields": [
+          "adjudication_status",
+          "reasoning",
+          "recommendation"
+        ],
+        "adjudication_status_before": "needs_human_review",
+        "adjudication_status_after": "closed_fixed"
+      }
+    ],
+    "only_changed_candidates": true
+  },
+  "verification": {
+    "gold_verify": {
+      "command": "python -m cnlaw.cli gold-verify",
+      "ok": true,
+      "candidates": 3161,
+      "negatives": 2204,
+      "positives": 957,
+      "errors": []
+    },
+    "major_defects_regression": {
+      "command": "python -m unittest tests.test_major_defects_regression -v",
+      "tests": 1,
+      "passed": 1,
+      "assertions": "16/16",
+      "ok": true
+    },
+    "positive_regression": {
+      "command": "python -m unittest tests.test_semantic_positive_regression -v",
+      "tests": 7,
+      "passed": 7,
+      "ok": true
+    },
+    "full_suite": {
+      "command": "python -m unittest discover -s tests -v",
+      "tests": 83,
+      "passed": 83,
+      "ok": true
+    }
+  },
+  "files_changed": [
+    "data/semantic/gold/candidates.jsonl",
+    "data/semantic/gold/summary.json",
+    "data/semantic/gold/regression_negatives.jsonl",
+    "data/semantic/gold/regression_positives.jsonl",
+    "reviews/round2/major-closure.md",
+    "reviews/round2/major-closure.json"
+  ],
+  "not_modified": [
+    "data/semantic/inventory_v2.json",
+    "cnlaw/semantic_extract.py",
+    "other 3159 candidates"
+  ],
+  "conclusion": {
+    "repeat-06:REP-0001": "closed_fixed",
+    "repeat-06:REP-0019": "closed_fixed",
+    "summary": "两项 major 历史记录均已由当前抽取代码和当前 inventory 真正修复；16/16回归断言通过，黄金集3161条完整并通过 gold-verify。"
+  }
+}

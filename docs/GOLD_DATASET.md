@@ -17,6 +17,7 @@
 ## 裁决状态
 
 - `accepted`：高置信度且无重大争议。
+- `closed_fixed`：历史 major 缺陷已由当前代码和库存确认修复。
 - `needs_human_review`：低置信度或 blocking/major 级问题。
 - `needs_external_review`：真实歧义或外部法依赖。
 - `insufficient_evidence`：证据不足。

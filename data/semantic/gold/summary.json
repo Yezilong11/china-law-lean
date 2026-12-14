@@ -10,8 +10,8 @@
   },
   "by_adjudication_status": {
     "accepted": 2202,
-    "needs_external_review": 957,
-    "needs_human_review": 2
+    "closed_fixed": 2,
+    "needs_external_review": 957
   },
   "negative_regression_cases": 2204,
   "positive_cases": 957,
