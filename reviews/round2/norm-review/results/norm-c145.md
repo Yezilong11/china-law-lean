@@ -33,8 +33,8 @@
 
 | 置信度 | 数量 |
 |---|---:|
-| high | 84 |
-| medium | 16 |
+| high | 83 |
+| medium | 17 |
 | low | 0 |
 
 | 修正后模态 | 数量 |
@@ -56,12 +56,12 @@
 | 字段 | 修正实例数 |
 |---|---:|
 | modality | 15 |
-| actor_role | 39 |
+| actor_role | 40 |
 | action_key | 69 |
 | stage | 65 |
 | conditions | 79 |
 | exceptions | 3 |
-| time_scope | 4 |
+| time_scope | 5 |
 | priority | 1 |
 | inherited_from | 57 |
 | consequence | 2 |
@@ -90,7 +90,7 @@
 ## 五、主要修复清单
 
 1. **模态**：将‘应当逮捕’条件、‘不应当’否定条件、‘以二次为限’上限、纯期间计算和列举项从错误 duty/right/other/liability 中纠正。
-2. **主体**：第152—153条将‘个人’改为侦查人员/有关人员，将配合义务主体改为有关单位和个人；第155、156、159、160、163条补侦查机关；第157条补最高人民检察院；第165条补人民检察院与公安机关复合主体；第178条补人民检察院。
+2. **主体**：第152—153条将‘个人’改为侦查人员/有关人员，将配合义务主体改为有关单位和个人；第155、156、158、159、160、163条补侦查机关；第157条补最高人民检察院；第165条补人民检察院与公安机关复合主体；第178条补人民检察院。
 3. **动作**：清除条号、项号、‘也/但/必要时/下列’残片；补足‘延长有效期’‘发布通缉令’‘查明’‘听取对……的意见’‘超过二次补充侦查’等行为对象。
 4. **条件**：第151、156、159、160、163、172、173、174条补全真实触发条件；删除‘下列’占位、整句重复和跨项错抄；第539、555、559—563、572—575、596条将继承条件的 scope 指向实际来源。
 5. **例外与继承**：第153条但书设 `priority=exception`；第160条但书由 root-530 独立承载；第174条例外链直接指向 root-578；清除 root-500、root-529、root-537 自引用。
@@ -135,7 +135,7 @@
 | 12 | `criminal-procedure-law-2018-a153-p0-root-509` | 第153条/p0 | corrected | prohibition | 有关人员 | 采用可能危害公共安全或者发生重大人身危险的方法 | 1 | high | 但书禁止采用危险方法，主体为有关人员；priority=exception，不把整句禁止重复写 exceptions；继承 root-507。 |
 | 13 | `criminal-procedure-law-2018-a153-p1-root-510` | 第153条/p1 | corrected | permission | 公安机关 | 依照规定实施控制下交付 | 0 | high | 控制下交付属于侦查措施，stage=service 错误；条件拆分为案件类型和侦查需要。 |
 | 14 | `criminal-procedure-law-2018-a154-p0-root-511` | 第154条/p0 | confirmed_correct | permission | 未标明 | 作为证据使用 | 0 | high | 本节收集材料在刑事诉讼中可作为证据使用，permission、未标明主体（法律效果）、conditions、stage=review、quote 均正确。 |
-| 15 | `criminal-procedure-law-2018-a154-p0-root-512` | 第154条/p0 | corrected | duty | 使用该证据的机关 | 采取不暴露有关人员身份、技术方法等保护措施 | 1 | medium | 保护措施义务主体是使用该证据的机关；动作补足保护措施，两项风险条件为择一关系，继承证据使用 root-511。 |
+| 15 | `criminal-procedure-law-2018-a154-p0-root-512` | 第154条/p0 | corrected | duty | 使用该证据的机关 | 采取不暴露有关人员身份、技术方法等保护措施 | 1 | medium | 保护措施义务主体是使用该证据的机关；动作补足保护措施，两项风险条件以‘或者’保持择一关系，继承证据使用 root-511。 |
 | 16 | `criminal-procedure-law-2018-a154-p0-root-513` | 第154条/p0 | corrected | permission | 审判人员 | 在庭外对证据进行核实 | 1 | high | 庭外核实权限主体为审判人员；除风险条件外还必须具备‘必要的时候’，stage=review，继承保护措施 root-512。 |
 | 17 | `criminal-procedure-law-2018-a155-p0-root-514` | 第155条/p0 | rejected | — | — | — | 0 | high | ‘应当逮捕的犯罪嫌疑人如果在逃’是 root-515 的适用条件，不是独立 duty；action_key 为条件加主体残片，且与 root-515 同 span 重复。 |
 | 18 | `criminal-procedure-law-2018-a155-p0-root-515` | 第155条/p0 | corrected | permission | 公安机关 | 发布通缉令，采取有效措施追捕归案 | 0 | high | 发布通缉令和追捕是公安机关权限，条件为‘应当逮捕的犯罪嫌疑人如果在逃’，stage 应为 investigation；不继承被拒 root-514。 |
@@ -145,12 +145,12 @@
 | 22 | `criminal-procedure-law-2018-a156-p0-root-519` | 第156条/p0 | corrected | prohibition | 侦查机关 | 将逮捕后的侦查羁押期限超过二个月 | 0 | medium | 二个月是逮捕后侦查羁押期限上限，禁止主体为侦查机关；stage 应为 investigation。 |
 | 23 | `criminal-procedure-law-2018-a156-p0-root-520` | 第156条/p0 | corrected | permission | 侦查机关 | 延长侦查羁押期限一个月 | 1 | medium | 延长一个月是侦查机关经上一级检察院批准的权限；条件拆为案情复杂、期限届满不能终结、批准，stage 应为 investigation，继承 root-519。 |
 | 24 | `criminal-procedure-law-2018-a157-p0-root-521` | 第157条/p0 | corrected | procedure | 最高人民检察院 | 报请全国人民代表大会常务委员会批准延期审理 | 0 | high | 由最高人民检察院报请全国人大常委会批准延期审理是特殊程序，actor 应具体为最高人民检察院，动作是报请批准，stage=review；条件拆为三项。 |
-| 25 | `criminal-procedure-law-2018-a158-p0-root-522` | 第158条/p0 | corrected | permission | 人民检察院 | 延长侦查羁押期限二个月 | 1 | high | 延长二个月权限条件不能仅为‘下列’；补期限届满不能终结和省级检察院批准或决定，stage 应为 investigation，继承 root-519。 |
+| 25 | `criminal-procedure-law-2018-a158-p0-root-522` | 第158条/p0 | corrected | permission | 侦查机关 | 延长侦查羁押期限二个月 | 1 | medium | 延长二个月权限由侦查机关行使、省级检察院批准或决定；条件不能仅为‘下列’，stage 应为 investigation，继承 root-519。 |
 | 26 | `criminal-procedure-law-2018-a158-p1-一-523` | 第158条/p1/一 | corrected | other | 未标明 | 交通十分不便的边远地区的重大复杂案件 | 1 | high | 第一项是 root-522 的案件范围条件，不是人民检察院行为；去项号，actor=未标明，stage=investigation，直接继承 root-522。 |
 | 27 | `criminal-procedure-law-2018-a158-p2-二-524` | 第158条/p2/二 | corrected | other | 未标明 | 重大的犯罪集团案件 | 1 | high | 第二项是 root-522 的案件范围条件；去项号，actor=未标明，stage=investigation，直接继承 root-522。 |
 | 28 | `criminal-procedure-law-2018-a158-p3-三-525` | 第158条/p3/三 | corrected | other | 未标明 | 流窜作案的重大复杂案件 | 1 | high | 第三项是 root-522 的案件范围条件；去项号，actor=未标明，stage=investigation，直接继承 root-522。 |
 | 29 | `criminal-procedure-law-2018-a158-p4-四-526` | 第158条/p4/四 | corrected | other | 未标明 | 犯罪涉及面广，取证困难的重大复杂案件 | 1 | high | 第四项是 root-522 的案件范围条件；去项号，actor=未标明，stage=investigation，直接继承 root-522。 |
-| 30 | `criminal-procedure-law-2018-a159-p0-root-527` | 第159条/p0 | corrected | permission | 侦查机关 | 再延长侦查羁押期限二个月 | 1 | medium | 再延长二个月条件包含十年以上、第158条延长期限届满、仍不能终结、省级检察院批准或决定；十年是量刑门槛，二个月是延长期间；stage=investigation，继承 root-522。 |
+| 30 | `criminal-procedure-law-2018-a159-p0-root-527` | 第159条/p0 | corrected | permission | 侦查机关 | 再延长侦查羁押期限二个月 | 1 | medium | 再延长二个月条件包含十年以上、第158条延长期限届满、仍不能终结、省级检察院批准或决定；十年是量刑门槛，应留在 conditions，time_scope 只保留二个月；stage=investigation，继承 root-522。 |
 | 31 | `criminal-procedure-law-2018-a160-p0-root-528` | 第160条/p0 | corrected | procedure | 侦查机关 | 自发现之日起依照本法第一百五十六条的规定重新计算侦查羁押期限 | 1 | medium | 另有重要罪行触发重新计算，是期间计算程序；actor=侦查机关，action 去条号并保留‘自发现之日起’，stage=investigation，继承 root-519。 |
 | 32 | `criminal-procedure-law-2018-a160-p1-root-529` | 第160条/p1 | corrected | duty | 侦查机关 | 调查犯罪嫌疑人身份并自查明身份之日起计算侦查羁押期限 | 0 | medium | 身份不明时调查身份和计算期限是复合义务，但书限制由 root-530 独立承载；本行保留例外文本和 priority=exception，删除自引用，stage=investigation。 |
 | 33 | `criminal-procedure-law-2018-a160-p1-root-530` | 第160条/p1 | corrected | prohibition | 侦查机关 | 停止对其犯罪行为的侦查取证 | 1 | medium | 不得停止侦查取证是但书禁止，主体为侦查机关，priority=exception，继承 root-529。 |
@@ -201,7 +201,7 @@
 | 78 | `criminal-procedure-law-2018-a173-p5-四-575` | 第173条/p5/四 | corrected | duty | 人民检察院 | 听取对其他需要听取意见的事项的意见 | 1 | high | 第四项是听取意见义务的内容，actor=人民检察院，动作补‘听取对……的意见’，stage=review，继承 root-571。 |
 | 79 | `criminal-procedure-law-2018-a173-p6-root-576` | 第173条/p6 | corrected | duty | 人民检察院 | 提前为值班律师了解案件有关情况提供必要的便利 | 2 | high | 为值班律师提供便利是义务，conditions 保留依照前两款听取意见，stage=review，继承 root-569、root-571。 |
 | 80 | `criminal-procedure-law-2018-a174-p0-root-577` | 第174条/p0 | corrected | duty | 犯罪嫌疑人 | 在辩护人或者值班律师在场的情况下签署认罪认罚具结书 | 0 | high | 签署具结书义务主体是犯罪嫌疑人，conditions 为自愿认罪和同意量刑建议、程序适用，stage=decision。 |
-| 81 | `criminal-procedure-law-2018-a174-p1-root-578` | 第174条/p1 | corrected | procedure | 犯罪嫌疑人 | 不需要签署认罪认罚具结书 | 1 | medium | 不需签署是 root-577 的例外规则，modality=procedure，priority=exception，conditions 为认罪认罚和所列情形，stage=decision，继承 root-577。 |
+| 81 | `criminal-procedure-law-2018-a174-p1-root-578` | 第174条/p1 | corrected | procedure | 犯罪嫌疑人 | 不需要签署认罪认罚具结书 | 1 | medium | 不需签署是 root-577 的例外规则，modality=procedure，priority=exception，conditions 为认罪认罚和本条所列例外情形，stage=decision，继承 root-577。 |
 | 82 | `criminal-procedure-law-2018-a174-p2-一-579` | 第174条/p2/一 | corrected | other | 未标明 | 犯罪嫌疑人是盲、聋、哑人，或者是尚未完全丧失辨认或者控制自己行为能力的精神病人 | 1 | high | 第一项是 root-578 的例外条件节点，不是独立义务；去项号，stage=decision，直接继承 root-578。 |
 | 83 | `criminal-procedure-law-2018-a174-p3-二-580` | 第174条/p3/二 | corrected | other | 未标明 | 未成年犯罪嫌疑人的法定代理人、辩护人对未成年人认罪认罚有异议 | 1 | high | 第二项是 root-578 的例外条件节点；去项号，stage=decision，直接继承 root-578，不串联第一项。 |
 | 84 | `criminal-procedure-law-2018-a174-p4-三-581` | 第174条/p4/三 | corrected | other | 未标明 | 其他不需要签署认罪认罚具结书的情形 | 1 | high | 第三项是 root-578 的兜底例外条件；去项号，stage=decision，直接继承 root-578，不串联第二项。 |
@@ -215,7 +215,7 @@
 | 92 | `criminal-procedure-law-2018-a175-p3-root-589` | 第175条/p3 | confirmed_correct | duty | 人民检察院 | 作出不起诉的决定 | 0 | high | 二次补充侦查后仍证据不足、不符合起诉条件时应作出不起诉决定，duty、主体、动作、条件、stage=decision 均正确。 |
 | 93 | `criminal-procedure-law-2018-a176-p0-root-590` | 第176条/p0 | corrected | duty | 人民检察院 | 作出起诉决定，按照审判管辖的规定向人民法院提起公诉，并将案卷材料、证据移送人民法院 | 0 | high | 起诉决定、公诉和移送义务的条件应补‘依法应当追究刑事责任’，去除尾部‘依法’残片，stage=decision。 |
 | 94 | `criminal-procedure-law-2018-a176-p1-root-591` | 第176条/p1 | corrected | duty | 人民检察院 | 就主刑、附加刑、是否适用缓刑等提出量刑建议，并随案移送认罪认罚具结书等材料 | 1 | high | 认罪认罚量刑建议和移送义务的 conditions 去除主体重复，stage=decision，继承 root-590。 |
-| 95 | `criminal-procedure-law-2018-a177-p0-root-592` | 第177条/p0 | corrected | duty | 人民检察院 | 作出不起诉决定 | 0 | high | 法定不起诉义务的 conditions 去除主体重复，stage=decision。 |
+| 95 | `criminal-procedure-law-2018-a177-p0-root-592` | 第177条/p0 | corrected | duty | 人民检察院 | 作出不起诉决定 | 0 | high | 法定不起诉义务的 conditions 去除主体重复，并以‘或者’保持两项法定事由的择一关系，stage=decision。 |
 | 96 | `criminal-procedure-law-2018-a177-p1-root-593` | 第177条/p1 | corrected | permission | 人民检察院 | 作出不起诉决定 | 0 | high | 酌定不起诉权限的 conditions 去除主体重复并拆分两项条件，stage=decision。 |
 | 97 | `criminal-procedure-law-2018-a177-p2-root-594` | 第177条/p2 | confirmed_correct | duty | 人民检察院 | 同时对侦查中查封、扣押、冻结的财物解除查封、扣押、冻结 | 0 | high | 决定不起诉案件应同时解除查封、扣押、冻结，duty、主体、动作、条件、stage=decision 均正确。 |
 | 98 | `criminal-procedure-law-2018-a177-p2-root-595` | 第177条/p2 | corrected | duty | 人民检察院 | 提出检察意见，移送有关主管机关处理 | 0 | high | 检察意见和移送义务的 conditions 去除义务主体重复，stage=execution。 |
@@ -241,7 +241,7 @@
 
 ## 十、置信度与限制
 
-- 高置信度 **84** 条：文本逐字核对，语义错误可由同句、同条或明确上下文直接证明。
-- 中置信度 **16** 条：主要涉及上下文补全主体、复合规范承载或例外节点建模，已在第七节列出。
+- 高置信度 **83** 条：文本逐字核对，语义错误可由同句、同条或明确上下文直接证明。
+- 中置信度 **17** 条：主要涉及上下文补全主体、复合规范承载或例外节点建模，已在第七节列出。
 - 低置信度0条；`needs_legal_review=0`。
 - 限制：本轮只复核分配的100个实例，不对其他条文或全库同类缺陷发生率作推断；所有修正建议以 JSONL 的 `corrected_template` / `corrected_applicability` / `corrected_inherited_from` 为准。
