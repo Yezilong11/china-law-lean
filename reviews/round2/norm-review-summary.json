@@ -4,14 +4,13 @@
   "expected": 26878,
   "missing": 24378,
   "by_verdict": {
-    "corrected": 2048,
+    "corrected": 2050,
     "rejected": 336,
-    "confirmed_correct": 114,
-    "needs_legal_review": 2
+    "confirmed_correct": 114
   },
   "by_confidence": {
-    "medium": 283,
-    "high": 2217
+    "medium": 281,
+    "high": 2219
   },
   "corrections": [
     {
@@ -32030,6 +32029,47 @@
       "slice": "norm-c013"
     },
     {
+      "norm_id": "civil-code-2020-a70-p2-root-159",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:主管机关或者利害关系人:execution:positive:civil-code-2020#70/p0/root:0-42:法人解散|positive:civil-code-2020#70/p2/root:92-122:清算义务人未及时履行清算义务|positive:civil-code-2020#70/p2/root:92-122:造成损害::申请人民法院指定有关人员组成清算组进行清算",
+        "modality": "permission",
+        "actor_role": "主管机关或者利害关系人",
+        "action_key": "申请人民法院指定有关人员组成清算组进行清算",
+        "action_text": "申请人民法院指定有关人员组成清算组进行清算",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "主管机关或者利害关系人",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "法人解散",
+            "polarity": "positive",
+            "scope": "civil-code-2020#70/p0/root:0-42"
+          },
+          {
+            "text": "清算义务人未及时履行清算义务",
+            "polarity": "positive",
+            "scope": "civil-code-2020#70/p2/root:92-122"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a70-p0-root-155"
+      ],
+      "confidence": "high",
+      "evidence": "仲裁：第七十条第三款分号前“清算义务人未及时履行清算义务，造成损害的，应当承担民事责任”与分号后“主管机关或者利害关系人可以申请人民法院指定有关人员组成清算组进行清算”主语和规范效果不同；申请权以未及时履行清算义务为条件，但不以造成损害为条件。已移除损害条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c013"
+    },
+    {
       "norm_id": "civil-code-2020-a71-p0-root-160",
       "verdict": "corrected",
       "corrected_template": {
@@ -32397,6 +32437,47 @@
       "corrected_inherited_from": [],
       "confidence": "high",
       "evidence": "分支机构活动产生的民事责任由法人承担，模态应为liability；主体不是分支机构。核对：data/normalized/civil-code-2020.json第74条与data/semantic/inventory_v2.json对应span逐字一致，region=main，table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c013"
+    },
+    {
+      "norm_id": "civil-code-2020-a74-p1-root-171",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:法人:general:positive:civil-code-2020#74/p1/root:45-75:分支机构以自己的名义从事民事活动产生民事责任|positive:civil-code-2020#74/p1/root:75-106:先以该分支机构管理的财产承担::先以分支机构管理的财产承担，不足部分由法人承担",
+        "modality": "effect",
+        "actor_role": "法人",
+        "action_key": "先以分支机构管理的财产承担，不足部分由法人承担",
+        "action_text": "先以分支机构管理的财产承担，不足部分由法人承担",
+        "consequence": "先以分支机构管理的财产承担，不足部分由法人承担",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "法人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "分支机构以自己的名义从事民事活动产生民事责任",
+            "polarity": "positive",
+            "scope": "civil-code-2020#74/p1/root:45-75"
+          },
+          {
+            "text": "先以该分支机构管理的财产承担",
+            "polarity": "positive",
+            "scope": "civil-code-2020#74/p1/root:75-106"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a74-p1-root-170"
+      ],
+      "confidence": "high",
+      "evidence": "仲裁：第七十四条第二款为一个复合责任效果规范，前半句为法人承担，后半句允许先以分支机构财产承担、不足由法人承担；保留单条effect并在consequence中完整表达顺位，不拆分为相互独立的两条规范。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
       "slice": "norm-c013"
     },
@@ -74616,94 +74697,6 @@
       "slice": "norm-c025"
     }
   ],
-  "needs_legal_review": [
-    {
-      "norm_id": "civil-code-2020-a70-p2-root-159",
-      "verdict": "needs_legal_review",
-      "corrected_template": {
-        "id": "tpl:civil-code-2020:permission:主管机关或者利害关系人:execution:positive:civil-code-2020#70/p0/root:0-42:法人解散|positive:civil-code-2020#70/p2/root:92-122:清算义务人未及时履行清算义务|positive:civil-code-2020#70/p2/root:92-122:造成损害::申请人民法院指定有关人员组成清算组进行清算",
-        "modality": "permission",
-        "actor_role": "主管机关或者利害关系人",
-        "action_key": "申请人民法院指定有关人员组成清算组进行清算",
-        "action_text": "申请人民法院指定有关人员组成清算组进行清算",
-        "consequence": "",
-        "stage": "execution",
-        "priority": ""
-      },
-      "corrected_applicability": {
-        "actor_role": "主管机关或者利害关系人",
-        "stage": "execution",
-        "conditions": [
-          {
-            "text": "法人解散",
-            "polarity": "positive",
-            "scope": "civil-code-2020#70/p0/root:0-42"
-          },
-          {
-            "text": "清算义务人未及时履行清算义务",
-            "polarity": "positive",
-            "scope": "civil-code-2020#70/p2/root:92-122"
-          },
-          {
-            "text": "造成损害",
-            "polarity": "positive",
-            "scope": "civil-code-2020#70/p2/root:92-122"
-          }
-        ],
-        "exceptions": [],
-        "time_scope": "",
-        "priority": ""
-      },
-      "corrected_quote": null,
-      "corrected_inherited_from": [
-        "civil-code-2020-a70-p0-root-155"
-      ],
-      "confidence": "medium",
-      "evidence": "申请权主体是“主管机关或者利害关系人”复合主体；分号后申请权是否仍以“造成损害”为条件需仲裁，本稿暂保留损害条件。核对：data/normalized/civil-code-2020.json第70条与data/semantic/inventory_v2.json对应span逐字一致，region=main，table={}。",
-      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
-      "slice": "norm-c013"
-    },
-    {
-      "norm_id": "civil-code-2020-a74-p1-root-171",
-      "verdict": "needs_legal_review",
-      "corrected_template": {
-        "id": "tpl:civil-code-2020:effect:法人:general:positive:civil-code-2020#74/p1/root:45-75:分支机构以自己的名义从事民事活动产生民事责任|positive:civil-code-2020#74/p1/root:75-106:先以该分支机构管理的财产承担::先以分支机构管理的财产承担，不足部分由法人承担",
-        "modality": "effect",
-        "actor_role": "法人",
-        "action_key": "先以分支机构管理的财产承担，不足部分由法人承担",
-        "action_text": "先以分支机构管理的财产承担，不足部分由法人承担",
-        "consequence": "先以分支机构管理的财产承担，不足部分由法人承担",
-        "stage": "general",
-        "priority": ""
-      },
-      "corrected_applicability": {
-        "actor_role": "法人",
-        "stage": "general",
-        "conditions": [
-          {
-            "text": "分支机构以自己的名义从事民事活动产生民事责任",
-            "polarity": "positive",
-            "scope": "civil-code-2020#74/p1/root:45-75"
-          },
-          {
-            "text": "先以该分支机构管理的财产承担",
-            "polarity": "positive",
-            "scope": "civil-code-2020#74/p1/root:75-106"
-          }
-        ],
-        "exceptions": [],
-        "time_scope": "",
-        "priority": ""
-      },
-      "corrected_quote": null,
-      "corrected_inherited_from": [
-        "civil-code-2020-a74-p1-root-170"
-      ],
-      "confidence": "medium",
-      "evidence": "“也可以”主体依前句为法人；本句同时含财产先行承担与不足补充承担，单模板是否拆分需仲裁，本稿提出复合effect。核对：data/normalized/civil-code-2020.json第74条与data/semantic/inventory_v2.json对应span逐字一致，region=main，table={}。",
-      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
-      "slice": "norm-c013"
-    }
-  ],
+  "needs_legal_review": [],
   "errors": []
 }
