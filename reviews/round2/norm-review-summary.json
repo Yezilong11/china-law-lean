@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "reviewed": 26728,
+  "reviewed": 26778,
   "expected": 26878,
-  "missing": 150,
+  "missing": 100,
   "by_verdict": {
-    "corrected": 23854,
+    "corrected": 23904,
     "rejected": 2059,
     "confirmed_correct": 815
   },
   "by_confidence": {
-    "medium": 2074,
-    "high": 24654
+    "medium": 2078,
+    "high": 24700
   },
   "corrections": [
     {
@@ -472632,7 +472632,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第62条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a62-p3-三-150 span 48-72，原quote与条文连续原文及quote_sha256一致。本条是第六十二条职权列举中的对外事务权力，不是other；主体应为香港特别行政区政府，动作去除项号，授权范围应成为条件，并继承职权引领句147。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a62-p4-四-151",
@@ -472662,7 +472662,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第62条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a62-p4-四-151 span 73-89，原quote与条文连续原文及quote_sha256一致。本条配置政府编制并提出财政预算、决算的职权，不是other；删除项号和无语义的“下列”条件，继承职权引领句147。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a62-p5-五-152",
@@ -472692,7 +472692,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第62条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a62-p5-五-152 span 90-109，原quote与条文连续原文及quote_sha256一致。本条配置政府拟定并提出法案、议案、附属法规的职权，不是other；删除项号和“下列”占位条件，继承职权引领句147。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a62-p6-六-153",
@@ -472722,7 +472722,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第62条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a62-p6-六-153 span 110-130，原quote与条文连续原文及quote_sha256一致。本条配置政府委派官员列席立法会并代表政府发言的职权，不是other；删除项号和“下列”占位条件，继承职权引领句147。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a63-p0-root-154",
@@ -472750,7 +472750,7 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第63条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a63-p0-root-154 span 0-32，原quote与条文连续原文及quote_sha256一致。“主管刑事检察工作”的主体是香港特别行政区律政司，不是未标明；本行以职责为主模态，以consequence保留“不受任何干涉”的独立性效果。职责与不受干涉宜在工程侧拆分为两个相互关联实例。 原字段差异=modality、actor_role、action_key、consequence。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a64-p0-root-155",
@@ -472778,7 +472778,7 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第64条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a64-p0-root-155 span 0-51，原quote与条文连续原文及quote_sha256一致。义务主体和政府模态正确，但action_key把守法、对立法会负责与执行法律三项义务连成缺少标定的长串；本行完整保留三项义务，建议工程侧后续拆分。 原字段差异=actor_role、action_key。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a64-p0-root-156",
@@ -472808,7 +472808,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第64条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a64-p0-root-156 span 51-63，原quote与条文连续原文及quote_sha256一致。这是政府向立法会作施政报告的持续义务，不是other；“定期”是实质时间要求，应进入time_scope，并继承本条政府的义务语境155。 原字段差异=modality、actor_role、time_scope、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a64-p0-root-157",
@@ -472844,7 +472844,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第64条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a64-p0-root-157 span 63-74，原quote与条文连续原文及quote_sha256一致。这是政府答复立法会议员质询的义务，不是other；原条件整句自指，应改为“立法会议员提出质询”，并继承155。 原字段差异=modality、actor_role、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a64-p0-root-158",
@@ -472874,7 +472874,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第64条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a64-p0-root-158 span 74-89，原quote与条文连续原文及quote_sha256一致。原条件“答复立法会议员的质询”是跨句污染；正确规则是政府征税和公共开支须经立法会批准。批准属于立法决定阶段，动作须保留征税和公共开支两个对象。 原字段差异=actor_role、action_key、stage、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a65-p0-root-159",
@@ -472908,7 +472908,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第65条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a65-p0-root-159 span 0-26，原quote与条文连续原文及quote_sha256一致。这是咨询组织制度继续保留的法律效果，不是行政机关的other行为；“原由行政机关设立”是适用对象范围，应进入条件，条号不应进入动作。 原字段差异=modality、actor_role、action_key、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a66-p0-root-160",
@@ -472936,7 +472936,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第66条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a66-p0-root-160 span 0-30，原quote与条文连续原文及quote_sha256一致。本句界定香港特别行政区立法会的机关性质，属于definition；actor应是该立法机关本身，不是泛称“立法机关”，并删除条号和整句自指条件。 原字段差异=modality、actor_role、action_key、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a67-p0-root-161",
@@ -472964,7 +472964,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第67条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a67-p0-root-161 span 0-46，原quote与条文连续原文及quote_sha256一致。本句规定立法会组成，属于definition；主体应落到香港特别行政区立法会，动作保留完整议员资格限定，删除条号和整句自指条件。 原字段差异=modality、actor_role、action_key、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a67-p0-root-162",
@@ -473000,7 +473000,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第67条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a67-p0-root-162 span 46-127，原quote与条文连续原文及quote_sha256一致。“也可以当选”是对第六十七条一般组成规则的但书许可，权限主体是两类符合条件的永久性居民；动作不应残留“其所占比例”，二十百分比上限须作为许可的约束条件，并继承组成规则161。 原字段差异=actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a67-p0-root-163",
@@ -473036,7 +473036,7 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第67条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a67-p0-root-163 span 46-127，原quote与条文连续原文及quote_sha256一致。百分之二十是对立法会整体组成比例的禁止性上限，不是单个公民可独立控制的“超过”行为；本行以立法会为义务主体，保留两类议员范围。该主体粒度属组成比例规则建模，建议汇总层确认。 原字段差异=actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a68-p0-root-164",
@@ -473064,7 +473064,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第68条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a68-p0-root-164 span 0-22，原quote与条文连续原文及quote_sha256一致。本条确立立法会的选举产生程序，不是other；条文未明示具体选举行为人，actor保留未标明，动作去除条号。 原字段差异=modality、action_key。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a68-p1-root-165",
@@ -473105,7 +473105,7 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第68条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a68-p1-root-165 span 23-74，原quote与条文连续原文及quote_sha256一致。本款包含产生办法的规定原则与普选目标两个规范层；本行以purpose承载目标，以conditions保留实际情况和循序渐进原则，删除整句自指条件。purpose映射及一行复合表示建议汇总层确认。 原字段差异=modality、action_key、consequence、conditions、time_scope。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a68-p2-root-166",
@@ -473135,7 +473135,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第68条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a68-p2-root-166 span 75-125，原quote与条文连续原文及quote_sha256一致。本条是附件二对立法会产生办法和表决程序的适用指引，不是other；附件二是规范来源而非行为主体，动作不应复述整句，继承选举产生规则164而非政策目标165。 原字段差异=modality、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a69-p0-root-167",
@@ -473169,7 +473169,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第69条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a69-p0-root-167 span 0-34，原quote与条文连续原文及quote_sha256一致。这是立法会任期的法律效果，不是other；第一届两年是“除……外”的明确例外，应进入exceptions，不能与一般四年任期并列成无结构时间串。 原字段差异=modality、actor_role、action_key、exceptions、time_scope。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a70-p0-root-168",
@@ -473205,7 +473205,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第70条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a70-p0-root-168 span 0-54，原quote与条文连续原文及quote_sha256一致。义务模态、未明示主体和解散触发条件正确；原time_scope仅“三个月”丢失期限语气，应明确“三个月内”，并继承第六十八条选举产生规则164。 原字段差异=conditions、time_scope、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a71-p0-root-169",
@@ -473233,7 +473233,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第71条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a71-p0-root-169 span 0-29，原quote与条文连续原文及quote_sha256一致。这是立法会议员互选立法会主席的程序，不是other；互选行为主体是立法会议员，主席是产生对象，动作去除条号。 原字段差异=modality、actor_role、action_key。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a71-p1-root-170",
@@ -473284,7 +473284,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第71条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a71-p1-root-170 span 30-93，原quote与条文连续原文及quote_sha256一致。本款界定立法会主席的任职资格，属于definition；年龄、连续居住、无外国居留权、永久性居民及中国公民身份应分列为可验证条件，并继承主席产生程序169。 原字段差异=modality、actor_role、action_key、conditions、time_scope、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a72-p0-root-171",
@@ -473312,7 +473312,7 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第72条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a72-p0-root-171 span 0-25，原quote与条文连续原文及quote_sha256一致。这是主席职权配置的统领句，具有独立授权功能，应保留为power umbrella而非纯标题；主体是立法会主席，删除条号和“下列”占位，后续各项继承本条。 原字段差异=modality、actor_role、action_key、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a72-p1-一-172",
@@ -473342,7 +473342,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第72条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a72-p1-一-172 span 26-34，原quote与条文连续原文及quote_sha256一致。主持会议是立法会主席的职权，不是未标明主体的other；动作去除项号，继承主席职权统领句171。 原字段差异=modality、actor_role、action_key、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a72-p2-二-173",
@@ -473378,7 +473378,7 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第72条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a72-p2-二-173 span 35-58，原quote与条文连续原文及quote_sha256一致。主体不是政府，而是立法会主席；本项同时包含决定议程的权力和政府议案优先列入的义务。本行以duty完整承载，建议工程侧拆为议程决定与优先列项两个实例。 原字段差异=actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a72-p3-三-174",
@@ -473408,7 +473408,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第72条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a72-p3-三-174 span 59-69，原quote与条文连续原文及quote_sha256一致。决定开会时间是立法会主席的职权，不是政府行为；原procedure不能准确表达职权配置，动作去除项号和自指条件，继承171。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a72-p4-四-175",
@@ -473444,7 +473444,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第72条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a72-p4-四-175 span 70-86，原quote与条文连续原文及quote_sha256一致。“可召开特别会议”是主席在休会期间的许可，不是other；休会期间是实质条件，动作去除项号，继承171。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a72-p5-五-176",
@@ -473480,7 +473480,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第72条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a72-p5-五-176 span 87-105，原quote与条文连续原文及quote_sha256一致。“应行政长官的要求”表明主席负有响应要求召开紧急会议的义务，不是other；主体不是政府，动作去除项号，继承171。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a72-p6-六-177",
@@ -473516,7 +473516,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第72条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a72-p6-六-177 span 106-125，原quote与条文连续原文及quote_sha256一致。这是主席依议事规则享有的剩余职权，不是政府other；主体应归位为主席，以议事规则规定为条件，继承171。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a73-p0-root-178",
@@ -473544,7 +473544,7 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第73条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a73-p0-root-178 span 0-23，原quote与条文连续原文及quote_sha256一致。这是立法会职权配置的统领句，具有独立授权功能，应保留为power umbrella；主体是香港特别行政区立法会，删除条号和“下列”占位，后续各项继承本条。 原字段差异=modality、actor_role、action_key、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a73-p1-一-179",
@@ -473585,7 +473585,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第73条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a73-p1-一-179 span 24-51，原quote与条文连续原文及quote_sha256一致。主体是香港特别行政区立法会，不是“法律”；这是立法权，不是程序模态。动作须保留制定、修改、废除三个行为，条件和阶段分别落实于依法定程序及立法决定。 原字段差异=modality、actor_role、action_key、stage、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a73-p2-二-180",
@@ -473621,7 +473621,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第73条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a73-p2-二-180 span 52-73，原quote与条文连续原文及quote_sha256一致。审核、通过财政预算的主体是立法会，政府只是提案来源；属于立法会审批权，动作不应以项号开头，政府提案条件须保留。 原字段差异=modality、actor_role、action_key、stage、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a73-p3-三-181",
@@ -473651,7 +473651,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第73条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a73-p3-三-181 span 74-87，原quote与条文连续原文及quote_sha256一致。批准税收和公共开支是立法会的职权，不是政府other；动作去除项号，阶段为立法审批决定。 原字段差异=modality、actor_role、action_key、stage、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a73-p4-四-182",
@@ -473687,7 +473687,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第73条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a73-p4-四-182 span 88-108，原quote与条文连续原文及quote_sha256一致。听取施政报告并辩论的主体是立法会，不是政府或行政长官；属于立法会职权，动作去除项号，报告条件应独立表达。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a73-p5-五-183",
@@ -473717,7 +473717,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第73条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a73-p5-五-183 span 109-123，原quote与条文连续原文及quote_sha256一致。提出质询的主体是立法会，政府是被质询对象，不能替代主体；属于立法会职权，动作去除项号和自指条件。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a73-p6-六-184",
@@ -473753,7 +473753,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第73条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a73-p6-六-184 span 124-143，原quote与条文连续原文及quote_sha256一致。公共利益辩论的主体是立法会，不是政府；属于立法会职权，公共利益是辩论范围条件，删除“下列”占位。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a73-p7-七-185",
@@ -473783,7 +473783,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第73条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a73-p7-七-185 span 144-168，原quote与条文连续原文及quote_sha256一致。同意法官任免的主体是立法会，不是政府；属于任免同意权，动作去除项号和整句自指条件。 原字段差异=modality、actor_role、action_key、stage、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a73-p8-八-186",
@@ -473819,7 +473819,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第73条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a73-p8-八-186 span 169-186，原quote与条文连续原文及quote_sha256一致。接受并处理居民申诉是立法会对居民承担的处理职责，不是政府other；香港居民申诉是触发条件，动作去除项号。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a73-p9-九-187",
@@ -473870,7 +473870,7 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第73条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a73-p9-九-187 span 187-273，原quote与条文连续原文及quote_sha256一致。规范主体是立法会，不是政府；本条包含调查启动与委托组成委员会两个层次。本行以power承载委托权，完整保留四分之一动议、严重违法或渎职、不辞职及立法会通过四项条件，建议工程侧拆分启动与组成规则。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a73-p9-九-188",
@@ -473907,7 +473907,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第73条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a73-p9-九-188 span 273-295，原quote与条文连续原文及quote_sha256一致。行为主体是调查委员会，不是政府；调查和报告是委员会职责，应继承187的委托成立语境及178的立法会职权语境，不能只复制前句整串条件。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a73-p9-九-189",
@@ -473949,7 +473949,7 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第73条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a73-p9-九-189 span 295-351，原quote与条文连续原文及quote_sha256一致。主体是立法会，不是政府；“可提出弹劾案”是附条件的权力，不是单纯procedure。须保留足够证据和三分之二多数两道门槛，报请中央人民政府决定作为后果，并继承调查链187、188。 原字段差异=modality、actor_role、action_key、consequence、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a73-p10-十-190",
@@ -473990,7 +473990,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第73条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a73-p10-十-190 span 352-388，原quote与条文连续原文及quote_sha256一致。传召作证和提供证据是立法会行使职权时的权力，不是政府other；“上述各项职权时”和“如有需要”是两项真实条件，动作去除项号。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a74-p0-root-191",
@@ -474034,7 +474034,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第74条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a74-p0-root-191 span 0-73，原quote与条文连续原文及quote_sha256一致。提出法律草案的主体是立法会议员，不是“法律”；“可由”表示许可，不是procedure。须保留依法定程序及不涉及公共开支、政治体制或政府运作的范围条件。 原字段差异=modality、actor_role、action_key、stage、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a74-p0-root-192",
@@ -474070,7 +474070,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第74条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a74-p0-root-192 span 73-100，原quote与条文连续原文及quote_sha256一致。义务主体是提出法律草案的立法会议员，不是政府；涉及政府政策是触发条件，书面同意须在提出前取得，继承议员提出草案规则191。 原字段差异=actor_role、action_key、stage、conditions、time_scope、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a75-p0-root-193",
@@ -474098,7 +474098,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第75条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a75-p0-root-193 span 0-39，原quote与条文连续原文及quote_sha256一致。本句定义立法会会议法定人数，属于definition；主体应是立法会，动作去除条号，人数比例是定义内容而非整句自指条件。 原字段差异=modality、actor_role、action_key、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a75-p1-root-194",
@@ -474126,7 +474126,7 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第75条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a75-p1-root-194 span 40-66，原quote与条文连续原文及quote_sha256一致。主体是立法会，不是未标明；原条件错抄第一款法定人数，继承193错误。本行以power承载自行制定权，以consequence保留不得与本法相抵触的禁止效果，建议工程侧拆分为制定权与抵触禁止两例。 原字段差异=modality、actor_role、action_key、consequence、conditions、inherited_from。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a76-p0-root-195",
@@ -474160,7 +474160,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第76条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a76-p0-root-195 span 0-39，原quote与条文连续原文及quote_sha256一致。签署、公布的行为主体是行政长官，不是未标明；立法会通过是适用条件，签署公布是生效前提。本行以duty承载行为，以consequence保留生效效果。 原字段差异=actor_role、action_key、consequence、stage、conditions、time_scope。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a77-p0-root-196",
@@ -474194,7 +474194,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第77条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a77-p0-root-196 span 0-36，原quote与条文连续原文及quote_sha256一致。这是立法会议员在立法会会议发言的免责权利，不是“法律”主体的liability；actor应为议员，条件和后果分别保留会议发言场景及不受法律追究。 原字段差异=modality、actor_role、action_key、consequence、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a78-p0-root-197",
@@ -474233,7 +474233,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第78条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a78-p0-root-197 span 0-34，原quote与条文连续原文及quote_sha256一致。这是议员在出席会议和赴会途中不受逮捕的权利保障，不是other；主体应是议员，两个时间场景应分列为条件。 原字段差异=modality、actor_role、action_key、consequence、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a79-p0-root-198",
@@ -474267,7 +474267,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第79条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a79-p0-root-198 span 0-47，原quote与条文连续原文及quote_sha256一致。本条不是无主体的other：主席是资格宣告行为人，议员丧失资格是法律后果；触发条件须指向第七十九条情况之一，不能仅保留“下列”。 原字段差异=modality、actor_role、action_key、consequence、stage、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a79-p1-一-199",
@@ -474303,7 +474303,1757 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第79条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a79-p1-一-199 span 48-68，原quote与条文连续原文及quote_sha256一致。本项是第七十九条第一项丧失资格事由，不是议员执行职务的other；主体为议员，严重疾病或其他情况无力履行职务是条件，主席宣告后果通过继承198保留。 原字段差异=modality、actor_role、action_key、consequence、stage、conditions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
-      "slice": "norm-c152a"
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a79-p2-二-200",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:procedure:立法会主席:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#79/p2/二:69-102:宣告立法会议员丧失立法会议员的资格",
+        "modality": "procedure",
+        "actor_role": "立法会主席",
+        "action_key": "宣告立法会议员丧失立法会议员的资格",
+        "action_text": "宣告立法会议员丧失立法会议员的资格；",
+        "consequence": "立法会议员丧失立法会议员的资格",
+        "stage": "decision",
+        "priority": "positive"
+      },
+      "corrected_applicability": {
+        "actor_role": "立法会主席",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "未得到立法会主席同意，连续三个月不出席会议且无合理解释",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#79/p2/二:69-102"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "连续三个月",
+        "priority": "positive"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": [
+        "第79条前言规定：‘香港特别行政区立法会议员如有下列情况之一，由立法会主席宣告其丧失立法会议员的资格：’；本项原文是‘（二）未得到立法会主席的同意，连续三个月不出席会议而无合理解释者；’。语法主干是立法会主席依触发事实宣告资格丧失，故modality=procedure、actor_role=立法会主席、action_key=宣告立法会议员丧失立法会议员的资格、stage=decision，consequence=立法会议员丧失立法会议员的资格。",
+        "conditions只保留‘未得到立法会主席同意，连续三个月不出席会议且无合理解释’，不再整句自指；time_scope=连续三个月；exceptions=[]。连续三个月是资格丧失触发事实的期间，不是宣告行为的期限，故不写入time_scope。",
+        "依据：data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第79条；data/semantic/inventory_v2.json 对应span 69-102。原quote与normalized连续原文、inventory span.quote及quote_sha256一致，region=main、table={}，corrected_quote=null。",
+        "拆分/合并/拒绝：资格宣告与议员缺席事实共同构成一个条件—程序—效果命题，不拆；不与其他六项合并；拒绝=否。inherited_from原指第79条（一）199，但（一）的疾病无力履职并非本项条件，改为[]。"
+      ],
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a79-p3-三-201",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区立法会议员:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#79/p3/三:103-127:丧失或放弃香港特别行政区永久性居民的身份",
+        "modality": "effect",
+        "actor_role": "香港特别行政区立法会议员",
+        "action_key": "丧失或放弃香港特别行政区永久性居民的身份",
+        "action_text": "丧失或放弃香港特别行政区永久性居民的身份；",
+        "consequence": "由立法会主席宣告其丧失立法会议员的资格",
+        "stage": "general",
+        "priority": "positive"
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区立法会议员",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "positive"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": [
+        "第79条前言加本项：‘香港特别行政区立法会议员如有下列情况之一，由立法会主席宣告其丧失立法会议员的资格：……（三）丧失或放弃香港特别行政区永久性居民的身份；’。主体是香港特别行政区立法会议员；本项本身不是议员实施资格宣告，而是触发主席宣告资格丧失的身份状态事实，故modality=effect、actor_role=香港特别行政区立法会议员、stage=general。",
+        "action_key删除项号，保留完整身份事实‘丧失或放弃香港特别行政区永久性居民的身份’；consequence补入前言‘由立法会主席宣告其丧失立法会议员的资格’；conditions=[]、exceptions=[]、time_scope=\"\"。",
+        "依据：data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第79条；data/semantic/inventory_v2.json 对应span 103-127。原quote与normalized连续原文、inventory span.quote及quote_sha256一致，region=main、table={}，corrected_quote=null。",
+        "拆分/合并/拒绝：身份事实与同一前言的法律后果共同构成一个资格丧失触发命题，不拆；不与（二）的缺席条件合并；拒绝=否。inherited_from原指（二）200，（二）的三个月缺席及主席同意不是本项条件，改为[]。"
+      ],
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a79-p4-四-202",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区立法会议员:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#79/p4/四:128-146:接受政府的委任而出任公务人员",
+        "modality": "effect",
+        "actor_role": "香港特别行政区立法会议员",
+        "action_key": "接受政府的委任而出任公务人员",
+        "action_text": "接受政府的委任而出任公务人员；",
+        "consequence": "由立法会主席宣告其丧失立法会议员的资格",
+        "stage": "general",
+        "priority": "positive"
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区立法会议员",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "positive"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": [
+        "第79条前言规定立法会议员出现列举情形时由立法会主席宣告其丧失资格；本项是‘（四）接受政府的委任而出任公务人员；’。接受委任并出任公务人员的是立法会议员，政府只是委任来源，不是本项规范主体；这是资格丧失的身份/任职触发事实，故modality=effect、actor_role=香港特别行政区立法会议员、stage=general。",
+        "action_key删除项号，保留‘接受政府的委任而出任公务人员’；consequence补入‘由立法会主席宣告其丧失立法会议员的资格’；conditions=[]、exceptions=[]、time_scope=\"\"、inherited_from=[]。",
+        "依据：data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第79条；data/semantic/inventory_v2.json 对应span 128-146。原quote与normalized连续原文、inventory span.quote及quote_sha256一致，region=main、table={}，corrected_quote=null。",
+        "拆分/合并/拒绝：公务人员任职事实与同一资格丧失后果构成一个触发命题，不拆；不与（三）的身份条件合并；拒绝=否。原actor_role=政府错误；原整句conditions自指。"
+      ],
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a79-p5-五-203",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区立法会议员:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#79/p5/五:147-167:破产或经法庭裁定偿还债务而不履行",
+        "modality": "effect",
+        "actor_role": "香港特别行政区立法会议员",
+        "action_key": "破产或经法庭裁定偿还债务而不履行",
+        "action_text": "破产或经法庭裁定偿还债务而不履行；",
+        "consequence": "由立法会主席宣告其丧失立法会议员的资格",
+        "stage": "general",
+        "priority": "positive"
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区立法会议员",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "positive"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": [
+        "第79条前言规定立法会议员出现列举情形时由立法会主席宣告其丧失资格；本项原文是‘（五）破产或经法庭裁定偿还债务而不履行；’。主体是香港特别行政区立法会议员，不是政府；本条不是法院的裁判程序，故modality=effect、actor_role=香港特别行政区立法会议员、stage=general。",
+        "action_key删除项号，完整保留两种替代触发事实‘破产或经法庭裁定偿还债务而不履行’；consequence补入‘由立法会主席宣告其丧失立法会议员的资格’；conditions=[]、exceptions=[]、time_scope=\"\"、inherited_from=[]。",
+        "依据：data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第79条；data/semantic/inventory_v2.json 对应span 147-167。原quote与normalized连续原文、inventory span.quote及quote_sha256一致，region=main、table={}，corrected_quote=null。",
+        "拆分/合并/拒绝：破产与法庭裁定后不履行债务是两个替代触发事实，但主体、模态、阶段及资格丧失后果完全相同，为无损表达保留在本项复合action_key中，不强制拆分；不与相邻项合并；拒绝=否。原actor_role=政府、stage=decision错误。"
+      ],
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a79-p6-六-204",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:procedure:立法会主席:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#79/p6/六:168-227:宣告立法会议员丧失立法会议员的资格",
+        "modality": "procedure",
+        "actor_role": "立法会主席",
+        "action_key": "宣告立法会议员丧失立法会议员的资格",
+        "action_text": "宣告立法会议员丧失立法会议员的资格；",
+        "consequence": "立法会议员丧失立法会议员的资格",
+        "stage": "decision",
+        "priority": "positive"
+      },
+      "corrected_applicability": {
+        "actor_role": "立法会主席",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "在香港特别行政区区内或区外被判犯有刑事罪行，判处监禁一个月以上",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#79/p6/六:168-227"
+          },
+          {
+            "text": "立法会出席会议的议员三分之二通过解除其职务",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#79/p6/六:168-227"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "positive"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": [
+        "第79条前言的主干是‘由立法会主席宣告其丧失立法会议员的资格’；本项原文为‘（六）在香港特别行政区区内或区外被判犯有刑事罪行，判处监禁一个月以上，并经立法会出席会议的议员三分之二通过解除其职务；’。故modality=procedure、actor_role=立法会主席、action_key=宣告立法会议员丧失立法会议员的资格、stage=decision，consequence=立法会议员丧失立法会议员的资格。",
+        "conditions拆为两个独立且累积的要件：①在香港特别行政区区内或区外被判犯有刑事罪行，判处监禁一个月以上；②立法会出席会议的议员三分之二通过解除其职务。‘一个月以上’是刑事禁监刑期的门槛，不是资格宣告期限，故time_scope为空；exceptions=[]、inherited_from=[]。",
+        "依据：data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第79条；data/semantic/inventory_v2.json 对应span 168-227。原quote与normalized连续原文、inventory span.quote及quote_sha256一致，region=main、table={}，corrected_quote=null。",
+        "拆分/合并/拒绝：主席宣告是规范动作，定罪量刑和三分之二表决是两项累积条件，不拆为独立规范；不与（七）的谴责条款合并；拒绝=否。原actor_role=政府错误，原conditions把宣告效果和表决条件整句自指，time_scope=一个月误用。"
+      ],
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a79-p7-七-205",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区立法会议员:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#79/p7/七:228-261:行为不检或违反誓言|经立法会出席会议的议员三分之二通过谴责:::丧失立法会议员资格",
+        "modality": "effect",
+        "actor_role": "香港特别行政区立法会议员",
+        "action_key": "丧失立法会议员资格",
+        "action_text": "香港特别行政区立法会议员丧失立法会议员资格。",
+        "consequence": "由立法会主席宣告",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区立法会议员",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "行为不检或违反誓言",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#79/p7/七:228-261"
+          },
+          {
+            "text": "经立法会出席会议的议员三分之二通过谴责",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#79/p7/七:228-261"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a79-p0-root-198"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第79条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a79-p7-七-205 span 228-261，原quote与条文连续原文及quote_sha256一致，table={}适当。第（七）项不是政府权限，而是议员因行为不检或违反誓言并经立法会出席会议的议员三分之二通过谴责而丧失资格的效果事由；主体应为该议员，主席宣告通过继承198保留。不得把项号写入动作，也不得将整句自指作为唯一条件。保留为独立事由，不拒绝、不与他项合并；如工程侧需要，可将“谴责投票”与“资格丧失效果”拆分。 原字段差异=modality、actor_role、action_key、consequence、conditions、inherited_from。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a80-p0-root-206",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:definition:香港特别行政区各级法院:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#80/p0/root:0-44::::是香港特别行政区的司法机关",
+        "modality": "definition",
+        "actor_role": "香港特别行政区各级法院",
+        "action_key": "是香港特别行政区的司法机关",
+        "action_text": "香港特别行政区各级法院是香港特别行政区的司法机关。",
+        "consequence": "行使香港特别行政区的审判权",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区各级法院",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第80条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a80-p0-root-206 span 0-44，原quote与条文连续原文及quote_sha256一致，table={}适当。本条同时包含法院的司法机关性质与审判权配置；本行以definition承载性质，以consequence完整保留审判权，主体归位为香港特别行政区各级法院，删除条号和整句自指条件。一行复合表示宜在工程侧拆为“司法机关定义”和“审判权”两个实例；本轮不新增规范ID。 原字段差异=modality、actor_role、action_key、consequence、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a81-p0-root-207",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:definition:香港特别行政区:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#81/p0/root:0-43::::设立终审法院、高等法院、区域法院、裁判署法庭和其他专门法庭",
+        "modality": "definition",
+        "actor_role": "香港特别行政区",
+        "action_key": "设立终审法院、高等法院、区域法院、裁判署法庭和其他专门法庭",
+        "action_text": "香港特别行政区设立终审法院、高等法院、区域法院、裁判署法庭和其他专门法庭。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第81条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a81-p0-root-207 span 0-43，原quote与条文连续原文及quote_sha256一致，table={}适当。本句规定香港特别行政区设立法院体系，属于机构设置定义，不是无主体other；actor应为香港特别行政区，动作删除条号并完整保留五类法庭。保留为法院体系统领句，不拒绝；后续208、209应直接继承本条。 原字段差异=modality、actor_role、action_key。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a81-p0-root-208",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:definition:香港特别行政区高等法院:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#81/p0/root:43-58::::设上诉法庭和原讼法庭",
+        "modality": "definition",
+        "actor_role": "香港特别行政区高等法院",
+        "action_key": "设上诉法庭和原讼法庭",
+        "action_text": "香港特别行政区高等法院设上诉法庭和原讼法庭。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区高等法院",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a81-p0-root-207"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第81条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a81-p0-root-208 span 43-58，原quote与条文连续原文及quote_sha256一致，table={}适当。本句定义高等法院内部法庭设置，主体是香港特别行政区高等法院，不是未标明；模态应为definition，动作完整保留上诉法庭和原讼法庭。原继承207正确，予以保留；本句与207的法院体系设置层级不同，不得合并或拒绝。 原字段差异=modality、actor_role、action_key。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a81-p1-root-209",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:未标明:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#81/p1/root:59-98::因设立香港特别行政区终审法院而产生的变化::继续保留原在香港实行的司法体制",
+        "modality": "effect",
+        "actor_role": "未标明",
+        "action_key": "继续保留原在香港实行的司法体制",
+        "action_text": "原在香港实行的司法体制除因设立香港特别行政区终审法院而产生变化外，继续保留。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [
+          {
+            "text": "因设立香港特别行政区终审法院而产生的变化",
+            "polarity": "exception",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#81/p1/root:59-98"
+          }
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a81-p0-root-207"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第81条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a81-p1-root-209 span 59-98，原quote与条文连续原文及quote_sha256一致，table={}适当。本条是原司法体制继续保留的法律效果，不是无主体other行为；条文未明示保留行为人，actor保留未标明。“除因设立香港特别行政区终审法院而产生变化外”是明确例外，须进入exceptions，不得混入条件或时间。原继承208错误：本款涵盖司法体系整体，应直接继承设立法院体系的207，而不是仅继承高等法院内部设置208。保留为独立效果规范，不拒绝、不合并。 原字段差异=modality、action_key、conditions、exceptions、inherited_from。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a82-p0-root-210",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区终审法院:general:::享有香港特别行政区的终审权",
+        "modality": "power",
+        "actor_role": "香港特别行政区终审法院",
+        "action_key": "享有香港特别行政区的终审权",
+        "action_text": "香港特别行政区的终审权属于香港特别行政区终审法院。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区终审法院",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第82条第一句。normalized第82条与inventory实例span 0-31逐字一致，quote_sha256复算一致，region=main、table={}。本条把终审权配置给香港特别行政区终审法院，属于power，不是无主体other；actor_role由“未标明”改为“香港特别行政区终审法院”，action去条号并改为“享有香港特别行政区的终审权”。阶段general保持不变；原条件只是整句自复述，应删除，exceptions/time_scope为空，无前款继承。原字段差异=modality、actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a82-p0-root-211",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区终审法院:general:::根据需要邀请其他普通法适用地区的法官参加审判",
+        "modality": "permission",
+        "actor_role": "香港特别行政区终审法院",
+        "action_key": "根据需要邀请其他普通法适用地区的法官参加审判",
+        "action_text": "终审法院可根据需要邀请其他普通法适用地区的法官参加审判。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区终审法院",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "根据需要",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#82/p0/root:31-59"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a82-p0-root-210"
+      ],
+      "confidence": "high",
+      "evidence": "香港基本法第82条第二句。原quote与normalized连续原文及inventory span 31-59一致，quote_sha256复算一致，region=main、table={}。“可”赋予终审法院邀请其他普通法适用地区法官参加审判的权限，modality应由procedure改为permission；actor_role补全为“香港特别行政区终审法院”，action去自指复述并保留完整动作。阶段general可覆盖这一常态审判权限；条件仅保留“根据需要”，不再复述整句。exceptions/time_scope为空。inherited_from保留root-210，因为“终审法院”是上一句确定的机构简称，需要继承其完整主体身份；并非继承第一句的power动作。原字段差异=modality、actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a83-p0-root-212",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:other:香港特别行政区各级法院:general:::组织和职权由法律规定",
+        "modality": "other",
+        "actor_role": "香港特别行政区各级法院",
+        "action_key": "组织和职权由法律规定",
+        "action_text": "香港特别行政区各级法院的组织和职权由法律规定。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区各级法院",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第83条。原quote与normalized第83条及inventory span 0-29一致，quote_sha256复算一致，region=main、table={}。本条是法院组织和职权的法律保留/配置宣示，other可保留；actor_role由“组织”改为“香港特别行政区各级法院”，action去条号后为“组织和职权由法律规定”。general阶段不变；整句复述不是适用条件，conditions改为空；exceptions/time_scope为空，无前款继承。原字段差异=actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a84-p0-root-213",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:procedure:香港特别行政区法院:decision:::依照本法第十八条所规定的适用于香港特别行政区的法律审判案件",
+        "modality": "procedure",
+        "actor_role": "香港特别行政区法院",
+        "action_key": "依照本法第十八条所规定的适用于香港特别行政区的法律审判案件",
+        "action_text": "香港特别行政区法院依照本法第十八条所规定的适用于香港特别行政区的法律审判案件。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区法院",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": "香港特别行政区法院依照本法第十八条所规定的适用于香港特别行政区的法律审判案件",
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第84条。原quote与normalized第84条完整原文及inventory span 0-64一致，quote_sha256复算一致，region=main、table={}。本条前半句是法院依照第十八条所定适用法律审判案件的procedure，actor_role由“法律”改为“香港特别行政区法院”，action只保留完整审判动作，stage由general改为decision；整句自指条件删除，exceptions/time_scope为空，无前款继承。后半句“其他普通法适用地区的司法判例可作参考”是同主体的permission，与mandatory procedure模态不同，应拆分见additional_norms；主例corrected_quote因此收窄为前半句连续原文。原字段差异=actor_role、action_key、action_text、stage、conditions、corrected_quote；结构决定=拆分。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "additional_norms": [
+        {
+          "id": "external-audit-2c909fdd678bf17901678bf5c6680131-a84-p0-root-213-split1",
+          "template": {
+            "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区法院:decision:::参考其他普通法适用地区的司法判例",
+            "modality": "permission",
+            "actor_role": "香港特别行政区法院",
+            "action_key": "参考其他普通法适用地区的司法判例",
+            "action_text": "其他普通法适用地区的司法判例可作参考。",
+            "consequence": "",
+            "stage": "decision",
+            "priority": ""
+          },
+          "span": {
+            "document": "external-audit-2c909fdd678bf17901678bf5c6680131",
+            "article": 84,
+            "suffix": "",
+            "paragraph": 0,
+            "item": "",
+            "start": 45,
+            "end": 64,
+            "quote": "其他普通法适用地区的司法判例可作参考。",
+            "region": "main"
+          },
+          "applicability": {
+            "actor_role": "香港特别行政区法院",
+            "stage": "decision",
+            "conditions": [],
+            "exceptions": [],
+            "time_scope": "",
+            "priority": ""
+          },
+          "quote_sha256": "ad03b8fef001c0a06f81996cf52321b7d4cf8edd2e5767d3e7fa551c916d1b42",
+          "inherited_from": [
+            "external-audit-2c909fdd678bf17901678bf5c6680131-a84-p0-root-213"
+          ],
+          "source": "expert_split_v3",
+          "review_status": "expert_confirmed",
+          "table": {}
+        }
+      ],
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a85-p0-root-214",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区法院:general:::独立进行审判",
+        "modality": "duty",
+        "actor_role": "香港特别行政区法院",
+        "action_key": "独立进行审判",
+        "action_text": "香港特别行政区法院独立进行审判。",
+        "consequence": "不受任何干涉",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区法院",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": "香港特别行政区法院独立进行审判，不受任何干涉",
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第85条。原quote与normalized第85条完整原文及inventory span 0-49一致，quote_sha256复算一致，region=main、table={}。前半句是法院独立审判的宪法职责及不受干涉的保障，modality由liability改为duty，actor_role由“法人”改为“香港特别行政区法院”，action只保留“独立进行审判”，并把“不受任何干涉”放入consequence；阶段由execution改为general。整句自指条件删除，exceptions/time_scope为空，无前款继承。后半句主体为“司法人员”、内容为履职行为不受法律追究，属于immunity/effect而非liability，必须拆分见additional_norms；主例corrected_quote收窄为前半句连续原文。原字段差异=modality、actor_role、action_key、action_text、consequence、stage、conditions、corrected_quote；结构决定=拆分。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "additional_norms": [
+        {
+          "id": "external-audit-2c909fdd678bf17901678bf5c6680131-a85-p0-root-214-split1",
+          "template": {
+            "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:司法人员:general:::履行审判职责",
+            "modality": "effect",
+            "actor_role": "司法人员",
+            "action_key": "履行审判职责",
+            "action_text": "司法人员履行审判职责。",
+            "consequence": "履行审判职责的行为不受法律追究",
+            "stage": "general",
+            "priority": ""
+          },
+          "span": {
+            "document": "external-audit-2c909fdd678bf17901678bf5c6680131",
+            "article": 85,
+            "suffix": "",
+            "paragraph": 0,
+            "item": "",
+            "start": 29,
+            "end": 49,
+            "quote": "司法人员履行审判职责的行为不受法律追究。",
+            "region": "main"
+          },
+          "applicability": {
+            "actor_role": "司法人员",
+            "stage": "general",
+            "conditions": [],
+            "exceptions": [],
+            "time_scope": "",
+            "priority": ""
+          },
+          "quote_sha256": "4867bc7d08ec6e269f341258f5f952d18049875ce3b222b106383448c1db64d9",
+          "inherited_from": [
+            "external-audit-2c909fdd678bf17901678bf5c6680131-a85-p0-root-214"
+          ],
+          "source": "expert_split_v3",
+          "review_status": "expert_confirmed",
+          "table": {}
+        }
+      ],
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a86-p0-root-215",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:未标明:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#86/p0/root:0-25:原在香港实行的陪审制度的原则::保留原在香港实行的陪审制度的原则",
+        "modality": "effect",
+        "actor_role": "未标明",
+        "action_key": "保留原在香港实行的陪审制度的原则",
+        "action_text": "原在香港实行的陪审制度的原则予以保留。",
+        "consequence": "原在香港实行的陪审制度的原则予以保留",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "原在香港实行的陪审制度的原则",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#86/p0/root:0-25"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "Python流式按norm_id命中inventory_v2，span 0-25；compact与inventory对应字段一致。normalized第86条逐字包含原quote，span切片及quote_sha256复算一致，region=main、table={}。‘予以保留’是制度保留效果，modality由other改为effect；actor保持未标明；action_key删除条号并改为‘保留原在香港实行的陪审制度的原则’；原conditions整句自指，改为对象范围‘原在香港实行的陪审制度的原则’；stage=general，exceptions=[]、time_scope=\"\"、inherited_from=[]均适当。拆分/合并/拒绝：单一保留效果，不拆；不与第87条权利保障合并；拒绝=否。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a87-p0-root-216",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:未标明:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#87/p0/root:0-45:香港特别行政区的刑事诉讼和民事诉讼::保留原在香港适用的原则和当事人享有的权利",
+        "modality": "effect",
+        "actor_role": "未标明",
+        "action_key": "保留原在香港适用的原则和当事人享有的权利",
+        "action_text": "香港特别行政区的刑事诉讼和民事诉讼中保留原在香港适用的原则和当事人享有的权利。",
+        "consequence": "香港特别行政区的刑事诉讼和民事诉讼中保留原在香港适用的原则和当事人享有的权利",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "香港特别行政区的刑事诉讼和民事诉讼",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#87/p0/root:0-45"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "Python流式按norm_id命中inventory_v2，span 0-45；compact与inventory对应字段一致。normalized第87条第一款逐字包含原quote，span切片及quote_sha256复算一致，region=main、table={}。本句是原则和权利在香港特区刑民诉讼中保留的法律效果，modality由procedure改为effect；actor由当事人改为未标明，当事人只是权利对象而非保留行为主体；action_key删除条号；原conditions整句自指，改为适用领域‘香港特别行政区的刑事诉讼和民事诉讼’；stage由review改为general；exceptions=[]、time_scope=\"\"、inherited_from=[]均适当。拆分/合并/拒绝：原则与权利保留共享效果、主体和适用领域，本行不拆；不与第二款个人权利合并；拒绝=否。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a87-p1-root-217",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:right:任何人:review:positive:external-audit-2c909fdd678bf17901678bf5c6680131#87/p1/root:46-91:未经司法机关判罪之前|positive:external-audit-2c909fdd678bf17901678bf5c6680131#87/p1/root:46-91:被合法拘捕后::享有尽早接受司法机关公正审判的权利，未经司法机关判罪之前均假定无罪",
+        "modality": "right",
+        "actor_role": "任何人",
+        "action_key": "享有尽早接受司法机关公正审判的权利，未经司法机关判罪之前均假定无罪",
+        "action_text": "任何人在被合法拘捕后，享有尽早接受司法机关公正审判的权利，未经司法机关判罪之前均假定无罪。",
+        "consequence": "",
+        "stage": "review",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "任何人",
+        "stage": "review",
+        "conditions": [
+          {
+            "text": "被合法拘捕后",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#87/p1/root:46-91"
+          },
+          {
+            "text": "未经司法机关判罪之前",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#87/p1/root:46-91"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "Python流式按norm_id命中inventory_v2，span 46-91；compact与inventory对应字段一致。normalized第87条第二款逐字包含原quote，span切片及quote_sha256复算一致，region=main、table={}。权利主体是任何人，modality由other改为right，actor由司法机关改为任何人；action_key已完整且无条号，保留两项关联权利；原conditions整句自指，分解为‘被合法拘捕后’和‘未经司法机关判罪之前’两项时间条件；stage=review保留；exceptions=[]、time_scope=\"\"、inherited_from=[]均适当。拆分/合并/拒绝：尽早公正审判与无罪推定条件不同，工程层宜拆为两例；受一行一ID约束，本行以复合right完整承载，故confidence=medium；不与第一款合并；拒绝=否。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a88-p0-root-218",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:procedure:行政长官:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#88/p0/root:0-57:根据当地法官和法律界及其他方面知名人士组成的独立委员会推荐::任命香港特别行政区法院的法官",
+        "modality": "procedure",
+        "actor_role": "行政长官",
+        "action_key": "任命香港特别行政区法院的法官",
+        "action_text": "香港特别行政区法院的法官，根据当地法官和法律界及其他方面知名人士组成的独立委员会推荐，由行政长官任命。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政长官",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "根据当地法官和法律界及其他方面知名人士组成的独立委员会推荐",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#88/p0/root:0-57"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "Python流式按norm_id命中inventory_v2，span 0-57；compact与inventory对应字段一致。normalized第88条逐字包含原quote，span切片及quote_sha256复算一致，region=main、table={}。任命主体是行政长官，modality由other改为procedure，actor由法律改为行政长官；action_key删除条号并提取‘任命香港特别行政区法院的法官’；独立委员会推荐是程序条件，原conditions整句自指应替换；stage由general改为decision；exceptions=[]、time_scope=\"\"、inherited_from=[]均适当。拆分/合并/拒绝：委员会推荐是任命程序前提，不另拆；不与第89条免职程序合并；拒绝=否。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a89-p0-root-219",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:procedure:行政长官:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#89/p0/root:0-80:根据审议庭的建议|positive:external-audit-2c909fdd678bf17901678bf5c6680131#89/p0/root:0-80:终审法院首席法官任命不少于三名当地法官组成审议庭|positive:external-audit-2c909fdd678bf17901678bf5c6680131#89/p0/root:0-80:香港特别行政区法院的法官无力履行职责或行为不检::根据审议庭的建议免职香港特别行政区法院的法官",
+        "modality": "procedure",
+        "actor_role": "行政长官",
+        "action_key": "根据审议庭的建议免职香港特别行政区法院的法官",
+        "action_text": "香港特别行政区法院的法官只有在无力履行职责或行为不检的情况下，行政长官才可根据终审法院首席法官任命的不少于三名当地法官组成的审议庭的建议，予以免职。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政长官",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "香港特别行政区法院的法官无力履行职责或行为不检",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#89/p0/root:0-80"
+          },
+          {
+            "text": "终审法院首席法官任命不少于三名当地法官组成审议庭",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#89/p0/root:0-80"
+          },
+          {
+            "text": "根据审议庭的建议",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#89/p0/root:0-80"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "Python流式按norm_id命中inventory_v2，span 0-80；compact与inventory对应字段一致。normalized第89条第一款逐字包含原quote，span切片及quote_sha256复算一致，region=main、table={}。免职主体是行政长官，modality由other改为procedure，actor由未标明改为行政长官；action_key删除条号并保留免职对象和审议庭建议；stage由execution改为decision；原conditions整句自指，分解为实体事由、审议庭组成和依据建议三项条件；‘只有……才可’是排他性积极条件，不是例外，故exceptions=[]；time_scope=\"\"、inherited_from=[]均适当。拆分/合并/拒绝：三项条件共同构成单一免职程序，不拆；同条第二款关于终审法院首席法官的免职不在本slice，不合并；拒绝=否。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a89-p1-root-220",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:procedure:行政长官:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#89/p1/root:81-167:香港特别行政区终审法院的首席法官无力履行职责或行为不检|positive:external-audit-2c909fdd678bf17901678bf5c6680131#89/p1/root:81-167:行政长官任命不少于五名当地法官组成的审议庭进行审议|positive:external-audit-2c909fdd678bf17901678bf5c6680131#89/p1/root:81-167:审议庭提出建议::根据审议庭的建议，依照本法规定的程序，免职香港特别行政区终审法院的首席法官",
+        "modality": "procedure",
+        "actor_role": "行政长官",
+        "action_key": "根据审议庭的建议，依照本法规定的程序，免职香港特别行政区终审法院的首席法官",
+        "action_text": "香港特别行政区终审法院的首席法官只有在无力履行职责或行为不检的情况下，行政长官才可任命不少于五名当地法官组成的审议庭进行审议，并可根据其建议，依照本法规定的程序，予以免职。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政长官",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "香港特别行政区终审法院的首席法官无力履行职责或行为不检",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#89/p1/root:81-167"
+          },
+          {
+            "text": "行政长官任命不少于五名当地法官组成的审议庭进行审议",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#89/p1/root:81-167"
+          },
+          {
+            "text": "审议庭提出建议",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#89/p1/root:81-167"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第89条第2款。Python流式按norm_id命中inventory_v2，span 81-167；compact与inventory对应字段一致。normalized第89条包含原quote，span切片及quote_sha256复算一致，region=main、table={}。免职主体是行政长官，actor_role由“未标明”改为“行政长官”；action_key删除整句自指，保留免职对象、审议庭建议和法定程序；stage由execution改为decision。原conditions整句自指，分解为首席法官无力履职或行为不检、行政长官任命不少于五名当地法官组成审议庭、审议庭提出建议三项累积条件。“只有……才可”是排他性积极条件，不是例外，故exceptions=[]；time_scope=\"\"。原inherited_from指向root-219，但本款自足且不承接第一款的三名法官组成规则，改为[]。拆分/合并/拒绝：审议庭的任命与审议是免职程序的前提步骤，不另拆；不与root-219合并；拒绝=否。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a90-p0-root-221",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:definition:香港特别行政区终审法院和高等法院的首席法官:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#90/p0/root:0-58:在外国无居留权|positive:external-audit-2c909fdd678bf17901678bf5c6680131#90/p0/root:0-58:是香港特别行政区永久性居民中的中国公民::担任香港特别行政区终审法院和高等法院的首席法官",
+        "modality": "definition",
+        "actor_role": "香港特别行政区终审法院和高等法院的首席法官",
+        "action_key": "担任香港特别行政区终审法院和高等法院的首席法官",
+        "action_text": "香港特别行政区终审法院和高等法院的首席法官，应由在外国无居留权的香港特别行政区永久性居民中的中国公民担任。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区终审法院和高等法院的首席法官",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "在外国无居留权",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#90/p0/root:0-58"
+          },
+          {
+            "text": "是香港特别行政区永久性居民中的中国公民",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#90/p0/root:0-58"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第90条第1款。inventory span 0-58；原quote与normalized第90条连续原文、span切片及quote_sha256一致，region=main、table={}。本条界定终审法院首席法官和高等法院首席法官的任职资格，modality由other改为definition；actor_role由泛称“公民”改为受资格规则约束的两个首席法官职位。action_key删除条号并提取“担任……首席法官”；原conditions整句自指，改为“在外国无居留权”和“是香港特别行政区永久性居民中的中国公民”两项累积资格。无外国居留权是否定性资格而非例外，exceptions=[]；stage=general、time_scope=\"\"、inherited_from=[]均适当。拆分/合并/拒绝：两个职位适用同一资格框架，可无损合并表达，不拆；不与第90条第2款任免程序合并；拒绝=否。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a90-p1-root-222",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:行政长官:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#90/p1/root:59-143:任命或免职香港特别行政区终审法院的法官和高等法院首席法官::除本法第八十八条和第八十九条规定的程序外，征得立法会同意并报全国人民代表大会常务委员会备案",
+        "modality": "duty",
+        "actor_role": "行政长官",
+        "action_key": "除本法第八十八条和第八十九条规定的程序外，征得立法会同意并报全国人民代表大会常务委员会备案",
+        "action_text": "除本法第八十八条和第八十九条规定的程序外，香港特别行政区终审法院的法官和高等法院首席法官的任命或免职，还须由行政长官征得立法会同意，并报全国人民代表大会常务委员会备案。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政长官",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "任命或免职香港特别行政区终审法院的法官和高等法院首席法官",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#90/p1/root:59-143"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "香港基本法第90条第2款。inventory span 59-143；原quote与normalized连续原文、span切片及quote_sha256一致，region=main、table={}。义务主体是行政长官，actor_role由“公民”改为“行政长官”；duty保留。action_key补足立法会同意和全国人大常委会备案两项义务，并保留第88、89条程序的加挂语境；conditions只保留任命或免职的适用对象，删除原残片条件。“除……外……还须”表示在第88、89条程序之外另行履行本款义务，不是排除本款的例外，故exceptions=[]。本句跨decision（征得同意）与record_review（备案）两个阶段；受一行一ID约束，主stage取任命/免职的decision，备案阶段建议工程侧拆为独立duty/record_review实例，因此confidence=medium。交叉引用已在action中明示，未形成新的定义或谓语继承，corrected_inherited_from=[]。拆分/合并/拒绝：建议工程侧拆分同意与备案；不与第90条第1款资格定义合并；拒绝=否。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a91-p0-root-223",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:未标明:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#91/p0/root:0-36:::继续保持香港特别行政区法官以外的其他司法人员原有的任免制度",
+        "modality": "effect",
+        "actor_role": "未标明",
+        "action_key": "继续保持香港特别行政区法官以外的其他司法人员原有的任免制度",
+        "action_text": "香港特别行政区法官以外的其他司法人员原有的任免制度继续保持。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第91条。inventory span 0-36；原quote与normalized第91条连续原文、span切片及quote_sha256一致，region=main、table={}。本条是原任免制度继续保留的法律效果，modality由other改为effect；条文未明示保留行为人，actor_role由“法人”改为“未标明”，不能把受制度适用的司法人员虚构成行为主体。action_key删除条号并完整保留“香港特别行政区法官以外的其他司法人员原有的任免制度继续保持”的对象和效果；原conditions整句自指，清空为[]。“法官以外”是制度适用范围边界，不是但书例外，exceptions=[]；stage=general、time_scope=\"\"、inherited_from=[]均适当。拆分/合并/拒绝：单一制度保留效果，不拆；不与第92条选用聘用规则合并；拒绝=否。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a92-p0-root-224",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:procedure:未标明:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#92/p0/root:0-56:根据其本人的司法和专业才能::选用香港特别行政区的法官和其他司法人员，并可从其他普通法适用地区聘用",
+        "modality": "procedure",
+        "actor_role": "未标明",
+        "action_key": "选用香港特别行政区的法官和其他司法人员，并可从其他普通法适用地区聘用",
+        "action_text": "香港特别行政区的法官和其他司法人员，应根据其本人的司法和专业才能选用，并可从其他普通法适用地区聘用。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "根据其本人的司法和专业才能",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#92/p0/root:0-56"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "香港基本法第92条。inventory span 0-56；原quote与normalized第92条连续原文、span切片及quote_sha256一致，region=main、table={}。本条是法官和其他司法人员的选用、聘用程序，modality=procedure可保留；条文没有明示选用/聘用行为人，actor_role由“法人”改为“未标明”，法官和司法人员是适用对象而非行为主体。action_key删除条号，补足“选用……并可从其他普通法适用地区聘用”；conditions仅保留“根据其本人的司法和专业才能”，删除整句自指。stage由general改为decision，因为核心是人员选用/聘用决定；exceptions=[]、time_scope=\"\"、inherited_from=[]。本句同时含“应”的强制选用标准和“可”的地域聘用许可；受一行一ID约束，以复合procedure完整承载，建议工程侧拆为duty（按才能选用）与permission（从其他普通法适用地区聘用），因此confidence=medium。拆分/合并/拒绝：建议工程侧拆分；不与第91条制度保留效果合并；拒绝=否。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a93-p0-root-225",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:right:法官和其他司法人员:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#93/p0/root:0-68:香港特别行政区成立前在香港任职::留用，年资予以保留，薪金、津贴、福利待遇和服务条件不低于原来的标准",
+        "modality": "right",
+        "actor_role": "法官和其他司法人员",
+        "action_key": "留用，年资予以保留，薪金、津贴、福利待遇和服务条件不低于原来的标准",
+        "action_text": "香港特别行政区成立前在香港任职的法官和其他司法人员均可留用，其年资予以保留，薪金、津贴、福利待遇和服务条件不低于原来的标准。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "法官和其他司法人员",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "香港特别行政区成立前在香港任职",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#93/p0/root:0-68"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": [
+        "第93条第1款确认香港特别行政区成立前在香港任职的法官和其他司法人员的留用保障，并同时保障年资和薪金、津贴、福利待遇、服务条件不降低；modality应由other改为right，actor_role应由法人改为法官和其他司法人员。",
+        "action_key删除条号，完整保留留用、年资保留及待遇不低于原标准三项内容；conditions仅保留香港特别行政区成立前在香港任职，不再整句自指。exceptions=[]，time_scope为空：成立前限定人员资格而非规范存续期间；stage=general。",
+        "依据：data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json第93条；inventory_v2对应span 0-68。原quote与normalized连续原文、inventory span及quote_sha256一致，region=main、table={}；inherited_from=[]适当，corrected_quote=null。",
+        "拆分/合并/拒绝：留用、年资和待遇保障具有同一保护主体、权利模态与阶段，单条可完整承载，不拆；不与第2款政府支付退休金等义务合并；拒绝=否。"
+      ],
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a93-p1-root-226",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:execution:positive:external-audit-2c909fdd678bf17901678bf5c6680131#93/p1/root:69-168:不论其所属国籍或居住地点|positive:external-audit-2c909fdd678bf17901678bf5c6680131#93/p1/root:69-168:退休或符合规定离职的法官和其他司法人员，包括香港特别行政区成立前已退休或离职者::按不低于原来的标准，向他们或其家属支付应得的退休金、酬金、津贴和福利费",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "按不低于原来的标准，向他们或其家属支付应得的退休金、酬金、津贴和福利费",
+        "action_text": "对退休或符合规定离职的法官和其他司法人员，包括香港特别行政区成立前已退休或离职者，不论其所属国籍或居住地点，香港特别行政区政府按不低于原来的标准，向他们或其家属支付应得的退休金、酬金、津贴和福利费。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "退休或符合规定离职的法官和其他司法人员，包括香港特别行政区成立前已退休或离职者",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#93/p1/root:69-168"
+          },
+          {
+            "text": "不论其所属国籍或居住地点",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#93/p1/root:69-168"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": [
+        "第93条第2款配置香港特别行政区政府向退休或符合规定离职的法官和其他司法人员或其家属支付退休金、酬金、津贴和福利费的义务；modality应由definition改为duty，actor_role应由法人改为香港特别行政区政府。inventory的definitions误收本款，需工程层另行修正。",
+        "action_key完整保留支付义务、对象和应得项目，并将不低于原来的标准写入动作；conditions保留受益人类别（包括成立前已退休或离职者）及不论国籍或居住地点，不再整句自指。exceptions=[]，time_scope为空：成立前已退休或离职者是受益人类别扩展，不是支付期间；stage=execution。",
+        "依据：data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json第93条；inventory_v2对应span 69-168。原quote与normalized连续原文、inventory span及quote_sha256一致，region=main、table={}。本款无对第1款的明文规范继承，inherited_from=[]，corrected_quote=null。",
+        "拆分/合并/拒绝：退休金、酬金、津贴和福利费是同一支付义务的项目清单，不拆；本款主体、动作与第1款留用保障不同，不合并；拒绝=否。"
+      ],
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a94-p0-root-227",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::参照原在香港实行的办法，作出有关当地和外来的律师在香港特别行政区工作和执业的规定",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "参照原在香港实行的办法，作出有关当地和外来的律师在香港特别行政区工作和执业的规定",
+        "action_text": "香港特别行政区政府可参照原在香港实行的办法，作出有关当地和外来的律师在香港特别行政区工作和执业的规定。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": [
+        "第94条的可是香港特别行政区政府就当地和外来律师工作、执业事项作出规定的规范制定权；modality应由other改为power，actor_role应由泛称政府改为香港特别行政区政府。律师是规制对象，不是主体。",
+        "action_key删除条号并完整保留参照原在香港实行的办法及律师工作、执业规定事项。可参照属于可选行为方式，保留在动作中，不设为强制性conditions；conditions=[]、exceptions=[]、time_scope=\"\"；本条为高层次权限配置而非具体案件决定程序，stage=general。",
+        "依据：data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json第94条；inventory_v2对应span 0-57。原quote与normalized连续原文、inventory span及quote_sha256一致，region=main、table={}；inherited_from=[]，corrected_quote=null。",
+        "拆分/合并/拒绝：当地律师与外来律师是同一规定权的对象范围，不拆；原在香港实行的办法不是本库规范实例，不建立inherited_from；不与其他条合并；拒绝=否。"
+      ],
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a95-p0-root-228",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区:general:::通过协商依法与全国其他地区的司法机关进行司法方面的联系和相互提供协助",
+        "modality": "power",
+        "actor_role": "香港特别行政区",
+        "action_key": "通过协商依法与全国其他地区的司法机关进行司法方面的联系和相互提供协助",
+        "action_text": "香港特别行政区可与全国其他地区的司法机关通过协商依法进行司法方面的联系和相互提供协助。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": [
+        "第95条配置香港特别行政区与全国其他地区司法机关进行司法联系和相互提供协助的权限；modality应由other改为power。actor_role应由司法机关改为香港特别行政区，全国其他地区的司法机关是协作对象而非本条主体。",
+        "action_key删除条号，完整保留通过协商、依法、司法联系和相互提供协助；通过协商依法是该项权限的行使方式，已完整写入动作，不再另设整句自指conditions。conditions=[]、exceptions=[]、time_scope=\"\"；本条为司法合作权限框架，stage=general。",
+        "依据：data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json第95条；inventory_v2对应span 0-49。原quote与normalized连续原文、inventory span及quote_sha256一致，region=main、table={}；inherited_from=[]，corrected_quote=null。",
+        "拆分/合并/拒绝：司法联系与相互提供协助具有同一主体、权限模态和适用框架，单条可完整承载，不拆；不得与第96条对外司法互助安排合并；拒绝=否。"
+      ],
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a96-p0-root-229",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#96/p0/root:0-47:在中央人民政府协助或授权下::与外国就司法互助关系作出适当安排",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "与外国就司法互助关系作出适当安排",
+        "action_text": "在中央人民政府协助或授权下，香港特别行政区政府可与外国就司法互助关系作出适当安排。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "在中央人民政府协助或授权下",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#96/p0/root:0-47"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": [
+        "第96条配置香港特别行政区政府在中央人民政府协助或授权下与外国就司法互助关系作出适当安排的权限；modality应由other改为power，actor_role应由泛称政府改为香港特别行政区政府。外国是安排对象，中央人民政府是前提条件主体，均非本条行为主体。",
+        "action_key删除条号并完整保留与外国就司法互助关系作出适当安排；conditions仅保留在中央人民政府协助或授权下。协助或授权是或择一的前提，不是例外；exceptions=[]、time_scope=\"\"；本条为权限框架，stage=general。",
+        "依据：data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json第96条；inventory_v2对应span 0-47。原quote与normalized连续原文、inventory span及quote_sha256一致，region=main、table={}；本句无规范实例继承，inherited_from=[]，corrected_quote=null。",
+        "拆分/合并/拒绝：协助与授权是同一安排权的替代前提，不拆；本条涉及外国且以中央人民政府协助或授权为前提，不能与第95条国内司法联系合并；拒绝=否。"
+      ],
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a97-p0-root-230",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区:general:::设立非政权性的区域组织",
+        "modality": "permission",
+        "actor_role": "香港特别行政区",
+        "action_key": "设立非政权性的区域组织",
+        "action_text": "设立非政权性的区域组织",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第97条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a98-p0-root-231",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:other:未标明:general:::法律规定区域组织的职权和组成方法",
+        "modality": "other",
+        "actor_role": "未标明",
+        "action_key": "法律规定区域组织的职权和组成方法",
+        "action_text": "法律规定区域组织的职权和组成方法",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第98条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a99-p0-root-232",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:在香港特别行政区政府各部门任职的公务人员:general:::具有香港特别行政区永久性居民身份",
+        "modality": "duty",
+        "actor_role": "在香港特别行政区政府各部门任职的公务人员",
+        "action_key": "具有香港特别行政区永久性居民身份",
+        "action_text": "具有香港特别行政区永久性居民身份",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "在香港特别行政区政府各部门任职的公务人员",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第99条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a99-p0-root-233",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:外籍公务人员或法律规定的职级以下人员:general:::不适用公务人员须为永久性居民的限制",
+        "modality": "effect",
+        "actor_role": "外籍公务人员或法律规定的职级以下人员",
+        "action_key": "不适用公务人员须为永久性居民的限制",
+        "action_text": "不适用公务人员须为永久性居民的限制",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "外籍公务人员或法律规定的职级以下人员",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "本法第一百零一条对外籍公务人员另有规定或者法律规定某一职级以下",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#99/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a99-p0-root-232"
+      ],
+      "confidence": "high",
+      "evidence": "香港基本法第99条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a99-p1-root-234",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:公务人员:general:::尽忠职守并对香港特别行政区政府负责",
+        "modality": "duty",
+        "actor_role": "公务人员",
+        "action_key": "尽忠职守并对香港特别行政区政府负责",
+        "action_text": "尽忠职守并对香港特别行政区政府负责",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "公务人员",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第99条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a100-p0-root-235",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:right:香港特别行政区成立前在香港政府各部门任职的公务人员:general:::留用、保留年资并获得不低于原标准的薪金、津贴、福利待遇和服务条件",
+        "modality": "right",
+        "actor_role": "香港特别行政区成立前在香港政府各部门任职的公务人员",
+        "action_key": "留用、保留年资并获得不低于原标准的薪金、津贴、福利待遇和服务条件",
+        "action_text": "留用、保留年资并获得不低于原标准的薪金、津贴、福利待遇和服务条件",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区成立前在香港政府各部门任职的公务人员",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "香港特别行政区成立前在香港政府各部门任职",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#100/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第100条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a101-p0-root-236",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区政府:general:::任用原香港公务人员中的或持有香港特别行政区永久性居民身份证的英籍和其他外籍人士担任政府部门的各级公务人员",
+        "modality": "permission",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "任用原香港公务人员中的或持有香港特别行政区永久性居民身份证的英籍和其他外籍人士担任政府部门的各级公务人员",
+        "action_text": "任用原香港公务人员中的或持有香港特别行政区永久性居民身份证的英籍和其他外籍人士担任政府部门的各级公务人员",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [
+          {
+            "text": "各司司长、副司长，各局局长，廉政专员，审计署署长，警务处处长，入境事务处处长，海关关长必须由在外国无居留权的香港特别行政区永久性居民中的中国公民担任",
+            "polarity": "exception",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#101/0/root"
+          }
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第101条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a101-p1-root-237",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区政府:general:::聘请英籍和其他外籍人士担任政府部门顾问，必要时从香港特别行政区以外聘请合格人员担任专门和技术职务",
+        "modality": "permission",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "聘请英籍和其他外籍人士担任政府部门顾问，必要时从香港特别行政区以外聘请合格人员担任专门和技术职务",
+        "action_text": "聘请英籍和其他外籍人士担任政府部门顾问，必要时从香港特别行政区以外聘请合格人员担任专门和技术职务",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "必要时",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#101/1/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第101条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a101-p1-root-238",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:上述外籍人士:general:::以个人身份受聘并对香港特别行政区政府负责",
+        "modality": "duty",
+        "actor_role": "上述外籍人士",
+        "action_key": "以个人身份受聘并对香港特别行政区政府负责",
+        "action_text": "以个人身份受聘并对香港特别行政区政府负责",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "上述外籍人士",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "受聘担任顾问或专门、技术职务",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#101/1/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a101-p1-root-237"
+      ],
+      "confidence": "high",
+      "evidence": "香港基本法第101条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a102-p0-root-239",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:execution:::向退休或符合规定离职的公务人员或其家属支付退休金、酬金、津贴和福利费",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "向退休或符合规定离职的公务人员或其家属支付退休金、酬金、津贴和福利费",
+        "action_text": "向退休或符合规定离职的公务人员或其家属支付退休金、酬金、津贴和福利费",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "退休或符合规定离职",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#102/0/root"
+          },
+          {
+            "text": "按不低于原来的标准",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#102/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第102条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a103-p0-root-240",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:general:::根据资格、经验和才能任用和提升公务人员",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "根据资格、经验和才能任用和提升公务人员",
+        "action_text": "根据资格、经验和才能任用和提升公务人员",
+        "consequence": "保留香港原有公务人员招聘、雇用、考核、纪律、培训和管理制度，但有关给予外籍人员特权待遇的规定除外",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第103条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a104-p0-root-241",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区行政长官、主要官员、行政会议成员、立法会议员、各级法院法官和其他司法人员:decision:::依法宣誓拥护中华人民共和国香港特别行政区基本法，效忠中华人民共和国香港特别行政区",
+        "modality": "duty",
+        "actor_role": "香港特别行政区行政长官、主要官员、行政会议成员、立法会议员、各级法院法官和其他司法人员",
+        "action_key": "依法宣誓拥护中华人民共和国香港特别行政区基本法，效忠中华人民共和国香港特别行政区",
+        "action_text": "依法宣誓拥护中华人民共和国香港特别行政区基本法，效忠中华人民共和国香港特别行政区",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区行政长官、主要官员、行政会议成员、立法会议员、各级法院法官和其他司法人员",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "就职时",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#104/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第104条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a105-p0-root-242",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:right:私人和法人财产所有人:general:::依法取得、使用、处置和继承财产，并在财产被依法征用时获得补偿",
+        "modality": "right",
+        "actor_role": "私人和法人财产所有人",
+        "action_key": "依法取得、使用、处置和继承财产，并在财产被依法征用时获得补偿",
+        "action_text": "依法取得、使用、处置和继承财产，并在财产被依法征用时获得补偿",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "私人和法人财产所有人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "依法征用私人或法人财产",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#105/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第105条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a105-p1-root-243",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:execution:::支付相当于财产当时实际价值、可自由兑换的征用补偿",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "支付相当于财产当时实际价值、可自由兑换的征用补偿",
+        "action_text": "支付相当于财产当时实际价值、可自由兑换的征用补偿",
+        "consequence": "不得无故迟延支付",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "征用财产",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#105/1/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第105条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a105-p2-root-244",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:right:企业所有权和外来投资:general:::受法律保护",
+        "modality": "right",
+        "actor_role": "企业所有权和外来投资",
+        "action_key": "受法律保护",
+        "action_text": "受法律保护",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "企业所有权和外来投资",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第105条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a106-p0-root-245",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区:general:::保持财政独立",
+        "modality": "effect",
+        "actor_role": "香港特别行政区",
+        "action_key": "保持财政独立",
+        "action_text": "保持财政独立",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第106条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a106-p1-root-246",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:general:::将财政收入全部用于自身需要，不上缴中央人民政府",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "将财政收入全部用于自身需要，不上缴中央人民政府",
+        "action_text": "将财政收入全部用于自身需要，不上缴中央人民政府",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第106条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a106-p2-root-247",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:prohibition:中央人民政府:general:::在香港特别行政区征税",
+        "modality": "prohibition",
+        "actor_role": "中央人民政府",
+        "action_key": "在香港特别行政区征税",
+        "action_text": "在香港特别行政区征税",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第106条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a107-p0-root-248",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:general:::以量入为出为原则编制财政预算，力求收支平衡、避免赤字，并与本地生产总值的增长率相适应",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "以量入为出为原则编制财政预算，力求收支平衡、避免赤字，并与本地生产总值的增长率相适应",
+        "action_text": "以量入为出为原则编制财政预算，力求收支平衡、避免赤字，并与本地生产总值的增长率相适应",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第107条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a108-p0-root-249",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区:general:::实行独立的税收制度",
+        "modality": "effect",
+        "actor_role": "香港特别行政区",
+        "action_key": "实行独立的税收制度",
+        "action_text": "实行独立的税收制度",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第108条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c152"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a158-p2-root-350",
