@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "reviewed": 26778,
+  "reviewed": 26878,
   "expected": 26878,
-  "missing": 100,
+  "missing": 0,
   "by_verdict": {
-    "corrected": 23904,
+    "corrected": 24004,
     "rejected": 2059,
     "confirmed_correct": 815
   },
   "by_confidence": {
     "medium": 2078,
-    "high": 24700
+    "high": 24800
   },
   "corrections": [
     {
@@ -476054,6 +476054,3272 @@
       "evidence": "香港基本法第108条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
       "slice": "norm-c152"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a108-p1-root-250",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区:[{'text': '参照原在香港实行的低税政策', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#108/1/root'}]:::自行立法规定税种、税率、税收宽免和其他税务事项",
+        "modality": "power",
+        "actor_role": "香港特别行政区",
+        "action_key": "自行立法规定税种、税率、税收宽免和其他税务事项",
+        "action_text": "自行立法规定税种、税率、税收宽免和其他税务事项",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "参照原在香港实行的低税政策",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#108/1/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [
+          {
+            "text": "参照原在香港实行的低税政策",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#108/1/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a108-p0-root-249"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第108条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a109-p0-root-251",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:[]:::提供适当的经济和法律环境，以保持香港的国际金融中心地位",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "提供适当的经济和法律环境，以保持香港的国际金融中心地位",
+        "action_text": "提供适当的经济和法律环境，以保持香港的国际金融中心地位",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第109条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a110-p0-root-252",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:other:未标明:[]:::法律规定香港特别行政区的货币金融制度",
+        "modality": "other",
+        "actor_role": "未标明",
+        "action_key": "法律规定香港特别行政区的货币金融制度",
+        "action_text": "法律规定香港特别行政区的货币金融制度",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第110条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a110-p1-root-253",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:[]:::自行制定货币金融政策，保障金融企业和金融市场的经营自由，并依法进行管理和监督",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "自行制定货币金融政策，保障金融企业和金融市场的经营自由，并依法进行管理和监督",
+        "action_text": "自行制定货币金融政策，保障金融企业和金融市场的经营自由，并依法进行管理和监督",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第110条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a111-p0-root-254",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:港元:[]:::作为香港特别行政区法定货币继续流通",
+        "modality": "effect",
+        "actor_role": "港元",
+        "action_key": "作为香港特别行政区法定货币继续流通",
+        "action_text": "作为香港特别行政区法定货币继续流通",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "港元",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第111条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a111-p1-root-255",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:[]:::发行港币",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "发行港币",
+        "action_text": "发行港币",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第111条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a111-p1-root-256",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:[{'text': '港币发行', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#111/1/root'}]:::为港币发行提供百分之百的准备金",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "为港币发行提供百分之百的准备金",
+        "action_text": "为港币发行提供百分之百的准备金",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "港币发行",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#111/1/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [
+          {
+            "text": "港币发行",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#111/1/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第111条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a111-p1-root-257",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:other:未标明:[]:::法律规定港币发行制度和准备金制度",
+        "modality": "other",
+        "actor_role": "未标明",
+        "action_key": "法律规定港币发行制度和准备金制度",
+        "action_text": "法律规定港币发行制度和准备金制度",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第111条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a111-p2-root-258",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区政府:[{'text': '确知港币发行基础健全', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#111/2/root'}, {'text': '发行安排符合保持港币稳定的目的', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#111/2/root'}]:::授权指定银行根据法定权限发行或继续发行港币",
+        "modality": "permission",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "授权指定银行根据法定权限发行或继续发行港币",
+        "action_text": "授权指定银行根据法定权限发行或继续发行港币",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "确知港币发行基础健全",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#111/2/root"
+          },
+          {
+            "text": "发行安排符合保持港币稳定的目的",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#111/2/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [
+          {
+            "text": "确知港币发行基础健全",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#111/2/root"
+          },
+          {
+            "text": "发行安排符合保持港币稳定的目的",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#111/2/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第111条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a112-p0-root-259",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区:[]:::不实行外汇管制政策",
+        "modality": "effect",
+        "actor_role": "香港特别行政区",
+        "action_key": "不实行外汇管制政策",
+        "action_text": "不实行外汇管制政策",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第112条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a112-p0-root-260",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:港币:[]:::自由兑换",
+        "modality": "effect",
+        "actor_role": "港币",
+        "action_key": "自由兑换",
+        "action_text": "自由兑换",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "港币",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a112-p0-root-259"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第112条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a112-p0-root-261",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区:[]:::继续开放外汇、黄金、证券、期货等市场",
+        "modality": "effect",
+        "actor_role": "香港特别行政区",
+        "action_key": "继续开放外汇、黄金、证券、期货等市场",
+        "action_text": "继续开放外汇、黄金、证券、期货等市场",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a112-p0-root-259"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第112条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a112-p1-root-262",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:[]:::保障资金的流动和进出自由",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "保障资金的流动和进出自由",
+        "action_text": "保障资金的流动和进出自由",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第112条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a113-p0-root-263",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:[]:::管理和支配外汇基金",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "管理和支配外汇基金",
+        "action_text": "管理和支配外汇基金",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": "主要用于调节港元汇价",
+      "confidence": "high",
+      "evidence": "香港基本法第113条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a114-p0-root-264",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区:[]:::保持自由港地位并不征收关税",
+        "modality": "effect",
+        "actor_role": "香港特别行政区",
+        "action_key": "保持自由港地位并不征收关税",
+        "action_text": "保持自由港地位并不征收关税",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [],
+        "conditions": [
+          {
+            "text": "法律另有规定",
+            "polarity": "exception",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#114/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "exception",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第114条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a115-p0-root-265",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区:[]:::实行自由贸易政策并保障货物、无形财产和资本的流动自由",
+        "modality": "effect",
+        "actor_role": "香港特别行政区",
+        "action_key": "实行自由贸易政策并保障货物、无形财产和资本的流动自由",
+        "action_text": "实行自由贸易政策并保障货物、无形财产和资本的流动自由",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第115条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a116-p0-root-266",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:definition:香港特别行政区:[]:::单独的关税地区",
+        "modality": "definition",
+        "actor_role": "香港特别行政区",
+        "action_key": "单独的关税地区",
+        "action_text": "单独的关税地区",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第116条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a116-p1-root-267",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区:[{'text': '香港特别行政区为单独的关税地区', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#116/1/root'}]:::以“中国香港”的名义参加国际组织和国际贸易协定，包括优惠贸易安排",
+        "modality": "permission",
+        "actor_role": "香港特别行政区",
+        "action_key": "以“中国香港”的名义参加国际组织和国际贸易协定，包括优惠贸易安排",
+        "action_text": "以“中国香港”的名义参加国际组织和国际贸易协定，包括优惠贸易安排",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "香港特别行政区为单独的关税地区",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#116/1/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [
+          {
+            "text": "香港特别行政区为单独的关税地区",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#116/1/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a116-p0-root-266"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第116条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a116-p2-root-268",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:right:香港特别行政区:[]:::享有取得的和以前取得仍继续有效的出口配额、关税优惠和其他类似安排",
+        "modality": "right",
+        "actor_role": "香港特别行政区",
+        "action_key": "享有取得的和以前取得仍继续有效的出口配额、关税优惠和其他类似安排",
+        "action_text": "享有取得的和以前取得仍继续有效的出口配额、关税优惠和其他类似安排",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a116-p0-root-266"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第116条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a117-p0-root-269",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区:[{'text': '根据当时的产地规则', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#117/0/root'}]:::对产品签发产地来源证",
+        "modality": "permission",
+        "actor_role": "香港特别行政区",
+        "action_key": "对产品签发产地来源证",
+        "action_text": "对产品签发产地来源证",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "根据当时的产地规则",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#117/0/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [
+          {
+            "text": "根据当时的产地规则",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#117/0/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第117条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a118-p0-root-270",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:[]:::提供经济和法律环境，鼓励各项投资、技术进步并开发新兴产业",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "提供经济和法律环境，鼓励各项投资、技术进步并开发新兴产业",
+        "action_text": "提供经济和法律环境，鼓励各项投资、技术进步并开发新兴产业",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第118条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a119-p0-root-271",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:[]:::制定适当政策促进和协调各行业发展，并注意环境保护",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "制定适当政策促进和协调各行业发展，并注意环境保护",
+        "action_text": "制定适当政策促进和协调各行业发展，并注意环境保护",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第119条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a120-p0-root-272",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区:[{'text': '香港特别行政区成立以前批出、决定或续期', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#120/0/root'}, {'text': '契约年期超越一九九七年六月三十日', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#120/0/root'}]:::承认和保护成立以前批出、决定或续期的超越一九九七年六月三十日年期的土地契约及有关权利",
+        "modality": "effect",
+        "actor_role": "香港特别行政区",
+        "action_key": "承认和保护成立以前批出、决定或续期的超越一九九七年六月三十日年期的土地契约及有关权利",
+        "action_text": "承认和保护成立以前批出、决定或续期的超越一九九七年六月三十日年期的土地契约及有关权利",
+        "consequence": "一九九七年六月三十日",
+        "stage": [
+          {
+            "text": "香港特别行政区成立以前批出、决定或续期",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#120/0/root"
+          },
+          {
+            "text": "契约年期超越一九九七年六月三十日",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#120/0/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [
+          {
+            "text": "香港特别行政区成立以前批出、决定或续期",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#120/0/root"
+          },
+          {
+            "text": "契约年期超越一九九七年六月三十日",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#120/0/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第120条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a121-p0-root-273",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:相关土地契约承租人:[{'text': '一九八五年五月二十七日至一九九七年六月三十日期间批出，或原无续期权利而获得续期', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#121/0/root'}, {'text': '契约年期超出一九九七年六月三十日而不超过二零四七年六月三十日', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#121/0/root'}]:::不补地价，但每年缴纳相当于当日该土地应课差饷租值百分之三的租金",
+        "modality": "effect",
+        "actor_role": "相关土地契约承租人",
+        "action_key": "不补地价，但每年缴纳相当于当日该土地应课差饷租值百分之三的租金",
+        "action_text": "不补地价，但每年缴纳相当于当日该土地应课差饷租值百分之三的租金",
+        "consequence": "一九八五年五月二十七日至一九九七年六月三十日；一九九七年七月一日起；不超过二零四七年六月三十日",
+        "stage": [
+          {
+            "text": "一九八五年五月二十七日至一九九七年六月三十日期间批出，或原无续期权利而获得续期",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#121/0/root"
+          },
+          {
+            "text": "契约年期超出一九九七年六月三十日而不超过二零四七年六月三十日",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#121/0/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "相关土地契约承租人",
+        "stage": [
+          {
+            "text": "一九八五年五月二十七日至一九九七年六月三十日期间批出，或原无续期权利而获得续期",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#121/0/root"
+          },
+          {
+            "text": "契约年期超出一九九七年六月三十日而不超过二零四七年六月三十日",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#121/0/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第121条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a121-p0-root-274",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:相关土地契约承租人:[]:::随应课差饷租值的改变而调整租金",
+        "modality": "duty",
+        "actor_role": "相关土地契约承租人",
+        "action_key": "随应课差饷租值的改变而调整租金",
+        "action_text": "随应课差饷租值的改变而调整租金",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "相关土地契约承租人",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a121-p0-root-273"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第121条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a122-p0-root-275",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:符合条件农村土地承租人:[{'text': '原旧批约地段、乡村屋地、丁屋地和类似农村土地', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root'}, {'text': '一九八四年六月三十日承租人或其后批出的丁屋地承租人', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root'}, {'text': '父系为一八九八年在香港的原有乡村居民', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root'}, {'text': '承租人仍为该人或其合法父系继承人', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root'}]:::原定租金维持不变",
+        "modality": "effect",
+        "actor_role": "符合条件农村土地承租人",
+        "action_key": "原定租金维持不变",
+        "action_text": "原定租金维持不变",
+        "consequence": "一九八四年六月三十日；一八九八年",
+        "stage": [
+          {
+            "text": "原旧批约地段、乡村屋地、丁屋地和类似农村土地",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root"
+          },
+          {
+            "text": "一九八四年六月三十日承租人或其后批出的丁屋地承租人",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root"
+          },
+          {
+            "text": "父系为一八九八年在香港的原有乡村居民",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root"
+          },
+          {
+            "text": "承租人仍为该人或其合法父系继承人",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "符合条件农村土地承租人",
+        "stage": [
+          {
+            "text": "原旧批约地段、乡村屋地、丁屋地和类似农村土地",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root"
+          },
+          {
+            "text": "一九八四年六月三十日承租人或其后批出的丁屋地承租人",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root"
+          },
+          {
+            "text": "父系为一八九八年在香港的原有乡村居民",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root"
+          },
+          {
+            "text": "承租人仍为该人或其合法父系继承人",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#122/0/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第122条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a123-p0-root-276",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区:[{'text': '香港特别行政区成立以后满期', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#123/0/root'}, {'text': '没有续期权利', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#123/0/root'}]:::自行制定法律和政策处理成立以后满期而没有续期权利的土地契约",
+        "modality": "power",
+        "actor_role": "香港特别行政区",
+        "action_key": "自行制定法律和政策处理成立以后满期而没有续期权利的土地契约",
+        "action_text": "自行制定法律和政策处理成立以后满期而没有续期权利的土地契约",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "香港特别行政区成立以后满期",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#123/0/root"
+          },
+          {
+            "text": "没有续期权利",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#123/0/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [
+          {
+            "text": "香港特别行政区成立以后满期",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#123/0/root"
+          },
+          {
+            "text": "没有续期权利",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#123/0/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第123条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a124-p0-root-277",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区:[]:::保持原在香港实行的航运经营和管理体制，包括有关海员的管理制度",
+        "modality": "effect",
+        "actor_role": "香港特别行政区",
+        "action_key": "保持原在香港实行的航运经营和管理体制，包括有关海员的管理制度",
+        "action_text": "保持原在香港实行的航运经营和管理体制，包括有关海员的管理制度",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第124条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a124-p1-root-278",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:[]:::自行规定在航运方面的具体职能和责任",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "自行规定在航运方面的具体职能和责任",
+        "action_text": "自行规定在航运方面的具体职能和责任",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第124条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a125-p0-root-279",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区:[{'text': '经中央人民政府授权', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#125/0/root'}]:::继续进行船舶登记，并以“中国香港”的名义颁发有关证件",
+        "modality": "power",
+        "actor_role": "香港特别行政区",
+        "action_key": "继续进行船舶登记，并以“中国香港”的名义颁发有关证件",
+        "action_text": "继续进行船舶登记，并以“中国香港”的名义颁发有关证件",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "经中央人民政府授权",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#125/0/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [
+          {
+            "text": "经中央人民政府授权",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#125/0/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第125条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a126-p0-root-280",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:其他船舶:[]:::根据香港特别行政区法律进出其港口",
+        "modality": "permission",
+        "actor_role": "其他船舶",
+        "action_key": "根据香港特别行政区法律进出其港口",
+        "action_text": "根据香港特别行政区法律进出其港口",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "其他船舶",
+        "stage": [],
+        "conditions": [
+          {
+            "text": "外国军用船只进入香港特别行政区须经中央人民政府特别许可",
+            "polarity": "exception",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#126/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第126条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a127-p0-root-281",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:私营航运及与航运有关的企业和私营集装箱码头:[]:::继续自由经营",
+        "modality": "permission",
+        "actor_role": "私营航运及与航运有关的企业和私营集装箱码头",
+        "action_key": "继续自由经营",
+        "action_text": "继续自由经营",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "私营航运及与航运有关的企业和私营集装箱码头",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第127条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a128-p0-root-282",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:[]:::提供条件和采取措施，以保持香港的国际和区域航空中心的地位",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "提供条件和采取措施，以保持香港的国际和区域航空中心的地位",
+        "action_text": "提供条件和采取措施，以保持香港的国际和区域航空中心的地位",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第128条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a129-p0-root-283",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区:[{'text': '按中央人民政府关于飞机国籍标志和登记标志的规定', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#129/0/root'}]:::继续实行原在香港实行的民用航空管理制度，并设置自己的飞机登记册",
+        "modality": "duty",
+        "actor_role": "香港特别行政区",
+        "action_key": "继续实行原在香港实行的民用航空管理制度，并设置自己的飞机登记册",
+        "action_text": "继续实行原在香港实行的民用航空管理制度，并设置自己的飞机登记册",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "按中央人民政府关于飞机国籍标志和登记标志的规定",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#129/0/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [
+          {
+            "text": "按中央人民政府关于飞机国籍标志和登记标志的规定",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#129/0/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第129条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a129-p1-root-284",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:外国国家航空器:[]:::进入香港特别行政区须经中央人民政府特别许可",
+        "modality": "duty",
+        "actor_role": "外国国家航空器",
+        "action_key": "进入香港特别行政区须经中央人民政府特别许可",
+        "action_text": "进入香港特别行政区须经中央人民政府特别许可",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "外国国家航空器",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第129条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a130-p0-root-285",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区:[]:::负责民用航空的日常业务和技术管理，包括机场管理、提供空中交通服务和履行区域性航行规划职责",
+        "modality": "duty",
+        "actor_role": "香港特别行政区",
+        "action_key": "负责民用航空的日常业务和技术管理，包括机场管理、提供空中交通服务和履行区域性航行规划职责",
+        "action_text": "负责民用航空的日常业务和技术管理，包括机场管理、提供空中交通服务和履行区域性航行规划职责",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第130条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a131-p0-root-286",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:中央人民政府:[{'text': '在香港特别行政区注册并以香港为主要营业地的航空公司和中华人民共和国的其他航空公司', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#131/0/root'}]:::经同香港特别行政区政府磋商作出安排，为指定航空公司提供香港和中华人民共和国其他地区之间的往返航班",
+        "modality": "duty",
+        "actor_role": "中央人民政府",
+        "action_key": "经同香港特别行政区政府磋商作出安排，为指定航空公司提供香港和中华人民共和国其他地区之间的往返航班",
+        "action_text": "经同香港特别行政区政府磋商作出安排，为指定航空公司提供香港和中华人民共和国其他地区之间的往返航班",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "在香港特别行政区注册并以香港为主要营业地的航空公司和中华人民共和国的其他航空公司",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#131/0/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": [
+          {
+            "text": "在香港特别行政区注册并以香港为主要营业地的航空公司和中华人民共和国的其他航空公司",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#131/0/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第131条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a132-p0-root-287",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:中央人民政府:[{'text': '涉及中华人民共和国其他地区同其他国家和地区往返并经停香港特别行政区的航班', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#132/0/root'}, {'text': '涉及香港特别行政区同其他国家和地区往返并经停中华人民共和国其他地区的航班', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#132/0/root'}]:::签订有关往返并经停香港或中华人民共和国内地的民用航空运输协定",
+        "modality": "power",
+        "actor_role": "中央人民政府",
+        "action_key": "签订有关往返并经停香港或中华人民共和国内地的民用航空运输协定",
+        "action_text": "签订有关往返并经停香港或中华人民共和国内地的民用航空运输协定",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "涉及中华人民共和国其他地区同其他国家和地区往返并经停香港特别行政区的航班",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/0/root"
+          },
+          {
+            "text": "涉及香港特别行政区同其他国家和地区往返并经停中华人民共和国其他地区的航班",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/0/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": [
+          {
+            "text": "涉及中华人民共和国其他地区同其他国家和地区往返并经停香港特别行政区的航班",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/0/root"
+          },
+          {
+            "text": "涉及香港特别行政区同其他国家和地区往返并经停中华人民共和国其他地区的航班",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/0/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第132条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a132-p1-root-288",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:中央人民政府:[{'text': '签订本条第一款所指民用航空运输协定', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#132/1/root'}]:::签订民用航空运输协定时考虑香港特别行政区的特殊情况和经济利益，并同香港特别行政区政府磋商",
+        "modality": "duty",
+        "actor_role": "中央人民政府",
+        "action_key": "签订民用航空运输协定时考虑香港特别行政区的特殊情况和经济利益，并同香港特别行政区政府磋商",
+        "action_text": "签订民用航空运输协定时考虑香港特别行政区的特殊情况和经济利益，并同香港特别行政区政府磋商",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "签订本条第一款所指民用航空运输协定",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/1/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": [
+          {
+            "text": "签订本条第一款所指民用航空运输协定",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/1/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第132条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a132-p2-root-289",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区政府代表:[{'text': '中央人民政府同外国政府商谈有关本条第一款所指航班的安排', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#132/2/root'}]:::作为中华人民共和国政府代表团的成员参加",
+        "modality": "permission",
+        "actor_role": "香港特别行政区政府代表",
+        "action_key": "作为中华人民共和国政府代表团的成员参加",
+        "action_text": "作为中华人民共和国政府代表团的成员参加",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "中央人民政府同外国政府商谈有关本条第一款所指航班的安排",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/2/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府代表",
+        "stage": [
+          {
+            "text": "中央人民政府同外国政府商谈有关本条第一款所指航班的安排",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#132/2/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第132条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a133-p0-root-290",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:[{'text': '中央人民政府具体授权', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#133/0/root'}]:::经中央人民政府具体授权从事民用航空运输协定和协议事项",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "经中央人民政府具体授权从事民用航空运输协定和协议事项",
+        "action_text": "经中央人民政府具体授权从事民用航空运输协定和协议事项",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "中央人民政府具体授权",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/0/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [
+          {
+            "text": "中央人民政府具体授权",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/0/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第133条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a133-p1-一-291",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:[]:::续签或修改原有的民用航空运输协定和协议",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "续签或修改原有的民用航空运输协定和协议",
+        "action_text": "续签或修改原有的民用航空运输协定和协议",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a133-p0-root-290"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第133条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a133-p2-二-292",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:[{'text': '在香港特别行政区注册并以香港为主要营业地的航空公司', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#133/2/二'}]:::谈判签订新的民用航空运输协定，为指定航空公司提供航线以及过境和技术停降权利",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "谈判签订新的民用航空运输协定，为指定航空公司提供航线以及过境和技术停降权利",
+        "action_text": "谈判签订新的民用航空运输协定，为指定航空公司提供航线以及过境和技术停降权利",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "在香港特别行政区注册并以香港为主要营业地的航空公司",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/2/二"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [
+          {
+            "text": "在香港特别行政区注册并以香港为主要营业地的航空公司",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/2/二"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a133-p0-root-290"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第133条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a133-p3-三-293",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:[]:::同没有签订民用航空运输协定的外国或地区谈判签订临时协议",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "同没有签订民用航空运输协定的外国或地区谈判签订临时协议",
+        "action_text": "同没有签订民用航空运输协定的外国或地区谈判签订临时协议",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a133-p0-root-290"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第133条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a133-p4-root-294",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:民用航空运输协定或临时协议:[{'text': '不涉及往返、经停中国内地', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#133/4/root'}, {'text': '只往返、经停香港', 'polarity': 'positive', 'scope': 'external-audit-2c909fdd678bf17901678bf5c6680131#133/4/root'}]:::规定不涉及往返、经停中国内地而只往返、经停香港的定期航班",
+        "modality": "effect",
+        "actor_role": "民用航空运输协定或临时协议",
+        "action_key": "规定不涉及往返、经停中国内地而只往返、经停香港的定期航班",
+        "action_text": "规定不涉及往返、经停中国内地而只往返、经停香港的定期航班",
+        "consequence": "",
+        "stage": [
+          {
+            "text": "不涉及往返、经停中国内地",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/4/root"
+          },
+          {
+            "text": "只往返、经停香港",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/4/root"
+          }
+        ],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "民用航空运输协定或临时协议",
+        "stage": [
+          {
+            "text": "不涉及往返、经停中国内地",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/4/root"
+          },
+          {
+            "text": "只往返、经停香港",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#133/4/root"
+          }
+        ],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a133-p0-root-290"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第133条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a134-p0-root-295",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:中央人民政府:[]:::授权香港特别行政区政府从事民用航空运输协定和临时协议执行事项",
+        "modality": "power",
+        "actor_role": "中央人民政府",
+        "action_key": "授权香港特别行政区政府从事民用航空运输协定和临时协议执行事项",
+        "action_text": "授权香港特别行政区政府从事民用航空运输协定和临时协议执行事项",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第134条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a134-p1-一-296",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:[]:::同其他当局商谈并签订执行本法第一百三十三条所指民用航空运输协定和临时协议的各项安排",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "同其他当局商谈并签订执行本法第一百三十三条所指民用航空运输协定和临时协议的各项安排",
+        "action_text": "同其他当局商谈并签订执行本法第一百三十三条所指民用航空运输协定和临时协议的各项安排",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a134-p0-root-295"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第134条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a134-p2-二-297",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:[]:::对在香港特别行政区注册并以香港为主要营业地的航空公司签发执照",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "对在香港特别行政区注册并以香港为主要营业地的航空公司签发执照",
+        "action_text": "对在香港特别行政区注册并以香港为主要营业地的航空公司签发执照",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a134-p0-root-295"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第134条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a134-p3-三-298",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:[]:::依照本法第一百三十三条所指民用航空运输协定和临时协议指定航空公司",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "依照本法第一百三十三条所指民用航空运输协定和临时协议指定航空公司",
+        "action_text": "依照本法第一百三十三条所指民用航空运输协定和临时协议指定航空公司",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a134-p0-root-295"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第134条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a134-p4-四-299",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:[]:::对外国航空公司除往返、经停中国内地的航班以外的其他航班签发许可证",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "对外国航空公司除往返、经停中国内地的航班以外的其他航班签发许可证",
+        "action_text": "对外国航空公司除往返、经停中国内地的航班以外的其他航班签发许可证",
+        "consequence": "",
+        "stage": [],
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": [],
+        "conditions": [],
+        "exceptions": [
+          "external-audit-2c909fdd678bf17901678bf5c6680131-a134-p0-root-295"
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第134条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a135-p0-root-300",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区成立前在香港注册并以香港为主要营业地的航空公司和与民用航空有关的行业:general:::继续经营",
+        "modality": "permission",
+        "actor_role": "香港特别行政区成立前在香港注册并以香港为主要营业地的航空公司和与民用航空有关的行业",
+        "action_key": "继续经营",
+        "action_text": "继续经营",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区成立前在香港注册并以香港为主要营业地的航空公司和与民用航空有关的行业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "香港特别行政区成立前在香港注册并以香港为主要营业地",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#135/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第135条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a136-p0-root-301",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::自行制定有关教育的发展和改进的政策",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "自行制定有关教育的发展和改进的政策",
+        "action_text": "自行制定有关教育的发展和改进的政策",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "在原有教育制度的基础上",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#136/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第136条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a136-p1-root-302",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:社会团体和私人:general:::依法在香港特别行政区兴办各种教育事业",
+        "modality": "permission",
+        "actor_role": "社会团体和私人",
+        "action_key": "依法在香港特别行政区兴办各种教育事业",
+        "action_text": "依法在香港特别行政区兴办各种教育事业",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "社会团体和私人",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第136条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a137-p0-root-303",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:right:各类院校:general:::保留自主性并享有学术自由，继续从香港特别行政区以外招聘教职员和选用教材",
+        "modality": "right",
+        "actor_role": "各类院校",
+        "action_key": "保留自主性并享有学术自由，继续从香港特别行政区以外招聘教职员和选用教材",
+        "action_text": "保留自主性并享有学术自由，继续从香港特别行政区以外招聘教职员和选用教材",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "各类院校",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第137条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a137-p0-root-304",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:宗教组织所办的学校:general:::继续提供宗教教育，包括开设宗教课程",
+        "modality": "permission",
+        "actor_role": "宗教组织所办的学校",
+        "action_key": "继续提供宗教教育，包括开设宗教课程",
+        "action_text": "继续提供宗教教育，包括开设宗教课程",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "宗教组织所办的学校",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第137条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a137-p1-root-305",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:right:学生:general:::选择院校和在香港特别行政区以外求学",
+        "modality": "right",
+        "actor_role": "学生",
+        "action_key": "选择院校和在香港特别行政区以外求学",
+        "action_text": "选择院校和在香港特别行政区以外求学",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "学生",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第137条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a138-p0-root-306",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::自行制定发展中西医药和促进医疗卫生服务的政策",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "自行制定发展中西医药和促进医疗卫生服务的政策",
+        "action_text": "自行制定发展中西医药和促进医疗卫生服务的政策",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第138条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a138-p0-root-307",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:社会团体和私人:general:::依法提供各种医疗卫生服务",
+        "modality": "permission",
+        "actor_role": "社会团体和私人",
+        "action_key": "依法提供各种医疗卫生服务",
+        "action_text": "依法提供各种医疗卫生服务",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "社会团体和私人",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第138条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a139-p0-root-308",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::自行制定科学技术政策，以法律保护科学技术的研究成果、专利和发明创造",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "自行制定科学技术政策，以法律保护科学技术的研究成果、专利和发明创造",
+        "action_text": "自行制定科学技术政策，以法律保护科学技术的研究成果、专利和发明创造",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第139条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a139-p1-root-309",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::自行确定适用于香港的各类科学、技术标准和规格",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "自行确定适用于香港的各类科学、技术标准和规格",
+        "action_text": "自行确定适用于香港的各类科学、技术标准和规格",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第139条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a140-p0-root-310",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::自行制定文化政策，以法律保护作者在文学艺术创作中所获得的成果和合法权益",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "自行制定文化政策，以法律保护作者在文学艺术创作中所获得的成果和合法权益",
+        "action_text": "自行制定文化政策，以法律保护作者在文学艺术创作中所获得的成果和合法权益",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第140条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a141-p0-root-311",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:prohibition:香港特别行政区政府:general:::限制宗教信仰自由、干预宗教组织内部事务、限制与香港特别行政区法律没有抵触的宗教活动",
+        "modality": "prohibition",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "限制宗教信仰自由、干预宗教组织内部事务、限制与香港特别行政区法律没有抵触的宗教活动",
+        "action_text": "限制宗教信仰自由、干预宗教组织内部事务、限制与香港特别行政区法律没有抵触的宗教活动",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第141条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a141-p1-root-312",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:right:宗教组织:general:::依法取得、使用、处置、继承财产以及接受资助",
+        "modality": "right",
+        "actor_role": "宗教组织",
+        "action_key": "依法取得、使用、处置、继承财产以及接受资助",
+        "action_text": "依法取得、使用、处置、继承财产以及接受资助",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "宗教组织",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第141条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a141-p1-root-313",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:right:宗教组织:general:::财产方面的原有权益保持和保护",
+        "modality": "right",
+        "actor_role": "宗教组织",
+        "action_key": "财产方面的原有权益保持和保护",
+        "action_text": "财产方面的原有权益保持和保护",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "宗教组织",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第141条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a141-p2-root-314",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:宗教组织:general:::按原有办法继续兴办宗教院校、其他学校、医院和福利机构以及提供其他社会服务",
+        "modality": "permission",
+        "actor_role": "宗教组织",
+        "action_key": "按原有办法继续兴办宗教院校、其他学校、医院和福利机构以及提供其他社会服务",
+        "action_text": "按原有办法继续兴办宗教院校、其他学校、医院和福利机构以及提供其他社会服务",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "宗教组织",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "按原有办法",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#141/2/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第141条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a141-p3-root-315",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区的宗教组织和教徒:general:::与其他地方的宗教组织和教徒保持和发展关系",
+        "modality": "permission",
+        "actor_role": "香港特别行政区的宗教组织和教徒",
+        "action_key": "与其他地方的宗教组织和教徒保持和发展关系",
+        "action_text": "与其他地方的宗教组织和教徒保持和发展关系",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区的宗教组织和教徒",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第141条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a142-p0-root-316",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::自行制定有关评审各种专业的执业资格的办法",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "自行制定有关评审各种专业的执业资格的办法",
+        "action_text": "自行制定有关评审各种专业的执业资格的办法",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "在保留原有的专业制度的基础上",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#142/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第142条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a142-p1-root-317",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:right:在香港特别行政区成立前已取得专业和执业资格者:general:::依据有关规定和专业守则保留原有的资格",
+        "modality": "right",
+        "actor_role": "在香港特别行政区成立前已取得专业和执业资格者",
+        "action_key": "依据有关规定和专业守则保留原有的资格",
+        "action_text": "依据有关规定和专业守则保留原有的资格",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "在香港特别行政区成立前已取得专业和执业资格者",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第142条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a142-p2-root-318",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::继续承认在特别行政区成立前已承认的专业和专业团体",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "继续承认在特别行政区成立前已承认的专业和专业团体",
+        "action_text": "继续承认在特别行政区成立前已承认的专业和专业团体",
+        "consequence": "所承认的专业团体可自行审核和颁授专业资格",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第142条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a142-p3-root-319",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区政府:general:::承认新的专业和专业团体",
+        "modality": "permission",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "承认新的专业和专业团体",
+        "action_text": "承认新的专业和专业团体",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "根据社会发展需要",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#142/3/root"
+          },
+          {
+            "text": "咨询有关方面的意见",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#142/3/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第142条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a143-p0-root-320",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::自行制定体育政策",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "自行制定体育政策",
+        "action_text": "自行制定体育政策",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第143条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a143-p0-root-321",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:民间体育团体:general:::依法继续存在和发展",
+        "modality": "permission",
+        "actor_role": "民间体育团体",
+        "action_key": "依法继续存在和发展",
+        "action_text": "依法继续存在和发展",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "民间体育团体",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第143条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a144-p0-root-322",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:general:::保持原在香港实行的对民间团体机构的资助政策",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "保持原在香港实行的对民间团体机构的资助政策",
+        "action_text": "保持原在香港实行的对民间团体机构的资助政策",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第144条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a144-p0-root-323",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:right:原在香港各资助机构任职的人员:general:::根据原有制度继续受聘",
+        "modality": "right",
+        "actor_role": "原在香港各资助机构任职的人员",
+        "action_key": "根据原有制度继续受聘",
+        "action_text": "根据原有制度继续受聘",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "原在香港各资助机构任职的人员",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第144条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a145-p0-root-324",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::自行制定社会福利发展、改进的政策",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "自行制定社会福利发展、改进的政策",
+        "action_text": "自行制定社会福利发展、改进的政策",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "在原有社会福利制度的基础上",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#145/0/root"
+          },
+          {
+            "text": "根据经济条件和社会需要",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#145/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第145条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a146-p0-root-325",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:从事社会服务的志愿团体:general:::自行决定其服务方式",
+        "modality": "permission",
+        "actor_role": "从事社会服务的志愿团体",
+        "action_key": "自行决定其服务方式",
+        "action_text": "自行决定其服务方式",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "从事社会服务的志愿团体",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "不抵触法律",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#146/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第146条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a147-p0-root-326",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区:general:::自行制定有关劳工的法律和政策",
+        "modality": "power",
+        "actor_role": "香港特别行政区",
+        "action_key": "自行制定有关劳工的法律和政策",
+        "action_text": "自行制定有关劳工的法律和政策",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第147条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a148-p0-root-327",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区的民间团体和宗教组织:general:::以互不隶属、互不干涉和互相尊重的原则为基础处理与内地相应团体和组织的关系",
+        "modality": "duty",
+        "actor_role": "香港特别行政区的民间团体和宗教组织",
+        "action_key": "以互不隶属、互不干涉和互相尊重的原则为基础处理与内地相应团体和组织的关系",
+        "action_text": "以互不隶属、互不干涉和互相尊重的原则为基础处理与内地相应团体和组织的关系",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区的民间团体和宗教组织",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第148条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a149-p0-root-328",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区的民间团体和宗教组织:general:::同世界各国、各地区及国际的有关团体和组织保持和发展关系，并可根据需要冠用“中国香港”的名义参与有关活动",
+        "modality": "permission",
+        "actor_role": "香港特别行政区的民间团体和宗教组织",
+        "action_key": "同世界各国、各地区及国际的有关团体和组织保持和发展关系，并可根据需要冠用“中国香港”的名义参与有关活动",
+        "action_text": "同世界各国、各地区及国际的有关团体和组织保持和发展关系，并可根据需要冠用“中国香港”的名义参与有关活动",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区的民间团体和宗教组织",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第149条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a150-p0-root-329",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区政府的代表:general:::作为中华人民共和国政府代表团的成员参加外交谈判",
+        "modality": "permission",
+        "actor_role": "香港特别行政区政府的代表",
+        "action_key": "作为中华人民共和国政府代表团的成员参加外交谈判",
+        "action_text": "作为中华人民共和国政府代表团的成员参加外交谈判",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府的代表",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "由中央人民政府进行",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#150/0/root"
+          },
+          {
+            "text": "同香港特别行政区直接有关",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#150/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第150条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a151-p0-root-330",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区:general:::在经济、贸易、金融、航运、通讯、旅游、文化、体育等领域以“中国香港”的名义单独同世界各国、各地区及有关国际组织保持和发展关系，签订和履行有关协议",
+        "modality": "power",
+        "actor_role": "香港特别行政区",
+        "action_key": "在经济、贸易、金融、航运、通讯、旅游、文化、体育等领域以“中国香港”的名义单独同世界各国、各地区及有关国际组织保持和发展关系，签订和履行有关协议",
+        "action_text": "在经济、贸易、金融、航运、通讯、旅游、文化、体育等领域以“中国香港”的名义单独同世界各国、各地区及有关国际组织保持和发展关系，签订和履行有关协议",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第151条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a152-p0-root-331",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区政府:general:::派遣代表作为中华人民共和国代表团的成员或以允许的身份参加国际组织和国际会议，并以“中国香港”的名义发表意见",
+        "modality": "permission",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "派遣代表作为中华人民共和国代表团的成员或以允许的身份参加国际组织和国际会议，并以“中国香港”的名义发表意见",
+        "action_text": "派遣代表作为中华人民共和国代表团的成员或以允许的身份参加国际组织和国际会议，并以“中国香港”的名义发表意见",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "以国家为单位参加",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#152/0/root"
+          },
+          {
+            "text": "同香港特别行政区有关",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#152/0/root"
+          },
+          {
+            "text": "适当领域的国际组织和国际会议",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#152/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第152条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a152-p1-root-332",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区:general:::以“中国香港”的名义参加不以国家为单位参加的国际组织和国际会议",
+        "modality": "permission",
+        "actor_role": "香港特别行政区",
+        "action_key": "以“中国香港”的名义参加不以国家为单位参加的国际组织和国际会议",
+        "action_text": "以“中国香港”的名义参加不以国家为单位参加的国际组织和国际会议",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第152条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a152-p2-root-333",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:中央人民政府:general:::采取必要措施使香港特别行政区以适当形式继续保持在国际组织中的地位",
+        "modality": "duty",
+        "actor_role": "中央人民政府",
+        "action_key": "采取必要措施使香港特别行政区以适当形式继续保持在国际组织中的地位",
+        "action_text": "采取必要措施使香港特别行政区以适当形式继续保持在国际组织中的地位",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "中华人民共和国已参加而香港也以某种形式参加",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#152/2/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第152条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a152-p3-root-334",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:中央人民政府:general:::根据需要使香港特别行政区以适当形式继续参加国际组织",
+        "modality": "duty",
+        "actor_role": "中央人民政府",
+        "action_key": "根据需要使香港特别行政区以适当形式继续参加国际组织",
+        "action_text": "根据需要使香港特别行政区以适当形式继续参加国际组织",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "中华人民共和国尚未参加而香港已以某种形式参加",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#152/3/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第152条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a153-p0-root-335",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:中央人民政府:general:::决定中华人民共和国缔结的国际协议是否适用于香港特别行政区",
+        "modality": "power",
+        "actor_role": "中央人民政府",
+        "action_key": "决定中华人民共和国缔结的国际协议是否适用于香港特别行政区",
+        "action_text": "决定中华人民共和国缔结的国际协议是否适用于香港特别行政区",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "根据香港特别行政区的情况和需要",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#153/0/root"
+          },
+          {
+            "text": "征询香港特别行政区政府的意见",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#153/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第153条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a153-p1-root-336",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:中华人民共和国尚未参加但已适用于香港的国际协议:general:::继续适用",
+        "modality": "effect",
+        "actor_role": "中华人民共和国尚未参加但已适用于香港的国际协议",
+        "action_key": "继续适用",
+        "action_text": "继续适用",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国尚未参加但已适用于香港的国际协议",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第153条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a153-p1-root-337",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:中央人民政府:general:::根据需要授权或协助香港特别行政区政府作出适当安排，使其他有关国际协议适用于香港特别行政区",
+        "modality": "duty",
+        "actor_role": "中央人民政府",
+        "action_key": "根据需要授权或协助香港特别行政区政府作出适当安排，使其他有关国际协议适用于香港特别行政区",
+        "action_text": "根据需要授权或协助香港特别行政区政府作出适当安排，使其他有关国际协议适用于香港特别行政区",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第153条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a154-p0-root-338",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::依照法律给永久性居民中国公民签发香港特别行政区护照，给其他合法居留者签发其他旅行证件",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "依照法律给永久性居民中国公民签发香港特别行政区护照，给其他合法居留者签发其他旅行证件",
+        "action_text": "依照法律给永久性居民中国公民签发香港特别行政区护照，给其他合法居留者签发其他旅行证件",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "中央人民政府授权",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#154/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第154条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a154-p0-root-339",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:上述护照和证件:general:::前往各国和各地区有效，并载明持有人有返回香港特别行政区的权利",
+        "modality": "effect",
+        "actor_role": "上述护照和证件",
+        "action_key": "前往各国和各地区有效，并载明持有人有返回香港特别行政区的权利",
+        "action_text": "前往各国和各地区有效，并载明持有人有返回香港特别行政区的权利",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "上述护照和证件",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第154条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a154-p1-root-340",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::对世界各国或各地区的人入境、逗留和离境实行出入境管制",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "对世界各国或各地区的人入境、逗留和离境实行出入境管制",
+        "action_text": "对世界各国或各地区的人入境、逗留和离境实行出入境管制",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第154条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a155-p0-root-341",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::与各国或各地区缔结互免签证协议",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "与各国或各地区缔结互免签证协议",
+        "action_text": "与各国或各地区缔结互免签证协议",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "中央人民政府协助或授权",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#155/0/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第155条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a156-p0-root-342",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:::根据需要在外國设立官方或半官方的经济和贸易机构",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "根据需要在外國设立官方或半官方的经济和贸易机构",
+        "action_text": "根据需要在外國设立官方或半官方的经济和贸易机构",
+        "consequence": "报中央人民政府备案",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第156条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a157-p0-root-343",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:外国:general:::在香港特别行政区设立领事机构或其他官方、半官方机构须经中央人民政府批准",
+        "modality": "duty",
+        "actor_role": "外国",
+        "action_key": "在香港特别行政区设立领事机构或其他官方、半官方机构须经中央人民政府批准",
+        "action_text": "在香港特别行政区设立领事机构或其他官方、半官方机构须经中央人民政府批准",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "外国",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第157条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a157-p1-root-344",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:已同中华人民共和国建立正式外交关系的国家在香港设立的领事机构和其他官方机构:general:::保留",
+        "modality": "permission",
+        "actor_role": "已同中华人民共和国建立正式外交关系的国家在香港设立的领事机构和其他官方机构",
+        "action_key": "保留",
+        "action_text": "保留",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "已同中华人民共和国建立正式外交关系的国家在香港设立的领事机构和其他官方机构",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第157条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a157-p2-root-345",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:尚未同中华人民共和国建立正式外交关系的国家在香港设立的领事机构和其他官方机构:general:::根据情况保留或改为半官方机构",
+        "modality": "permission",
+        "actor_role": "尚未同中华人民共和国建立正式外交关系的国家在香港设立的领事机构和其他官方机构",
+        "action_key": "根据情况保留或改为半官方机构",
+        "action_text": "根据情况保留或改为半官方机构",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "尚未同中华人民共和国建立正式外交关系的国家在香港设立的领事机构和其他官方机构",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第157条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a157-p3-root-346",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:prohibition:尚未为中华人民共和国承认的国家:general:::在香港特别行政区设立民间机构以外的机构",
+        "modality": "prohibition",
+        "actor_role": "尚未为中华人民共和国承认的国家",
+        "action_key": "在香港特别行政区设立民间机构以外的机构",
+        "action_text": "在香港特别行政区设立民间机构以外的机构",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "尚未为中华人民共和国承认的国家",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第157条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a158-p0-root-347",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:全国人民代表大会常务委员会:general:::解释本法",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "解释本法",
+        "action_text": "解释本法",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第158条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a158-p1-root-348",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区法院:general:::在审理案件时对本法关于香港特别行政区自治范围内的条款自行解释",
+        "modality": "power",
+        "actor_role": "香港特别行政区法院",
+        "action_key": "在审理案件时对本法关于香港特别行政区自治范围内的条款自行解释",
+        "action_text": "在审理案件时对本法关于香港特别行政区自治范围内的条款自行解释",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区法院",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "全国人民代表大会常务委员会授权",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#158/1/root"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第158条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a158-p2-root-349",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区法院:general:::在审理案件时对本法的其他条款进行解释",
+        "modality": "permission",
+        "actor_role": "香港特别行政区法院",
+        "action_key": "在审理案件时对本法的其他条款进行解释",
+        "action_text": "在审理案件时对本法的其他条款进行解释",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区法院",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "香港基本法第158条。重建主体、模态、动作、条件/例外和继承，清除条号、整句自指条件及错误串联；原quote与normalized/inventory span逐字一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c153"
     },
     {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a158-p2-root-350",
