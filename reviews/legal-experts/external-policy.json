@@ -1,0 +1,293 @@
+{
+  "policy_version": "external-policy-1.0.0",
+  "date": "2026-12-14",
+  "status": "advisory_not_applied",
+  "definition": {
+    "criterion": "跨文档文本是否实际决定或改变规范的主体、权限、条件、义务、权利、程序、对象、数额、期限、效力或例外",
+    "external_meaning": "跨文档、跨文本，不要求被引法源在语料目录之外",
+    "in_corpus_label": "跨文档法依赖",
+    "corpus_presence_values": ["in_corpus", "out_of_corpus", "unknown"],
+    "excluded_functions": ["legislative_basis", "generic_mention", "historical"],
+    "multiple_labels_allowed": true,
+    "output_fields": ["category", "is_external", "dependency_function", "source_kind", "sources", "target_status", "corpus_presence", "evidence_span", "all_categories", "reason"]
+  },
+  "categories": [
+    {
+      "id": "no_reference_span",
+      "is_external": false,
+      "source_kind": null,
+      "rule": "无效跨度、表格单元格、附件标题、括号残片、跨款误挂或无引用片段",
+      "positive_examples": [],
+      "negative_examples": ["括号残留", "附件三标题被抽成规范", "相邻款引用被错误附到本款"],
+      "boundary": "属于抽取缺陷，应标 model_artifact，不是法律上的普通提及"
+    },
+    {
+      "id": "internal_reference",
+      "is_external": false,
+      "source_kind": "current_document",
+      "rule": "本法、本条例、本规定、本办法、本细则、本条、本章、本节、本编、前款、前条、本附件",
+      "positive_examples": [],
+      "negative_examples": ["依照本法第X条处罚", "前款所称生产", "适用本章规定"],
+      "boundary": "屏蔽内部片段后继续检测同句外部片段，不能整句短路"
+    },
+    {
+      "id": "legislative_basis",
+      "is_external": false,
+      "source_kind": "law_or_constitution",
+      "rule": "句法主干为根据或依据《X》制定本条例、本规定、本办法，且无独立适用或授权分句",
+      "positive_examples": [],
+      "negative_examples": ["根据《宪法》制定本条例", "依据《X法》制定本规定"],
+      "boundary": "可另存 legislative_basis 关系；同句存在独立适用规则时拆分判定"
+    },
+    {
+      "id": "repeal_commencement",
+      "is_external": false,
+      "source_kind": "law_or_regulation",
+      "rule": "仅废止、施行、公布或发布说明",
+      "positive_examples": [],
+      "negative_examples": ["同时废止《X条例》", "本法自公布之日起施行"],
+      "boundary": "同句另有适用规则时仅排除历史分句"
+    },
+    {
+      "id": "private_autonomy",
+      "is_external": false,
+      "source_kind": "private_instrument",
+      "rule": "公司章程、合伙协议、股东会或董事会决议、合同约定、当事人约定、村规民约、居民公约",
+      "positive_examples": [],
+      "negative_examples": ["公司章程另有规定的除外", "当事人另有约定的除外"],
+      "boundary": "法律保留与自治约定并存时拆分；不得因自治片段吞掉真实法律保留"
+    },
+    {
+      "id": "certificate_form",
+      "is_external": false,
+      "source_kind": "non_legal_object",
+      "rule": "证书、许可证、资格证、合格证、登记表、申请表、名单表、通知书、决定书、裁判文书等作为对象或名称",
+      "positive_examples": [],
+      "negative_examples": ["颁发《爆破作业人员许可证》", "填写《名单表》", "出具《商标注册证明》"],
+      "boundary": "对象排除后，同句依照《行政许可法》办理的适用规则仍应单独识别"
+    },
+    {
+      "id": "generic_mention",
+      "is_external": false,
+      "source_kind": "generic_law",
+      "rule": "普通依法表述、宣示性原则或未补足规范内容的概括提及",
+      "positive_examples": [],
+      "negative_examples": ["依照法定的权限、范围和程序", "依照法律规定独立进行审判", "保障依照法律规定享有的起诉权利"],
+      "boundary": "同一短语若决定具体权限、程序、权利义务、责任或例外，应升级为 generic_application 或 authority"
+    },
+    {
+      "id": "generic_application",
+      "is_external": true,
+      "source_kind": "law_or_regulation",
+      "rule": "依照、按照、适用有关法律或法律规定，且实际补足权限、程序、条件、权利义务、责任或例外",
+      "positive_examples": ["依照有关法律、行政法规的规定执行", "法人的清算程序和清算组职权依照有关法律的规定"],
+      "negative_examples": ["依照法定的权限、范围和程序", "依照法律规定独立审判"],
+      "boundary": "target_status=unresolved 不妨碍 true；不得猜造条号"
+    },
+    {
+      "id": "reservation",
+      "is_external": true,
+      "source_kind": "law_or_regulation",
+      "rule": "法律、行政法规或规章另有规定，从其规定、依照其规定或作为除外",
+      "positive_examples": ["法律另有规定的，从其规定", "税款优先于无担保债权，法律另有规定的除外"],
+      "negative_examples": ["另有交易习惯的除外", "本条例另有规定的除外"],
+      "boundary": "缺主语且脱离上下文不得推定为法律；另有规定指本法时应转 internal_reference"
+    },
+    {
+      "id": "authority",
+      "is_external": true,
+      "source_kind": "law_or_regulation",
+      "rule": "法律保留、法律授权、应当由法律规定或对变通权限的外部法限制",
+      "positive_examples": ["应当由法律规定的行政强制措施", "法律规定特定事项由行政法规规定具体管理措施", "不得对《宪法》作出变通"],
+      "negative_examples": ["法律授权条款仅在说明性文字中被列举"],
+      "boundary": "包含变通限制；权限依赖与具体规则适用可分别登记"
+    },
+    {
+      "id": "named_law",
+      "is_external": true,
+      "source_kind": "law",
+      "rule": "指名法律或法典实际用于适用、权限、保留或变通限制",
+      "positive_examples": ["依照《行政处罚法》的规定行使相对集中行政处罚权", "适用《船舶吨税法》"],
+      "negative_examples": ["根据《宪法》制定本条例", "废止《X法》"],
+      "boundary": "语料内已存在仍为跨文档依赖，corpus_presence=in_corpus"
+    },
+    {
+      "id": "named_administrative_regulation",
+      "is_external": true,
+      "source_kind": "administrative_regulation",
+      "rule": "指名行政法规实际决定适用内容，并经制定主体或标题库核实",
+      "positive_examples": ["依照《行政执法监督条例》办理"],
+      "negative_examples": ["书名号以条例结尾但实为内部工作规程"],
+      "boundary": "不得仅凭条例、规定、办法后缀推断层级"
+    },
+    {
+      "id": "named_department_rule",
+      "is_external": true,
+      "source_kind": "department_rule",
+      "rule": "部门规章经制定主体核实，并实际用于适用",
+      "positive_examples": ["依照经核实的某部门规章确定的程序办理"],
+      "negative_examples": ["仅出现部门规定而无具体规范"],
+      "boundary": "未具名时可归 generic authority，但不能标 named_department_rule"
+    },
+    {
+      "id": "named_local_rule",
+      "is_external": true,
+      "source_kind": "local_rule",
+      "rule": "地方性法规或地方政府规章经制定主体核实，并实际用于适用",
+      "positive_examples": ["适用某省地方性法规确定的具体规则"],
+      "negative_examples": ["上级机关内部工作通知"],
+      "boundary": "单列地方性法规与地方政府规章子类"
+    },
+    {
+      "id": "named_normative_document",
+      "is_external": true,
+      "source_kind": "department_normative_document",
+      "rule": "部门规范性文件经发布主体与效力核实，对外决定程序、范围或标准",
+      "positive_examples": ["依照具有外部规范效力的《X通知》确定的程序办理"],
+      "negative_examples": ["上级机关要求内部报送材料的通知"],
+      "boundary": "不是部门规章；若指标严格限定法律渊源，可从总指标排除但保留细分关系"
+    },
+    {
+      "id": "normative_list",
+      "is_external": true,
+      "source_kind": "normative_list",
+      "rule": "清单、目录、税则实质决定定义外延、适用范围、税目或税率",
+      "positive_examples": ["所称受控物质以《受控清单》为准", "税目税率适用《进出口税则》"],
+      "negative_examples": ["发布《某目录》", "目录项名称被抽成规范"],
+      "boundary": "medium confidence，需核实制定主体与规范效力；不得与证书表单的排除规则混淆"
+    },
+    {
+      "id": "foreign_law",
+      "is_external": true,
+      "source_kind": "foreign_law",
+      "rule": "外国法或外国连接点法律实际作为准据法或决定实体、程序规则",
+      "positive_examples": ["继承适用被继承人死亡时经常居所地法律", "适用行为地法"],
+      "negative_examples": ["外国投资者依法可提出申请"],
+      "boundary": "同句有国内法时允许多标签；主类优先级最高"
+    },
+    {
+      "id": "treaty",
+      "is_external": true,
+      "source_kind": "international_treaty",
+      "rule": "我国缔结或参加的国际条约、协定或国际规则实际决定待遇、程序、权利义务或适用范围",
+      "positive_examples": ["适用《蒙特利尔议定书》", "依照我国缔结或者参加的国际条约办理"],
+      "negative_examples": ["仅提及外国法院、互惠或承认和执行而无协助规则"],
+      "boundary": "互惠、外国法院、承认和执行单独出现不是充分条件"
+    },
+    {
+      "id": "judicial_interpretation",
+      "is_external": true,
+      "source_kind": "judicial_interpretation",
+      "rule": "具体司法解释或可识别的最高人民法院、最高人民检察院解释实际决定裁判或执法标准",
+      "positive_examples": ["适用最高人民法院关于某事项的解释"],
+      "negative_examples": ["加强司法解释工作"],
+      "boundary": "黄金 external_reference 当前未见明示样本，应新增正例；不得与普通 named law 合并"
+    },
+    {
+      "id": "none",
+      "is_external": false,
+      "source_kind": null,
+      "rule": "兜底",
+      "positive_examples": [],
+      "negative_examples": ["无引用片段"],
+      "boundary": "仅在通过前述排除后使用"
+    }
+  ],
+  "decision_order": [
+    {"step": 1, "id": "no_reference_span", "action": "排除无效抽取跨度"},
+    {"step": 2, "id": "repeal_commencement", "action": "仅排除历史分句，保留同句其他规则"},
+    {"step": 3, "id": "legislative_basis", "action": "纯根据某法制定本法条不算适用依赖"},
+    {"step": 4, "id": "internal_reference", "action": "片段屏蔽后继续扫描"},
+    {"step": 5, "id": "private_autonomy", "action": "排除自治片段后继续扫描"},
+    {"step": 6, "id": "certificate_form", "action": "排除证书表单对象后继续扫描"},
+    {"step": 7, "id": "foreign_law", "action": "允许与国内法多标签并存"},
+    {"step": 8, "id": "treaty", "action": "要求适用、待遇、程序或协助句法"},
+    {"step": 9, "id": "judicial_interpretation", "action": "要求实际裁判或执法标准"},
+    {"step": 10, "id": "named_source_dispatch", "action": "核实标题、对象类型、制定主体和法源层级，再判句法功能"},
+    {"step": 11, "id": "authority", "action": "变通限制、法律保留或授权"},
+    {"step": 12, "id": "reservation", "action": "另有规定、从其规定或除外"},
+    {"step": 13, "id": "generic_application", "action": "实质补足规范即 true，允许 unresolved"},
+    {"step": 14, "id": "generic_mention", "action": "纯合法性宣示或原则表述 false"},
+    {"step": 15, "id": "none", "action": "兜底 false"}
+  ],
+  "boundary_cases": [
+    {"phrase": "依照法律规定", "positive": "依照法律规定实施限制公民人身自由的行政强制措施", "negative": "人民法院依照法律规定独立进行审判", "rule": "决定具体权限或程序为 true；纯原则宣示为 false"},
+    {"phrase": "法律另有规定", "positive": "法律另有规定的，依照其规定", "negative": "本条例另有规定的除外", "rule": "外部法改变默认规范效果为 true；明确本法为 internal"},
+    {"phrase": "有关法律", "positive": "有关法律另有规定的，适用其规定", "negative": "依法遵守有关法律且无待补规则", "rule": "依句法功能而非词项判定"},
+    {"phrase": "根据《宪法》制定本条例", "positive": null, "negative": "纯立法依据", "rule": "legislative_basis=false，可另存关系"},
+    {"phrase": "法律、行政法规", "positive": "依照有关法律、行政法规的规定执行", "negative": "仅列举法律法规名称", "rule": "有适用指令为 true"},
+    {"phrase": "公司章程或当事人约定", "positive": "法律另有规定或公司章程另有规定的除外", "negative": "章程规定", "rule": "拆分法律保留 true 与自治 false"},
+    {"phrase": "证书、表单", "positive": "许可证申请依照《行政许可法》办理", "negative": "颁发《许可证》", "rule": "排除对象不排除同句适用法"},
+    {"phrase": "清单、目录、税则", "positive": "税目税率适用《进出口税则》", "negative": "发布《目录》", "rule": "实质决定范围或数值为 normative_list"},
+    {"phrase": "废止条款", "positive": null, "negative": "同时废止《X条例》", "rule": "historical=false，不建适用边"},
+    {"phrase": "外国法", "positive": "适用经常居所地法", "negative": "外国投资者依法申请", "rule": "须为准据法或实际适用规则"},
+    {"phrase": "国际条约", "positive": "适用我国缔结或参加的条约", "negative": "仅出现互惠或外国法院", "rule": "不得只靠机构名触发"},
+    {"phrase": "司法解释", "positive": "适用最高人民法院关于某事项的解释", "negative": "加强司法解释工作", "rule": "须实际决定裁判或执法标准"},
+    {"phrase": "部门规范性文件", "positive": "通知确定对外审批程序", "negative": "内部报送材料通知", "rule": "核实发布主体和对外效力，不升格为规章"},
+    {"phrase": "跨文档但语料内已有法律", "positive": "关税法引用《船舶吨税法》", "negative": "关税法引用本法第X条", "rule": "前者 true + in_corpus；后者 internal"}
+  ],
+  "classifier_changes": [
+    {"rank": 1, "location": "cnlaw/reference_classifier.py:61", "change": "先识别 basis、application、authority、historical、mention 句法功能，再识别法源，禁止见书名号即 true", "expected_effect": "消除立法依据与历史提及误报"},
+    {"rank": 2, "location": "cnlaw/reference_classifier.py:73,86", "change": "内部引用改为片段屏蔽而非整句短路，附件判断也不得吞掉独立外部规则", "expected_effect": "支持内外引用并存"},
+    {"rank": 3, "location": "cnlaw/reference_classifier.py:9-14,41-58", "change": "法源识别改为对象类型排除加制定主体和层级验证，扩充证书、表单、证照、文书、通知对象", "expected_effect": "消除非法律书名号误报且保留层级"},
+    {"rank": 4, "location": "cnlaw/reference_classifier.py:17,75", "change": "废止与施行只在历史分句内短路", "expected_effect": "避免同句真实适用依赖被遮蔽"},
+    {"rank": 5, "location": "cnlaw/reference_classifier.py:30,82-89", "change": "普通提及规则前移，识别独立审判、起诉权利、法定权限程序等原则表述", "expected_effect": "降低泛指依赖精确率损失"},
+    {"rank": 6, "location": "cnlaw/reference_classifier.py:22", "change": "另有规定须有法律、法规或规章主语及除外或适用结构，区分本法另有规定", "expected_effect": "统一跨批 reservation 标签"},
+    {"rank": 7, "location": "cnlaw/reference_classifier.py:10,25-28,79", "change": "新增 source_kind，区分行政法规、部门规章、地方性法规、地方政府规章、部门规范性文件与规范清单", "expected_effect": "避免把规定、办法一律当行政法规"},
+    {"rank": 8, "location": "cnlaw/reference_classifier.py:18-20,67-72", "change": "外国法、条约、司法解释改为句法条件触发", "expected_effect": "降低外国法院、互惠、机构名称导致的误报"},
+    {"rank": 9, "location": "cnlaw/reference_classifier.py:16,84", "change": "自治文件仅排除对应片段，保留同句法律保留或授权", "expected_effect": "修复真依赖被整句 false 吞掉"},
+    {"rank": 10, "location": "cnlaw/reference_classifier.py:33-37,64", "change": "增加多标签、corpus_presence、target_status 与 inventory 链接，对外使用跨文档法依赖", "expected_effect": "避免语料内法源被误称内部引用并支持细分统计"}
+  ],
+  "relabel_suggestions": [
+    {"review_key": "external-01:EXT-0012", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "generic_application", "confidence": "high", "reason": "依照法律规定实施限制人身自由措施，实质确定权限"},
+    {"review_key": "external-01:EXT-0013", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "generic_application", "confidence": "high", "reason": "同 EXT-0012；另做同句去重"},
+    {"review_key": "external-01:EXT-0143", "current": "external_law_dependency", "suggested": "not_issue", "category": "generic_mention", "confidence": "medium", "reason": "依照法律规定的权限和程序征收，原则性合法性条件；若另设 authority 视图应单独说明"},
+    {"review_key": "external-01:EXT-0144", "current": "external_law_dependency", "suggested": "not_issue", "category": "generic_mention", "confidence": "medium", "reason": "同 EXT-0143"},
+    {"review_key": "external-01:EXT-0175", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "generic_application", "confidence": "high", "reason": "登记规则需外部法补足"},
+    {"review_key": "external-02:EXT-0129", "current": "external_law_dependency", "suggested": "not_issue", "category": "generic_mention", "confidence": "high", "reason": "依法独立审判原则"},
+    {"review_key": "external-02:EXT-0172", "current": "external_law_dependency", "suggested": "not_issue", "category": "generic_mention", "confidence": "high", "reason": "同 EXT-0129"},
+    {"review_key": "external-02:EXT-0130", "current": "external_law_dependency", "suggested": "not_issue", "category": "generic_mention", "confidence": "high", "reason": "合议、回避、公开审判制度已由本文明示"},
+    {"review_key": "external-02:EXT-0173", "current": "external_law_dependency", "suggested": "not_issue", "category": "generic_mention", "confidence": "high", "reason": "同 EXT-0130"},
+    {"review_key": "external-02:EXT-0138", "current": "external_law_dependency", "suggested": "not_issue", "category": "generic_mention", "confidence": "high", "reason": "保障依法享有的起诉权利，无待补规则"},
+    {"review_key": "external-02:EXT-0183", "current": "external_law_dependency", "suggested": "not_issue", "category": "generic_mention", "confidence": "high", "reason": "同 EXT-0138"},
+    {"review_key": "external-05:EXT-0184", "current": "model_artifact", "suggested": "external_law_dependency", "category": "generic_application", "confidence": "high", "reason": "国家安全机关办理案件和职权范围须由其他法律确定"},
+    {"review_key": "external-05:EXT-0185", "current": "model_artifact", "suggested": "not_issue", "category": "generic_mention", "confidence": "high", "reason": "独立审判检察原则，不是无引用抽取误报"},
+    {"review_key": "external-10:EXT-0137", "current": "model_artifact", "suggested": "external_law_dependency", "category": "reservation", "confidence": "high", "reason": "法律另有规定的从其规定，与其他批次同型句一致"},
+    {"review_key": "external-11:EXT-0008", "current": "not_issue", "suggested": "external_law_dependency", "category": "reservation", "confidence": "high", "reason": "外部法可改变税款优先顺序"},
+    {"review_key": "external-11:EXT-0014", "current": "external_law_dependency", "suggested": "not_issue", "category": "legislative_basis", "confidence": "high", "reason": "根据宪法等制定，不是适用型依赖"},
+    {"review_key": "external-11:EXT-0016", "current": "external_law_dependency", "suggested": "not_issue", "category": "legislative_basis", "confidence": "high", "reason": "立法依据，不是适用型依赖"},
+    {"review_key": "external-11:EXT-0021", "current": "external_law_dependency", "suggested": "not_issue", "category": "legislative_basis", "confidence": "high", "reason": "立法依据，不是适用型依赖"},
+    {"review_key": "external-11:EXT-0027", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "normative_list", "confidence": "medium", "reason": "受控物质清单实质决定定义外延，须核实清单效力"},
+    {"review_key": "external-11:EXT-0089", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "authority", "confidence": "high", "reason": "变通权限限制依赖宪法和民族区域自治法"},
+    {"review_key": "external-11:EXT-0114", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "authority", "confidence": "high", "reason": "同 EXT-0089"},
+    {"review_key": "external-11:EXT-0001", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "normative_list", "confidence": "high", "reason": "税则实质决定税目税率，不应与普通目录等同"},
+    {"review_key": "external-11:EXT-0002", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "normative_list", "confidence": "high", "reason": "同 EXT-0001"},
+    {"review_key": "external-11:EXT-0030", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "treaty", "confidence": "high", "reason": "蒙特利尔议定书是国际条约法源"},
+    {"review_key": "external-04:EXT-0045", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "reservation", "confidence": "high", "reason": "保留主标签，拆分法律保留为 true，股东约定和公司章程规定为 false"},
+    {"review_key": "external-01:EXT-0152", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "reservation", "confidence": "high", "reason": "法律保留 true，当事人约定 false"},
+    {"review_key": "external-01:EXT-0174", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "reservation", "confidence": "high", "reason": "法律保留 true，当事人约定 false"},
+    {"review_key": "external-01:EXT-0179", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "reservation", "confidence": "high", "reason": "法律保留 true，当事人约定 false"},
+    {"review_key": "external-03:EXT-0125", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "generic_application", "confidence": "high", "reason": "有关外商投资法律另有规定的适用其规定，target unresolved 不影响 true"},
+    {"review_key": "external-03:EXT-0183", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "generic_application", "confidence": "high", "reason": "同 EXT-0125"},
+    {"review_key": "external-01:EXT-0015", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "reservation", "confidence": "high", "reason": "法律、行政法规另有规定除外，不要求具体条号"},
+    {"review_key": "external-05:EXT-0001", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "generic_application", "confidence": "high", "reason": "明确依照有关法律、行政法规规定执行，不应因未具名降级"},
+    {"review_key": "external-05:EXT-0002", "current": "external_law_dependency", "suggested": "external_law_dependency", "category": "generic_application", "confidence": "high", "reason": "同 EXT-0001"}
+  ],
+  "regression_assertions": [
+    {"review_key": "external-01:EXT-0012", "expected_is_external": true},
+    {"review_key": "external-02:EXT-0129", "expected_is_external": false},
+    {"review_key": "external-10:EXT-0137", "expected_is_external": true},
+    {"review_key": "external-11:EXT-0008", "expected_is_external": true},
+    {"review_key": "external-11:EXT-0014", "expected_is_external": false},
+    {"review_key": "external-11:EXT-0089", "expected_is_external": true},
+    {"review_key": "external-04:EXT-0045", "expected_is_external": true, "additional_assertion": "法律保留片段 true，自治约定片段 false"},
+    {"review_key": "external-11:EXT-0011", "expected_is_external": true, "expected_corpus_presence": "in_corpus"}
+  ],
+  "confidence": {
+    "overall": "high",
+    "high_confidence": ["定义与决策顺序", "明确同型法律保留样本", "立法依据排除", "语料内跨文档命名"],
+    "medium_confidence": ["未具名有关法律的个案边界", "部门规范性文件效力", "规范清单是否纳入严格法律渊源总指标"],
+    "evaluation_note": "旧标签下 precision=0.809、recall≈0.838、accuracy≈0.836，不可作为本政策法律准确性的证明；应先冻结规则再重跑 2122 条 external_reference 黄金候选",
+    "pending": ["核实规范清单发布主体与效力", "按新政策重扫全部泛指表述", "为司法解释和部门规范性文件补充正例"]
+  }
+}

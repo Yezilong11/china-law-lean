@@ -1,0 +1,112 @@
+{
+  "cases": [
+    {
+      "review_key": "repeat-06:REP-0001",
+      "document": "labor-contract-law-2012",
+      "historical_template": "tpl:labor-contract-law-2012:duty:承担赔偿责任",
+      "historical_articles": [80, 81, 84, 86, 88, 89, 90, 93, 95],
+      "historical_defect": "通用责任后果被用作过粗模板键，且各条真正触发违法行为未进入条件。",
+      "v3_status": "masked_but_present",
+      "status_label": "被规则掩盖但仍存在",
+      "v3_evidence": [
+        "v3已将条件、例外和源区间纳入template.id，历史跨条重复候选被拆分。",
+        "第80、81、84、88、89条赔偿责任主体仍错标为劳动者。",
+        "第90条错标为用人单位，第86条为未标明，第95条错标为用人单位。",
+        "多数分句条件仍仅为给劳动者造成损害的或给用人单位造成损失的，真正违法行为未继承。",
+        "第93条该单位或者其出资人未成为责任主体。"
+      ],
+      "verdict": "未真正修复"
+    },
+    {
+      "review_key": "repeat-06:REP-0019",
+      "document": "legislation-law-2023",
+      "article": 111,
+      "historical_template": "tpl:legislation-law-2023:permission:根据",
+      "historical_defect": "专项审查动作被截成介词根据，审查主体错标为地方性法规和政府。",
+      "v3_status": "masked_but_present",
+      "status_label": "被规则掩盖但仍存在",
+      "v3_evidence": [
+        "根据被is_meaningful_action拒绝，但主动审查动作退化为以并结尾的长残片。",
+        "专项审查因需要被判为duty而非permission。",
+        "第一款第二动作主体仍为地方性法规，第二款第二动作主体仍为政府。",
+        "两款主动审查主体均仅标为机构，未识别具体审查机关。",
+        "根据需要条件和备案审查阶段均未正确表示。"
+      ],
+      "verdict": "未真正修复"
+    }
+  ],
+  "v3_status": {
+    "overall": "未真正修复；两项均为被规则掩盖但仍存在",
+    "candidate_suppression_is_not_semantic_fix": true,
+    "inventory_caveat": "当前inventory_v2.json的schema_version=3、规范数26617，已是v3结果；核对以该inventory为主，并用当前semantic_extract.py的内存重抽取交叉验证。"
+  },
+  "correct_semantics": {
+    "legislation_law_article_111": [
+      {
+        "paragraph": 1,
+        "actor": ["全国人民代表大会专门委员会", "常务委员会工作机构"],
+        "actions": ["主动审查", "专项审查"],
+        "objects": ["行政法规", "地方性法规", "自治条例", "单行条例"],
+        "conditions": ["报送备案", "专项审查根据需要"],
+        "modality": "permission",
+        "stage": "record_review",
+        "stage_label": "备案审查"
+      },
+      {
+        "paragraph": 2,
+        "actor": ["国务院备案审查工作机构"],
+        "actions": ["主动审查", "专项审查"],
+        "objects": ["地方性法规", "自治条例", "单行条例", "部门规章", "省、自治区、直辖市人民政府制定的规章"],
+        "conditions": ["报送备案", "专项审查根据需要"],
+        "modality": "permission",
+        "stage": "record_review",
+        "stage_label": "备案审查"
+      }
+    ],
+    "labor_contract_liability": {
+      "template_granularity": "责任类型+责任主体+触发违法行为+损害对象/因果关系+程序阶段+例外；通用后果进入consequence，不得单独充当规则身份。",
+      "rules": [
+        {"article": 80, "actor": "用人单位", "trigger": "直接涉及劳动者切身利益的规章制度违反法律、法规规定", "harm": "给劳动者造成损害"},
+        {"article": 81, "actor": "用人单位", "trigger": "劳动合同文本未载明必备条款或未交付劳动者", "harm": "给劳动者造成损害"},
+        {"article": 84, "actor": "用人单位", "trigger": "违法扣押劳动者身份证件或档案等其他物品", "harm": "给劳动者造成损害"},
+        {"article": 86, "actor": "有过错的一方", "trigger": "劳动合同被确认无效", "harm": "给对方造成损害"},
+        {"article": 88, "actor": "用人单位", "trigger": "强迫劳动、违章指挥冒险作业、克扣拖欠报酬、拒不支付补偿金或低于最低工资支付报酬等", "harm": "给劳动者造成损害"},
+        {"article": 89, "actor": "用人单位", "trigger": "违法解除或终止后不出具书面证明", "harm": "给劳动者造成损害"},
+        {"article": 90, "actor": "劳动者", "trigger": "违法解除劳动合同或违反保密、竞业限制义务", "harm": "给用人单位造成损失"},
+        {"article": 93, "actor": "该单位或者其出资人", "trigger": "不具备合法经营资格且劳动者已付出劳动", "consequence": "支付劳动报酬、经济补偿、赔偿金"},
+        {"article": 95, "actor": "劳动行政部门和其他有关主管部门及其工作人员", "trigger": "玩忽职守、不履行法定职责或违法行使职权", "harm": "给劳动者或者用人单位造成损害"}
+      ]
+    }
+  },
+  "regression_assertions": [
+    {"id": "A01", "dimension": "主体/动作", "assertion": "立法法第111条第一款抽出主动审查和专项审查两个权限实例，主体含全国人民代表大会专门委员会和常务委员会工作机构。"},
+    {"id": "A02", "dimension": "主体", "assertion": "第111条第二款两个实例主体均为国务院备案审查工作机构，不得为政府、地方性法规或泛称机构。"},
+    {"id": "A03", "dimension": "动作", "assertion": "第111条action_key不得为根据、并、对等残片，也不得以并结尾。"},
+    {"id": "A04", "dimension": "动作/条件", "assertion": "第111条专项审查模态为permission且条件含根据需要，不得因需要判为duty。"},
+    {"id": "A05", "dimension": "阶段", "assertion": "第111条所有实例标识备案审查阶段，不得为general、execution或立法审议阶段。"},
+    {"id": "A06", "dimension": "对象", "assertion": "第111条第一款审查对象含行政法规，第二款审查对象不含行政法规。"},
+    {"id": "A07", "dimension": "主体", "assertion": "劳动合同法第80、81、84、89条民事赔偿责任主体为用人单位，不得为劳动者。"},
+    {"id": "A08", "dimension": "主体/条件", "assertion": "第88条赔偿责任主体为用人单位，条件保留各项违法用工行为，不得仅有给劳动者造成损害的。"},
+    {"id": "A09", "dimension": "主体/条件", "assertion": "第90条赔偿责任主体为劳动者，条件含违法解除、违反保密义务或违反竞业限制。"},
+    {"id": "A10", "dimension": "主体/条件", "assertion": "第86条赔偿责任主体为有过错的一方，条件含劳动合同被确认无效且给对方造成损害。"},
+    {"id": "A11", "dimension": "主体/动作", "assertion": "第95条赔偿责任主体含劳动行政部门和其他有关主管部门及其工作人员，行政处分与刑事责任另例，不得标为用人单位。"},
+    {"id": "A12", "dimension": "主体/条件", "assertion": "第93条支付报酬、经济补偿、赔偿金主体为该单位或者其出资人，不得为劳动者。"},
+    {"id": "A13", "dimension": "模板键", "assertion": "九处承担赔偿责任不得共用同一模板键；第80与89条触发行为不同也必须分键。"},
+    {"id": "A14", "dimension": "模板键", "assertion": "承担赔偿责任进入consequence或责任类型字段，不能作为不含主体、触发行为和阶段的唯一规则身份。"},
+    {"id": "A15", "dimension": "动作/阶段", "assertion": "同一条文的行政责令改正与民事赔偿分别成例，不得相互继承为同一模态。"},
+    {"id": "A16", "dimension": "模板键", "assertion": "第111条两款主体不同其实例模板键不得相同，同款主动审查与专项审查模板键也不得相同。"}
+  ],
+  "corpus_audit_recommendation": {
+    "required": true,
+    "priority": "在宣称v3修复前完成",
+    "search_terms": ["备案审查", "报送备案", "主动审查", "专项审查", "可以根据", "并可以"],
+    "checks": ["审查机关是否误标为审查对象", "根据/按照/并是否成为动作残片", "需要是否被误作义务", "备案审查阶段是否缺失", "对象范围是否跨款扩张"],
+    "rationale": "ACTOR_RE缺少专门委员会、常务委员会工作机构和国务院备案审查工作机构等复合机关；动作切分和主体继承机制可能在同类条款中重复产生错误。"
+  },
+  "confidence": {
+    "REP-0001": "high",
+    "REP-0019": "high",
+    "overall": "high",
+    "corpus_incidence": "未抽样验证，不预设全库错误率"
+  }
+}

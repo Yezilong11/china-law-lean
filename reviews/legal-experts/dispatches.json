@@ -1,0 +1,13 @@
+{
+  "run_id": "run_4af7243c9360",
+  "agent": "opencode",
+  "model": "opencode-go/step-5",
+  "effort": "default",
+  "coordinator_terminal": "term_835b6b07-11cc-45a8-9c6a-373a49d77353",
+  "dispatches": [
+    {"task": "ambiguity-58", "dispatch_id": "ctx_197799c3882c", "task_id": "task_6eb58cc47cfc", "state": "in_progress", "retry_of": "ctx_dcd8c0da53f8"},
+    {"task": "external-policy", "dispatch_id": "ctx_359a1afb3a05", "task_id": "task_20d328370110", "state": "in_progress", "retry_of": "ctx_5123d827e9ee"},
+    {"task": "major-defects", "dispatch_id": "ctx_1da4b7b6d42b", "task_id": "task_5857d6f2f26e", "state": "in_progress", "retry_of": "ctx_36976c99939a"},
+    {"task": "skipped-fragments", "dispatch_id": "ctx_436aef2e5a5e", "task_id": "task_d0a1d18e3f42", "state": "in_progress", "retry_of": "ctx_a3015c6a1596"}
+  ]
+}

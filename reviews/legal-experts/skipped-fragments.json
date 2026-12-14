@@ -1,0 +1,562 @@
+{
+  "total": 1009,
+  "by_document": {
+    "company-law-2013": {
+      "total": 5,
+      "appendix": 0,
+      "table": 5,
+      "classifications": {
+        "continue_isolate": 0,
+        "restore_normative": 5,
+        "restore_definition": 0,
+        "evidence_only": 0,
+        "uncertain": 0
+      }
+    },
+    "company-law-2018": {
+      "total": 5,
+      "appendix": 0,
+      "table": 5,
+      "classifications": {
+        "continue_isolate": 0,
+        "restore_normative": 5,
+        "restore_definition": 0,
+        "evidence_only": 0,
+        "uncertain": 0
+      }
+    },
+    "company-law-2023": {
+      "total": 5,
+      "appendix": 0,
+      "table": 5,
+      "classifications": {
+        "continue_isolate": 0,
+        "restore_normative": 5,
+        "restore_definition": 0,
+        "evidence_only": 0,
+        "uncertain": 0
+      }
+    },
+    "criminal-law-2009": {
+      "total": 27,
+      "appendix": 27,
+      "table": 0,
+      "classifications": {
+        "continue_isolate": 0,
+        "restore_normative": 2,
+        "restore_definition": 0,
+        "evidence_only": 25,
+        "uncertain": 0
+      }
+    },
+    "criminal-law-2020": {
+      "total": 27,
+      "appendix": 27,
+      "table": 0,
+      "classifications": {
+        "continue_isolate": 0,
+        "restore_normative": 2,
+        "restore_definition": 0,
+        "evidence_only": 25,
+        "uncertain": 0
+      }
+    },
+    "external-audit-2c909fdd678bf17901678bf5c6680131": {
+      "total": 173,
+      "appendix": 170,
+      "table": 3,
+      "classifications": {
+        "continue_isolate": 11,
+        "restore_normative": 144,
+        "restore_definition": 0,
+        "evidence_only": 18,
+        "uncertain": 0
+      }
+    },
+    "external-audit-2c909fdd678bf17901678bf5d0280195": {
+      "total": 92,
+      "appendix": 89,
+      "table": 3,
+      "classifications": {
+        "continue_isolate": 8,
+        "restore_normative": 74,
+        "restore_definition": 0,
+        "evidence_only": 10,
+        "uncertain": 0
+      }
+    },
+    "external-audit-6bae366fd9f94fbf9450c48a68bfc68a": {
+      "total": 319,
+      "appendix": 319,
+      "table": 0,
+      "classifications": {
+        "continue_isolate": 26,
+        "restore_normative": 291,
+        "restore_definition": 2,
+        "evidence_only": 0,
+        "uncertain": 0
+      }
+    },
+    "external-audit-ff8080816f135f46016f1d0fc5761317": {
+      "total": 55,
+      "appendix": 0,
+      "table": 55,
+      "classifications": {
+        "continue_isolate": 15,
+        "restore_normative": 33,
+        "restore_definition": 7,
+        "evidence_only": 0,
+        "uncertain": 0
+      }
+    },
+    "external-audit-ff8080816f3cbb3c016f40fe730c106d": {
+      "total": 23,
+      "appendix": 23,
+      "table": 0,
+      "classifications": {
+        "continue_isolate": 4,
+        "restore_normative": 19,
+        "restore_definition": 0,
+        "evidence_only": 0,
+        "uncertain": 0
+      }
+    },
+    "external-audit-ff8080816f3cbb3c016f41037d6c116b": {
+      "total": 95,
+      "appendix": 0,
+      "table": 95,
+      "classifications": {
+        "continue_isolate": 34,
+        "restore_normative": 55,
+        "restore_definition": 6,
+        "evidence_only": 0,
+        "uncertain": 0
+      }
+    },
+    "external-audit-ff8080816f3cbb3c016f4635be1b2873": {
+      "total": 120,
+      "appendix": 0,
+      "table": 120,
+      "classifications": {
+        "continue_isolate": 13,
+        "restore_normative": 106,
+        "restore_definition": 1,
+        "evidence_only": 0,
+        "uncertain": 0
+      }
+    },
+    "external-audit-ff8080816f3e9784016f4243e3cb0416": {
+      "total": 9,
+      "appendix": 0,
+      "table": 9,
+      "classifications": {
+        "continue_isolate": 0,
+        "restore_normative": 9,
+        "restore_definition": 0,
+        "evidence_only": 0,
+        "uncertain": 0
+      }
+    },
+    "external-audit-ff8081818f197cf0018f1a72b2c801e0": {
+      "total": 7,
+      "appendix": 0,
+      "table": 7,
+      "classifications": {
+        "continue_isolate": 0,
+        "restore_normative": 7,
+        "restore_definition": 0,
+        "evidence_only": 0,
+        "uncertain": 0
+      }
+    },
+    "individual-income-tax-law-2018": {
+      "total": 47,
+      "appendix": 0,
+      "table": 47,
+      "classifications": {
+        "continue_isolate": 8,
+        "restore_normative": 37,
+        "restore_definition": 2,
+        "evidence_only": 0,
+        "uncertain": 0
+      }
+    }
+  },
+  "by_region": {
+    "appendix": {
+      "total": 655,
+      "classifications": {
+        "continue_isolate": 49,
+        "restore_normative": 526,
+        "restore_definition": 2,
+        "evidence_only": 78,
+        "uncertain": 0
+      }
+    },
+    "table": {
+      "total": 354,
+      "classifications": {
+        "continue_isolate": 70,
+        "restore_normative": 268,
+        "restore_definition": 16,
+        "evidence_only": 0,
+        "uncertain": 0
+      }
+    }
+  },
+  "classifications": {
+    "continue_isolate": {
+      "count": 119,
+      "percent": 11.79,
+      "meaning": "纯标题、表头、日期行、图案说明、续表或竖排拆字等结构噪声，可继续排除出规范实例。"
+    },
+    "restore_normative": {
+      "count": 794,
+      "percent": 78.69,
+      "meaning": "含义务、禁止、许可、权力、程序、法律效果、税率/当量值、事故分级阈值、许可物质清单或 Annex III 纳入清单，应恢复为规范；表格数据须先重建行，再形成规范实例。"
+    },
+    "restore_definition": {
+      "count": 18,
+      "percent": 1.78,
+      "meaning": "含“是指”“所称”“包括”或明确解释计数口径的片段，应恢复为定义或口径规则。"
+    },
+    "evidence_only": {
+      "count": 78,
+      "percent": 7.73,
+      "meaning": "本身不独立设立规范，但用于证明废止/保留范围、修正案名称、通过日期或版本来源，应保留为证据并关联到相应规范。"
+    },
+    "uncertain": {
+      "count": 0,
+      "percent": 0.0,
+      "meaning": "本轮未发现无法在五分类中安置的片段；历史版本效力仍应在规范实例的版本/时效字段中另行处理。"
+    }
+  },
+  "representatives": [
+    {
+      "document": "company-law-2023",
+      "article": 62,
+      "quote": "定期会议应当按照公司章程的规定按时召开。",
+      "judgment": "restore_normative",
+      "reason": "“代表十分之一”中的“表十”被表号正则误命中，整段随后进入 table 状态；这是独立的会议召集义务。"
+    },
+    {
+      "document": "company-law-2013",
+      "article": 43,
+      "quote": "股东会会议作出修改公司章程、增加或者减少注册资本的决议，以及公司合并、分立、解散或者变更公司形式的决议，必须经代表三分之二以上表决权的股东通过。",
+      "judgment": "restore_normative",
+      "reason": "“代表三分之二”触发“表三”误匹配；该款是股东会特别决议的法定通过条件。"
+    },
+    {
+      "document": "external-audit-2c909fdd678bf17901678bf5c6680131",
+      "article": 159,
+      "quote": "本法的修改提案权属于全国人民代表大会常务委员会、国务院和香港特别行政区。",
+      "judgment": "restore_normative",
+      "reason": "修法提案权配置属于基本法正文规范，不应因同段出现“代表三分之二”而被隔离。"
+    },
+    {
+      "document": "external-audit-2c909fdd678bf17901678bf5c6680131",
+      "article": 160,
+      "quote": "下列全国性法律，自一九九七年七月一日起由香港特别行政区在当地公布或立法实施。",
+      "judgment": "restore_normative",
+      "reason": "附件三的纳入与施行规则具有直接法律效果，是优先恢复的规范。"
+    },
+    {
+      "document": "external-audit-2c909fdd678bf17901678bf5c6680131",
+      "article": 160,
+      "quote": "第十二届全国人民代表大会常务委员会第三十次会议决定：在《中华人民共和国香港特别行政区基本法》附件三中增加全国性法律《中华人民共和国香港特别行政区维护国家安全法》，并由香港特别行政区在当地公布实施。",
+      "judgment": "restore_normative",
+      "reason": "该决定改变附件三的适用法范围，并规定地方公布实施方式，属于规范性法律效果。"
+    },
+    {
+      "document": "external-audit-2c909fdd678bf17901678bf5c6680131",
+      "article": 160,
+      "quote": "对香港特别行政区候选人资格审查委员会根据香港特别行政区维护国家安全委员会的审查意见书作出的选举委员会委员候选人和行政长官候选人资格确认的决定，不得提起诉讼。",
+      "judgment": "restore_normative",
+      "reason": "附件一包含禁止诉讼的明确规范，不能按普通附录整体丢弃。"
+    },
+    {
+      "document": "external-audit-2c909fdd678bf17901678bf5c6680131",
+      "article": 160,
+      "quote": "附件一",
+      "judgment": "continue_isolate",
+      "reason": "纯附件标记，只应作为结构元数据，不形成规范实例。"
+    },
+    {
+      "document": "external-audit-2c909fdd678bf17901678bf5c6680131",
+      "article": 160,
+      "quote": "全国人民代表大会常务委员会关于增加《中华人民共和国香港特别行政区基本法》附件三所列全国性法律的决定",
+      "judgment": "evidence_only",
+      "reason": "决定标题本身不设立规范，但可证明后续决定文的身份、版本和关联关系。"
+    },
+    {
+      "document": "external-audit-2c909fdd678bf17901678bf5d0280195",
+      "article": 144,
+      "quote": "本法的修改提案权属于全国人民代表大会常务委员会、国务院和澳门特别行政区。",
+      "judgment": "restore_normative",
+      "reason": "与香港基本法同型的修法提案权规范，被“代表三分之二”误触发 table。"
+    },
+    {
+      "document": "external-audit-2c909fdd678bf17901678bf5d0280195",
+      "article": 145,
+      "quote": "下列全国性法律，自一九九九年十二月二十日起由澳门特别行政区在当地公布或立法实施。",
+      "judgment": "restore_normative",
+      "reason": "澳门附件三的纳入与施行规则，具有明确适用效力。"
+    },
+    {
+      "document": "external-audit-2c909fdd678bf17901678bf5d0280195",
+      "article": 145,
+      "quote": "第十二届全国人民代表大会常务委员会第三十次会议决定：在《中华人民共和国澳门特别行政区基本法》附件三中增加全国性法律《中华人民共和国国歌法》。",
+      "judgment": "restore_normative",
+      "reason": "增加适用全国性法律的决定改变规范适用范围，应恢复。"
+    },
+    {
+      "document": "criminal-law-2020",
+      "article": 452,
+      "quote": "全国人民代表大会常务委员会制定的下列条例、补充规定和决定，已纳入本法或者已不适用，自本法施行之日起，予以废止：",
+      "judgment": "restore_normative",
+      "reason": "附件一的核心废止规范；随后列名文件是废止范围的证据成员。"
+    },
+    {
+      "document": "criminal-law-2020",
+      "article": 452,
+      "quote": "全国人民代表大会常务委员会制定的下列补充规定和决定予以保留，其中，有关行政处罚和行政措施的规定继续有效；有关刑事责任的规定已纳入本法，自本法施行之日起，适用本法规定：",
+      "judgment": "restore_normative",
+      "reason": "附件二同时规定保留、继续有效和刑事责任转适用，是复合法律效果规范。"
+    },
+    {
+      "document": "criminal-law-2020",
+      "article": 452,
+      "quote": "1.中华人民共和国惩治军人违反职责罪暂行条例",
+      "judgment": "evidence_only",
+      "reason": "文件名列名本身不独立设立规范，但必须作为附件一废止规范的证据范围保留。"
+    },
+    {
+      "document": "external-audit-ff8080816f3cbb3c016f4635be1b2873",
+      "article": 2,
+      "quote": "《税目税率表》中规定实行幅度税率的，其具体适用税率由省、自治区、直辖市人民政府统筹考虑该应税资源的品位、开采条件以及对生态环境的影响等情况，在《税目税率表》规定的税率幅度内提出，报同级人民代表大会常务委员会决定，并报全国人民代表大会常务委员会和国务院备案。",
+      "judgment": "restore_normative",
+      "reason": "税率幅度的地方确定程序与备案义务是正文规范，因“税目税率”关键词被误隔离。"
+    },
+    {
+      "document": "external-audit-ff8080816f3cbb3c016f4635be1b2873",
+      "article": 17,
+      "quote": "2％－10％",
+      "judgment": "restore_normative",
+      "reason": "煤的幅度税率单元格；应与税目、征税对象重建为同一表格规范行，而不是作为孤立数值丢弃。"
+    },
+    {
+      "document": "external-audit-ff8080816f3cbb3c016f4635be1b2873",
+      "article": 3,
+      "quote": "应税产品为矿产品的，包括原矿和选矿产品。",
+      "judgment": "restore_definition",
+      "reason": "“包括”用于界定应税产品范围，是定义性规范。"
+    },
+    {
+      "document": "external-audit-ff8080816f135f46016f1d0fc5761317",
+      "article": 21,
+      "quote": "净吨位，是指由船籍国（地区）政府签发或者授权签发的船舶吨位证明书上标明的净吨位。",
+      "judgment": "restore_definition",
+      "reason": "吨税税目税率表适用的核心定义，不能因所在条款引用《税则》而隔离。"
+    },
+    {
+      "document": "external-audit-ff8080816f135f46016f1d0fc5761317",
+      "article": 22,
+      "quote": "1.拖船按照发动机功率每千瓦折合净吨位0.67吨。2.无法提供净吨位证明文件的游艇，按照发动机功率每千瓦折合净吨位0.05吨。3.拖船和非机动驳船分别按相同净吨位船舶税率的50%计征税款。",
+      "judgment": "restore_normative",
+      "reason": "表备注含折算规则和减半计征规则，是实质规范而非普通注释。"
+    },
+    {
+      "document": "external-audit-ff8080816f3cbb3c016f40fe730c106d",
+      "article": 24,
+      "quote": "一、含有机卤素化合物、汞及汞化合物、镉及镉化合物的废弃物，但微含量的或能在海水中迅速转化为无害物质的除外。",
+      "judgment": "restore_normative",
+      "reason": "附件一同时设定禁止倾倒物质范围和但书例外，属于完整规范。"
+    },
+    {
+      "document": "external-audit-ff8080816f3cbb3c016f40fe730c106d",
+      "article": 24,
+      "quote": "但无害的或能在海水中迅速转化为无害物质的除外。",
+      "judgment": "restore_normative",
+      "reason": "特别许可证物质清单的例外条款，必须随附件二主规则恢复。"
+    },
+    {
+      "document": "external-audit-ff8080816f3cbb3c016f41037d6c116b",
+      "article": 3,
+      "quote": "事故分为特别重大事故、重大事故、较大事故和一般事故。",
+      "judgment": "restore_normative",
+      "reason": "事故等级法定分类是后续责任和程序规范的适用前提。"
+    },
+    {
+      "document": "external-audit-ff8080816f3cbb3c016f41037d6c116b",
+      "article": 37,
+      "quote": "注：1．符合本表所列情形之一的，即构成相应等级的电力安全事故。",
+      "judgment": "restore_normative",
+      "reason": "该注把表内阈值转化为事故等级的构成规则，是表格规范效力的关键连接点。"
+    },
+    {
+      "document": "external-audit-ff8080816f3cbb3c016f41037d6c116b",
+      "article": 37,
+      "quote": "2．本表中所称的“以上”包括本数，“以下”不包括本数。",
+      "judgment": "restore_definition",
+      "reason": "明确阈值区间端点口径，直接决定事故等级，应恢复为定义/口径规则。"
+    },
+    {
+      "document": "external-audit-ff8080816f3cbb3c016f41037d6c116b",
+      "article": 37,
+      "quote": "(1)电网负荷，是指电力调度机构统一调度的电网在事故发生起始时刻的实际负荷；",
+      "judgment": "restore_definition",
+      "reason": "事故等级表中“电网负荷”的法定定义，应进入定义库。"
+    },
+    {
+      "document": "external-audit-ff8080816f3e9784016f4243e3cb0416",
+      "article": 49,
+      "quote": "不属于医疗事故的，医疗机构不承担赔偿责任。",
+      "judgment": "restore_normative",
+      "reason": "医疗事故责任例外，含“事故等级”关键词导致整段误入 table。"
+    },
+    {
+      "document": "external-audit-ff8080816f3e9784016f4243e3cb0416",
+      "article": 55,
+      "quote": "医疗机构发生医疗事故的，由卫生行政部门根据医疗事故等级和情节，给予警告；情节严重的，责令限期停业整顿直至由原发证部门吊销执业许可证",
+      "judgment": "restore_normative",
+      "reason": "行政处罚与吊证规范，是真实法律责任，不应作为表格碎片隔离。"
+    },
+    {
+      "document": "external-audit-ff8081818f197cf0018f1a72b2c801e0",
+      "article": 4,
+      "quote": "进出口货物的关税税目、税率以及税目、税率的适用规则等，依照本法所附《中华人民共和国进出口税则》（以下简称《税则》）执行。",
+      "judgment": "restore_normative",
+      "reason": "关税税则的适用指引是正文规范，并同时定义简称《税则》。"
+    },
+    {
+      "document": "individual-income-tax-law-2018",
+      "article": 22,
+      "quote": "（注1：本表所称全年应纳税所得额是指依照本法第六条的规定，居民个人取得综合所得以每一纳税年度收入额减除费用六万元以及专项扣除、专项附加扣除和依法确定的其他扣除后的余额。",
+      "judgment": "restore_definition",
+      "reason": "税率表注释定义“全年应纳税所得额”，决定税率表适用范围。"
+    },
+    {
+      "document": "individual-income-tax-law-2018",
+      "article": 22,
+      "quote": "注2：非居民个人取得工资、薪金所得，劳务报酬所得、稿酬所得和特许权使用费所得，依照本表按月换算后计算应纳税额。）",
+      "judgment": "restore_normative",
+      "reason": "表注规定非居民个人按月换算计税，是实体计算规则。"
+    },
+    {
+      "document": "external-audit-6bae366fd9f94fbf9450c48a68bfc68a",
+      "article": 29,
+      "quote": "1.一个单位边界上有多处噪声超标，根据最高一处超标声级计算应纳税额；当沿边界长度超过100米有两处以上噪声超标，按照两个单位计算应纳税额。",
+      "judgment": "restore_normative",
+      "reason": "环保税附表备注中的噪声计税规则，具有直接规范效果。"
+    },
+    {
+      "document": "external-audit-6bae366fd9f94fbf9450c48a68bfc68a",
+      "article": 29,
+      "quote": "同一排放口中的化学需氧量、生化需氧量和总有机碳，只征收一项。",
+      "judgment": "restore_normative",
+      "reason": "防止重复征收的例外/限制规则，必须保留。"
+    },
+    {
+      "document": "external-audit-6bae366fd9f94fbf9450c48a68bfc68a",
+      "article": 29,
+      "quote": "（本表仅适用于计算无法进行实际监测或者物料衡算的禽畜养殖业、小型企业和第三产业等小型排污者的水污染物污染当量数）",
+      "judgment": "restore_normative",
+      "reason": "表注限定该类污染当量值的适用前提，是范围规范。"
+    },
+    {
+      "document": "external-audit-6bae366fd9f94fbf9450c48a68bfc68a",
+      "article": 29,
+      "quote": "pH值5－6指大于等于5，小于6；",
+      "judgment": "restore_definition",
+      "reason": "解释 pH 区间记法的端点口径，属于定义性规则。"
+    },
+    {
+      "document": "external-audit-ff8080816f3cbb3c016f4635be1b2873",
+      "article": 17,
+      "quote": "税　　目",
+      "judgment": "continue_isolate",
+      "reason": "纯表头，只应作为表格列元数据。"
+    },
+    {
+      "document": "external-audit-ff8080816f3cbb3c016f41037d6c116b",
+      "article": 37,
+      "quote": "特",
+      "judgment": "continue_isolate",
+      "reason": "竖排“特别重大事故”被拆成单字，属于版面噪声；完整行标签需在表格重建时恢复。"
+    }
+  ],
+  "extraction_rules": [
+    {
+      "id": "R1",
+      "rule": "附件/附表标题必须整行锚定，禁止使用可命中普通词语的宽泛正则。",
+      "implementation": "以 ^\\s*(附件|附表|附录)[一二三四五六七八九十百0-9]*\\s*[:：]?\\s*$ 识别标题；删除表号正则 表[一二三四五六七八九十0-9]，或要求“表”前为行首且后接完整表号并伴随表头。",
+      "regression": "company-law 的“代表十分之一/三分之二”、港澳基本法第159/144条不得进入 table。"
+    },
+    {
+      "id": "R2",
+      "rule": "region 状态不得无条件吸附后续段落。",
+      "implementation": "每次调用 paragraph_region 先独立分类当前段；仅当当前段是明确表头/附件标题或是可识别的续表行时才继承 table/appendix。遇到 ^第[一二三四五六七八九十百0-9]+条、完整义务句或新附件标题时退出旧状态。",
+      "regression": "resource-tax 第2—4条、medical 第49/55条、company-law 第110/123条后续款保持 main。"
+    },
+    {
+      "id": "R3",
+      "rule": "规范优先于隔离：隔离区内出现规范标记时仍须抽取。",
+      "implementation": "在跳过前检测 应当|必须|不得|禁止|可以|有权|是指|所称|包括|系指|除外|但书|予以废止|继续有效|自…起施行|决定|仅适用|只征收一项；命中且不是纯标题/表头时进入正常 clause 抽取。",
+      "regression": "港澳附件三、刑法附件二、海洋倾废附件、事故表注和医疗事故责任例外均产生规范。"
+    },
+    {
+      "id": "R4",
+      "rule": "表格必须先重建行，再生成规范实例。",
+      "implementation": "按列数、对齐信息或已知表头序列把连续单元格分组为 row；规范实例保存 tax_item/object/rate/unit/note 等字段，并覆盖整行 source span。表头、续表和竖排拆字只作 metadata。",
+      "regression": "资源税“煤—原矿或者选矿—2％－10％”形成一个规范行，不产生三个孤立规范。"
+    },
+    {
+      "id": "R5",
+      "rule": "港澳基本法附件按规范性附件处理。",
+      "implementation": "提取行政长官/立法会办法、表决程序、修正案和附件三纳入决定；附件三列名法律建模为 applicability/incorporation 实例，保留生效日期和公布/立法实施方式。",
+      "regression": "香港附件三第48、100段和澳门附件三第44、91段不得 skipped。"
+    },
+    {
+      "id": "R6",
+      "rule": "废止、保留和许可清单区分“规范主干”和“证据成员”。",
+      "implementation": "刑法附件一/二抽取废止、保留、继续有效和转适用主干；列名文件作为 evidence_members 关联。海洋倾废附件一/二抽取禁止物质、特别许可证物质及但书例外。",
+      "regression": "criminal-law 第452条两款进入 norms，列名文件进入 evidence；marine 第24条例外进入 exceptions。"
+    },
+    {
+      "id": "R7",
+      "rule": "定义和计数口径在附件/表格中优先恢复为定义。",
+      "implementation": "对 是指|所称|包括|系指|意为|以上包括本数|以下不包括本数|pH值…指 建立 Definition，并保留其 table/appendix scope。",
+      "regression": "吨税第21条、事故表第87—92条、个税表注1、环保税 pH 注均进入 definitions。"
+    },
+    {
+      "id": "R8",
+      "rule": "证据与结构噪声分离，避免把标题当规范。",
+      "implementation": "纯标题、表头、日期、图案说明、续表和单字拆行继续隔离；决定/修正案标题与日期、刑法列名文件保留为 evidence，并关联 source span 和版本。",
+      "regression": "附件标记不产生 norm；历史决定标题不产生 norm 但可在 evidence 中检索。"
+    }
+  ],
+  "estimated_false_skip_range": {
+    "lower": {
+      "count": 187,
+      "percent": 18.54,
+      "basis": "只计可独立成句的义务、禁止、权力、程序、法律效果、定义和表注规则；不计裸表格单元格、附件列名项和需要重建行后才能理解的表格数据。"
+    },
+    "upper": {
+      "count": 812,
+      "percent": 80.48,
+      "basis": "计入全部应恢复规范 794 和应恢复定义 18，包括税率/当量值/事故阈值等表格单元格以及附件三纳入清单；仅排除 119 个结构噪声和 78 个证据成员。"
+    },
+    "point_estimate": {
+      "count": 812,
+      "percent": 80.48,
+      "basis": "按法律内容本位，表格单元格和附件清单在重建后均具有规范价值，因此采用上界作为建议恢复工作的规划口径。"
+    }
+  },
+  "confidence": {
+    "overall": "high",
+    "counts_and_spans": "high",
+    "root_cause": "high",
+    "upper_bound": "medium",
+    "note": "1009 个片段均与 normalized 文档逐字偏移校验一致；上界的不确定性主要来自表格行重建和历史附件版本分层，而不来自文本是否属于规范内容。"
+  }
+}

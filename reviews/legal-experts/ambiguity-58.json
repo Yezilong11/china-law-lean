@@ -1,0 +1,152 @@
+{
+  "issue": {
+    "review_keys": [
+      "external-01:EXT-0049",
+      "external-01:EXT-0072"
+    ],
+    "law": "中华人民共和国行政许可法",
+    "article": 58,
+    "versions": [
+      "2003",
+      "2019"
+    ],
+    "question": "第一款“法律、行政法规另有规定的，依照其规定”的例外是否覆盖第二款“行政机关提供行政许可申请书格式文本，不得收费”？",
+    "adjudicated_verdict": "model_artifact",
+    "adjudication_note": "语言形式上存在可质疑的射程，但实体法解释已排除覆盖；第一款的外部依赖不得继承至第二款。"
+  },
+  "conclusion": {
+    "exception_covers_paragraph_2": false,
+    "scope": "仅限第五十八条第一款规定的实施行政许可和对行政许可事项进行监督检查的收费。",
+    "paragraph_2_rule": "行政机关提供行政许可申请书格式文本，不得收取工本费、资料费、打印费或变相费用，本条第一款但书不构成其例外。",
+    "paragraph_3_covered": false,
+    "versions_same": true,
+    "confidence": "high"
+  },
+  "confidence": "high",
+  "reasoning": {
+    "textual": "但书紧随第一款的“不得收取任何费用”，自然回指同款两类行为；第二款另起一款，使用无例外的“不得收费”，不能再借第一款但书突破。",
+    "systematic": "第五十九条为第一款项下依法可收的许可实施费用规定项目和标准，并未创设格式文本收费权，也未覆盖第二款。第七十五条的责令退还费用规则可适用于擅自收取的格式文本费用。",
+    "purposive": "第二款针对申请环节频次高、易以工本费或资料费名义出现的变相收费；若许可事项本身可收费便可另收文本费，将架空第二款及便民、财政保障目的。",
+    "enforcement": "全国人大官方释义将提供格式文本不得收费独立说明，强调防止不正当或变相收费；地方实施规定也把实施许可收费的法定依据与格式文本免费提供分款规定。",
+    "special_law_limit": "不能仅因其他法律、行政法规使用申请费、工本费等名称，就推定其默示废止第二款；确要改变第二款，须有足够明确的特别规定或修改、废止本法，而不是适用第一款但书。",
+    "candidate_disposition": "EXT-0049与EXT-0072可保留审查过程中的歧义记录，但最终应改判为条件或例外错误归属，第二款不建立外部依赖边。"
+  },
+  "authorities": [
+    {
+      "title": "中华人民共和国行政许可法",
+      "version": "2003",
+      "articles": [
+        "58",
+        "59",
+        "75"
+      ],
+      "local_source": "data/normalized/administrative-licensing-law-2003.json"
+    },
+    {
+      "title": "中华人民共和国行政许可法",
+      "version": "2019",
+      "articles": [
+        "58",
+        "59",
+        "75"
+      ],
+      "local_source": "data/normalized/administrative-licensing-law-2019.json",
+      "url": "http://www.npc.gov.cn/npc/c2/c30834/201906/t20190608_298033.html"
+    },
+    {
+      "title": "中华人民共和国行政许可法释义（中国人大网，来源：全国人大）",
+      "date": "2004-10-26",
+      "relevance": "第五十八条第三目专门说明提供格式文本不得收费，防止不正当费用或变相收费；第二十九条释义再次确认免费提供。",
+      "url": "http://www.npc.gov.cn/zgrdw/npc/flsyywd/xingzheng/2004-10/26/content_337750.htm"
+    },
+    {
+      "title": "武汉市实施行政许可若干规定",
+      "articles": [
+        "33",
+        "43"
+      ],
+      "relevance": "实施许可收费、格式文本免费、监督检查收费分别规定，格式文本一款无例外。",
+      "url": "https://www.wuhan.gov.cn/zwgk/xxgk/zfgz_new/202112/t20211213_1872755.shtml"
+    },
+    {
+      "title": "深圳市实施行政许可若干规定",
+      "articles": [
+        "27",
+        "34"
+      ],
+      "relevance": "明确格式文本、表格不得收工本费、资料费等任何费用；一般收费例外另列于第三十四条。",
+      "url": "https://amr.sz.gov.cn/xxgk/zcwj/zh/content/post_2288945.html"
+    }
+  ],
+  "cases": [
+    {
+      "type": "official_interpretive_answer",
+      "name": "全国人大行政许可法释义关于第五十八条的说明",
+      "finding": "官方释义独立规定格式文本不得收费，未将第一款但书延伸至第二款，是本题最直接的权威答复。",
+      "url": "http://www.npc.gov.cn/zgrdw/npc/flsyywd/xingzheng/2004-10/26/content_337750.htm"
+    },
+    {
+      "type": "official_exam_precedent",
+      "name": "2017年国家司法考试行政法与行政诉讼法真题",
+      "finding": "规划局提供申请格式文本可收取工本费的选项被判定错误，依据为第五十八条第二款。",
+      "url": "https://www.233.com/sf/yijuan/zhenti/201912/04005257406.html"
+    },
+    {
+      "type": "case_search_status",
+      "name": "直接司法或行政复议案例",
+      "finding": "本次公开检索未找到可完整核验且直接针对本款的生效裁判、复议决定或具体执法处理案例，故不虚构案号或裁判要旨；以官方立法释义和官方真题口径作为替代佐证。"
+    }
+  ],
+  "semantic_annotation": {
+    "document_granularity": "每版按条建立规范，条内按款区分为58.1、58.2、58.3",
+    "version_equivalence": "2003与2019第五十八条完全相同，适用相同例外作用域",
+    "exception": {
+      "exception_id": "a58-p1-external-law-or-admin-regulation",
+      "source_paragraph": "58.1",
+      "kind": "external_exception",
+      "external_source_types": [
+        "法律",
+        "行政法规"
+      ],
+      "target_paragraphs": [
+        "58.1"
+      ],
+      "excluded_paragraphs": [
+        "58.2",
+        "58.3"
+      ],
+      "targets": [
+        "implementation_of_administrative_licensing",
+        "supervision_and_inspection_of_licensed_matters"
+      ],
+      "target_fee_type": "implementation_and_inspection_fees",
+      "inheritance": "paragraph_local_only",
+      "confidence": "high"
+    },
+    "paragraph_2": {
+      "modality": "prohibition",
+      "content": "provision_of_application_form_format_text",
+      "charging_allowed": false,
+      "exception_ids": [],
+      "external_reference": false,
+      "fee_labels_covered": [
+        "工本费",
+        "资料费",
+        "打印费",
+        "变相费用"
+      ]
+    },
+    "paragraph_3": {
+      "modality": "obligation",
+      "content": "budget_and_fiscal_funding_guarantee",
+      "exception_ids": []
+    },
+    "graph_action": "保留58.1的外部引用边；删除或禁用从58.1例外指向58.2的继承边；58.2保留为独立绝对禁止规范。",
+    "fallback_fields": [
+      "exception_scope.target_paragraphs=[58.1]",
+      "exception_scope.excluded_paragraphs=[58.2,58.3]",
+      "exception_scope.inheritance=paragraph_local_only"
+    ]
+  },
+  "remaining_uncertainty": "实体结论不确定性低；主要剩余问题是公开直接裁判、复议或执法处理案例不足，故佐证以全国人大官方释义、官方考试口径及地方实施规范为主。若未来立法以明确特别规定改变第二款，应按新规范处理，但这不是第一款但书的适用结果。"
+}
