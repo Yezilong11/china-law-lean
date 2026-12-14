@@ -181,7 +181,7 @@ def command_semantic_extract() -> None:
     inventory = build_inventory(NORMALIZED)
     output = DATA / "semantic" / "inventory_v2.json"
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(json.dumps(inventory.to_dict(), ensure_ascii=False, indent=2), encoding="utf-8")
+    output.write_text(json.dumps(inventory.to_dict(), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"semantic_norms={sum(len(d['norms']) for d in inventory.documents)} documents={len(inventory.documents)}")
 
 
