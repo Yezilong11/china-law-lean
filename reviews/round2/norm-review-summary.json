@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "reviewed": 3600,
+  "reviewed": 3700,
   "expected": 26878,
-  "missing": 23278,
+  "missing": 23178,
   "by_verdict": {
-    "corrected": 3042,
-    "rejected": 430,
-    "confirmed_correct": 128
+    "corrected": 3137,
+    "rejected": 433,
+    "confirmed_correct": 130
   },
   "by_confidence": {
-    "medium": 343,
-    "high": 3257
+    "medium": 345,
+    "high": 3355
   },
   "corrections": [
     {
@@ -93625,7 +93625,7 @@
       "norm_id": "civil-code-2020-a906-p1-root-2103",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:permission:保管人:execution:positive:civil-code-2020#906/p1/root:11-21:存货人违反前款规定的::拒收仓储物",
+        "id": "tpl:civil-code-2020:permission:保管人:execution:positive:civil-code-2020#906/p1/root:0-21:存货人违反前款规定的::拒收仓储物",
         "modality": "permission",
         "actor_role": "保管人",
         "action_key": "拒收仓储物",
@@ -93641,14 +93641,14 @@
           {
             "text": "存货人违反前款规定的",
             "polarity": "positive",
-            "scope": "civil-code-2020#906/p1/root:11-21"
+            "scope": "civil-code-2020#906/p1/root:0-21"
           }
         ],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": "保管人可以拒收仓储物",
+      "corrected_quote": "存货人违反前款规定的，保管人可以拒收仓储物",
       "confidence": "high",
       "evidence": "《中华人民共和国民法典》第906条：拒收权限主体是保管人，触发条件是存货人违反前款说明/资料义务；原动作以“也”结尾、条件混入主体且自继承，quote 收窄至本权限。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
@@ -94431,7 +94431,7 @@
       "norm_id": "civil-code-2020-a914-p0-root-2127",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:permission:存货人或者仓单持有人:execution:positive:civil-code-2020#914/p0/root:29-48:当事人对储存期限没有约定或者约定不明确::随时提取仓储物",
+        "id": "tpl:civil-code-2020:permission:存货人或者仓单持有人:execution:positive:civil-code-2020#914/p0/root:8-48:当事人对储存期限没有约定或者约定不明确::随时提取仓储物",
         "modality": "permission",
         "actor_role": "存货人或者仓单持有人",
         "action_key": "随时提取仓储物",
@@ -94447,14 +94447,14 @@
           {
             "text": "当事人对储存期限没有约定或者约定不明确",
             "polarity": "positive",
-            "scope": "civil-code-2020#914/p0/root:29-48"
+            "scope": "civil-code-2020#914/p0/root:8-48"
           }
         ],
         "exceptions": [],
         "time_scope": "随时",
         "priority": ""
       },
-      "corrected_quote": "存货人或者仓单持有人可以随时提取仓储物",
+      "corrected_quote": "当事人对储存期限没有约定或者约定不明确的，存货人或者仓单持有人可以随时提取仓储物",
       "confidence": "high",
       "evidence": "《中华人民共和国民法典》第914条：提取权限主体是存货人或者仓单持有人，不是当事人；“必要准备时间”限制的是保管人请求提取，不应作为本权限例外。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
@@ -94465,7 +94465,7 @@
       "norm_id": "civil-code-2020-a914-p0-root-2128",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:permission:保管人:execution:positive:civil-code-2020#914/p0/root:49-74:当事人对储存期限没有约定或者约定不明确:exception:civil-code-2020#914/p0/root:49-74:应当给予必要的准备时间:随时请求存货人或者仓单持有人提取仓储物",
+        "id": "tpl:civil-code-2020:permission:保管人:execution:positive:civil-code-2020#914/p0/root:8-74:当事人对储存期限没有约定或者约定不明确:exception:civil-code-2020#914/p0/root:8-74:应当给予必要的准备时间:随时请求存货人或者仓单持有人提取仓储物",
         "modality": "permission",
         "actor_role": "保管人",
         "action_key": "随时请求存货人或者仓单持有人提取仓储物",
@@ -94481,20 +94481,20 @@
           {
             "text": "当事人对储存期限没有约定或者约定不明确",
             "polarity": "positive",
-            "scope": "civil-code-2020#914/p0/root:49-74"
+            "scope": "civil-code-2020#914/p0/root:8-74"
           }
         ],
         "exceptions": [
           {
             "text": "应当给予必要的准备时间",
             "polarity": "exception",
-            "scope": "civil-code-2020#914/p0/root:49-74"
+            "scope": "civil-code-2020#914/p0/root:8-74"
           }
         ],
         "time_scope": "随时",
         "priority": ""
       },
-      "corrected_quote": "保管人也可以随时请求存货人或者仓单持有人提取仓储物",
+      "corrected_quote": "当事人对储存期限没有约定或者约定不明确的，存货人或者仓单持有人可以随时提取仓储物，保管人也可以随时请求存货人或者仓单持有人提取仓储物",
       "confidence": "high",
       "evidence": "《中华人民共和国民法典》第914条：请求提取权限主体是保管人；条件为储存期限未约定或不明确，必要准备时间是对本权限的限制。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
@@ -94776,7 +94776,7 @@
       "norm_id": "civil-code-2020-a917-p0-root-2136",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:effect:保管人:execution:positive:civil-code-2020#917/p0/root:42-93:因仓储物本身的自然性质造成仓储物变质、损坏|positive:civil-code-2020#917/p0/root:42-93:因包装不符合约定造成仓储物变质、损坏|positive:civil-code-2020#917/p0/root:42-93:因超过有效储存期造成仓储物变质、损坏::不承担赔偿责任",
+        "id": "tpl:civil-code-2020:effect:保管人:execution:positive:civil-code-2020#917/p0/root:42-93:因仓储物本身的自然性质、包装不符合约定或者超过有效储存期造成仓储物变质、损坏::不承担赔偿责任",
         "modality": "effect",
         "actor_role": "保管人",
         "action_key": "不承担赔偿责任",
@@ -94790,17 +94790,7 @@
         "stage": "execution",
         "conditions": [
           {
-            "text": "因仓储物本身的自然性质造成仓储物变质、损坏",
-            "polarity": "positive",
-            "scope": "civil-code-2020#917/p0/root:42-93"
-          },
-          {
-            "text": "因包装不符合约定造成仓储物变质、损坏",
-            "polarity": "positive",
-            "scope": "civil-code-2020#917/p0/root:42-93"
-          },
-          {
-            "text": "因超过有效储存期造成仓储物变质、损坏",
+            "text": "因仓储物本身的自然性质、包装不符合约定或者超过有效储存期造成仓储物变质、损坏",
             "polarity": "positive",
             "scope": "civil-code-2020#917/p0/root:42-93"
           }
@@ -95068,7 +95058,7 @@
       "norm_id": "civil-code-2020-a922-p0-root-2145",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:duty:受托人:execution:positive:civil-code-2020#922/p0/root:66-79:情况紧急|positive:civil-code-2020#922/p0/root:66-79:难以和委托人取得联系::妥善处理委托事务",
+        "id": "tpl:civil-code-2020:duty:受托人:execution:positive:civil-code-2020#922/p0/root:48-79:情况紧急|positive:civil-code-2020#922/p0/root:48-79:难以和委托人取得联系::妥善处理委托事务",
         "modality": "duty",
         "actor_role": "受托人",
         "action_key": "妥善处理委托事务",
@@ -95084,19 +95074,19 @@
           {
             "text": "情况紧急",
             "polarity": "positive",
-            "scope": "civil-code-2020#922/p0/root:66-79"
+            "scope": "civil-code-2020#922/p0/root:48-79"
           },
           {
             "text": "难以和委托人取得联系",
             "polarity": "positive",
-            "scope": "civil-code-2020#922/p0/root:66-79"
+            "scope": "civil-code-2020#922/p0/root:48-79"
           }
         ],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": "受托人应当妥善处理委托事务",
+      "corrected_quote": "因情况紧急，难以和委托人取得联系的，受托人应当妥善处理委托事务",
       "confidence": "high",
       "evidence": "《中华人民共和国民法典》第922条：紧急妥善处理义务主体为受托人；事后报告是另一义务，不是本句例外，原 priority=exception 且自继承，quote 收窄。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
@@ -95110,7 +95100,7 @@
       "norm_id": "civil-code-2020-a922-p0-root-2146",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:duty:受托人:service:positive:civil-code-2020#922/p0/root:82-97:情况紧急|positive:civil-code-2020#922/p0/root:82-97:难以和委托人取得联系|positive:civil-code-2020#922/p0/root:82-97:受托人妥善处理委托事务|positive:civil-code-2020#922/p0/root:82-97:事后::将该情况及时报告委托人",
+        "id": "tpl:civil-code-2020:duty:受托人:service:positive:civil-code-2020#922/p0/root:48-98:情况紧急|positive:civil-code-2020#922/p0/root:48-98:难以和委托人取得联系|positive:civil-code-2020#922/p0/root:48-98:受托人妥善处理委托事务|positive:civil-code-2020#922/p0/root:48-98:事后::将该情况及时报告委托人",
         "modality": "duty",
         "actor_role": "受托人",
         "action_key": "将该情况及时报告委托人",
@@ -95126,31 +95116,31 @@
           {
             "text": "情况紧急",
             "polarity": "positive",
-            "scope": "civil-code-2020#922/p0/root:82-97"
+            "scope": "civil-code-2020#922/p0/root:48-98"
           },
           {
             "text": "难以和委托人取得联系",
             "polarity": "positive",
-            "scope": "civil-code-2020#922/p0/root:82-97"
+            "scope": "civil-code-2020#922/p0/root:48-98"
           },
           {
             "text": "受托人妥善处理委托事务",
             "polarity": "positive",
-            "scope": "civil-code-2020#922/p0/root:82-97"
+            "scope": "civil-code-2020#922/p0/root:48-98"
           },
           {
             "text": "事后",
             "polarity": "positive",
-            "scope": "civil-code-2020#922/p0/root:82-97"
+            "scope": "civil-code-2020#922/p0/root:48-98"
           }
         ],
         "exceptions": [],
         "time_scope": "事后|及时",
         "priority": ""
       },
-      "corrected_quote": "事后应当将该情况及时报告委托人",
+      "corrected_quote": null,
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第922条：事后报告是独立通知义务，不是例外；主体为受托人，原把整句列为自身例外且 quote 未拆分。",
+      "evidence": "《中华人民共和国民法典》第922条：事后报告是独立通知义务，不是例外；主体为受托人，原把整句列为自身例外，保留整句 quote 以覆盖紧急和难以联系条件。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
       "corrected_inherited_from": [
         "civil-code-2020-a922-p0-root-2145"
@@ -95295,8 +95285,8 @@
       "evidence": "《中华人民共和国民法典》第923条：责任主体为受托人，条件是转委托未经同意或追认；紧急为委托人利益转委托是但书例外，原漏列例外，quote 扩展以覆盖但书。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
       "corrected_inherited_from": [
-        "civil-code-2020-a923-p0-root-2148",
-        "civil-code-2020-a923-p0-root-2149"
+        "civil-code-2020-a923-p0-root-2147",
+        "civil-code-2020-a923-p0-root-2148"
       ],
       "slice": "norm-c033"
     },
@@ -95429,7 +95419,7 @@
       "norm_id": "civil-code-2020-a926-p0-root-2156",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:duty:受托人:service:positive:civil-code-2020#926/p0/root:69-83:受托人以自己的名义与第三人订立合同|positive:civil-code-2020#926/p0/root:69-83:第三人不知道受托人与委托人之间的代理关系|positive:civil-code-2020#926/p0/root:69-83:受托人因第三人的原因对委托人不履行义务::向委托人披露第三人",
+        "id": "tpl:civil-code-2020:duty:受托人:service:positive:civil-code-2020#926/p0/root:8-83:受托人以自己的名义与第三人订立合同|positive:civil-code-2020#926/p0/root:8-83:第三人不知道受托人与委托人之间的代理关系|positive:civil-code-2020#926/p0/root:8-83:受托人因第三人的原因对委托人不履行义务::向委托人披露第三人",
         "modality": "duty",
         "actor_role": "受托人",
         "action_key": "向委托人披露第三人",
@@ -95445,24 +95435,24 @@
           {
             "text": "受托人以自己的名义与第三人订立合同",
             "polarity": "positive",
-            "scope": "civil-code-2020#926/p0/root:69-83"
+            "scope": "civil-code-2020#926/p0/root:8-83"
           },
           {
             "text": "第三人不知道受托人与委托人之间的代理关系",
             "polarity": "positive",
-            "scope": "civil-code-2020#926/p0/root:69-83"
+            "scope": "civil-code-2020#926/p0/root:8-83"
           },
           {
             "text": "受托人因第三人的原因对委托人不履行义务",
             "polarity": "positive",
-            "scope": "civil-code-2020#926/p0/root:69-83"
+            "scope": "civil-code-2020#926/p0/root:8-83"
           }
         ],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": "受托人应当向委托人披露第三人",
+      "corrected_quote": "受托人以自己的名义与第三人订立合同时，第三人不知道受托人与委托人之间的代理关系的，受托人因第三人的原因对委托人不履行义务，受托人应当向委托人披露第三人",
       "confidence": "high",
       "evidence": "《中华人民共和国民法典》第926条：披露义务主体为受托人；三项前提应完整保留，原动作吞入委托人后续权限且自继承，quote 收窄。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
@@ -95473,7 +95463,7 @@
       "norm_id": "civil-code-2020-a926-p0-root-2157",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:permission:委托人:execution:positive:civil-code-2020#926/p0/root:84-138:受托人以自己的名义与第三人订立合同|positive:civil-code-2020#926/p0/root:84-138:第三人不知道受托人与委托人之间的代理关系|positive:civil-code-2020#926/p0/root:84-138:受托人因第三人的原因对委托人不履行义务|positive:civil-code-2020#926/p0/root:84-138:受托人向委托人披露第三人:exception:civil-code-2020#926/p0/root:84-138:第三人与受托人订立合同时如果知道该委托人就不会订立合同:行使受托人对第三人的权利",
+        "id": "tpl:civil-code-2020:permission:委托人:execution:positive:civil-code-2020#926/p0/root:8-138:受托人以自己的名义与第三人订立合同|positive:civil-code-2020#926/p0/root:8-138:第三人不知道受托人与委托人之间的代理关系|positive:civil-code-2020#926/p0/root:8-138:受托人因第三人的原因对委托人不履行义务|positive:civil-code-2020#926/p0/root:8-138:受托人向委托人披露第三人:exception:civil-code-2020#926/p0/root:8-138:第三人与受托人订立合同时如果知道该委托人就不会订立合同:行使受托人对第三人的权利",
         "modality": "permission",
         "actor_role": "委托人",
         "action_key": "行使受托人对第三人的权利",
@@ -95489,35 +95479,35 @@
           {
             "text": "受托人以自己的名义与第三人订立合同",
             "polarity": "positive",
-            "scope": "civil-code-2020#926/p0/root:84-138"
+            "scope": "civil-code-2020#926/p0/root:8-138"
           },
           {
             "text": "第三人不知道受托人与委托人之间的代理关系",
             "polarity": "positive",
-            "scope": "civil-code-2020#926/p0/root:84-138"
+            "scope": "civil-code-2020#926/p0/root:8-138"
           },
           {
             "text": "受托人因第三人的原因对委托人不履行义务",
             "polarity": "positive",
-            "scope": "civil-code-2020#926/p0/root:84-138"
+            "scope": "civil-code-2020#926/p0/root:8-138"
           },
           {
             "text": "受托人向委托人披露第三人",
             "polarity": "positive",
-            "scope": "civil-code-2020#926/p0/root:84-138"
+            "scope": "civil-code-2020#926/p0/root:8-138"
           }
         ],
         "exceptions": [
           {
             "text": "第三人与受托人订立合同时如果知道该委托人就不会订立合同",
             "polarity": "exception",
-            "scope": "civil-code-2020#926/p0/root:84-138"
+            "scope": "civil-code-2020#926/p0/root:8-138"
           }
         ],
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": "委托人因此可以行使受托人对第三人的权利。但是，第三人与受托人订立合同时如果知道该委托人就不会订立合同的除外。",
+      "corrected_quote": "受托人以自己的名义与第三人订立合同时，第三人不知道受托人与委托人之间的代理关系的，受托人因第三人的原因对委托人不履行义务，受托人应当向委托人披露第三人，委托人因此可以行使受托人对第三人的权利。但是，第三人与受托人订立合同时如果知道该委托人就不会订立合同的除外。",
       "confidence": "high",
       "evidence": "《中华人民共和国民法典》第926条：权利主体为委托人；条件是第三人不知代理关系且因第三人原因不履行并已披露，quote 扩展纳入“知道即不订约”例外。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
@@ -95530,7 +95520,7 @@
       "norm_id": "civil-code-2020-a926-p1-root-2159",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:duty:受托人:service:positive:civil-code-2020#926/p1/root:20-34:受托人因委托人的原因对第三人不履行义务::向第三人披露委托人",
+        "id": "tpl:civil-code-2020:duty:受托人:service:positive:civil-code-2020#926/p1/root:0-34:受托人因委托人的原因对第三人不履行义务::向第三人披露委托人",
         "modality": "duty",
         "actor_role": "受托人",
         "action_key": "向第三人披露委托人",
@@ -95546,14 +95536,14 @@
           {
             "text": "受托人因委托人的原因对第三人不履行义务",
             "polarity": "positive",
-            "scope": "civil-code-2020#926/p1/root:20-34"
+            "scope": "civil-code-2020#926/p1/root:0-34"
           }
         ],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": "受托人应当向第三人披露委托人",
+      "corrected_quote": "受托人因委托人的原因对第三人不履行义务，受托人应当向第三人披露委托人",
       "confidence": "high",
       "evidence": "《中华人民共和国民法典》第926条：本款披露义务主体为受托人；原动作吞入第三人选择权、错误继承上一款例外且 quote 未拆分。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
@@ -95564,7 +95554,7 @@
       "norm_id": "civil-code-2020-a926-p1-root-2160",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:permission:第三人:execution:positive:civil-code-2020#926/p1/root:35-62:受托人因委托人的原因对第三人不履行义务|positive:civil-code-2020#926/p1/root:35-62:受托人向第三人披露委托人:exception:civil-code-2020#926/p1/root:35-62:第三人不得变更选定的相对人:选择受托人或者委托人作为相对人主张其权利",
+        "id": "tpl:civil-code-2020:permission:第三人:execution:positive:civil-code-2020#926/p1/root:0-79:受托人因委托人的原因对第三人不履行义务|positive:civil-code-2020#926/p1/root:0-79:受托人向第三人披露委托人:exception:civil-code-2020#926/p1/root:0-79:第三人不得变更选定的相对人:选择受托人或者委托人作为相对人主张其权利",
         "modality": "permission",
         "actor_role": "第三人",
         "action_key": "选择受托人或者委托人作为相对人主张其权利",
@@ -95580,27 +95570,27 @@
           {
             "text": "受托人因委托人的原因对第三人不履行义务",
             "polarity": "positive",
-            "scope": "civil-code-2020#926/p1/root:35-62"
+            "scope": "civil-code-2020#926/p1/root:0-79"
           },
           {
             "text": "受托人向第三人披露委托人",
             "polarity": "positive",
-            "scope": "civil-code-2020#926/p1/root:35-62"
+            "scope": "civil-code-2020#926/p1/root:0-79"
           }
         ],
         "exceptions": [
           {
             "text": "第三人不得变更选定的相对人",
             "polarity": "exception",
-            "scope": "civil-code-2020#926/p1/root:35-62"
+            "scope": "civil-code-2020#926/p1/root:0-79"
           }
         ],
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": "第三人因此可以选择受托人或者委托人作为相对人主张其权利",
+      "corrected_quote": null,
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第926条：选择权主体是第三人；条件包括因委托人原因不履行及受托人披露，不得变更选定相对人是权利限制，原主体漏标且误标例外优先级。",
+      "evidence": "《中华人民共和国民法典》第926条：选择权主体是第三人；条件包括因委托人原因不履行及受托人披露，不得变更选定相对人是权利限制，原主体漏标且误标例外优先级；保留整句 quote 以覆盖两项条件。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
       "corrected_inherited_from": [
         "civil-code-2020-a926-p1-root-2159"
@@ -96262,7 +96252,7 @@
       "norm_id": "civil-code-2020-a934-p0-root-2182",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:effect:委托合同当事人:general:positive:civil-code-2020#934/p0/root:8-73:委托人死亡或者终止|positive:civil-code-2020#934/p0/root:8-73:受托人死亡、丧失民事行为能力或者终止:exception:civil-code-2020#934/p0/root:8-73:当事人另有约定|exception:civil-code-2020#934/p0/root:8-73:根据委托事务的性质不宜终止:委托合同终止",
+        "id": "tpl:civil-code-2020:effect:委托合同当事人:general:positive:civil-code-2020#934/p0/root:8-73:委托人死亡、终止或者受托人死亡、丧失民事行为能力、终止:exception:civil-code-2020#934/p0/root:8-73:当事人另有约定|exception:civil-code-2020#934/p0/root:8-73:根据委托事务的性质不宜终止:委托合同终止",
         "modality": "effect",
         "actor_role": "委托合同当事人",
         "action_key": "委托合同终止",
@@ -96276,12 +96266,7 @@
         "stage": "general",
         "conditions": [
           {
-            "text": "委托人死亡或者终止",
-            "polarity": "positive",
-            "scope": "civil-code-2020#934/p0/root:8-73"
-          },
-          {
-            "text": "受托人死亡、丧失民事行为能力或者终止",
+            "text": "委托人死亡、终止或者受托人死亡、丧失民事行为能力、终止",
             "polarity": "positive",
             "scope": "civil-code-2020#934/p0/root:8-73"
           }
@@ -96603,7 +96588,7 @@
       "norm_id": "civil-code-2020-a939-p0-root-2192",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:effect:业主:general:positive:civil-code-2020#939/p0/root:0-75:建设单位依法与物业服务人订立前期物业服务合同|positive:civil-code-2020#939/p0/root:0-75:业主委员会与业主大会依法选聘的物业服务人订立物业服务合同::前期物业服务合同和物业服务合同对业主具有法律约束力",
+        "id": "tpl:civil-code-2020:effect:业主:general:positive:civil-code-2020#939/p0/root:0-75:建设单位依法与物业服务人订立前期物业服务合同，或者业主委员会与业主大会依法选聘的物业服务人订立物业服务合同::前期物业服务合同和物业服务合同对业主具有法律约束力",
         "modality": "effect",
         "actor_role": "业主",
         "action_key": "前期物业服务合同和物业服务合同对业主具有法律约束力",
@@ -96617,12 +96602,7 @@
         "stage": "general",
         "conditions": [
           {
-            "text": "建设单位依法与物业服务人订立前期物业服务合同",
-            "polarity": "positive",
-            "scope": "civil-code-2020#939/p0/root:0-75"
-          },
-          {
-            "text": "业主委员会与业主大会依法选聘的物业服务人订立物业服务合同",
+            "text": "建设单位依法与物业服务人订立前期物业服务合同，或者业主委员会与业主大会依法选聘的物业服务人订立物业服务合同",
             "polarity": "positive",
             "scope": "civil-code-2020#939/p0/root:0-75"
           }
@@ -97804,11 +97784,11 @@
       "norm_id": "civil-code-2020-a955-p0-root-2227",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:effect:行纪人:execution:positive:civil-code-2020#955/p0/root:48-78:未经委托人同意|positive:civil-code-2020#955/p0/root:48-78:行纪人补偿其差额::使该买卖对委托人发生效力",
+        "id": "tpl:civil-code-2020:effect:行纪人:execution:positive:civil-code-2020#955/p0/root:48-78:未经委托人同意|positive:civil-code-2020#955/p0/root:48-78:行纪人补偿其差额::该买卖对委托人发生效力",
         "modality": "effect",
         "actor_role": "行纪人",
-        "action_key": "使该买卖对委托人发生效力",
-        "action_text": "使该买卖对委托人发生效力",
+        "action_key": "该买卖对委托人发生效力",
+        "action_text": "该买卖对委托人发生效力",
         "consequence": "该买卖对委托人发生效力",
         "stage": "execution",
         "priority": ""
@@ -98841,11 +98821,11 @@
       "norm_id": "civil-code-2020-a969-p0-root-2255",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:effect:合伙人:general:positive:civil-code-2020#969/p0/root:0-40:其他财产|positive:civil-code-2020#969/p0/root:0-40:合伙人的出资|positive:civil-code-2020#969/p0/root:0-40:因合伙事务依法取得的收益::使合伙人的出资因合伙事务依法取得的收益和其他财产属于合伙财产",
+        "id": "tpl:civil-code-2020:effect:合伙人:general:positive:civil-code-2020#969/p0/root:0-40:其他财产|positive:civil-code-2020#969/p0/root:0-40:合伙人的出资|positive:civil-code-2020#969/p0/root:0-40:因合伙事务依法取得的收益::合伙人的出资因合伙事务依法取得的收益和其他财产属于合伙财产",
         "modality": "effect",
         "actor_role": "合伙人",
-        "action_key": "使合伙人的出资因合伙事务依法取得的收益和其他财产属于合伙财产",
-        "action_text": "使合伙人的出资、因合伙事务依法取得的收益和其他财产属于合伙财产",
+        "action_key": "合伙人的出资因合伙事务依法取得的收益和其他财产属于合伙财产",
+        "action_text": "合伙人的出资、因合伙事务依法取得的收益和其他财产属于合伙财产",
         "consequence": "属于合伙财产",
         "stage": "general",
         "priority": ""
@@ -100055,11 +100035,11 @@
       "norm_id": "civil-code-2020-a983-p0-root-2290",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:duty:管理人:service:positive:civil-code-2020#983/p0/root:33-57:管理人管理事务取得财产::转交给受益人",
+        "id": "tpl:civil-code-2020:duty:管理人:service:positive:civil-code-2020#983/p0/root:33-57:管理人管理事务取得财产::将管理事务取得的财产转交给受益人",
         "modality": "duty",
         "actor_role": "管理人",
-        "action_key": "转交给受益人",
-        "action_text": "转交给受益人",
+        "action_key": "将管理事务取得的财产转交给受益人",
+        "action_text": "将管理事务取得的财产转交给受益人",
         "consequence": "",
         "stage": "service",
         "priority": ""
@@ -101768,7 +101748,7 @@
       "norm_id": "civil-code-2020-a1011-p0-root-2346",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:right:受害人:general:positive:civil-code-2020#1011/p0/root:0-61:以非法拘禁等方式剥夺、限制其行动自由|positive:civil-code-2020#1011/p0/root:0-61:非法搜查其身体::依法请求行为人承担民事责任",
+        "id": "tpl:civil-code-2020:right:受害人:general:positive:civil-code-2020#1011/p0/root:0-61:以非法拘禁等方式剥夺、限制其行动自由，或者非法搜查其身体::依法请求行为人承担民事责任",
         "modality": "right",
         "actor_role": "受害人",
         "action_key": "依法请求行为人承担民事责任",
@@ -101782,12 +101762,7 @@
         "stage": "general",
         "conditions": [
           {
-            "text": "以非法拘禁等方式剥夺、限制其行动自由",
-            "polarity": "positive",
-            "scope": "civil-code-2020#1011/p0/root:0-61"
-          },
-          {
-            "text": "非法搜查其身体",
+            "text": "以非法拘禁等方式剥夺、限制其行动自由，或者非法搜查其身体",
             "polarity": "positive",
             "scope": "civil-code-2020#1011/p0/root:0-61"
           }
@@ -101799,7 +101774,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "《民法典》第1011条：两种违法行为是选择关系，应放在一个含“或者”的条件中；主体受害人应从 conditions 剥离。 原文“第一千零一十一条　以非法拘禁等方式剥夺、限制他人的行动自由，或者非法搜查他人身体的，受害人有权依法请求行为人承担民事责任。”。",
+      "evidence": "《民法典》第1011条：两种违法行为是选择关系，已放在一个含“或者”的条件中；主体受害人应从 conditions 剥离。 原文“第一千零一十一条　以非法拘禁等方式剥夺、限制他人的行动自由，或者非法搜查他人身体的，受害人有权依法请求行为人承担民事责任。”。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
       "slice": "norm-c035"
     },
@@ -102306,9 +102281,9 @@
       "norm_id": "civil-code-2020-a1020-p1-一-2366",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:civil-code-2020:permission:自然人:general:positive:civil-code-2020#1020/p1/一:0-75:为个人学习、艺术欣赏、课堂教学或者科学研究|positive:civil-code-2020#1020/p1/一:0-75:在必要范围内使用|positive:civil-code-2020#1020/p1/一:0-75:肖像权人的肖像已经公开::不经肖像权人同意在必要范围内使用肖像权人已经公开的肖像",
+        "id": "tpl:civil-code-2020:permission:实施个人学习、艺术欣赏、课堂教学或者科学研究等行为的主体:general:positive:civil-code-2020#1020/p1/一:0-75:为个人学习、艺术欣赏、课堂教学或者科学研究|positive:civil-code-2020#1020/p1/一:0-75:在必要范围内使用|positive:civil-code-2020#1020/p1/一:0-75:肖像权人的肖像已经公开::不经肖像权人同意在必要范围内使用肖像权人已经公开的肖像",
         "modality": "permission",
-        "actor_role": "自然人",
+        "actor_role": "实施个人学习、艺术欣赏、课堂教学或者科学研究等行为的主体",
         "action_key": "不经肖像权人同意在必要范围内使用肖像权人已经公开的肖像",
         "action_text": "不经肖像权人同意，在必要范围内使用肖像权人已经公开的肖像",
         "consequence": "",
@@ -102316,7 +102291,7 @@
         "priority": "exception"
       },
       "corrected_applicability": {
-        "actor_role": "自然人",
+        "actor_role": "实施个人学习、艺术欣赏、课堂教学或者科学研究等行为的主体",
         "stage": "general",
         "conditions": [
           {
@@ -106449,6 +106424,3328 @@
       "evidence": "《民法典》第1062条第（一）项是工资、奖金、劳务报酬归夫妻共同所有的具体效果；原 other、动作含项号且条件仅“下列”，应继承主干。 原文“（一）工资、奖金、劳务报酬；”。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
       "slice": "norm-c036"
+    },
+    {
+      "norm_id": "civil-code-2020-a1093-p1-一-2601",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:未成年人:general:positive:positive:civil-code-2020#1093/p1/一:23-34:丧失父母的孤儿:被收养",
+        "modality": "permission",
+        "actor_role": "未成年人",
+        "action_key": "被收养",
+        "action_text": "被收养",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未成年人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "丧失父母的孤儿",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1093/p1/一:23-34"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1093-p0-root-2600"
+      ],
+      "confidence": "high",
+      "evidence": "第1093条第（一）项是“可以被收养”这一权限的适用对象，不是独立的 other 规范；动作应继承条首 root-2600，且不应继承上一列表项。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1093-p2-二-2602",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:未成年人:general:positive:positive:civil-code-2020#1093/p2/二:35-51:查找不到生父母:被收养",
+        "modality": "permission",
+        "actor_role": "未成年人",
+        "action_key": "被收养",
+        "action_text": "被收养",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未成年人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "查找不到生父母",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1093/p2/二:35-51"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1093-p0-root-2600"
+      ],
+      "confidence": "high",
+      "evidence": "第1093条第（二）项应继承条首的“可以被收养”，而非继承第（一）项；主体角色为未成年人，查找不到生父母是适用条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1093-p3-三-2603",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:未成年人:general:positive:positive:civil-code-2020#1093/p3/三:52-71:生父母有特殊困难无力抚养:被收养",
+        "modality": "permission",
+        "actor_role": "未成年人",
+        "action_key": "被收养",
+        "action_text": "被收养",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未成年人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "生父母有特殊困难无力抚养",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1093/p3/三:52-71"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1093-p0-root-2600"
+      ],
+      "confidence": "high",
+      "evidence": "第1093条第（三）项应继承条首权限，不能串接第（二）项；生父母有特殊困难无力抚养是适用条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1094-p0-root-2604",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:个人、组织:general::作送养人",
+        "modality": "permission",
+        "actor_role": "个人、组织",
+        "action_key": "作送养人",
+        "action_text": "作送养人",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "个人、组织",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1094条条首明确主体为“个人、组织”，原 actor_role 仅保留“组织”；“下列”是列表引导词，不应作为实质条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1094-p1-一-2605",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:孤儿的监护人:general::作送养人",
+        "modality": "permission",
+        "actor_role": "孤儿的监护人",
+        "action_key": "作送养人",
+        "action_text": "作送养人",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "孤儿的监护人",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1094-p0-root-2604"
+      ],
+      "confidence": "high",
+      "evidence": "第1094条第（一）项是送养人资格，应继承条首权限并补动作“作送养人”，不是只有主语名词。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1094-p2-二-2606",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:儿童福利机构:general::作送养人",
+        "modality": "permission",
+        "actor_role": "儿童福利机构",
+        "action_key": "作送养人",
+        "action_text": "作送养人",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "儿童福利机构",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1094-p0-root-2604"
+      ],
+      "confidence": "high",
+      "evidence": "第1094条第（二）项主体明确为儿童福利机构，应继承条首“可以作送养人”的权限。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1094-p3-三-2607",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:生父母:general:positive:positive:civil-code-2020#1094/p3/三:46-65:有特殊困难无力抚养子女:作送养人",
+        "modality": "permission",
+        "actor_role": "生父母",
+        "action_key": "作送养人",
+        "action_text": "作送养人",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "生父母",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "有特殊困难无力抚养子女",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1094/p3/三:46-65"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1094-p0-root-2604"
+      ],
+      "confidence": "high",
+      "evidence": "第1094条第（三）项主体是生父母而非机构；有特殊困难无力抚养子女是资格条件，动作应继承条首。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1095-p0-root-2608",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:该未成年人的监护人:general:positive:positive:civil-code-2020#1095/p0/root:0-58:未成年人的父母均不具备完全民事行为能力:positive:civil-code-2020#1095/p0/root:0-58:未成年人的父母可能严重危害该未成年人:将其送养",
+        "modality": "permission",
+        "actor_role": "该未成年人的监护人",
+        "action_key": "将其送养",
+        "action_text": "将其送养",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "该未成年人的监护人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "未成年人的父母均不具备完全民事行为能力",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1095/p0/root:0-58"
+          },
+          {
+            "text": "未成年人的父母可能严重危害该未成年人",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1095/p0/root:0-58"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1095条权限主体和动作正确，但条件末尾混入主体，且两个累积要件未分开；应分别保留父母均不具备完全民事行为能力、可能严重危害未成年人。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1096-p0-root-2610",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:未标明:execution:positive:positive:civil-code-2020#1096/p0/root:32-81:有抚养义务的人不同意送养或者监护人不愿意继续履行监护职责:依照本法第一编的规定另行确定监护人",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "依照本法第一编的规定另行确定监护人",
+        "action_text": "依照本法第一编的规定另行确定监护人",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "有抚养义务的人不同意送养或者监护人不愿意继续履行监护职责",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1096/p0/root:32-81"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "第1096条次句未明定由原监护人承担另行确定监护人的义务，原 actor_role=监护人缺乏文本依据；两个触发情形是或然关系，不能写成累积条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1097-p0-root-2611",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:生父母:general:positive:positive:civil-code-2020#1097/p0/root:0-26:生父母送养子女:双方共同送养",
+        "modality": "duty",
+        "actor_role": "生父母",
+        "action_key": "双方共同送养",
+        "action_text": "双方共同送养",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "生父母",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "生父母送养子女",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1097/p0/root:0-26"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1097条首句义务主体是生父母，原未标明不当；“生父母送养子女”是适用条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1097-p0-root-2612",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:生父母:general:positive:positive:civil-code-2020#1097/p0/root:26-48:生父母一方不明或者查找不到:单方送养",
+        "modality": "permission",
+        "actor_role": "生父母",
+        "action_key": "单方送养",
+        "action_text": "单方送养",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "生父母",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "生父母一方不明或者查找不到",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1097/p0/root:26-48"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1097-p0-root-2611"
+      ],
+      "confidence": "high",
+      "evidence": "第1097条次句许可主体为生父母，条件是另一方不明或查找不到；继承首句共同送养义务即可。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1098-p0-root-2613",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:收养人:general::具备下列收养条件",
+        "modality": "duty",
+        "actor_role": "收养人",
+        "action_key": "具备下列收养条件",
+        "action_text": "具备下列收养条件",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1098条义务主体明确为收养人；“下列”只是列表引导，不应作为条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1098-p1-一-2614",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:收养人:general:positive:positive:civil-code-2020#1098/p1/一:24-39:无子女或者只有一名子女:具备收养条件",
+        "modality": "duty",
+        "actor_role": "收养人",
+        "action_key": "具备收养条件",
+        "action_text": "具备收养条件",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "无子女或者只有一名子女",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1098/p1/一:24-39"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1098-p0-root-2613"
+      ],
+      "confidence": "high",
+      "evidence": "第1098条第（一）项是收养人资格要件，应继承条首义务，不能作为 other 名词片段。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1098-p2-二-2615",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:收养人:general:positive:positive:civil-code-2020#1098/p2/二:40-60:有抚养、教育和保护被收养人的能力:具备收养条件",
+        "modality": "duty",
+        "actor_role": "收养人",
+        "action_key": "具备收养条件",
+        "action_text": "具备收养条件",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "有抚养、教育和保护被收养人的能力",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1098/p2/二:40-60"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1098-p0-root-2613"
+      ],
+      "confidence": "high",
+      "evidence": "第1098条第（二）项应继承条首义务并直接继承 root-2613，不应串接第（一）项。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1098-p3-三-2616",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:收养人:general:positive:positive:civil-code-2020#1098/p3/三:61-84:未患有在医学上认为不应当收养子女的疾病:具备收养条件",
+        "modality": "duty",
+        "actor_role": "收养人",
+        "action_key": "具备收养条件",
+        "action_text": "具备收养条件",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "未患有在医学上认为不应当收养子女的疾病",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1098/p3/三:61-84"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1098-p0-root-2613"
+      ],
+      "confidence": "high",
+      "evidence": "第1098条第（三）项是消极资格要件；原 action_key“收养子女的疾病”不成动作，条件也被截断。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1098-p4-四-2617",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:收养人:general:positive:positive:civil-code-2020#1098/p4/四:85-108:无不利于被收养人健康成长的违法犯罪记录:具备收养条件",
+        "modality": "duty",
+        "actor_role": "收养人",
+        "action_key": "具备收养条件",
+        "action_text": "具备收养条件",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "无不利于被收养人健康成长的违法犯罪记录",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1098/p4/四:85-108"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1098-p0-root-2613"
+      ],
+      "confidence": "high",
+      "evidence": "第1098条第（四）项是收养人资格要件，应继承条首义务，动作不再重复整个名词短语。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1098-p5-五-2618",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:收养人:general:positive:positive:civil-code-2020#1098/p5/五:109-119:年满三十周岁:具备收养条件",
+        "modality": "duty",
+        "actor_role": "收养人",
+        "action_key": "具备收养条件",
+        "action_text": "具备收养条件",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "年满三十周岁",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1098/p5/五:109-119"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1098-p0-root-2613"
+      ],
+      "confidence": "high",
+      "evidence": "第1098条第（五）项是年龄资格，应继承条首义务并直接依赖 root-2613。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1099-p0-root-2619",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:收养人:general:exception:positive:civil-code-2020#1099/p0/root:0-69:收养三代以内旁系同辈血亲的子女:不受本法第一千零九十三条第三项、第一千零九十四条第三项和第一千一百零二条规定的限制",
+        "modality": "permission",
+        "actor_role": "收养人",
+        "action_key": "不受本法第一千零九十三条第三项、第一千零九十四条第三项和第一千一百零二条规定的限制",
+        "action_text": "不受本法第一千零九十三条第三项、第一千零九十四条第三项和第一千一百零二条规定的限制",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养三代以内旁系同辈血亲的子女",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1099/p0/root:0-69"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1099条首款是对特定亲属收养的限制豁免，权限主体为收养人；该规范本身具有例外性质。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1099-p1-root-2620",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:华侨:general:exception:positive:civil-code-2020#1099/p1/root:70-112:收养三代以内旁系同辈血亲的子女:不受本法第一千零九十八条第一项规定的限制",
+        "modality": "permission",
+        "actor_role": "华侨",
+        "action_key": "不受本法第一千零九十八条第一项规定的限制",
+        "action_text": "不受本法第一千零九十八条第一项规定的限制",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "华侨",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养三代以内旁系同辈血亲的子女",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1099/p1/root:70-112"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1099-p0-root-2619"
+      ],
+      "confidence": "high",
+      "evidence": "第1099条次款主体是华侨，条件末尾“还”为连接残片；应继承首款的亲属收养语境并标为限制豁免。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1100-p0-root-2621",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:无子女的收养人:general:positive:positive:civil-code-2020#1100/p0/root:0-23:无子女:收养两名子女",
+        "modality": "permission",
+        "actor_role": "无子女的收养人",
+        "action_key": "收养两名子女",
+        "action_text": "收养两名子女",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "无子女的收养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "无子女",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1100/p0/root:0-23"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1100条首句许可主体明确为无子女的收养人，原未标明不当。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1100-p0-root-2622",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:prohibition:有子女的收养人:general:positive:positive:civil-code-2020#1100/p0/root:23-39:有子女:收养超过一名子女",
+        "modality": "prohibition",
+        "actor_role": "有子女的收养人",
+        "action_key": "收养超过一名子女",
+        "action_text": "收养超过一名子女",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "有子女的收养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "有子女",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1100/p0/root:23-39"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1100条“只能收养一名”是数量上限，应转为禁止收养超过一名，而非 other；本句与无子女者规则是并列替代，不依赖 root-2621。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1100-p1-root-2623",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:收养人:general:exception:positive:civil-code-2020#1100/p1/root:40-101:收养孤儿、残疾未成年人或者儿童福利机构抚养的查找不到生父母的未成年人:不受前款和本法第一千零九十八条第一项规定的限制",
+        "modality": "permission",
+        "actor_role": "收养人",
+        "action_key": "不受前款和本法第一千零九十八条第一项规定的限制",
+        "action_text": "不受前款和本法第一千零九十八条第一项规定的限制",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养孤儿、残疾未成年人或者儿童福利机构抚养的查找不到生父母的未成年人",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1100/p1/root:40-101"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1100-p0-root-2621",
+        "civil-code-2020-a1100-p0-root-2622"
+      ],
+      "confidence": "high",
+      "evidence": "第1100条次款是收养特定未成年人的限制豁免；原 actor_role=机构错误，且应继承前款两种数量规则。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1101-p0-root-2624",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:有配偶者:general:positive:positive:civil-code-2020#1101/p0/root:0-27:有配偶者收养子女:夫妻共同收养",
+        "modality": "duty",
+        "actor_role": "有配偶者",
+        "action_key": "夫妻共同收养",
+        "action_text": "夫妻共同收养",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "有配偶者",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "有配偶者收养子女",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1101/p0/root:0-27"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1101条义务主体是有配偶者，适用条件为有配偶者收养子女；原主体未标明且条件缺失。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1102-p0-root-2625",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:无配偶者收养人:general:positive:positive:civil-code-2020#1102/p0/root:0-43:无配偶者收养异性子女:使收养人与被收养人的年龄相差四十周岁以上",
+        "modality": "duty",
+        "actor_role": "无配偶者收养人",
+        "action_key": "使收养人与被收养人的年龄相差四十周岁以上",
+        "action_text": "使收养人与被收养人的年龄相差四十周岁以上",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "无配偶者收养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "无配偶者收养异性子女",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1102/p0/root:0-43"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1102条义务主体是无配偶者收养人，条件应只保留收养异性子女；动作应表达年龄相差要求。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1103-p0-root-2626",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:继父或者继母:general:positive:positive:civil-code-2020#1103/p0/root:0-89:经继子女的生父母同意:收养继子女",
+        "modality": "permission",
+        "actor_role": "继父或者继母",
+        "action_key": "收养继子女",
+        "action_text": "收养继子女",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "继父或者继母",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "经继子女的生父母同意",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1103/p0/root:0-89"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1103条许可主体明确为继父或者继母；原 inherited_from 自引用，应清空。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1103-p0-root-2627",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:继父或者继母:general:exception:positive:civil-code-2020#1103/p0/root:0-89:经继子女的生父母同意:不受本法第一千零九十三条第三项、第一千零九十四条第三项、第一千零九十八条和第一千一百条第一款规定的限制",
+        "modality": "permission",
+        "actor_role": "继父或者继母",
+        "action_key": "不受本法第一千零九十三条第三项、第一千零九十四条第三项、第一千零九十八条和第一千一百条第一款规定的限制",
+        "action_text": "不受本法第一千零九十三条第三项、第一千零九十四条第三项、第一千零九十八条和第一千一百条第一款规定的限制",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "继父或者继母",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "经继子女的生父母同意",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1103/p0/root:0-89"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1103-p0-root-2626"
+      ],
+      "confidence": "high",
+      "evidence": "第1103条同句后半是独立限制豁免，应继承 root-2626 的继父母收养语境，并标 priority=exception。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1104-p0-root-2628",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:收养人和送养人:general:positive:positive:civil-code-2020#1104/p0/root:0-28:收养人收养与送养人送养:双方自愿",
+        "modality": "duty",
+        "actor_role": "收养人和送养人",
+        "action_key": "双方自愿",
+        "action_text": "双方自愿",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人和送养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养人收养与送养人送养",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1104/p0/root:0-28"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1104条首句双方自愿义务的主体是收养人和送养人，不是未标明。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1104-p0-root-2629",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:收养人、送养人:general:positive:positive:civil-code-2020#1104/p0/root:28-53:收养八周岁以上未成年人:征得被收养人的同意",
+        "modality": "duty",
+        "actor_role": "收养人、送养人",
+        "action_key": "征得被收养人的同意",
+        "action_text": "征得被收养人的同意",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人、送养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养八周岁以上未成年人",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1104/p0/root:28-53"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1104-p0-root-2628"
+      ],
+      "confidence": "high",
+      "evidence": "第1104条次句取得被收养人同意的义务主体为收养关系双方；条件是收养八周岁以上未成年人。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1105-p0-root-2630",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:收养人、送养人:procedure::向县级以上人民政府民政部门登记",
+        "modality": "duty",
+        "actor_role": "收养人、送养人",
+        "action_key": "向县级以上人民政府民政部门登记",
+        "action_text": "向县级以上人民政府民政部门登记",
+        "consequence": "",
+        "stage": "procedure",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人、送养人",
+        "stage": "procedure",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1105条登记义务主体为收养关系双方，登记行为属 procedure；原未标明、general 不准确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1105-p0-root-2631",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:收养关系当事人:general:positive:positive:civil-code-2020#1105/p0/root:29-42:已完成收养登记:收养关系自登记之日起成立",
+        "modality": "effect",
+        "actor_role": "收养关系当事人",
+        "action_key": "收养关系自登记之日起成立",
+        "action_text": "收养关系自登记之日起成立",
+        "consequence": "收养关系自登记之日起成立",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养关系当事人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "已完成收养登记",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1105/p0/root:29-42"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "自登记之日起",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1105-p0-root-2630"
+      ],
+      "confidence": "high",
+      "evidence": "第1105条“自登记之日起成立”是法律效果，不是 procedure；应补登记条件与时间范围。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1105-p1-root-2632",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:办理登记的民政部门:procedure:positive:positive:civil-code-2020#1105/p1/root:43-79:收养查找不到生父母的未成年人:在登记前予以公告",
+        "modality": "duty",
+        "actor_role": "办理登记的民政部门",
+        "action_key": "在登记前予以公告",
+        "action_text": "在登记前予以公告",
+        "consequence": "",
+        "stage": "procedure",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "办理登记的民政部门",
+        "stage": "procedure",
+        "conditions": [
+          {
+            "text": "收养查找不到生父母的未成年人",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1105/p1/root:43-79"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "登记前",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1105条公告义务主体是办理登记的民政部门；条件不应混入主体，登记前应写入 time_scope。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1105-p3-root-2634",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:收养关系当事人:procedure:positive:positive:civil-code-2020#1105/p3/root:107-139:收养关系当事人各方或者一方要求办理收养公证:办理收养公证",
+        "modality": "duty",
+        "actor_role": "收养关系当事人",
+        "action_key": "办理收养公证",
+        "action_text": "办理收养公证",
+        "consequence": "",
+        "stage": "procedure",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养关系当事人",
+        "stage": "procedure",
+        "conditions": [
+          {
+            "text": "收养关系当事人各方或者一方要求办理收养公证",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1105/p3/root:107-139"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1105条公证义务主体为收养关系当事人；条件正确，但办理公证属 procedure。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1105-p4-root-2635",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:县级以上人民政府民政部门:procedure::依法进行收养评估",
+        "modality": "duty",
+        "actor_role": "县级以上人民政府民政部门",
+        "action_key": "依法进行收养评估",
+        "action_text": "依法进行收养评估",
+        "consequence": "",
+        "stage": "procedure",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "县级以上人民政府民政部门",
+        "stage": "procedure",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1105条末款主体明确为县级以上人民政府民政部门；原条件错误承袭公证要求，应清空，评估属 procedure。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1106-p0-root-2636",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:公安机关:procedure:positive:positive:civil-code-2020#1106/p0/root:0-43:收养关系成立:按照国家有关规定为被收养人办理户口登记",
+        "modality": "duty",
+        "actor_role": "公安机关",
+        "action_key": "按照国家有关规定为被收养人办理户口登记",
+        "action_text": "按照国家有关规定为被收养人办理户口登记",
+        "consequence": "",
+        "stage": "procedure",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "公安机关",
+        "stage": "procedure",
+        "conditions": [
+          {
+            "text": "收养关系成立",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1106/p0/root:0-43"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "收养关系成立后",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1106条主体、动作正确；收养关系成立是触发条件及时间范围，户口登记属 procedure。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1107-p0-root-2637",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:生父母的亲属、朋友:general:positive:positive:civil-code-2020#1107/p0/root:0-39:孤儿或者生父母无力抚养的子女:抚养孤儿或者生父母无力抚养的子女",
+        "modality": "permission",
+        "actor_role": "生父母的亲属、朋友",
+        "action_key": "抚养孤儿或者生父母无力抚养的子女",
+        "action_text": "抚养孤儿或者生父母无力抚养的子女",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "生父母的亲属、朋友",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "孤儿或者生父母无力抚养的子女",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1107/p0/root:0-39"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1107条许可主体是生父母的亲属、朋友，不是未标明；动作应补足为抚养。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1107-p0-root-2638",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:other:抚养人与被抚养人:general:positive:positive:civil-code-2020#1107/p0/root:39-58:抚养人与被抚养人的关系:不适用本章规定",
+        "modality": "other",
+        "actor_role": "抚养人与被抚养人",
+        "action_key": "不适用本章规定",
+        "action_text": "不适用本章规定",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "抚养人与被抚养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "抚养人与被抚养人的关系",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1107/p0/root:39-58"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1107-p0-root-2637"
+      ],
+      "confidence": "high",
+      "evidence": "第1107条次句是范围排除规则，不是 procedure；动作应去除整句重复，主体为抚养人与被抚养人。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1108-p0-root-2639",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:right:死亡一方的父母:general:positive:positive:civil-code-2020#1108/p0/root:0-44:配偶一方死亡:positive:civil-code-2020#1108/p0/root:0-44:另一方送养未成年子女:优先抚养",
+        "modality": "right",
+        "actor_role": "死亡一方的父母",
+        "action_key": "优先抚养",
+        "action_text": "优先抚养",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "死亡一方的父母",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "配偶一方死亡",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1108/p0/root:0-44"
+          },
+          {
+            "text": "另一方送养未成年子女",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1108/p0/root:0-44"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1108条设定死亡一方父母的优先抚养权，模态应为 right；原 other、未标明及整句动作均不准确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1109-p0-root-2640",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:外国人:general:positive:positive:civil-code-2020#1109/p0/root:0-29:依法:在中华人民共和国收养子女",
+        "modality": "permission",
+        "actor_role": "外国人",
+        "action_key": "在中华人民共和国收养子女",
+        "action_text": "在中华人民共和国收养子女",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "外国人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "依法",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1109/p0/root:0-29"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1109条首句许可主体是外国人；“依法”是条件，不应与主体合并。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1109-p1-root-2641",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:外国人:general:positive:positive:civil-code-2020#1109/p1/root:30-68:外国人在中华人民共和国收养子女:经其所在国主管机关依照该国法律审查同意",
+        "modality": "duty",
+        "actor_role": "外国人",
+        "action_key": "经其所在国主管机关依照该国法律审查同意",
+        "action_text": "经其所在国主管机关依照该国法律审查同意",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "外国人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "外国人在中华人民共和国收养子女",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1109/p1/root:30-68"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1109-p0-root-2640"
+      ],
+      "confidence": "high",
+      "evidence": "第1109条第二款首句义务主体为在中华人民共和国收养子女的外国人，原未标明不当。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1109-p1-root-2642",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:外国人收养人:general:positive:positive:civil-code-2020#1109/p1/root:68-157:外国人在中华人民共和国收养子女:提供证明材料、签订书面协议并亲自办理登记",
+        "modality": "duty",
+        "actor_role": "外国人收养人",
+        "action_key": "提供证明材料、签订书面协议并亲自办理登记",
+        "action_text": "提供由其所在国有权机构出具的有关其年龄、婚姻、职业、财产、健康、有无受过刑事处罚等状况的证明材料，并与送养人签订书面协议，亲自向省、自治区、直辖市人民政府民政部门登记",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "外国人收养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "外国人在中华人民共和国收养子女",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1109/p1/root:68-157"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1109-p1-root-2641"
+      ],
+      "confidence": "medium",
+      "evidence": "第1109条第二款第二句包含提供证明材料、签订书面协议、亲自登记三项义务；原动作截断且自引用。当前切片仅有一条实例，先以复合 duty 保留全部义务， downstream 应拆为三例。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1109-p2-root-2644",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:收养人:general:exception:positive:civil-code-2020#1109/p2/root:158-224:前款规定的证明材料:exception:civil-code-2020#1109/p2/root:158-224:国家另有规定的除外:使证明材料经所在国外交机关或者其授权机构认证，并经中华人民共和国驻该国使领馆认证",
+        "modality": "duty",
+        "actor_role": "收养人",
+        "action_key": "使证明材料经所在国外交机关或者其授权机构认证，并经中华人民共和国驻该国使领馆认证",
+        "action_text": "使证明材料经所在国外交机关或者其授权机构认证，并经中华人民共和国驻该国使领馆认证",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "前款规定的证明材料",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1109/p2/root:158-224"
+          }
+        ],
+        "exceptions": [
+          {
+            "text": "国家另有规定的除外",
+            "polarity": "exception",
+            "scope": "civil-code-2020#1109/p2/root:158-224"
+          }
+        ],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1109-p1-root-2642"
+      ],
+      "confidence": "high",
+      "evidence": "第1109条第三款认证义务主体应承接外国收养人；国家另有规定属于例外，原动作吞入例外且 inherited_from 指向被拒实例。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1110-p0-root-2645",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:其他人:general:positive:positive:civil-code-2020#1110/p0/root:0-42:收养人、送养人要求保守收养秘密:尊重收养人、送养人保守收养秘密的意愿",
+        "modality": "duty",
+        "actor_role": "其他人",
+        "action_key": "尊重收养人、送养人保守收养秘密的意愿",
+        "action_text": "尊重收养人、送养人保守收养秘密的意愿",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "其他人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养人、送养人要求保守收养秘密",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1110/p0/root:0-42"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1110条义务主体是“其他人”；原自引用应清空，动作不应只写模糊的“其意愿”。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1110-p0-root-2646",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:prohibition:其他人:general:positive:positive:civil-code-2020#1110/p0/root:0-42:收养人、送养人要求保守收养秘密:泄露收养秘密",
+        "modality": "prohibition",
+        "actor_role": "其他人",
+        "action_key": "泄露收养秘密",
+        "action_text": "泄露收养秘密",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "其他人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养人、送养人要求保守收养秘密",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1110/p0/root:0-42"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1110-p0-root-2645"
+      ],
+      "confidence": "high",
+      "evidence": "第1110条“不得泄露”与 root-2645 的尊重意愿义务是两个可分规范，拆分正确；主体应为其他人并继承 root-2645。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1111-p0-root-2647",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:养父母与养子女:general:positive:positive:civil-code-2020#1111/p0/root:0-53:收养关系成立:适用本法关于父母子女关系的规定",
+        "modality": "effect",
+        "actor_role": "养父母与养子女",
+        "action_key": "适用本法关于父母子女关系的规定",
+        "action_text": "适用本法关于父母子女关系的规定",
+        "consequence": "养父母与养子女间的权利义务关系适用本法关于父母子女关系的规定",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "养父母与养子女",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养关系成立",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1111/p0/root:0-53"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "自收养关系成立之日起",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1111条首句是收养关系成立后的法律效果，不是 procedure；动作应去条号，时间范围应单列。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1111-p0-root-2648",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:养子女与养父母的近亲属:general:positive:positive:civil-code-2020#1111/p0/root:53-94:收养关系成立:适用本法关于子女与父母的近亲属关系的规定",
+        "modality": "effect",
+        "actor_role": "养子女与养父母的近亲属",
+        "action_key": "适用本法关于子女与父母的近亲属关系的规定",
+        "action_text": "适用本法关于子女与父母的近亲属关系的规定",
+        "consequence": "养子女与养父母的近亲属间的权利义务关系适用本法关于子女与父母的近亲属关系的规定",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "养子女与养父母的近亲属",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养关系成立",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1111/p0/root:53-94"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1111-p0-root-2647"
+      ],
+      "confidence": "high",
+      "evidence": "第1111条第二句是近亲属关系适用法律的效果；动作应去条号并补收养关系成立条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1111-p1-root-2649",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:养子女与生父母以及其他近亲属:general:positive:positive:civil-code-2020#1111/p1/root:95-130:收养关系成立:权利义务关系因收养关系的成立而消除",
+        "modality": "effect",
+        "actor_role": "养子女与生父母以及其他近亲属",
+        "action_key": "权利义务关系因收养关系的成立而消除",
+        "action_text": "权利义务关系因收养关系的成立而消除",
+        "consequence": "养子女与生父母以及其他近亲属间的权利义务关系因收养关系的成立而消除",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "养子女与生父母以及其他近亲属",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养关系成立",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1111/p1/root:95-130"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1111-p0-root-2648"
+      ],
+      "confidence": "high",
+      "evidence": "第1111条次款是收养成立导致原亲属关系消除的法律效果，不是 other；动作不应重复整句。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1112-p0-root-2650",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:养子女:general:positive:positive:civil-code-2020#1112/p0/root:0-44:经当事人协商一致:随养父或者养母的姓氏",
+        "modality": "permission",
+        "actor_role": "养子女",
+        "action_key": "随养父或者养母的姓氏",
+        "action_text": "随养父或者养母的姓氏",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "养子女",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "经当事人协商一致",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1112/p0/root:0-44"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1112条首项许可主体是养子女，不是未标明；动作末尾“也”及协商条件混入动作应清理。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1112-p0-root-2651",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:养子女:general:positive:positive:civil-code-2020#1112/p0/root:0-44:经当事人协商一致:保留原姓氏",
+        "modality": "permission",
+        "actor_role": "养子女",
+        "action_key": "保留原姓氏",
+        "action_text": "保留原姓氏",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "养子女",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "经当事人协商一致",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1112/p0/root:0-44"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1112-p0-root-2650"
+      ],
+      "confidence": "high",
+      "evidence": "第1112条第二项许可主体仍是养子女，不是当事人；应继承首项并保留协商一致条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1113-p0-root-2652",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:收养行为当事人:general:positive:positive:civil-code-2020#1113/p0/root:0-46:有本法第一编关于民事法律行为无效规定情形或者违反本编规定:收养行为无效",
+        "modality": "effect",
+        "actor_role": "收养行为当事人",
+        "action_key": "收养行为无效",
+        "action_text": "收养行为无效",
+        "consequence": "收养行为无效",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养行为当事人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "有本法第一编关于民事法律行为无效规定情形或者违反本编规定",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1113/p0/root:0-46"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1113条首句是收养行为无效的法律效果，actor_role=法律 错把规范根据当作主体；无效事由应进入条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1113-p1-root-2653",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:收养行为当事人:general:positive:positive:civil-code-2020#1113/p1/root:47-64:收养行为无效:无效的收养行为自始没有法律约束力",
+        "modality": "effect",
+        "actor_role": "收养行为当事人",
+        "action_key": "无效的收养行为自始没有法律约束力",
+        "action_text": "无效的收养行为自始没有法律约束力",
+        "consequence": "无效的收养行为自始没有法律约束力",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养行为当事人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养行为无效",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1113/p1/root:47-64"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1113-p1-root-2652"
+      ],
+      "confidence": "high",
+      "evidence": "第1113条次款是无收养行为约束力的效果，应继承无效事由并删除整句重复条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1114-p0-root-2654",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:prohibition:收养人:general:exception:positive:civil-code-2020#1114/p0/root:0-51:被收养人成年以前:exception:civil-code-2020#1114/p0/root:0-51:收养人、送养人双方协议解除:解除收养关系",
+        "modality": "prohibition",
+        "actor_role": "收养人",
+        "action_key": "解除收养关系",
+        "action_text": "解除收养关系",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "被收养人成年以前",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1114/p0/root:0-51"
+          }
+        ],
+        "exceptions": [
+          {
+            "text": "收养人、送养人双方协议解除",
+            "polarity": "exception",
+            "scope": "civil-code-2020#1114/p0/root:0-51"
+          }
+        ],
+        "time_scope": "被收养人成年以前",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1114条首句禁止收养人在被收养人成年以前解除关系；动作不应吞入但书，例外及时间范围应分列。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1114-p0-root-2655",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:收养人、送养人:general:positive:positive:civil-code-2020#1114/p0/root:51-70:养子女八周岁以上:征得养子女本人同意",
+        "modality": "duty",
+        "actor_role": "收养人、送养人",
+        "action_key": "征得养子女本人同意",
+        "action_text": "征得养子女本人同意",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "收养人、送养人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "养子女八周岁以上",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1114/p0/root:51-70"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1114-p0-root-2654"
+      ],
+      "confidence": "high",
+      "evidence": "第1114条第二句同意义务主体为解除关系的收养人、送养人，不是未标明；条件是养子女八周岁以上。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1114-p1-root-2656",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:right:送养人:execution:positive:positive:civil-code-2020#1114/p1/root:71-128:收养人不履行抚养义务:positive:civil-code-2020#1114/p1/root:71-128:收养人有虐待、遗弃等侵害未成年养子女合法权益行为:要求解除养父母与养子女间的收养关系",
+        "modality": "right",
+        "actor_role": "送养人",
+        "action_key": "要求解除养父母与养子女间的收养关系",
+        "action_text": "要求解除养父母与养子女间的收养关系",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "送养人",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "收养人不履行抚养义务",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1114/p1/root:71-128"
+          },
+          {
+            "text": "收养人有虐待、遗弃等侵害未成年养子女合法权益行为",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1114/p1/root:71-128"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1114-p0-root-2655"
+      ],
+      "confidence": "high",
+      "evidence": "第1114条第三句是送养人的解除请求权；触发行为应拆为不履行抚养义务、虐待遗弃等侵害行为，条件末尾主体应删除。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1114-p1-root-2657",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:送养人、收养人:review:positive:positive:civil-code-2020#1114/p1/root:128-161:不能达成解除收养关系协议:向人民法院提起诉讼",
+        "modality": "permission",
+        "actor_role": "送养人、收养人",
+        "action_key": "向人民法院提起诉讼",
+        "action_text": "向人民法院提起诉讼",
+        "consequence": "",
+        "stage": "review",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "送养人、收养人",
+        "stage": "review",
+        "conditions": [
+          {
+            "text": "不能达成解除收养关系协议",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1114/p1/root:128-161"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1114-p1-root-2656"
+      ],
+      "confidence": "high",
+      "evidence": "第1114条末句诉讼许可主体为送养人、收养人，不是未标明；review 阶段正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1115-p0-root-2658",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:养父母与成年养子女:general:positive:positive:civil-code-2020#1115/p0/root:0-43:关系恶化:positive:civil-code-2020#1115/p0/root:0-43:无法共同生活:协议解除收养关系",
+        "modality": "permission",
+        "actor_role": "养父母与成年养子女",
+        "action_key": "协议解除收养关系",
+        "action_text": "协议解除收养关系",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "养父母与成年养子女",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "关系恶化",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1115/p0/root:0-43"
+          },
+          {
+            "text": "无法共同生活",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1115/p0/root:0-43"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1115条首句许可主体是养父母与成年养子女；关系恶化、无法共同生活是两个累积条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1115-p0-root-2659",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:养父母与成年养子女:review:positive:positive:civil-code-2020#1115/p0/root:43-63:不能达成协议:向人民法院提起诉讼",
+        "modality": "permission",
+        "actor_role": "养父母与成年养子女",
+        "action_key": "向人民法院提起诉讼",
+        "action_text": "向人民法院提起诉讼",
+        "consequence": "",
+        "stage": "review",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "养父母与成年养子女",
+        "stage": "review",
+        "conditions": [
+          {
+            "text": "不能达成协议",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1115/p0/root:43-63"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1115-p0-root-2658"
+      ],
+      "confidence": "high",
+      "evidence": "第1115条次句诉讼许可主体承接首句，不是未标明；不能达成协议是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1116-p0-root-2660",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:当事人:procedure:positive:positive:civil-code-2020#1116/p0/root:0-41:协议解除收养关系:到民政部门办理解除收养关系登记",
+        "modality": "duty",
+        "actor_role": "当事人",
+        "action_key": "到民政部门办理解除收养关系登记",
+        "action_text": "到民政部门办理解除收养关系登记",
+        "consequence": "",
+        "stage": "procedure",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "当事人",
+        "stage": "procedure",
+        "conditions": [
+          {
+            "text": "协议解除收养关系",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1116/p0/root:0-41"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1116条主体、动作和条件正确；办理解除登记属 procedure，不是一般阶段。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1117-p0-root-2661",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:养子女:general:positive:positive:civil-code-2020#1117/p0/root:0-69:收养关系解除:与养父母以及其他近亲属间的权利义务关系即行消除，与生父母以及其他近亲属间的权利义务关系自行恢复",
+        "modality": "effect",
+        "actor_role": "养子女",
+        "action_key": "与养父母以及其他近亲属间的权利义务关系即行消除，与生父母以及其他近亲属间的权利义务关系自行恢复",
+        "action_text": "与养父母以及其他近亲属间的权利义务关系即行消除，与生父母以及其他近亲属间的权利义务关系自行恢复",
+        "consequence": "养子女与养父母以及其他近亲属间的权利义务关系即行消除，与生父母以及其他近亲属间的权利义务关系自行恢复",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "养子女",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养关系解除",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1117/p0/root:0-69"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "收养关系解除后",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1117条首句是收养解除后的复合法律效果，不是 other；动作不应含条号，解除后时间范围应单列。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1117-p0-root-2662",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:成年养子女与生父母以及其他近亲属:general:exception:positive:civil-code-2020#1117/p0/root:69-108:收养关系解除后:positive:civil-code-2020#1117/p0/root:69-108:涉及成年养子女与生父母以及其他近亲属间的权利义务关系:协商确定权利义务关系是否恢复",
+        "modality": "permission",
+        "actor_role": "成年养子女与生父母以及其他近亲属",
+        "action_key": "协商确定权利义务关系是否恢复",
+        "action_text": "协商确定权利义务关系是否恢复",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "成年养子女与生父母以及其他近亲属",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养关系解除后",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1117/p0/root:69-108"
+          },
+          {
+            "text": "涉及成年养子女与生父母以及其他近亲属间的权利义务关系",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1117/p0/root:69-108"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1117-p0-root-2661"
+      ],
+      "confidence": "high",
+      "evidence": "第1117条但书是成年养子女与原亲属关系恢复的例外规则；原条件与例外自我重复，应清空例外列表并标 priority=exception。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1118-p0-root-2663",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:经养父母抚养的成年养子女:general:positive:positive:civil-code-2020#1118/p0/root:0-58:收养关系解除后:positive:civil-code-2020#1118/p0/root:0-58:经养父母抚养:positive:civil-code-2020#1118/p0/root:0-58:养父母缺乏劳动能力又缺乏生活来源:给付生活费",
+        "modality": "duty",
+        "actor_role": "经养父母抚养的成年养子女",
+        "action_key": "给付生活费",
+        "action_text": "给付生活费",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "经养父母抚养的成年养子女",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "收养关系解除后",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1118/p0/root:0-58"
+          },
+          {
+            "text": "经养父母抚养",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1118/p0/root:0-58"
+          },
+          {
+            "text": "养父母缺乏劳动能力又缺乏生活来源",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1118/p0/root:0-58"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1118条首句给付生活费义务主体是成年养子女，不是未标明；应保留收养解除、经养父母抚养、养父母缺乏劳动能力又无生活来源。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1118-p0-root-2664",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:养父母:general:positive:positive:civil-code-2020#1118/p0/root:58-105:因养子女成年后虐待、遗弃养父母而解除收养关系:要求养子女补偿收养期间支出的抚养费",
+        "modality": "permission",
+        "actor_role": "养父母",
+        "action_key": "要求养子女补偿收养期间支出的抚养费",
+        "action_text": "要求养子女补偿收养期间支出的抚养费",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "养父母",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "因养子女成年后虐待、遗弃养父母而解除收养关系",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1118/p0/root:58-105"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1118-p0-root-2663"
+      ],
+      "confidence": "high",
+      "evidence": "第1118条第二句补偿请求主体是养父母，不是未标明；条件为养子女成年后虐待、遗弃养父母导致解除。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1118-p1-root-2665",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:permission:养父母:general:exception:positive:civil-code-2020#1118/p1/root:106-170:生父母要求解除收养关系:exception:civil-code-2020#1118/p1/root:106-170:因养父母虐待、遗弃养子女而解除收养关系:要求生父母适当补偿收养期间支出的抚养费",
+        "modality": "permission",
+        "actor_role": "养父母",
+        "action_key": "要求生父母适当补偿收养期间支出的抚养费",
+        "action_text": "要求生父母适当补偿收养期间支出的抚养费",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "养父母",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "生父母要求解除收养关系",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1118/p1/root:106-170"
+          }
+        ],
+        "exceptions": [
+          {
+            "text": "因养父母虐待、遗弃养子女而解除收养关系",
+            "polarity": "exception",
+            "scope": "civil-code-2020#1118/p1/root:106-170"
+          }
+        ],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": "生父母要求解除收养关系的，养父母可以要求生父母适当补偿收养期间支出的抚养费；但是，因养父母虐待、遗弃养子女而解除收养关系的除外。",
+      "corrected_inherited_from": [
+        "civil-code-2020-a1118-p0-root-2664"
+      ],
+      "confidence": "high",
+      "evidence": "第1118条第三句补偿请求主体是养父母；条末但书应并入本实例例外，而不是独立成例，故扩展引文覆盖但书。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1119-p0-root-2667",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:other:未标明:general::调整因继承产生的民事关系",
+        "modality": "other",
+        "actor_role": "未标明",
+        "action_key": "调整因继承产生的民事关系",
+        "action_text": "调整因继承产生的民事关系",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1119条是继承编的调整范围条款，other 可保留；action_key 应去条号，conditions 不应重复整句。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1120-p0-root-2668",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:other:国家:general::保护自然人的继承权",
+        "modality": "other",
+        "actor_role": "国家",
+        "action_key": "保护自然人的继承权",
+        "action_text": "保护自然人的继承权",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1120条是原则性保护规范，国家作为保护主体可保留；action_key 应去条号并清空重复条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1121-p0-root-2669",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:未标明:general:positive:positive:civil-code-2020#1121/p0/root:0-23:被继承人死亡:继承从被继承人死亡时开始",
+        "modality": "effect",
+        "actor_role": "未标明",
+        "action_key": "继承从被继承人死亡时开始",
+        "action_text": "继承从被继承人死亡时开始",
+        "consequence": "继承从被继承人死亡时开始",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "被继承人死亡",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1121/p0/root:0-23"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "被继承人死亡时",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1121条首句确定继承开始的法律效果，不是 other；死亡时点应写入 time_scope。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1121-p1-root-2670",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:相互有继承关系的数人:general:positive:positive:civil-code-2020#1121/p1/root:24-68:在同一事件中死亡:positive:civil-code-2020#1121/p1/root:24-68:难以确定死亡时间:推定没有其他继承人的人先死亡",
+        "modality": "effect",
+        "actor_role": "相互有继承关系的数人",
+        "action_key": "推定没有其他继承人的人先死亡",
+        "action_text": "推定没有其他继承人的人先死亡",
+        "consequence": "推定没有其他继承人的人先死亡",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "相互有继承关系的数人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "在同一事件中死亡",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1121/p1/root:24-68"
+          },
+          {
+            "text": "难以确定死亡时间",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1121/p1/root:24-68"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1121-p0-root-2669"
+      ],
+      "confidence": "high",
+      "evidence": "第1121条第二句是死亡顺序推定效果；应拆出同一事件死亡与难以确定死亡时间两项条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1121-p1-root-2671",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:相互有继承关系的数人:general:positive:positive:civil-code-2020#1121/p1/root:68-90:都有其他继承人:positive:civil-code-2020#1121/p1/root:68-90:辈份不同:推定长辈先死亡",
+        "modality": "effect",
+        "actor_role": "相互有继承关系的数人",
+        "action_key": "推定长辈先死亡",
+        "action_text": "推定长辈先死亡",
+        "consequence": "推定长辈先死亡",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "相互有继承关系的数人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "都有其他继承人",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1121/p1/root:68-90"
+          },
+          {
+            "text": "辈份不同",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1121/p1/root:68-90"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1121-p1-root-2670"
+      ],
+      "confidence": "high",
+      "evidence": "第1121条第三句是死亡顺序推定的分支效果，应继承共同事由 root-2670，并保留均有其他继承人、辈份不同。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1121-p1-root-2672",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:相互有继承关系的数人:general:positive:positive:civil-code-2020#1121/p1/root:90-111:辈份相同:推定同时死亡，相互不发生继承",
+        "modality": "effect",
+        "actor_role": "相互有继承关系的数人",
+        "action_key": "推定同时死亡，相互不发生继承",
+        "action_text": "推定同时死亡，相互不发生继承",
+        "consequence": "推定同时死亡，相互不发生继承",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "相互有继承关系的数人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "辈份相同",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1121/p1/root:90-111"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1121-p1-root-2670"
+      ],
+      "confidence": "high",
+      "evidence": "第1121条末句与 root-2671 是并列分支，不应串接“辈份不同”；只需辈份相同条件并继承 root-2670。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1122-p0-root-2673",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:definition:未标明:general::遗产是自然人死亡时遗留的个人合法财产",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "遗产是自然人死亡时遗留的个人合法财产",
+        "action_text": "遗产是自然人死亡时遗留的个人合法财产",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "自然人死亡时",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1122条首句是遗产定义，不是 other；actor_role=个人 不当，定义全文不应重复写入 conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1122-p1-root-2675",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:prohibition:继承人:general:positive:positive:civil-code-2020#1122/p1/root:30-56:依照法律规定或者根据其性质不得继承的遗产:继承依照法律规定或者根据其性质不得继承的遗产",
+        "modality": "prohibition",
+        "actor_role": "继承人",
+        "action_key": "继承依照法律规定或者根据其性质不得继承的遗产",
+        "action_text": "继承依照法律规定或者根据其性质不得继承的遗产",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "依照法律规定或者根据其性质不得继承的遗产",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1122/p1/root:30-56"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1122-p1-root-2673"
+      ],
+      "confidence": "high",
+      "evidence": "第1122条第二款禁止主体是继承人，不是法律；条件应是依法或依性质不得继承的遗产，而不是遗产定义。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1123-p0-root-2676",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:procedure:继承人:general:positive:positive:civil-code-2020#1123/p0/root:0-25:继承开始后:按照法定继承办理",
+        "modality": "procedure",
+        "actor_role": "继承人",
+        "action_key": "按照法定继承办理",
+        "action_text": "按照法定继承办理",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "继承开始后",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1123/p0/root:0-25"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1123条首句是继承办理程序，action_key 应去条号，条件只保留继承开始后。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1123-p0-root-2677",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:procedure:继承人:general:positive:positive:civil-code-2020#1123/p0/root:25-43:有遗嘱:按照遗嘱继承或者遗赠办理",
+        "modality": "procedure",
+        "actor_role": "继承人",
+        "action_key": "按照遗嘱继承或者遗赠办理",
+        "action_text": "按照遗嘱继承或者遗赠办理",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "有遗嘱",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1123/p0/root:25-43"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1123-p0-root-2676"
+      ],
+      "confidence": "high",
+      "evidence": "第1123条第二句是遗嘱继承或遗赠的办理程序；应继承首句继承开始语境，条件为有遗嘱。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1123-p0-root-2678",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:procedure:遗赠扶养协议当事人:general:positive:positive:civil-code-2020#1123/p0/root:43-59:有遗赠扶养协议:按照协议办理",
+        "modality": "procedure",
+        "actor_role": "遗赠扶养协议当事人",
+        "action_key": "按照协议办理",
+        "action_text": "按照协议办理",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "遗赠扶养协议当事人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "有遗赠扶养协议",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1123/p0/root:43-59"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1123-p0-root-2676"
+      ],
+      "confidence": "high",
+      "evidence": "第1123条第三句主体为遗赠扶养协议当事人；其与遗嘱继承是替代分支，应继承 root-2676 而非 root-2677。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1124-p0-root-2679",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:继承人:general:positive:positive:civil-code-2020#1124/p0/root:0-49:继承开始后:positive:civil-code-2020#1124/p0/root:0-49:继承人放弃继承:在遗产处理前以书面形式作出放弃继承的表示",
+        "modality": "duty",
+        "actor_role": "继承人",
+        "action_key": "在遗产处理前以书面形式作出放弃继承的表示",
+        "action_text": "在遗产处理前以书面形式作出放弃继承的表示",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "继承开始后",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1124/p0/root:0-49"
+          },
+          {
+            "text": "继承人放弃继承",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1124/p0/root:0-49"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "遗产处理前",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1124条首句放弃继承的意思表示义务主体是继承人；遗产处理前应写入 time_scope。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1124-p0-root-2680",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:继承人:general:positive:positive:civil-code-2020#1124/p0/root:49-62:没有表示:视为接受继承",
+        "modality": "effect",
+        "actor_role": "继承人",
+        "action_key": "视为接受继承",
+        "action_text": "视为接受继承",
+        "consequence": "视为接受继承",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "没有表示",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1124/p0/root:49-62"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1124-p0-root-2679"
+      ],
+      "confidence": "high",
+      "evidence": "第1124条“没有表示的，视为接受继承”是默示接受的法律效果，不是 other；条件只保留没有表示。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1124-p1-root-2681",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:duty:受遗赠人:general:positive:positive:civil-code-2020#1124/p1/root:63-96:知道受遗赠:作出接受或者放弃受遗赠的表示",
+        "modality": "duty",
+        "actor_role": "受遗赠人",
+        "action_key": "作出接受或者放弃受遗赠的表示",
+        "action_text": "作出接受或者放弃受遗赠的表示",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "受遗赠人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "知道受遗赠",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1124/p1/root:63-96"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "知道受遗赠后六十日内",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1124条第二款首句义务主体是受遗赠人；原条件错误承袭“没有表示的，视为接受继承”，时间范围应为知道受遗赠后六十日内。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1124-p1-root-2682",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:受遗赠人:general:positive:positive:civil-code-2020#1124/p1/root:96-112:到期没有表示:视为放弃受遗赠",
+        "modality": "effect",
+        "actor_role": "受遗赠人",
+        "action_key": "视为放弃受遗赠",
+        "action_text": "视为放弃受遗赠",
+        "consequence": "视为放弃受遗赠",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "受遗赠人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "到期没有表示",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1124/p1/root:96-112"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "到期",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1124-p1-root-2681"
+      ],
+      "confidence": "high",
+      "evidence": "第1124条第二款末句是到期不表示导致放弃受遗赠的效果；应继承 root-2681 的六十日表示义务。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1125-p0-root-2683",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:继承人:general:positive:positive:civil-code-2020#1125/p0/root:0-28:实施下列行为之一:丧失继承权",
+        "modality": "effect",
+        "actor_role": "继承人",
+        "action_key": "丧失继承权",
+        "action_text": "丧失继承权",
+        "consequence": "丧失继承权",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "实施下列行为之一",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1125/p0/root:0-28"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1125条首句是继承权丧失效果，不是 other；条号不应进入动作，列表引导应改为“实施下列行为之一”。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1125-p1-一-2684",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:继承人:general:positive:positive:civil-code-2020#1125/p1/一:29-41:故意杀害被继承人:丧失继承权",
+        "modality": "effect",
+        "actor_role": "继承人",
+        "action_key": "丧失继承权",
+        "action_text": "丧失继承权",
+        "consequence": "丧失继承权",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "故意杀害被继承人",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1125/p1/一:29-41"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1125-p0-root-2683"
+      ],
+      "confidence": "high",
+      "evidence": "第1125条第（一）项是丧失继承权的适用情形，应继承条首 root-2683，不能只作 other 名词片段。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1125-p2-二-2685",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:继承人:general:positive:positive:civil-code-2020#1125/p2/二:42-59:为争夺遗产而杀害其他继承人:丧失继承权",
+        "modality": "effect",
+        "actor_role": "继承人",
+        "action_key": "丧失继承权",
+        "action_text": "丧失继承权",
+        "consequence": "丧失继承权",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "为争夺遗产而杀害其他继承人",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1125/p2/二:42-59"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1125-p0-root-2683"
+      ],
+      "confidence": "high",
+      "evidence": "第1125条第（二）项应直接继承条首效果，不应串接第（一）项；为争夺遗产而杀害其他继承人是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1125-p3-三-2686",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:继承人:general:positive:positive:civil-code-2020#1125/p3/三:60-83:遗弃被继承人，或者虐待被继承人情节严重:丧失继承权",
+        "modality": "effect",
+        "actor_role": "继承人",
+        "action_key": "丧失继承权",
+        "action_text": "丧失继承权",
+        "consequence": "丧失继承权",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "遗弃被继承人，或者虐待被继承人情节严重",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1125/p3/三:60-83"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1125-p0-root-2683"
+      ],
+      "confidence": "high",
+      "evidence": "第1125条第（三）项是丧失继承权效果；遗弃被继承人或虐待被继承人情节严重是或然条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1125-p4-四-2687",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:继承人:general:positive:positive:civil-code-2020#1125/p4/四:84-107:伪造、篡改、隐匿或者销毁遗嘱，情节严重:丧失继承权",
+        "modality": "effect",
+        "actor_role": "继承人",
+        "action_key": "丧失继承权",
+        "action_text": "丧失继承权",
+        "consequence": "丧失继承权",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "伪造、篡改、隐匿或者销毁遗嘱，情节严重",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1125/p4/四:84-107"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1125-p0-root-2683"
+      ],
+      "confidence": "high",
+      "evidence": "第1125条第（四）项应继承条首效果；伪造、篡改、隐匿或者销毁遗嘱且情节严重是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1125-p5-五-2688",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:继承人:general:positive:positive:civil-code-2020#1125/p5/五:108-146:以欺诈、胁迫手段迫使或者妨碍被继承人设立、变更或者撤回遗嘱，情节严重:丧失继承权",
+        "modality": "effect",
+        "actor_role": "继承人",
+        "action_key": "丧失继承权",
+        "action_text": "丧失继承权",
+        "consequence": "丧失继承权",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "以欺诈、胁迫手段迫使或者妨碍被继承人设立、变更或者撤回遗嘱，情节严重",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1125/p5/五:108-146"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1125-p0-root-2683"
+      ],
+      "confidence": "high",
+      "evidence": "第1125条第（五）项应继承条首效果；欺诈、胁迫迫使或妨碍遗嘱行为且情节严重是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1125-p6-root-2689",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:继承人:general:exception:positive:civil-code-2020#1125/p6/root:147-206:有前款第三项至第五项行为:positive:civil-code-2020#1125/p6/root:147-206:确有悔改表现:positive:civil-code-2020#1125/p6/root:147-206:被继承人表示宽恕或者事后在遗嘱中将其列为继承人:不丧失继承权",
+        "modality": "effect",
+        "actor_role": "继承人",
+        "action_key": "不丧失继承权",
+        "action_text": "不丧失继承权",
+        "consequence": "该继承人不丧失继承权",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "有前款第三项至第五项行为",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1125/p6/root:147-206"
+          },
+          {
+            "text": "确有悔改表现",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1125/p6/root:147-206"
+          },
+          {
+            "text": "被继承人表示宽恕或者事后在遗嘱中将其列为继承人",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1125/p6/root:147-206"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1125-p0-root-2683"
+      ],
+      "confidence": "high",
+      "evidence": "第1125条第二款是第三至第五项的恢复例外；应直接依赖条首并保留悔改、宽恕或列名遗嘱三项累积条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1125-p7-root-2690",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:受遗赠人:general:positive:positive:civil-code-2020#1125/p7/root:207-230:有本条第一款规定行为:丧失受遗赠权",
+        "modality": "effect",
+        "actor_role": "受遗赠人",
+        "action_key": "丧失受遗赠权",
+        "action_text": "丧失受遗赠权",
+        "consequence": "丧失受遗赠权",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "受遗赠人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "有本条第一款规定行为",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1125/p7/root:207-230"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1125-p0-root-2683"
+      ],
+      "confidence": "high",
+      "evidence": "第1125条第三款是受遗赠权丧失效果；应继承条首行为清单，而不是第二款悔改例外。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1126-p0-root-2691",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:other:未标明:general::继承权男女平等",
+        "modality": "other",
+        "actor_role": "未标明",
+        "action_key": "继承权男女平等",
+        "action_text": "继承权男女平等",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1126条是继承权平等原则，other 可保留；action_key 应去条号，conditions 保持为空。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1127-p0-root-2692",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:procedure:继承人:general::按照法定继承顺序继承",
+        "modality": "procedure",
+        "actor_role": "继承人",
+        "action_key": "按照法定继承顺序继承",
+        "action_text": "按照法定继承顺序继承",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "继承人",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1127条条首是继承顺序程序；“下列”只是列表引导，顺序内容由两项定义实例承载。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1127-p1-一-2693",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:definition:配偶、子女、父母:general::第一顺序继承人的范围",
+        "modality": "definition",
+        "actor_role": "配偶、子女、父母",
+        "action_key": "第一顺序继承人的范围",
+        "action_text": "第一顺序继承人的范围",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "配偶、子女、父母",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1127-p0-root-2692"
+      ],
+      "confidence": "high",
+      "evidence": "第1127条第（一）项界定第一顺序继承人范围，作为 definition 比 other 名词片段更准确；应继承条首。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1127-p2-二-2694",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:definition:兄弟姐妹、祖父母、外祖父母:general::第二顺序继承人的范围",
+        "modality": "definition",
+        "actor_role": "兄弟姐妹、祖父母、外祖父母",
+        "action_key": "第二顺序继承人的范围",
+        "action_text": "第二顺序继承人的范围",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "兄弟姐妹、祖父母、外祖父母",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1127-p0-root-2692"
+      ],
+      "confidence": "high",
+      "evidence": "第1127条第（二）项界定第二顺序继承人范围，应直接继承条首而非第（一）项。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1127-p3-root-2695",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:第一顺序继承人和第二顺序继承人:general:positive:positive:civil-code-2020#1127/p3/root:63-91:继承开始后:positive:civil-code-2020#1127/p3/root:63-91:有第一顺序继承人:由第一顺序继承人继承，第二顺序继承人不继承",
+        "modality": "effect",
+        "actor_role": "第一顺序继承人和第二顺序继承人",
+        "action_key": "由第一顺序继承人继承，第二顺序继承人不继承",
+        "action_text": "由第一顺序继承人继承，第二顺序继承人不继承",
+        "consequence": "由第一顺序继承人继承，第二顺序继承人不继承",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "第一顺序继承人和第二顺序继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "继承开始后",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1127/p3/root:63-91"
+          },
+          {
+            "text": "有第一顺序继承人",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1127/p3/root:63-91"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1127-p0-root-2692"
+      ],
+      "confidence": "high",
+      "evidence": "第1127条第三款首句是继承顺位法律效果；应补有第一顺序继承人条件并直接继承条首。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1127-p3-root-2696",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:第二顺序继承人:general:positive:positive:civil-code-2020#1127/p3/root:91-115:没有第一顺序继承人继承:由第二顺序继承人继承",
+        "modality": "effect",
+        "actor_role": "第二顺序继承人",
+        "action_key": "由第二顺序继承人继承",
+        "action_text": "由第二顺序继承人继承",
+        "consequence": "由第二顺序继承人继承",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "第二顺序继承人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "没有第一顺序继承人继承",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1127/p3/root:91-115"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-code-2020-a1127-p0-root-2692"
+      ],
+      "confidence": "high",
+      "evidence": "第1127条第三款次句是无第一顺序继承人时的替代效果，不应继承 root-2695 的“有第一顺序继承人”分支。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1127-p4-root-2697",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:definition:未标明:general::子女包括婚生子女、非婚生子女、养子女和有扶养关系的继子女",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "子女包括婚生子女、非婚生子女、养子女和有扶养关系的继子女",
+        "action_text": "子女包括婚生子女、非婚生子女、养子女和有扶养关系的继子女",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1127条第四款是“子女”的范围定义；definition 正确，但 conditions 重复全文且 inherited_from 串接顺位规则，应清空。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1127-p5-root-2698",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:definition:未标明:general::父母包括生父母、养父母和有扶养关系的继父母",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "父母包括生父母、养父母和有扶养关系的继父母",
+        "action_text": "父母包括生父母、养父母和有扶养关系的继父母",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1127条第五款是“父母”的独立范围定义；conditions 不应重复全文，也不应继承子女定义。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1127-p6-root-2699",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:definition:未标明:general::兄弟姐妹包括同父母的兄弟姐妹、同父异母或者同母异父的兄弟姐妹、养兄弟姐妹、有扶养关系的继兄弟姐妹",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "兄弟姐妹包括同父母的兄弟姐妹、同父异母或者同母异父的兄弟姐妹、养兄弟姐妹、有扶养关系的继兄弟姐妹",
+        "action_text": "兄弟姐妹包括同父母的兄弟姐妹、同父异母或者同母异父的兄弟姐妹、养兄弟姐妹、有扶养关系的继兄弟姐妹",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1127条末款是“兄弟姐妹”的独立范围定义；conditions 不应重复全文，inherited_from 应清空。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1128-p0-root-2700",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-code-2020:effect:被继承人的子女的直系晚辈血亲:general:positive:positive:civil-code-2020#1128/p0/root:0-47:被继承人的子女先于被继承人死亡:代位继承",
+        "modality": "effect",
+        "actor_role": "被继承人的子女的直系晚辈血亲",
+        "action_key": "代位继承",
+        "action_text": "代位继承",
+        "consequence": "由被继承人的子女的直系晚辈血亲代位继承",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "被继承人的子女的直系晚辈血亲",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "被继承人的子女先于被继承人死亡",
+            "polarity": "positive",
+            "scope": "civil-code-2020#1128/p0/root:0-47"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "第1128条首款是代位继承法律效果，不是 other；主体为被继承人子女的直系晚辈血亲，条件是子女先于被继承人死亡。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
     }
   ],
   "rejected": [
@@ -111366,6 +114663,42 @@
       "evidence": "《民法典》第1060条第二款只有“不得对抗善意相对人”的禁止规范，没有独立权限；原 permission 与2497同引文、同动作语境，应合并到2497。 被拒原文“夫妻之间对一方可以实施的民事法律行为范围的限制，不得对抗善意相对人。”。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
       "slice": "norm-c036"
+    },
+    {
+      "norm_id": "civil-code-2020-a1109-p1-root-2643",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": null,
+      "confidence": "high",
+      "evidence": "第1109条第二款第二句与 root-2642 引文完全相同；本条是“应当”义务，不是 right。root-2643 属于重复且模态错误，拒绝，义务由 root-2642 保留。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1118-p1-root-2666",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": null,
+      "confidence": "high",
+      "evidence": "第1118条末句是纯但书，没有独立主体或动作；已作为“因养父母虐待、遗弃养子女而解除收养关系”例外并入 root-2665，拒绝独立实例。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
+    },
+    {
+      "norm_id": "civil-code-2020-a1122-p1-root-2674",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": null,
+      "confidence": "high",
+      "evidence": "第1122条第二款与 root-2675 引文完全相同，属于重复实例；root-2674 的 action_key“继承的遗产”还不成动作，拒绝，禁止规则由 root-2675 保留。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E6%B0%91%E6%B3%95%E5%85%B8&id=ff808081729d1efe01729d50b5c500bf",
+      "slice": "norm-c038"
     }
   ],
   "needs_legal_review": [],
