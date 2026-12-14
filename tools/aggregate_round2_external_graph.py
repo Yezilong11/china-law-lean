@@ -15,7 +15,7 @@ def main() -> None:
     rows = []
     errors = []
     for path in sorted((BASE / "results").glob("external-*.jsonl")):
-        for line_no, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        for line_no, line in enumerate(path.read_text(encoding="utf-8-sig").splitlines(), 1):
             if not line.strip():
                 continue
             try:

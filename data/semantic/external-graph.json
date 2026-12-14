@@ -215,7 +215,7 @@
       "temporal_status": "repealed",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "海洋环境保护法被生态环境法典第一千二百四十二条于2026-08-15废止；引用条号为旧版本。",
+      "evidence": "海洋环境保护法被生态环境法典第一千二百四十二条于2026-08-15废止；引用条号为旧版本。；official_url 为承继法典页面。",
       "unresolved_reason": "原法已废止，条号需映射至生态环境法典。",
       "slice": "external-01"
     },
@@ -230,7 +230,7 @@
       "temporal_status": "repealed",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "海洋环境保护法被生态环境法典第一千二百四十二条于2026-08-15废止；引用条号为旧版本。",
+      "evidence": "海洋环境保护法被生态环境法典第一千二百四十二条于2026-08-15废止；引用条号为旧版本。；official_url 为承继法典页面。",
       "unresolved_reason": "原法已废止，条号需映射至生态环境法典。",
       "slice": "external-01"
     },
@@ -290,7 +290,7 @@
       "temporal_status": "superseded",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "执业医师法已废止，医师法自2022-03-01施行；引用条号为旧法条号。同句另引《中国人民解放军纪律条令》，属军事规范性文件，未计入本法源。",
+      "evidence": "执业医师法已废止，医师法自2022-03-01施行；引用条号为旧法条号。同句另引《中国人民解放军纪律条令》，属军事规范性文件，未计入本法源。；official_url 为现行医师法页面。",
       "unresolved_reason": "旧法第三十七条已不存在，需映射至医师法法律责任条款。",
       "slice": "external-01"
     },
@@ -320,7 +320,7 @@
       "temporal_status": "superseded",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "执业医师法已被医师法取代；引用句同时指向“本办法”，本办法为语料内文档。",
+      "evidence": "执业医师法已被医师法取代；引用句同时指向“本办法”，本办法为语料内文档。；official_url 为现行医师法页面。",
       "unresolved_reason": "具体条号未指明，且旧法已废止。",
       "slice": "external-01"
     },
@@ -380,7 +380,7 @@
       "temporal_status": "repealed",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "两法均于2026-08-15被生态环境法典第一千二百四十二条废止；引用未指条号。",
+      "evidence": "两法均于2026-08-15被生态环境法典第一千二百四十二条废止；引用未指条号。；official_url 为承继法典页面。",
       "unresolved_reason": "原法已废止，需映射至生态环境法典相应编章。",
       "slice": "external-01"
     },
@@ -590,7 +590,7 @@
       "temporal_status": "amended",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "海洋环境保护法、水污染防治法已于2026-08-15被生态环境法典废止；其余法律现行有效。国家法律法规数据库2026年新法速递显示水法于2026-11-06有新修订公布，需按最新文本核对。",
+      "evidence": "海洋环境保护法、水污染防治法已于2026-08-15被生态环境法典废止；其余法律现行有效。国家法律法规数据库2026年新法速递显示水法于2026-11-06有新修订公布，需按最新文本核对。；official_url 为承继法典页面。",
       "unresolved_reason": "混合时效：部分被废止、部分修订；未指条号。",
       "slice": "external-01"
     },
@@ -725,7 +725,7 @@
       "temporal_status": "repealed",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "治安管理处罚条例已被治安管理处罚法取代（2006-03-01施行；2025年修订，2026-01-01施行）；该条例为法律层级，候选 source_kind=administrative_regulation 应更正。",
+      "evidence": "治安管理处罚条例已被治安管理处罚法取代（2006-03-01施行；2025年修订，2026-01-01施行）；该条例为法律层级，候选 source_kind=administrative_regulation 应更正。；official_url 为现行治安管理处罚法页面。",
       "unresolved_reason": "旧条例已废止，现行法为治安管理处罚法。",
       "slice": "external-01"
     },
@@ -881,7 +881,7 @@
     },
     {
       "review_key": "external-01:EXT-0056",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -896,7 +896,7 @@
     },
     {
       "review_key": "external-01:EXT-0118",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -911,7 +911,7 @@
     },
     {
       "review_key": "external-05:EXT-0191",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -926,7 +926,7 @@
     },
     {
       "review_key": "external-06:EXT-0025",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -941,7 +941,7 @@
     },
     {
       "review_key": "external-06:EXT-0061",
-      "source_title": "香港特别行政区法律（未具名）",
+      "source_title": "",
       "source_kind": "local_rule",
       "source_article": "",
       "official_url": "",
@@ -956,7 +956,7 @@
     },
     {
       "review_key": "external-06:EXT-0133",
-      "source_title": "澳门特别行政区法律（未具名）",
+      "source_title": "",
       "source_kind": "local_rule",
       "source_article": "",
       "official_url": "",
@@ -971,7 +971,7 @@
     },
     {
       "review_key": "external-01:EXT-0004",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -986,7 +986,7 @@
     },
     {
       "review_key": "external-01:EXT-0005",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1001,7 +1001,7 @@
     },
     {
       "review_key": "external-01:EXT-0006",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1016,7 +1016,7 @@
     },
     {
       "review_key": "external-01:EXT-0007",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1031,7 +1031,7 @@
     },
     {
       "review_key": "external-01:EXT-0016",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1046,7 +1046,7 @@
     },
     {
       "review_key": "external-01:EXT-0117",
-      "source_title": "其他法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1061,7 +1061,7 @@
     },
     {
       "review_key": "external-04:EXT-0066",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1076,7 +1076,7 @@
     },
     {
       "review_key": "external-04:EXT-0067",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1091,7 +1091,7 @@
     },
     {
       "review_key": "external-04:EXT-0114",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1106,7 +1106,7 @@
     },
     {
       "review_key": "external-04:EXT-0115",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1121,7 +1121,7 @@
     },
     {
       "review_key": "external-01:EXT-0001",
-      "source_title": "有关法律、行政法规（未具名）",
+      "source_title": "",
       "source_kind": "unknown",
       "source_article": "",
       "official_url": "",
@@ -1136,7 +1136,7 @@
     },
     {
       "review_key": "external-01:EXT-0002",
-      "source_title": "有关法律、行政法规（未具名）",
+      "source_title": "",
       "source_kind": "unknown",
       "source_article": "",
       "official_url": "",
@@ -1151,7 +1151,7 @@
     },
     {
       "review_key": "external-01:EXT-0008",
-      "source_title": "法律、法规（未具名）",
+      "source_title": "",
       "source_kind": "unknown",
       "source_article": "",
       "official_url": "",
@@ -1166,7 +1166,7 @@
     },
     {
       "review_key": "external-01:EXT-0012",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1181,7 +1181,7 @@
     },
     {
       "review_key": "external-01:EXT-0078",
-      "source_title": "法律、法规、规章（未具名）",
+      "source_title": "",
       "source_kind": "unknown",
       "source_article": "",
       "official_url": "",
@@ -1196,7 +1196,7 @@
     },
     {
       "review_key": "external-01:EXT-0116",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1211,7 +1211,7 @@
     },
     {
       "review_key": "external-04:EXT-0064",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1226,7 +1226,7 @@
     },
     {
       "review_key": "external-04:EXT-0069",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1241,7 +1241,7 @@
     },
     {
       "review_key": "external-04:EXT-0071",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1256,7 +1256,7 @@
     },
     {
       "review_key": "external-04:EXT-0073",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1271,7 +1271,7 @@
     },
     {
       "review_key": "external-04:EXT-0074",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1286,7 +1286,7 @@
     },
     {
       "review_key": "external-04:EXT-0075",
-      "source_title": "中华人民共和国法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1301,7 +1301,7 @@
     },
     {
       "review_key": "external-04:EXT-0076",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1316,7 +1316,7 @@
     },
     {
       "review_key": "external-04:EXT-0077",
-      "source_title": "法律（全国人民代表大会立法，未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1331,7 +1331,7 @@
     },
     {
       "review_key": "external-04:EXT-0079",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1346,7 +1346,7 @@
     },
     {
       "review_key": "external-04:EXT-0080",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1361,7 +1361,7 @@
     },
     {
       "review_key": "external-04:EXT-0112",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1376,7 +1376,7 @@
     },
     {
       "review_key": "external-04:EXT-0117",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1391,7 +1391,7 @@
     },
     {
       "review_key": "external-04:EXT-0118",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1406,7 +1406,7 @@
     },
     {
       "review_key": "external-04:EXT-0120",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1421,7 +1421,7 @@
     },
     {
       "review_key": "external-04:EXT-0121",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1436,7 +1436,7 @@
     },
     {
       "review_key": "external-04:EXT-0123",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1451,7 +1451,7 @@
     },
     {
       "review_key": "external-04:EXT-0124",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1466,7 +1466,7 @@
     },
     {
       "review_key": "external-04:EXT-0125",
-      "source_title": "中华人民共和国法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1481,7 +1481,7 @@
     },
     {
       "review_key": "external-04:EXT-0126",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1496,7 +1496,7 @@
     },
     {
       "review_key": "external-04:EXT-0128",
-      "source_title": "法律（全国人民代表大会立法，未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1511,7 +1511,7 @@
     },
     {
       "review_key": "external-04:EXT-0130",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1526,7 +1526,7 @@
     },
     {
       "review_key": "external-04:EXT-0131",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1541,7 +1541,7 @@
     },
     {
       "review_key": "external-04:EXT-0169",
-      "source_title": "法律（规定犯罪与刑罚的全国性法律，未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1556,7 +1556,7 @@
     },
     {
       "review_key": "external-04:EXT-0173",
-      "source_title": "当时的法律（行为时法，未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1571,7 +1571,7 @@
     },
     {
       "review_key": "external-04:EXT-0174",
-      "source_title": "当时的法律（行为时法，未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1586,7 +1586,7 @@
     },
     {
       "review_key": "external-04:EXT-0175",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1601,7 +1601,7 @@
     },
     {
       "review_key": "external-05:EXT-0184",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1616,7 +1616,7 @@
     },
     {
       "review_key": "external-06:EXT-0062",
-      "source_title": "香港特别行政区法律（未具名）",
+      "source_title": "",
       "source_kind": "local_rule",
       "source_article": "",
       "official_url": "",
@@ -1631,7 +1631,7 @@
     },
     {
       "review_key": "external-06:EXT-0063",
-      "source_title": "香港特别行政区法律（未具名）",
+      "source_title": "",
       "source_kind": "local_rule",
       "source_article": "",
       "official_url": "",
@@ -1646,7 +1646,7 @@
     },
     {
       "review_key": "external-06:EXT-0136",
-      "source_title": "澳门特别行政区法律（未具名）",
+      "source_title": "",
       "source_kind": "local_rule",
       "source_article": "",
       "official_url": "",
@@ -1661,7 +1661,7 @@
     },
     {
       "review_key": "external-06:EXT-0137",
-      "source_title": "澳门特别行政区当时有效的法律（未具名）",
+      "source_title": "",
       "source_kind": "local_rule",
       "source_article": "",
       "official_url": "",
@@ -1706,7 +1706,7 @@
     },
     {
       "review_key": "external-01:EXT-0013",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1721,7 +1721,7 @@
     },
     {
       "review_key": "external-01:EXT-0014",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1736,7 +1736,7 @@
     },
     {
       "review_key": "external-01:EXT-0015",
-      "source_title": "法律、行政法规（未具名）",
+      "source_title": "",
       "source_kind": "unknown",
       "source_article": "",
       "official_url": "",
@@ -1751,7 +1751,7 @@
     },
     {
       "review_key": "external-01:EXT-0017",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1766,7 +1766,7 @@
     },
     {
       "review_key": "external-01:EXT-0018",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1781,7 +1781,7 @@
     },
     {
       "review_key": "external-01:EXT-0019",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1796,7 +1796,7 @@
     },
     {
       "review_key": "external-01:EXT-0020",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1811,7 +1811,7 @@
     },
     {
       "review_key": "external-01:EXT-0021",
-      "source_title": "法律（未具名）",
+      "source_title": "",
       "source_kind": "law",
       "source_article": "",
       "official_url": "",
@@ -1875,7 +1875,7 @@
       "source_kind": "law",
       "source_article": "第九条第一款（行政机关依法没收、充抵税款罚款物品的委托拍卖）、第四章（拍卖程序）",
       "official_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_d43e5c5380444abb9b2e4522e2e6fbcf.html",
-      "source_quote": "第九条　国家行政机关依法没收的物品，充抵税款、罚款的物品和其他物品，按照国务院规定应当委托拍卖的，由财产所在地的省、自治区、直辖市的人民政府和设区的市的人民政府指定的拍卖人进行拍卖。",
+      "source_quote": "国家行政机关依法没收的物品，充抵税款、罚款的物品和其他物品，按照国务院规定应当委托拍卖的，由财产所在地的省、自治区、直辖市的人民政府和设区的市的人民政府指定的拍卖人进行拍卖。",
       "corpus_presence": "out_of_corpus",
       "temporal_status": "in_force",
       "relationship": "application",
@@ -1895,7 +1895,7 @@
       "temporal_status": "unknown",
       "relationship": "reservation",
       "confidence": "high",
-      "evidence": "《中华人民共和国行政强制法》第51条第5款：“代履行的费用按照成本合理确定，由当事人承担。但是，法律另有规定的除外”——代履行费用承担的默认规则可被外部法律改变，属法律保留型除外条款。",
+      "evidence": "《中华人民共和国行政强制法》第51条第2款：“代履行的费用按照成本合理确定，由当事人承担。但是，法律另有规定的除外”——代履行费用承担的默认规则可被外部法律改变，属法律保留型除外条款。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -1905,7 +1905,7 @@
       "source_kind": "law",
       "source_article": "第九条第二款（人民法院依法没收、充抵罚金罚款物品的委托拍卖）、第四章（拍卖程序）",
       "official_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_d43e5c5380444abb9b2e4522e2e6fbcf.html",
-      "source_quote": "第九条第二款　拍卖由人民法院依法没收的物品，充抵罚金、罚款的物品以及无法返还的追回物品，适用前款规定。",
+      "source_quote": "拍卖由人民法院依法没收的物品，充抵罚金、罚款的物品以及无法返还的追回物品，适用前款规定。",
       "corpus_presence": "out_of_corpus",
       "temporal_status": "in_force",
       "relationship": "application",
@@ -2130,7 +2130,7 @@
       "source_kind": "law",
       "source_article": "第二条、第四条、第九条及第四章（赔偿方式和计算标准）",
       "official_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_c51fa794e71343f2b1ff9f42502df99a.html",
-      "source_quote": "第二条　国家机关和国家机关工作人员行使职权，有本法规定的侵犯公民、法人和其他组织合法权益的情形，造成损害的，受害人有依照本法取得国家赔偿的权利。",
+      "source_quote": "国家机关和国家机关工作人员行使职权，有本法规定的侵犯公民、法人和其他组织合法权益的情形，造成损害的，受害人有依照本法取得国家赔偿的权利。",
       "corpus_presence": "out_of_corpus",
       "temporal_status": "in_force",
       "relationship": "application",
@@ -2355,7 +2355,7 @@
       "source_kind": "law",
       "source_article": "第二条、第四条、第九条及第四章（赔偿方式和计算标准）",
       "official_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2025/art_c51fa794e71343f2b1ff9f42502df99a.html",
-      "source_quote": "第二条　国家机关和国家机关工作人员行使职权，有本法规定的侵犯公民、法人和其他组织合法权益的情形，造成损害的，受害人有依照本法取得国家赔偿的权利。",
+      "source_quote": "国家机关和国家机关工作人员行使职权，有本法规定的侵犯公民、法人和其他组织合法权益的情形，造成损害的，受害人有依照本法取得国家赔偿的权利。",
       "corpus_presence": "out_of_corpus",
       "temporal_status": "in_force",
       "relationship": "application",
@@ -2670,7 +2670,7 @@
       "source_kind": "law",
       "source_article": "关于送达的规定（2023年修正文本第八十七条至第九十五条；2017年修正文本第八十四条至第九十二条）",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8081818a21dc13018b425303b7086d",
-      "source_quote": "第八十八条　送达诉讼文书，应当直接送交受送达人。受送达人是公民的，本人不在交他的同住成年家属签收；受送达人是法人或者其他组织的，应当由法人的法定代表人、其他组织的主要负责人或者该法人、组织负责收件的人签收；受送达人有诉讼代理人的，可以送交其代理人签收；受送达人已向人民法院指定代收人的，送交代收人签收。",
+      "source_quote": "送达诉讼文书，应当直接送交受送达人。受送达人是公民的，本人不在交他的同住成年家属签收；受送达人是法人或者其他组织的，应当由法人的法定代表人、其他组织的主要负责人或者该法人、组织负责收件的人签收；受送达人有诉讼代理人的，可以送交其代理人签收；受送达人已向人民法院指定代收人的，送交代收人签收。",
       "corpus_presence": "in_corpus",
       "temporal_status": "in_force",
       "relationship": "application",
@@ -2715,7 +2715,7 @@
       "source_kind": "law",
       "source_article": "第五章（申请人民法院强制执行，第五十三条至第五十九条）",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
-      "source_quote": "第五十三条　当事人在法定期限内不申请行政复议或者提起行政诉讼，又不履行行政决定的，没有行政强制执行权的行政机关可以自期限届满之日起三个月内，依照本章规定申请人民法院强制执行。",
+      "source_quote": "当事人在法定期限内不申请行政复议或者提起行政诉讼，又不履行行政决定的，没有行政强制执行权的行政机关可以自期限届满之日起三个月内，依照本章规定申请人民法院强制执行。",
       "corpus_presence": "in_corpus",
       "temporal_status": "in_force",
       "relationship": "application",
@@ -2825,7 +2825,7 @@
       "temporal_status": "unknown",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第61条第1款：“依照法律或者法人章程的规定，代表法人从事民事活动的负责人，为法人的法定代表人”——法定代表人的确定依据包括法律；法人章程部分为自治安排，不计入外部法依赖。 同句“法人章程”部分为自治安排，不构成外部法依赖。",
+      "evidence": "《中华人民共和国民法典》第61条第1款：“依照法律或者法人章程的规定，代表法人从事民事活动的负责人，为法人的法定代表人”——法定代表人的确定依据包括法律；法人章程部分为自治安排，不计入外部法依赖。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -2840,7 +2840,7 @@
       "temporal_status": "unknown",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第62条第2款：“法人承担民事责任后，依照法律或者法人章程的规定，可以向有过错的法定代表人追偿”——追偿依据包括法律；法人章程部分为自治安排，不计入外部法依赖。 同句“法人章程”部分为自治安排，不构成外部法依赖。",
+      "evidence": "《中华人民共和国民法典》第62条第2款：“法人承担民事责任后，依照法律或者法人章程的规定，可以向有过错的法定代表人追偿”——追偿依据包括法律；法人章程部分为自治安排，不计入外部法依赖。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -2870,7 +2870,7 @@
       "temporal_status": "unknown",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第68条第4款：“法人终止，法律、行政法规规定须经有关机关批准的，依照其规定”——法人终止的批准要求由法律、行政法规补足，属概括适用。",
+      "evidence": "《中华人民共和国民法典》第68条第2款：“法人终止，法律、行政法规规定须经有关机关批准的，依照其规定”——法人终止的批准要求由法律、行政法规补足，属概括适用。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。 引用跨度并列含法规/规章等法源类别，具体类别与名称均未确定。",
       "slice": "external-02"
     },
@@ -2960,7 +2960,7 @@
       "temporal_status": "unknown",
       "relationship": "reservation",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第89条第1款：“事业单位法人设理事会的，除法律另有规定外，理事会为其决策机构”——理事会为决策机构的默认规则可被法律改变，属规范保留。",
+      "evidence": "《中华人民共和国民法典》第89条（第1句）：“事业单位法人设理事会的，除法律另有规定外，理事会为其决策机构”——理事会为决策机构的默认规则可被法律改变，属规范保留。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -2975,7 +2975,7 @@
       "temporal_status": "unknown",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第89条第2款：“事业单位法人的法定代表人依照法律、行政法规或者法人章程的规定产生”——法定代表人产生依据包括法律、行政法规；法人章程部分为自治安排，不计入外部法依赖。 同句“法人章程”部分为自治安排，不构成外部法依赖。",
+      "evidence": "《中华人民共和国民法典》第89条（第2句）：“事业单位法人的法定代表人依照法律、行政法规或者法人章程的规定产生”——法定代表人产生依据包括法律、行政法规；法人章程部分为自治安排，不计入外部法依赖。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。 引用跨度并列含法规/规章等法源类别，具体类别与名称均未确定。",
       "slice": "external-02"
     },
@@ -3200,7 +3200,7 @@
       "temporal_status": "unknown",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第131条：“民事主体行使权利时，应当履行法律规定的和当事人约定的义务”——法定义务由法律确定；当事人约定义务为自治安排，不计入外部法依赖。 同句“当事人约定”部分为自治安排，不构成外部法依赖。",
+      "evidence": "《中华人民共和国民法典》第131条：“民事主体行使权利时，应当履行法律规定的和当事人约定的义务”——法定义务由法律确定；当事人约定义务为自治安排，不计入外部法依赖。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -3215,7 +3215,7 @@
       "temporal_status": "unknown",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第134条第2款：“法人、非法人组织依照法律或者章程规定的议事方式和表决程序作出决议的，该决议行为成立”——决议成立依据包括法律；章程部分为自治安排，不计入外部法依赖。 同句“章程”部分为自治安排，不构成外部法依赖。",
+      "evidence": "《中华人民共和国民法典》第134条第2款：“法人、非法人组织依照法律或者章程规定的议事方式和表决程序作出决议的，该决议行为成立”——决议成立依据包括法律；章程部分为自治安排，不计入外部法依赖。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -3230,7 +3230,7 @@
       "temporal_status": "unknown",
       "relationship": "reservation",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第136条第1款：“民事法律行为自成立时生效，但是法律另有规定或者当事人另有约定的除外”——生效时点的默认规则可被法律改变；当事人另有约定为自治安排，不计入外部法依赖。 同句“当事人另有约定”部分为自治安排，不构成外部法依赖。",
+      "evidence": "《中华人民共和国民法典》第136条第1款：“民事法律行为自成立时生效，但是法律另有规定或者当事人另有约定的除外”——生效时点的默认规则可被法律改变；当事人另有约定为自治安排，不计入外部法依赖。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -3275,7 +3275,7 @@
       "temporal_status": "unknown",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第140条第2款：“沉默只有在有法律规定、当事人约定或者符合当事人之间的交易习惯时，才可以视为意思表示”——沉默视为意思表示的法律依据由法律补足；当事人约定、交易习惯为自治/事实安排，不计入外部法依赖。 同句“当事人约定、交易习惯”部分为自治安排，不构成外部法依赖。",
+      "evidence": "《中华人民共和国民法典》第140条第2款：“沉默只有在有法律规定、当事人约定或者符合当事人之间的交易习惯时，才可以视为意思表示”——沉默视为意思表示的法律依据由法律补足；当事人约定、交易习惯为自治/事实安排，不计入外部法依赖。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -3380,7 +3380,7 @@
       "temporal_status": "unknown",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第176条：“民事主体依照法律规定或者按照当事人约定，履行民事义务，承担民事责任”——民事义务与责任的依据包括法律；当事人约定部分为自治安排，不计入外部法依赖。 同句“当事人约定”部分为自治安排，不构成外部法依赖。",
+      "evidence": "《中华人民共和国民法典》第176条：“民事主体依照法律规定或者按照当事人约定，履行民事义务，承担民事责任”——民事义务与责任的依据包括法律；当事人约定部分为自治安排，不计入外部法依赖。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -3395,7 +3395,7 @@
       "temporal_status": "unknown",
       "relationship": "authority",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第178条第3款：“连带责任，由法律规定或者当事人约定”——连带责任的成立以法律规定或当事人约定为限，法律部分属法律保留；约定部分为自治安排。 同句“当事人约定”部分为自治安排，不构成外部法依赖。",
+      "evidence": "《中华人民共和国民法典》第178条第3款：“连带责任，由法律规定或者当事人约定”——连带责任的成立以法律规定或当事人约定为限，法律部分属法律保留；约定部分为自治安排。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -3410,7 +3410,7 @@
       "temporal_status": "unknown",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第179条第12款：“法律规定惩罚性赔偿的，依照其规定”——惩罚性赔偿须有法律依据，属概括适用。",
+      "evidence": "《中华人民共和国民法典》第179条第2款（惩罚性赔偿）：“法律规定惩罚性赔偿的，依照其规定”——惩罚性赔偿须有法律依据，属概括适用。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -3500,7 +3500,7 @@
       "temporal_status": "unknown",
       "relationship": "reservation",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第199条：“法律规定或者当事人约定的撤销权、解除权等权利的存续期间，除法律另有规定外，自权利人知道或者应当知道权利产生之日起计算”——存续期间计算规则的除外条款允许外部法律改变默认效果，属规范保留；当事人约定部分为自治安排。 同句“当事人约定”部分为自治安排，不构成外部法依赖。",
+      "evidence": "《中华人民共和国民法典》第199条：“法律规定或者当事人约定的撤销权、解除权等权利的存续期间，除法律另有规定外，自权利人知道或者应当知道权利产生之日起计算”——存续期间计算规则的除外条款允许外部法律改变默认效果，属规范保留；当事人约定部分为自治安排。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -3530,7 +3530,7 @@
       "temporal_status": "unknown",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第201条第2款：“按照小时计算期间的，自法律规定或者当事人约定的时间开始计算”——按小时计算期间的起算依据包括法律；当事人约定部分为自治安排，不计入外部法依赖。 同句“当事人约定”部分为自治安排，不构成外部法依赖。",
+      "evidence": "《中华人民共和国民法典》第201条第2款：“按照小时计算期间的，自法律规定或者当事人约定的时间开始计算”——按小时计算期间的起算依据包括法律；当事人约定部分为自治安排，不计入外部法依赖。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -3545,7 +3545,7 @@
       "temporal_status": "unknown",
       "relationship": "reservation",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第204条：“期间的计算方法依照本法的规定，但是法律另有规定或者当事人另有约定的除外”——“依照本法”为内部引用，除外条款允许法律改变期间计算方法，属规范保留；当事人另有约定为自治安排。 同句“当事人另有约定”部分为自治安排，不构成外部法依赖。",
+      "evidence": "《中华人民共和国民法典》第204条：“期间的计算方法依照本法的规定，但是法律另有规定或者当事人另有约定的除外”——“依照本法”为内部引用，除外条款允许法律改变期间计算方法，属规范保留；当事人另有约定为自治安排。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -3560,7 +3560,7 @@
       "temporal_status": "unknown",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第208条第1款：“不动产物权的设立、变更、转让和消灭，应当依照法律规定登记”——不动产登记规则由法律补足，属概括适用（与 external-policy 的 generic_application 结论一致）。",
+      "evidence": "《中华人民共和国民法典》第208条（第1句）：“不动产物权的设立、变更、转让和消灭，应当依照法律规定登记”——不动产登记规则由法律补足，属概括适用（与 external-policy 的 generic_application 结论一致）。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -3575,7 +3575,7 @@
       "temporal_status": "unknown",
       "relationship": "application",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第208条第2款：“动产物权的设立和转让，应当依照法律规定交付”——动产交付规则由法律补足，属概括适用。",
+      "evidence": "《中华人民共和国民法典》第208条（第2句）：“动产物权的设立和转让，应当依照法律规定交付”——动产交付规则由法律补足，属概括适用。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },
@@ -3620,7 +3620,7 @@
       "temporal_status": "unknown",
       "relationship": "reservation",
       "confidence": "high",
-      "evidence": "《中华人民共和国民法典》第215条：“当事人之间订立有关设立、变更、转让和消灭不动产物权的合同，除法律另有规定或者当事人另有约定外，自合同成立时生效”——合同生效时点的默认规则可被法律改变；当事人另有约定为自治安排，不计入外部法依赖。 同句“当事人另有约定”部分为自治安排，不构成外部法依赖。",
+      "evidence": "《中华人民共和国民法典》第215条：“当事人之间订立有关设立、变更、转让和消灭不动产物权的合同，除法律另有规定或者当事人另有约定外，自合同成立时生效”——合同生效时点的默认规则可被法律改变；当事人另有约定为自治安排，不计入外部法依赖。",
       "unresolved_reason": "引用语仅概括援引法律，未给出法律名称或可无歧义识别的简称，无法在不猜造法名、条号的前提下定位具体法源。",
       "slice": "external-02"
     },

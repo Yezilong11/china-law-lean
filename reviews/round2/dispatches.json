@@ -48,6 +48,28 @@
       "terminal": "term_ad8cd6a0-a636-440c-9eba-ab78c0600065",
       "count": 120,
       "status": "running"
+    },
+    {
+      "slice": "external-07",
+      "terminal": "term_2e946dd4-7e2c-4df9-9c56-b87ee8c07cb4",
+      "count": 120,
+      "status": "running"
+    },
+    {
+      "slice": "external-08",
+      "terminal": "term_56693bf0-753b-4f71-973e-6bda05d675b6",
+      "count": 117,
+      "status": "running"
+    },
+    {
+      "slice": "classifier-recall",
+      "terminal": "term_bffaaa7a-c555-4390-934a-f3fec603e93d",
+      "status": "running"
+    },
+    {
+      "slice": "real-cases",
+      "terminal": "term_351171ff-d2d9-451a-958a-d335509e9bef",
+      "status": "running"
     }
   ]
 }
