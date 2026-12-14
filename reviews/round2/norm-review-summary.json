@@ -4,9 +4,9 @@
   "expected": 26878,
   "missing": 10978,
   "by_verdict": {
-    "corrected": 14044,
+    "corrected": 14047,
     "rejected": 1357,
-    "confirmed_correct": 499
+    "confirmed_correct": 496
   },
   "by_confidence": {
     "medium": 1239,
@@ -488991,6 +488991,7 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5d0280195.json 第145条（L1807）；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5d0280195-a145-row-415（span 1411-1445）。“在附件三中增加下列全国性法律”是增列规范主干，不应被表行扫描器吞并为单列表格；主体为第九届全国人大常委会。 这是规范主干而非表格组成行；原 table.kind=appendix_composition 属误分类，工程侧应清除该 table 元数据。主体取自相邻决定标题及1999年12月20日通过行。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5d0280195",
+      "corrected_table": {},
       "slice": "norm-c159"
     },
     {
@@ -489135,6 +489136,25 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5d0280195.json 第145条（L1807）；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5d0280195-a145-row-419（span 1862-1894）。原引文是准确但被跨段拆开的半行；须拼接前一原始段才能恢复完整代表类别和50人组成规则。 原 table 仅保存跨段后半行，首列缺“立法会议员的代表、市政机构成员”；corrected_quote 按 normalized 连续原文重建整行，完整 source span 应为1846-1894，工程侧应同步重建 cells/section 并扩展 span。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5d0280195",
+      "corrected_table": {
+        "kind": "appendix_composition",
+        "region": "appendix",
+        "section": [],
+        "columns": [
+          {
+            "name": "列1",
+            "value": "立法会议员的代表、市政机构成员\n的代表、澳门地区全国人大代表、澳门地区全国政协委员的代表"
+          },
+          {
+            "name": "列2",
+            "value": "50人"
+          }
+        ],
+        "cells": [
+          "立法会议员的代表、市政机构成员\n的代表、澳门地区全国人大代表、澳门地区全国政协委员的代表",
+          "50人"
+        ]
+      },
       "slice": "norm-c159"
     },
     {
@@ -493458,7 +493478,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf707d50569-a14-p0-root-37",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf707d50569:procedure:国务院海洋主管部门:investigation:positive:external-audit-2c909fdd678bf17901678bf707d50569#14/p0/root:20-71:依法经批准后::拟定海岛综合统计调查计划，依法经批准后组织实施，并发布海岛统计调查公报",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf707d50569:procedure:国务院海洋主管部门:investigation:positive:external-audit-2c909fdd678bf17901678bf707d50569#14/p0/root:20-71::拟定海岛综合统计调查计划，依法经批准后组织实施，并发布海岛统计调查公报",
         "modality": "procedure",
         "actor_role": "国务院海洋主管部门",
         "action_key": "拟定海岛综合统计调查计划，依法经批准后组织实施，并发布海岛统计调查公报",
@@ -493470,13 +493490,7 @@
       "corrected_applicability": {
         "actor_role": "国务院海洋主管部门",
         "stage": "investigation",
-        "conditions": [
-          {
-            "text": "依法经批准后",
-            "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf707d50569#14/p0/root:20-71"
-          }
-        ],
+        "conditions": [],
         "exceptions": [],
         "time_scope": "",
         "priority": ""
@@ -493486,7 +493500,7 @@
         "external-audit-2c909fdd678bf17901678bf707d50569-a14-p0-root-36"
       ],
       "confidence": "high",
-      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf707d50569.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf707d50569-a14-p0-root-37（span 20-71）。主体是国务院海洋主管部门，不是国务院；原conditions整句自指，应只保留“依法经批准后”的程序条件，并继承统计调查制度主干。原字段差异=modality、actor_role、action_key、conditions、inherited_from。原quote与normalized/inventory逐字一致，region=main、table={}，无需改写。",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf707d50569.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf707d50569-a14-p0-root-37（span 20-71）。主体是国务院海洋主管部门，不是国务院；“依法经批准后”是组织实施和公报发布的时间顺序，保留在action中，不应反向限定拟定计划；并继承统计调查制度主干。原字段差异=modality、actor_role、action_key、conditions、inherited_from。原quote与normalized/inventory逐字一致，region=main、table={}，无需改写。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf707d50569",
       "slice": "norm-c161"
     },
@@ -493872,10 +493886,10 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf707d50569-a22-p1-root-51",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf707d50569:prohibition:未标明:general:positive:external-audit-2c909fdd678bf17901678bf707d50569#22/p1/root:37-96::损毁或者擅自移动依法设置在海岛的公益设施，或者妨碍其正常使用",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf707d50569:prohibition:未标明:general:positive:external-audit-2c909fdd678bf17901678bf707d50569#22/p1/root:37-96::损毁或者擅自移动依法设置在海岛的助航导航、测量、气象观测、海洋监测和地震监测等公益设施，妨碍其正常使用",
         "modality": "prohibition",
         "actor_role": "未标明",
-        "action_key": "损毁或者擅自移动依法设置在海岛的公益设施，或者妨碍其正常使用",
+        "action_key": "损毁或者擅自移动依法设置在海岛的助航导航、测量、气象观测、海洋监测和地震监测等公益设施，妨碍其正常使用",
         "action_text": "国家保护依法设置在海岛的助航导航、测量、气象观测、海洋监测和地震监测等公益设施，禁止损毁或者擅自移动，妨碍其正常使用。",
         "consequence": "",
         "stage": "general",
@@ -493892,7 +493906,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf707d50569.json 第22条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf707d50569-a22-p1-root-51（span 37-96）。主体未明示，原“国家”错误；动作应完整覆盖损毁、擅自移动及妨碍正常使用，国家保护句不是条件。原字段差异=actor_role、action_key、conditions。原quote与normalized/inventory逐字一致，region=main、table={}，无需改写。",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf707d50569.json 第22条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf707d50569-a22-p1-root-51（span 37-96）。主体未明示，原“国家”错误；动作应完整保留设施范围及“妨碍其正常使用”的结果限定，国家保护句不是条件。原字段差异=actor_role、action_key、conditions。原quote与normalized/inventory逐字一致，region=main、table={}，无需改写。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf707d50569",
       "slice": "norm-c161"
     },
@@ -496214,7 +496228,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a2-p0-root-2",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:procedure:未标明:general::external-audit-2c909fdd678bf17901678bf70e16059b#2/p0/root:0-33::中华人民共和国境内|输送石油、天然气的管道::中华人民共和国境内输送石油、天然气的管道的保护，适用本法",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:procedure:未标明:general::external-audit-2c909fdd678bf17901678bf70e16059b#2/p0/root:0-33:中华人民共和国境内|输送石油、天然气的管道:::中华人民共和国境内输送石油、天然气的管道的保护，适用本法",
         "modality": "procedure",
         "actor_role": "未标明",
         "action_key": "中华人民共和国境内输送石油、天然气的管道的保护，适用本法",
@@ -496226,11 +496240,11 @@
       "corrected_applicability": {
         "actor_role": "未标明",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "中华人民共和国境内",
           "输送石油、天然气的管道"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496334,7 +496348,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a4-p0-root-6",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:国务院能源主管部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#4/p0/root:0-93::依照本法规定::主管全国管道保护工作；组织编制并实施全国管道发展规划；统筹协调全国管道发展规划与其他专项规划的衔接；协调跨省、自治区、直辖市管道保护的重大问题",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:国务院能源主管部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#4/p0/root:0-93:依照本法规定:::主管全国管道保护工作；组织编制并实施全国管道发展规划；统筹协调全国管道发展规划与其他专项规划的衔接；协调跨省、自治区、直辖市管道保护的重大问题",
         "modality": "duty",
         "actor_role": "国务院能源主管部门",
         "action_key": "主管全国管道保护工作；组织编制并实施全国管道发展规划；统筹协调全国管道发展规划与其他专项规划的衔接；协调跨省、自治区、直辖市管道保护的重大问题",
@@ -496346,10 +496360,10 @@
       "corrected_applicability": {
         "actor_role": "国务院能源主管部门",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "依照本法规定"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496364,7 +496378,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a4-p0-root-7",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:国务院其他有关部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#4/p0/root:93-137::依照有关法律、行政法规的规定|在各自职责范围内::负责管道保护的相关工作",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:国务院其他有关部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#4/p0/root:93-137:依照有关法律、行政法规的规定|在各自职责范围内:::负责管道保护的相关工作",
         "modality": "duty",
         "actor_role": "国务院其他有关部门",
         "action_key": "负责管道保护的相关工作",
@@ -496376,11 +496390,11 @@
       "corrected_applicability": {
         "actor_role": "国务院其他有关部门",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "依照有关法律、行政法规的规定",
           "在各自职责范围内"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496395,7 +496409,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a5-p0-root-8",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:省、自治区、直辖市人民政府能源主管部门和设区的市级、县级人民政府指定的部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#5/p0/root:0-116::依照本法规定::主管本行政区域的管道保护工作；协调处理本行政区域管道保护的重大问题；指导、监督有关单位履行管道保护义务；依法查处危害管道安全的违法行为",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:省、自治区、直辖市人民政府能源主管部门和设区的市级、县级人民政府指定的部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#5/p0/root:0-116:依照本法规定:::主管本行政区域的管道保护工作；协调处理本行政区域管道保护的重大问题；指导、监督有关单位履行管道保护义务；依法查处危害管道安全的违法行为",
         "modality": "duty",
         "actor_role": "省、自治区、直辖市人民政府能源主管部门和设区的市级、县级人民政府指定的部门",
         "action_key": "主管本行政区域的管道保护工作；协调处理本行政区域管道保护的重大问题；指导、监督有关单位履行管道保护义务；依法查处危害管道安全的违法行为",
@@ -496407,10 +496421,10 @@
       "corrected_applicability": {
         "actor_role": "省、自治区、直辖市人民政府能源主管部门和设区的市级、县级人民政府指定的部门",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "依照本法规定"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496425,7 +496439,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a5-p0-root-9",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:县级以上地方人民政府其他有关部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#5/p0/root:116-167::依照有关法律、行政法规的规定|在各自职责范围内::负责管道保护的相关工作",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:县级以上地方人民政府其他有关部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#5/p0/root:116-167:依照有关法律、行政法规的规定|在各自职责范围内:::负责管道保护的相关工作",
         "modality": "duty",
         "actor_role": "县级以上地方人民政府其他有关部门",
         "action_key": "负责管道保护的相关工作",
@@ -496437,11 +496451,11 @@
       "corrected_applicability": {
         "actor_role": "县级以上地方人民政府其他有关部门",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "依照有关法律、行政法规的规定",
           "在各自职责范围内"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496571,7 +496585,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a8-p1-root-14",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:right:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#8/p1/root:26-79::对危害管道安全的行为::向县级以上地方人民政府主管管道保护工作的部门或者其他有关部门举报",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:right:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#8/p1/root:26-79:对危害管道安全的行为:::向县级以上地方人民政府主管管道保护工作的部门或者其他有关部门举报",
         "modality": "right",
         "actor_role": "任何单位和个人",
         "action_key": "向县级以上地方人民政府主管管道保护工作的部门或者其他有关部门举报",
@@ -496583,10 +496597,10 @@
       "corrected_applicability": {
         "actor_role": "任何单位和个人",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "对危害管道安全的行为"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496601,7 +496615,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a8-p1-root-15",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:接到举报的部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#8/p1/root:79-99::在职责范围内::在职责范围内及时处理",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:接到举报的部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#8/p1/root:79-99:在职责范围内:::在职责范围内及时处理",
         "modality": "duty",
         "actor_role": "接到举报的部门",
         "action_key": "在职责范围内及时处理",
@@ -496613,10 +496627,10 @@
       "corrected_applicability": {
         "actor_role": "接到举报的部门",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "在职责范围内"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496659,7 +496673,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a11-p0-root-18",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:国务院能源主管部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#11/p0/root:0-41::国民经济和社会发展的需要::根据国民经济和社会发展的需要组织编制全国管道发展规划",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:国务院能源主管部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#11/p0/root:0-41:国民经济和社会发展的需要:::根据国民经济和社会发展的需要组织编制全国管道发展规划",
         "modality": "duty",
         "actor_role": "国务院能源主管部门",
         "action_key": "根据国民经济和社会发展的需要组织编制全国管道发展规划",
@@ -496671,10 +496685,10 @@
       "corrected_applicability": {
         "actor_role": "国务院能源主管部门",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "国民经济和社会发展的需要"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496689,7 +496703,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a11-p0-root-19",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:国务院能源主管部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#11/p0/root:41-85::组织编制全国管道发展规划::征求国务院有关部门以及有关省、自治区、直辖市人民政府的意见",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:国务院能源主管部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#11/p0/root:41-85:组织编制全国管道发展规划:::征求国务院有关部门以及有关省、自治区、直辖市人民政府的意见",
         "modality": "duty",
         "actor_role": "国务院能源主管部门",
         "action_key": "征求国务院有关部门以及有关省、自治区、直辖市人民政府的意见",
@@ -496701,10 +496715,10 @@
       "corrected_applicability": {
         "actor_role": "国务院能源主管部门",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "组织编制全国管道发展规划"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496721,7 +496735,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a11-p1-root-20",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:国务院能源主管部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#11/p1/root:86-156::全国管道发展规划::使全国管道发展规划符合国家能源规划，并与土地利用总体规划、城乡规划以及矿产资源、环境保护、水利、铁路、公路、航道、港口、电信等规划相协调",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:国务院能源主管部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#11/p1/root:86-156:全国管道发展规划:::使全国管道发展规划符合国家能源规划，并与土地利用总体规划、城乡规划以及矿产资源、环境保护、水利、铁路、公路、航道、港口、电信等规划相协调",
         "modality": "duty",
         "actor_role": "国务院能源主管部门",
         "action_key": "使全国管道发展规划符合国家能源规划，并与土地利用总体规划、城乡规划以及矿产资源、环境保护、水利、铁路、公路、航道、港口、电信等规划相协调",
@@ -496733,10 +496747,10 @@
       "corrected_applicability": {
         "actor_role": "国务院能源主管部门",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "全国管道发展规划"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496750,10 +496764,40 @@
       "slice": "norm-c162"
     },
     {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a12-p0-root-21",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:general::external-audit-2c909fdd678bf17901678bf70e16059b#12/p0/root:0-79:根据全国管道发展规划:::根据全国管道发展规划编制管道建设规划，并将管道建设规划确定的管道建设选线方案报送拟建管道所在地县级以上地方人民政府城乡规划主管部门审核",
+        "modality": "duty",
+        "actor_role": "管道企业",
+        "action_key": "根据全国管道发展规划编制管道建设规划，并将管道建设规划确定的管道建设选线方案报送拟建管道所在地县级以上地方人民政府城乡规划主管部门审核",
+        "action_text": "管道企业应当根据全国管道发展规划编制管道建设规划，并将管道建设规划确定的管道建设选线方案报送拟建管道所在地县级以上地方人民政府城乡规划主管部门审核；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "管道企业",
+        "stage": "general",
+        "conditions": [
+          "根据全国管道发展规划"
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized 第12条；inventory span 0-79，原quote逐字一致、region=main、table={}。依据全国管道发展规划是适用条件；其余主体、动作与阶段正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
+      "slice": "norm-c162"
+    },
+    {
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a12-p0-root-22",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:城乡规划主管部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#12/p0/root:79-103::经审核符合城乡规划|管道建设选线方案::依法将经审核符合城乡规划的管道建设选线方案纳入当地城乡规划",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:城乡规划主管部门:general::external-audit-2c909fdd678bf17901678bf70e16059b#12/p0/root:79-103:经审核符合城乡规划|管道建设选线方案:::依法将经审核符合城乡规划的管道建设选线方案纳入当地城乡规划",
         "modality": "duty",
         "actor_role": "城乡规划主管部门",
         "action_key": "依法将经审核符合城乡规划的管道建设选线方案纳入当地城乡规划",
@@ -496765,11 +496809,11 @@
       "corrected_applicability": {
         "actor_role": "城乡规划主管部门",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "经审核符合城乡规划",
           "管道建设选线方案"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496786,7 +496830,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a12-p1-root-23",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#12/p1/root:104-127::纳入城乡规划的管道建设用地::擅自改变纳入城乡规划的管道建设用地的用途",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#12/p1/root:104-127:纳入城乡规划的管道建设用地:::擅自改变纳入城乡规划的管道建设用地的用途",
         "modality": "prohibition",
         "actor_role": "任何单位和个人",
         "action_key": "擅自改变纳入城乡规划的管道建设用地的用途",
@@ -496798,10 +496842,10 @@
       "corrected_applicability": {
         "actor_role": "任何单位和个人",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "纳入城乡规划的管道建设用地"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496816,7 +496860,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a13-p1-root-25",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#13/p1/root:112-211::新建管道通过的区域受地理条件限制|不能满足前款规定的管道保护要求::提出防护方案，经管道保护方面的专家评审论证，并经管道所在地县级以上地方人民政府主管管道保护工作的部门批准后，方可建设",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#13/p1/root:112-211:新建管道通过的区域受地理条件限制|不能满足前款规定的管道保护要求:::提出防护方案，经管道保护方面的专家评审论证，并经管道所在地县级以上地方人民政府主管管道保护工作的部门批准后，方可建设",
         "modality": "duty",
         "actor_role": "管道企业",
         "action_key": "提出防护方案，经管道保护方面的专家评审论证，并经管道所在地县级以上地方人民政府主管管道保护工作的部门批准后，方可建设",
@@ -496828,11 +496872,11 @@
       "corrected_applicability": {
         "actor_role": "管道企业",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "新建管道通过的区域受地理条件限制",
           "不能满足前款规定的管道保护要求"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496849,7 +496893,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a13-p2-root-26",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#13/p2/root:212-231::管道建设项目::依法对管道建设项目进行环境影响评价",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#13/p2/root:212-231:管道建设项目:::依法对管道建设项目进行环境影响评价",
         "modality": "duty",
         "actor_role": "管道企业",
         "action_key": "依法对管道建设项目进行环境影响评价",
@@ -496861,10 +496905,10 @@
       "corrected_applicability": {
         "actor_role": "管道企业",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "管道建设项目"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496879,7 +496923,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a14-p0-root-27",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:procedure:未标明:execution::external-audit-2c909fdd678bf17901678bf70e16059b#14/p0/root:0-44::管道建设使用土地::依照《中华人民共和国土地管理法》等法律、行政法规的规定执行管道建设使用土地",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:procedure:未标明:execution::external-audit-2c909fdd678bf17901678bf70e16059b#14/p0/root:0-44:管道建设使用土地:::依照《中华人民共和国土地管理法》等法律、行政法规的规定执行管道建设使用土地",
         "modality": "procedure",
         "actor_role": "未标明",
         "action_key": "依照《中华人民共和国土地管理法》等法律、行政法规的规定执行管道建设使用土地",
@@ -496891,10 +496935,10 @@
       "corrected_applicability": {
         "actor_role": "未标明",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "管道建设使用土地"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496909,7 +496953,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a15-p0-root-29",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#15/p0/root:0-58::依照法律和国务院的规定|取得行政许可或者已报送备案并符合开工条件|管道项目的建设::阻碍依照法律和国务院的规定取得行政许可或者已报送备案并符合开工条件的管道项目建设",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#15/p0/root:0-58:依照法律和国务院的规定|取得行政许可或者已报送备案并符合开工条件|管道项目的建设:::阻碍依照法律和国务院的规定取得行政许可或者已报送备案并符合开工条件的管道项目建设",
         "modality": "prohibition",
         "actor_role": "任何单位和个人",
         "action_key": "阻碍依照法律和国务院的规定取得行政许可或者已报送备案并符合开工条件的管道项目建设",
@@ -496921,12 +496965,12 @@
       "corrected_applicability": {
         "actor_role": "任何单位和个人",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "依照法律和国务院的规定",
           "取得行政许可或者已报送备案并符合开工条件",
           "管道项目的建设"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -496941,7 +496985,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a16-p0-root-30",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道建设单位:execution::external-audit-2c909fdd678bf17901678bf70e16059b#16/p0/root:0-34::管道建设::遵守法律、行政法规有关建设工程质量管理的规定",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道建设单位:execution::external-audit-2c909fdd678bf17901678bf70e16059b#16/p0/root:0-34:管道建设:::遵守法律、行政法规有关建设工程质量管理的规定",
         "modality": "duty",
         "actor_role": "管道建设单位",
         "action_key": "遵守法律、行政法规有关建设工程质量管理的规定",
@@ -496953,10 +496997,10 @@
       "corrected_applicability": {
         "actor_role": "管道建设单位",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "管道建设"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497029,7 +497073,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a17-p0-root-34",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#17/p0/root:0-86::穿跨越水利工程、防洪设施、河道、航道、铁路、公路、港口、电力设施、通信设施、市政设施的管道的建设::遵守本法和有关法律、行政法规，执行国家技术规范的强制性要求",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#17/p0/root:0-86:穿跨越水利工程、防洪设施、河道、航道、铁路、公路、港口、电力设施、通信设施、市政设施的管道的建设:::遵守本法和有关法律、行政法规，执行国家技术规范的强制性要求",
         "modality": "duty",
         "actor_role": "管道企业",
         "action_key": "遵守本法和有关法律、行政法规，执行国家技术规范的强制性要求",
@@ -497041,10 +497085,10 @@
       "corrected_applicability": {
         "actor_role": "管道企业",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "穿跨越水利工程、防洪设施、河道、航道、铁路、公路、港口、电力设施、通信设施、市政设施的管道的建设"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497059,7 +497103,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a19-p0-root-37",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#19/p0/root:0-27::管道建成后::按照国家有关规定进行竣工验收",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#19/p0/root:0-27:管道建成后:::按照国家有关规定进行竣工验收",
         "modality": "duty",
         "actor_role": "管道企业",
         "action_key": "按照国家有关规定进行竣工验收",
@@ -497071,10 +497115,10 @@
       "corrected_applicability": {
         "actor_role": "管道企业",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "管道建成后"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497149,7 +497193,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a20-p0-root-40",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:县级以上地方人民政府主管管道保护工作的部门:execution::external-audit-2c909fdd678bf17901678bf70e16059b#20/p0/root:64-152::管道企业报送管道竣工测量图::将管道企业报送的管道竣工测量图分送本级人民政府规划、建设、国土资源、铁路、交通、水利、公安、安全生产监督管理等部门和有关军事机关",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:县级以上地方人民政府主管管道保护工作的部门:execution::external-audit-2c909fdd678bf17901678bf70e16059b#20/p0/root:64-152:管道企业报送管道竣工测量图:::将管道企业报送的管道竣工测量图分送本级人民政府规划、建设、国土资源、铁路、交通、水利、公安、安全生产监督管理等部门和有关军事机关",
         "modality": "duty",
         "actor_role": "县级以上地方人民政府主管管道保护工作的部门",
         "action_key": "将管道企业报送的管道竣工测量图分送本级人民政府规划、建设、国土资源、铁路、交通、水利、公安、安全生产监督管理等部门和有关军事机关",
@@ -497161,10 +497205,10 @@
       "corrected_applicability": {
         "actor_role": "县级以上地方人民政府主管管道保护工作的部门",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "管道企业报送管道竣工测量图"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497207,7 +497251,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a22-p0-root-43",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道巡护人员:execution::external-audit-2c909fdd678bf17901678bf70e16059b#22/p0/root:42-78::发现危害管道安全的情形或者隐患::按照规定及时处理和报告危害管道安全的情形或者隐患",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道巡护人员:execution::external-audit-2c909fdd678bf17901678bf70e16059b#22/p0/root:42-78:发现危害管道安全的情形或者隐患:::按照规定及时处理和报告危害管道安全的情形或者隐患",
         "modality": "duty",
         "actor_role": "管道巡护人员",
         "action_key": "按照规定及时处理和报告危害管道安全的情形或者隐患",
@@ -497219,10 +497263,10 @@
       "corrected_applicability": {
         "actor_role": "管道巡护人员",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "发现危害管道安全的情形或者隐患"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497265,7 +497309,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a23-p0-root-45",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#23/p0/root:35-75::管道安全风险较大的区段和场所::对管道安全风险较大的区段和场所进行重点监测，采取有效措施防止管道事故的发生",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#23/p0/root:35-75:管道安全风险较大的区段和场所:::对管道安全风险较大的区段和场所进行重点监测，采取有效措施防止管道事故的发生",
         "modality": "duty",
         "actor_role": "管道企业",
         "action_key": "对管道安全风险较大的区段和场所进行重点监测，采取有效措施防止管道事故的发生",
@@ -497277,10 +497321,10 @@
       "corrected_applicability": {
         "actor_role": "管道企业",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "管道安全风险较大的区段和场所"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497288,6 +497332,36 @@
       "corrected_inherited_from": [],
       "confidence": "high",
       "evidence": "normalized 第23条；inventory span 35-75，原quote逐字一致、region=main、table={}。重点监测触发条件和动作正确；阶段改为运行执行。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
+      "slice": "norm-c162"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a23-p1-root-46",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#23/p1/root:76-110:管道不符合安全使用条件:::及时更新、改造或者停止使用不符合安全使用条件的管道",
+        "modality": "duty",
+        "actor_role": "管道企业",
+        "action_key": "及时更新、改造或者停止使用不符合安全使用条件的管道",
+        "action_text": "对不符合安全使用条件的管道，管道企业应当及时更新、改造或者停止使用。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "管道企业",
+        "stage": "execution",
+        "conditions": [
+          "管道不符合安全使用条件"
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized 第23条；inventory span 76-110，原quote逐字一致、region=main、table={}。更新改造停用义务正确；清除条件中的主体并将阶段改为execution。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c162"
     },
@@ -497323,7 +497397,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a25-p0-root-48",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#25/p0/root:0-28::发现管道存在安全隐患::及时排除发现的管道安全隐患",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#25/p0/root:0-28:发现管道存在安全隐患:::及时排除发现的管道安全隐患",
         "modality": "duty",
         "actor_role": "管道企业",
         "action_key": "及时排除发现的管道安全隐患",
@@ -497335,10 +497409,10 @@
       "corrected_applicability": {
         "actor_role": "管道企业",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "发现管道存在安全隐患"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497353,7 +497427,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a25-p0-root-49",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#25/p0/root:28-82::管道存在外部安全隐患|自身排除确有困难::向县级以上地方人民政府主管管道保护工作的部门报告",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#25/p0/root:28-82:管道存在外部安全隐患|自身排除确有困难:::向县级以上地方人民政府主管管道保护工作的部门报告",
         "modality": "duty",
         "actor_role": "管道企业",
         "action_key": "向县级以上地方人民政府主管管道保护工作的部门报告",
@@ -497365,11 +497439,11 @@
       "corrected_applicability": {
         "actor_role": "管道企业",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "管道存在外部安全隐患",
           "自身排除确有困难"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497384,7 +497458,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a25-p0-root-50",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:主管管道保护工作的部门:execution::external-audit-2c909fdd678bf17901678bf70e16059b#25/p0/root:82-125::接到报告::及时协调排除或者报请人民政府及时组织排除安全隐患",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:主管管道保护工作的部门:execution::external-audit-2c909fdd678bf17901678bf70e16059b#25/p0/root:82-125:接到报告:::及时协调排除或者报请人民政府及时组织排除安全隐患",
         "modality": "duty",
         "actor_role": "主管管道保护工作的部门",
         "action_key": "及时协调排除或者报请人民政府及时组织排除安全隐患",
@@ -497396,10 +497470,10 @@
       "corrected_applicability": {
         "actor_role": "主管管道保护工作的部门",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "接到报告"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497414,7 +497488,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a26-p0-root-51",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#26/p0/root:0-33::土地为管道企业依法取得使用权::侵占管道企业依法取得使用权的土地",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#26/p0/root:0-33:土地为管道企业依法取得使用权:::侵占管道企业依法取得使用权的土地",
         "modality": "prohibition",
         "actor_role": "任何单位和个人",
         "action_key": "侵占管道企业依法取得使用权的土地",
@@ -497426,10 +497500,10 @@
       "corrected_applicability": {
         "actor_role": "任何单位和个人",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "土地为管道企业依法取得使用权"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497444,7 +497518,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a26-p1-root-52",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:permission:管道企业:general::external-audit-2c909fdd678bf17901678bf70e16059b#26/p1/root:34-88::为合理利用土地|在保障管道安全的条件下::与有关单位、个人约定，同意有关单位、个人种植浅根农作物",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:permission:管道企业:general::external-audit-2c909fdd678bf17901678bf70e16059b#26/p1/root:34-88:为合理利用土地|在保障管道安全的条件下:::与有关单位、个人约定，同意有关单位、个人种植浅根农作物",
         "modality": "permission",
         "actor_role": "管道企业",
         "action_key": "与有关单位、个人约定，同意有关单位、个人种植浅根农作物",
@@ -497456,11 +497530,11 @@
       "corrected_applicability": {
         "actor_role": "管道企业",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "为合理利用土地",
           "在保障管道安全的条件下"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497509,7 +497583,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a27-p0-root-54",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道沿线的有关单位、个人:execution::external-audit-2c909fdd678bf17901678bf70e16059b#27/p0/root:0-49::管道企业对管道进行巡护、检测、维修等作业::给予必要的便利",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道沿线的有关单位、个人:execution::external-audit-2c909fdd678bf17901678bf70e16059b#27/p0/root:0-49:管道企业对管道进行巡护、检测、维修等作业:::给予必要的便利",
         "modality": "duty",
         "actor_role": "管道沿线的有关单位、个人",
         "action_key": "给予必要的便利",
@@ -497521,10 +497595,10 @@
       "corrected_applicability": {
         "actor_role": "管道沿线的有关单位、个人",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "管道企业对管道进行巡护、检测、维修等作业"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497539,7 +497613,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a27-p1-root-55",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#27/p1/root:50-99::因管道巡护、检测、维修等作业给土地使用权人或者其他单位、个人造成损失::依法给予赔偿",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#27/p1/root:50-99:因管道巡护、检测、维修等作业给土地使用权人或者其他单位、个人造成损失:::依法给予赔偿",
         "modality": "duty",
         "actor_role": "管道企业",
         "action_key": "依法给予赔偿",
@@ -497551,10 +497625,10 @@
       "corrected_applicability": {
         "actor_role": "管道企业",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "因管道巡护、检测、维修等作业给土地使用权人或者其他单位、个人造成损失"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497747,7 +497821,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a30-p0-root-63",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#30/p0/root:0-38::在管道线路中心线两侧各五米地域范围内::实施下列危害管道安全的行为",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#30/p0/root:0-38:在管道线路中心线两侧各五米地域范围内:::实施下列危害管道安全的行为",
         "modality": "prohibition",
         "actor_role": "任何单位和个人",
         "action_key": "实施下列危害管道安全的行为",
@@ -497759,10 +497833,10 @@
       "corrected_applicability": {
         "actor_role": "任何单位和个人",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "在管道线路中心线两侧各五米地域范围内"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497777,7 +497851,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a30-p1-一-64",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#30/p1/一:39-87::在管道线路中心线两侧各五米地域范围内::种植乔木、灌木、藤类、芦苇、竹子或者其他根系深达管道埋设部位可能损坏管道防腐层的深根植物",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#30/p1/一:39-87:在管道线路中心线两侧各五米地域范围内:::种植乔木、灌木、藤类、芦苇、竹子或者其他根系深达管道埋设部位可能损坏管道防腐层的深根植物",
         "modality": "prohibition",
         "actor_role": "任何单位和个人",
         "action_key": "种植乔木、灌木、藤类、芦苇、竹子或者其他根系深达管道埋设部位可能损坏管道防腐层的深根植物",
@@ -497789,10 +497863,10 @@
       "corrected_applicability": {
         "actor_role": "任何单位和个人",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "在管道线路中心线两侧各五米地域范围内"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497809,7 +497883,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a30-p2-二-65",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#30/p2/二:88-126::在管道线路中心线两侧各五米地域范围内::取土、采石、用火、堆放重物、排放腐蚀性物质、使用机械工具进行挖掘施工",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#30/p2/二:88-126:在管道线路中心线两侧各五米地域范围内:::取土、采石、用火、堆放重物、排放腐蚀性物质、使用机械工具进行挖掘施工",
         "modality": "prohibition",
         "actor_role": "任何单位和个人",
         "action_key": "取土、采石、用火、堆放重物、排放腐蚀性物质、使用机械工具进行挖掘施工",
@@ -497821,10 +497895,10 @@
       "corrected_applicability": {
         "actor_role": "任何单位和个人",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "在管道线路中心线两侧各五米地域范围内"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497841,7 +497915,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a30-p3-三-66",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#30/p3/三:127-174::在管道线路中心线两侧各五米地域范围内::挖塘、修渠、修晒场、修建水产养殖场、建温室、建家畜棚圈、建房以及修建其他建筑物、构筑物",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:任何单位和个人:general::external-audit-2c909fdd678bf17901678bf70e16059b#30/p3/三:127-174:在管道线路中心线两侧各五米地域范围内:::挖塘、修渠、修晒场、修建水产养殖场、建温室、建家畜棚圈、建房以及修建其他建筑物、构筑物",
         "modality": "prohibition",
         "actor_role": "任何单位和个人",
         "action_key": "挖塘、修渠、修晒场、修建水产养殖场、建温室、建家畜棚圈、建房以及修建其他建筑物、构筑物",
@@ -497853,10 +497927,10 @@
       "corrected_applicability": {
         "actor_role": "任何单位和个人",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "在管道线路中心线两侧各五米地域范围内"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497873,7 +497947,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a31-p0-root-67",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:建筑物、构筑物修建单位:execution::external-audit-2c909fdd678bf17901678bf70e16059b#31/p0/root:0-89::在管道线路中心线两侧和本法第五十八条第一项所列管道附属设施周边修建下列建筑物、构筑物|修建居民小区、学校、医院、娱乐场所、车站、商场等人口密集的建筑物|修建变电站、加油站、加气站、储油罐、储气罐等易燃易爆物品的生产、经营、存储场所::使建筑物、构筑物与管道线路和管道附属设施的距离符合国家技术规范的强制性要求",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:建筑物、构筑物修建单位:execution::external-audit-2c909fdd678bf17901678bf70e16059b#31/p0/root:0-89:在管道线路中心线两侧和本法第五十八条第一项所列管道附属设施周边修建下列建筑物、构筑物|修建居民小区、学校、医院、娱乐场所、车站、商场等人口密集的建筑物|修建变电站、加油站、加气站、储油罐、储气罐等易燃易爆物品的生产、经营、存储场所:::使建筑物、构筑物与管道线路和管道附属设施的距离符合国家技术规范的强制性要求",
         "modality": "duty",
         "actor_role": "建筑物、构筑物修建单位",
         "action_key": "使建筑物、构筑物与管道线路和管道附属设施的距离符合国家技术规范的强制性要求",
@@ -497885,12 +497959,12 @@
       "corrected_applicability": {
         "actor_role": "建筑物、构筑物修建单位",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "在管道线路中心线两侧和本法第五十八条第一项所列管道附属设施周边修建下列建筑物、构筑物",
           "修建居民小区、学校、医院、娱乐场所、车站、商场等人口密集的建筑物",
           "修建变电站、加油站、加气站、储油罐、储气罐等易燃易爆物品的生产、经营、存储场所"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497905,7 +497979,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a31-p3-root-70",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:未标明:execution::external-audit-2c909fdd678bf17901678bf70e16059b#31/p3/root:167-214::前款规定的国家技术规范的强制性要求::按照保障管道及建筑物、构筑物安全和节约用地的原则确定前款规定的国家技术规范的强制性要求",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:未标明:execution::external-audit-2c909fdd678bf17901678bf70e16059b#31/p3/root:167-214:前款规定的国家技术规范的强制性要求:::按照保障管道及建筑物、构筑物安全和节约用地的原则确定前款规定的国家技术规范的强制性要求",
         "modality": "duty",
         "actor_role": "未标明",
         "action_key": "按照保障管道及建筑物、构筑物安全和节约用地的原则确定前款规定的国家技术规范的强制性要求",
@@ -497917,10 +497991,10 @@
       "corrected_applicability": {
         "actor_role": "未标明",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "前款规定的国家技术规范的强制性要求"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -497930,6 +498004,39 @@
       ],
       "confidence": "medium",
       "evidence": "normalized 第31条；inventory span 167-214，原quote逐字一致、region=main、table={}。被动句未明示确定主体，不能臆定为国家；清除继承清单末项，改为继承距离义务。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
+      "slice": "norm-c162"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a32-p0-root-72",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:other:未标明:general:exception:external-audit-2c909fdd678bf17901678bf70e16059b#32/p0/root:53-89:在保障管道安全的条件下|为防洪和航道通畅:::在保障管道安全的条件下，为防洪和航道通畅而进行的养护疏浚作业除外",
+        "modality": "other",
+        "actor_role": "未标明",
+        "action_key": "在保障管道安全的条件下，为防洪和航道通畅而进行的养护疏浚作业除外",
+        "action_text": "但是，在保障管道安全的条件下，为防洪和航道通畅而进行的养护疏浚作业除外。",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [
+          "在保障管道安全的条件下",
+          "为防洪和航道通畅"
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf70e16059b-a32-p0-root-71"
+      ],
+      "confidence": "high",
+      "evidence": "normalized 第32条；inventory span 53-89，原quote逐字一致、region=main、table={}。作为第32条禁止规范的但书例外，安全条件和防洪通航目的应独立，例外全文不再重复填入conditions/exceptions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c162"
     },
@@ -498003,7 +498110,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a34-p0-root-75",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:其他单位:general::external-audit-2c909fdd678bf17901678bf70e16059b#34/p0/root:0-55::未经管道企业同意::使用管道专用伴行道路、管道水工防护设施、管道专用隧道等管道附属设施",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:prohibition:其他单位:general::external-audit-2c909fdd678bf17901678bf70e16059b#34/p0/root:0-55:未经管道企业同意:::使用管道专用伴行道路、管道水工防护设施、管道专用隧道等管道附属设施",
         "modality": "prohibition",
         "actor_role": "其他单位",
         "action_key": "使用管道专用伴行道路、管道水工防护设施、管道专用隧道等管道附属设施",
@@ -498015,10 +498122,10 @@
       "corrected_applicability": {
         "actor_role": "其他单位",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "未经管道企业同意"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -498033,7 +498140,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a35-p0-root-76",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:施工单位:general::external-audit-2c909fdd678bf17901678bf70e16059b#35/p0/root:0-49::进行穿跨越管道的施工作业|在管道线路中心线两侧各五米至五十米和本法第五十八条第一项所列管道附属设施周边一百米地域范围内，新建、改建、扩建铁路、公路、河渠，架设电力线路，埋设地下电缆、光缆，设置安全接地体、避雷接地体|在管道线路中心线两侧各二百米和本法第五十八条第一项所列管道附属设施周边五百米地域范围内，进行爆破、地震法勘探或者工程挖掘、工程钻探、采矿::向管道所在地县级人民政府主管管道保护工作的部门提出申请",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:施工单位:general::external-audit-2c909fdd678bf17901678bf70e16059b#35/p0/root:0-49:进行穿跨越管道的施工作业|在管道线路中心线两侧各五米至五十米和本法第五十八条第一项所列管道附属设施周边一百米地域范围内，新建、改建、扩建铁路、公路、河渠，架设电力线路，埋设地下电缆、光缆，设置安全接地体、避雷接地体|在管道线路中心线两侧各二百米和本法第五十八条第一项所列管道附属设施周边五百米地域范围内，进行爆破、地震法勘探或者工程挖掘、工程钻探、采矿:::向管道所在地县级人民政府主管管道保护工作的部门提出申请",
         "modality": "duty",
         "actor_role": "施工单位",
         "action_key": "向管道所在地县级人民政府主管管道保护工作的部门提出申请",
@@ -498045,12 +498152,12 @@
       "corrected_applicability": {
         "actor_role": "施工单位",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "进行穿跨越管道的施工作业",
           "在管道线路中心线两侧各五米至五十米和本法第五十八条第一项所列管道附属设施周边一百米地域范围内，新建、改建、扩建铁路、公路、河渠，架设电力线路，埋设地下电缆、光缆，设置安全接地体、避雷接地体",
           "在管道线路中心线两侧各二百米和本法第五十八条第一项所列管道附属设施周边五百米地域范围内，进行爆破、地震法勘探或者工程挖掘、工程钻探、采矿"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -498065,7 +498172,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a36-p0-root-82",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:申请施工作业的单位:general::external-audit-2c909fdd678bf17901678bf70e16059b#36/p0/root:0-43::申请进行本法第三十三条第二款、第三十五条规定的施工作业|具有符合管道安全和公共安全要求的施工作业方案|已制定事故应急预案|施工作业人员具备管道保护知识|具有保障安全施工作业的设备、设施::满足具有符合管道安全和公共安全要求的施工作业方案、已制定事故应急预案、施工作业人员具备管道保护知识、具有保障安全施工作业的设备和设施四项法定条件",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:申请施工作业的单位:general::external-audit-2c909fdd678bf17901678bf70e16059b#36/p0/root:0-43:申请进行本法第三十三条第二款、第三十五条规定的施工作业|具有符合管道安全和公共安全要求的施工作业方案|已制定事故应急预案|施工作业人员具备管道保护知识|具有保障安全施工作业的设备、设施:::满足具有符合管道安全和公共安全要求的施工作业方案、已制定事故应急预案、施工作业人员具备管道保护知识、具有保障安全施工作业的设备和设施四项法定条件",
         "modality": "duty",
         "actor_role": "申请施工作业的单位",
         "action_key": "满足具有符合管道安全和公共安全要求的施工作业方案、已制定事故应急预案、施工作业人员具备管道保护知识、具有保障安全施工作业的设备和设施四项法定条件",
@@ -498077,14 +498184,14 @@
       "corrected_applicability": {
         "actor_role": "申请施工作业的单位",
         "stage": "general",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "申请进行本法第三十三条第二款、第三十五条规定的施工作业",
           "具有符合管道安全和公共安全要求的施工作业方案",
           "已制定事故应急预案",
           "施工作业人员具备管道保护知识",
           "具有保障安全施工作业的设备、设施"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -498129,7 +498236,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a37-p0-root-88",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#37/p0/root:49-75::进行本法第三十三条第二款、第三十五条规定的施工作业::指派专门人员到现场进行管道保护安全指导",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#37/p0/root:49-75:进行本法第三十三条第二款、第三十五条规定的施工作业:::指派专门人员到现场进行管道保护安全指导",
         "modality": "duty",
         "actor_role": "管道企业",
         "action_key": "指派专门人员到现场进行管道保护安全指导",
@@ -498141,10 +498248,10 @@
       "corrected_applicability": {
         "actor_role": "管道企业",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "进行本法第三十三条第二款、第三十五条规定的施工作业"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -498161,7 +498268,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a38-p0-root-89",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:permission:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#38/p0/root:0-65::在紧急情况下进行管道抢修作业::先行使用他人土地或者设施",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:permission:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#38/p0/root:0-65:在紧急情况下进行管道抢修作业:::先行使用他人土地或者设施",
         "modality": "permission",
         "actor_role": "管道企业",
         "action_key": "先行使用他人土地或者设施",
@@ -498173,10 +498280,10 @@
       "corrected_applicability": {
         "actor_role": "管道企业",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "在紧急情况下进行管道抢修作业"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -498191,7 +498298,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a38-p0-root-90",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#38/p0/root:0-65::在紧急情况下进行管道抢修作业|先行使用他人土地或者设施::及时告知土地或者设施的所有权人或者使用权人",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#38/p0/root:0-65:在紧急情况下进行管道抢修作业|先行使用他人土地或者设施:::及时告知土地或者设施的所有权人或者使用权人",
         "modality": "duty",
         "actor_role": "管道企业",
         "action_key": "及时告知土地或者设施的所有权人或者使用权人",
@@ -498203,11 +498310,11 @@
       "corrected_applicability": {
         "actor_role": "管道企业",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "在紧急情况下进行管道抢修作业",
           "先行使用他人土地或者设施"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -498224,7 +498331,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a38-p0-root-93",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#38/p0/root:65-102::给土地或者设施的所有权人或者使用权人造成损失::依法给予赔偿",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:duty:管道企业:execution::external-audit-2c909fdd678bf17901678bf70e16059b#38/p0/root:65-102:给土地或者设施的所有权人或者使用权人造成损失:::依法给予赔偿",
         "modality": "duty",
         "actor_role": "管道企业",
         "action_key": "依法给予赔偿",
@@ -498236,10 +498343,10 @@
       "corrected_applicability": {
         "actor_role": "管道企业",
         "stage": "execution",
-        "conditions": [],
-        "exceptions": [
+        "conditions": [
           "给土地或者设施的所有权人或者使用权人造成损失"
         ],
+        "exceptions": [],
         "time_scope": "",
         "priority": ""
       },
@@ -514127,7 +514234,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized 第31条；inventory span 90-124，原quote逐字一致、region=main、table={}。仅为第31条距离义务的建筑物、构筑物清单成员，无独立规范谓语；并入第67项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a31-p1-一-68，完整引文跨度90-166。",
+      "evidence": "normalized 第31条；inventory span 90-124，原quote逐字一致、region=main、table={}。仅为第31条距离义务的建筑物、构筑物清单成员，无独立规范谓语；并入第67项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a31-p0-root-67，完整引文跨度0-166。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c162"
     },
@@ -514139,7 +514246,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized 第31条；inventory span 125-166，原quote逐字一致、region=main、table={}。仅为第31条距离义务的建筑物、构筑物清单成员，无独立规范谓语；并入第67项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a31-p2-二-69，完整引文跨度125-166。",
+      "evidence": "normalized 第31条；inventory span 125-166，原quote逐字一致、region=main、table={}。仅为第31条距离义务的建筑物、构筑物清单成员，无独立规范谓语；并入第67项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a31-p0-root-67，完整引文跨度0-166。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c162"
     },
@@ -514151,7 +514258,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized 第35条；inventory span 50-64，原quote逐字一致、region=main、table={}。仅为第35条申请义务的施工作业清单成员，无独立申请谓语；并入第76项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a35-p1-一-77，完整引文跨度50-236。",
+      "evidence": "normalized 第35条；inventory span 50-64，原quote逐字一致、region=main、table={}。仅为第35条申请义务的施工作业清单成员，无独立申请谓语；并入第76项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a35-p0-root-76，完整引文跨度0-236。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c162"
     },
@@ -514163,7 +514270,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized 第35条；inventory span 65-163，原quote逐字一致、region=main、table={}。仅为第35条申请义务的施工作业清单成员，无独立申请谓语；并入第76项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a35-p2-二-78，完整引文跨度65-236。",
+      "evidence": "normalized 第35条；inventory span 65-163，原quote逐字一致、region=main、table={}。仅为第35条申请义务的施工作业清单成员，无独立申请谓语；并入第76项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a35-p0-root-76，完整引文跨度0-236。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c162"
     },
@@ -514175,7 +514282,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized 第35条；inventory span 164-236，原quote逐字一致、region=main、table={}。仅为第35条申请义务的施工作业清单成员，无独立申请谓语；并入第76项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a35-p3-三-79，完整引文跨度164-236。",
+      "evidence": "normalized 第35条；inventory span 164-236，原quote逐字一致、region=main、table={}。仅为第35条申请义务的施工作业清单成员，无独立申请谓语；并入第76项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a35-p0-root-76，完整引文跨度0-236。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c162"
     },
@@ -514187,7 +514294,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized 第36条；inventory span 44-70，原quote逐字一致、region=main、table={}。仅为第36条申请条件的清单成员，不能独立成为完整义务；并入第82项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a36-p1-一-83，完整引文跨度44-124。",
+      "evidence": "normalized 第36条；inventory span 44-70，原quote逐字一致、region=main、table={}。仅为第36条申请条件的清单成员，不能独立成为完整义务；并入第82项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a36-p0-root-82，完整引文跨度0-124。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c162"
     },
@@ -514199,7 +514306,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized 第36条；inventory span 71-84，原quote逐字一致、region=main、table={}。仅为第36条申请条件的清单成员，不能独立成为完整义务；并入第82项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a36-p2-二-84，完整引文跨度71-124。",
+      "evidence": "normalized 第36条；inventory span 71-84，原quote逐字一致、region=main、table={}。仅为第36条申请条件的清单成员，不能独立成为完整义务；并入第82项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a36-p0-root-82，完整引文跨度0-124。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c162"
     },
@@ -514211,7 +514318,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized 第36条；inventory span 85-103，原quote逐字一致、region=main、table={}。仅为第36条申请条件的清单成员，不能独立成为完整义务；并入第82项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a36-p3-三-85，完整引文跨度85-124。",
+      "evidence": "normalized 第36条；inventory span 85-103，原quote逐字一致、region=main、table={}。仅为第36条申请条件的清单成员，不能独立成为完整义务；并入第82项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a36-p0-root-82，完整引文跨度0-124。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c162"
     },
@@ -514223,7 +514330,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized 第36条；inventory span 104-124，原quote逐字一致、region=main、table={}。仅为第36条申请条件的清单成员，不能独立成为完整义务；并入第82项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a36-p4-四-86，完整引文跨度104-124。",
+      "evidence": "normalized 第36条；inventory span 104-124，原quote逐字一致、region=main、table={}。仅为第36条申请条件的清单成员，不能独立成为完整义务；并入第82项规则的条件及完整引文。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a36-p0-root-82，完整引文跨度0-124。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c162"
     },
@@ -514235,7 +514342,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized 第38条；inventory span 0-65，原quote逐字一致、region=main、table={}。“人或者使用权人”是告知对象残片，不是独立权利；已并入第90项完整告知义务。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a38-p0-root-91，完整引文跨度0-124。",
+      "evidence": "normalized 第38条；inventory span 0-65，原quote逐字一致、region=main、table={}。“人或者使用权人”是告知对象残片，不是独立权利；已并入第90项完整告知义务。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a38-p0-root-90，完整引文跨度0-65。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c162"
     },
@@ -514247,7 +514354,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized 第38条；inventory span 65-102，原quote逐字一致、region=main、table={}。同一赔偿句已由第93项正确抽取为duty；本行right模态错误且动作残片，与第93项重复，拒绝以保留唯一赔偿实例。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a38-p0-root-92，完整引文跨度65-124。",
+      "evidence": "normalized 第38条；inventory span 65-102，原quote逐字一致、region=main、table={}。同一赔偿句已由第93项正确抽取为duty；本行right模态错误且动作残片，与第93项重复，拒绝以保留唯一赔偿实例。 合并目标：external-audit-2c909fdd678bf17901678bf70e16059b-a38-p0-root-93，完整引文跨度65-102。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c162"
     }
