@@ -30,6 +30,18 @@
       "terminal": "term_24a79344-360c-49a1-bb4a-a1fb7599b524",
       "count": 120,
       "status": "running"
+    },
+    {
+      "slice": "norms-001",
+      "terminal": "term_b84d59f3-0c2f-4d13-a00c-2affd52d2cbe",
+      "count": 200,
+      "status": "running"
+    },
+    {
+      "slice": "external-05",
+      "terminal": "term_6e549ee3-2122-43bf-af07-0fbe32f6e660",
+      "count": 120,
+      "status": "running"
     }
   ]
 }

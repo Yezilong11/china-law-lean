@@ -1,0 +1,156 @@
+# external-01 法源图谱
+
+- 候选数：120
+- 高置信度：80
+- 中置信度：38
+- 低置信度：2
+
+## 分布
+
+### source_kind
+- law: 93
+- administrative_regulation: 8
+- local_rule: 6
+- unknown: 5
+- normative_list: 3
+- department_rule: 2
+- treaty: 2
+- department_normative_document: 1
+
+### corpus_presence
+- unknown: 57
+- out_of_corpus: 49
+- in_corpus: 14
+
+### temporal_status
+- unknown: 64
+- in_force: 31
+- repealed: 13
+- superseded: 7
+- amended: 5
+
+### relationship
+- application: 79
+- reference: 17
+- authority: 14
+- reservation: 9
+- incorporation: 1
+
+## 无法定位或需仲裁
+- external-03:EXT-0190: 未指明应适用宪法哪一条款，按主题关联第十六条、第十七条；关系强度需仲裁。
+- external-04:EXT-0127: 泛指“法律规定”，未能确定具体法律；候选目标“宪法”不成立。
+- external-08:EXT-0020: 被引法未指明具体条款，无法确定唯一对应条文。
+- external-08:EXT-0025: 被引法未指明具体条款，无法确定唯一对应条文。
+- external-08:EXT-0027: 被引法未指明具体条款，无法确定唯一对应条文。
+- external-08:EXT-0029: 工会法未指明具体条款；中国工会章程不属于法律层级。
+- external-08:EXT-0037: 被引法未指明具体条款，按主题对应第五条。
+- external-08:EXT-0046: 被引法已废止，具体条号未在引用中指明；需映射至生态环境法典危险废物管理条款。
+- external-08:EXT-0078: 被引条号对应旧版本，现行规范已并入生态环境法典，需重新定位。
+- external-08:EXT-0081: 原法已废止，条号需映射至生态环境法典。
+- external-08:EXT-0085: 原法已废止，条号需映射至生态环境法典。
+- external-08:EXT-0116: 现行规范为《无证无照经营查处办法》，原办法条文不可再适用。
+- external-08:EXT-0146: 被引法已被医师法取代，具体条号需按医师法重新定位。
+- external-08:EXT-0149: 旧法第三十七条已不存在，需映射至医师法法律责任条款。
+- external-08:EXT-0152: 历史时点引用，无待适用条文；候选按 application 处理过强。
+- external-08:EXT-0153: 具体条号未指明，且旧法已废止。
+- external-09:EXT-0015: 未指明具体条款，无法唯一定位。
+- external-09:EXT-0016: 未指明具体条款，无法唯一定位。
+- external-09:EXT-0017: 未指明具体条款，无法唯一定位。
+- external-09:EXT-0030: 原法已废止，需映射至生态环境法典相应编章。
+- external-09:EXT-0169: 现行规范为防范和处置非法集资条例。
+- external-10:EXT-0019: 旧法已废止，现行法为出境入境管理法。
+- external-10:EXT-0021: 未指明具体条款；具体处罚条款需按行为类型定位。
+- external-10:EXT-0073: 未核验现行文本对应条号，需按2021年修订版重新定位。
+- external-10:EXT-0074: 未核验现行文本对应条号，需按2021年修订版重新定位。
+- external-10:EXT-0084: 未指明具体条款；官方详情页未核验。
+- external-10:EXT-0088: 具体现行替代文件及条号需以外汇局现行有效文件目录核对。
+- external-10:EXT-0095: 未指明具体条款。
+- external-10:EXT-0096: 未指明具体条款。
+- external-10:EXT-0097: 未指明具体条款；与 EXT-0096 重复，建议合并。
+- external-10:EXT-0098: 未指明具体条款。
+- external-10:EXT-0099: 未指明具体条款。
+- external-10:EXT-0100: 未指明具体条款；特殊标志管理条例时效未核验。
+- external-10:EXT-0145: 混合时效：部分被废止、部分修订；未指条号。
+- external-10:EXT-0146: 混合语料状态及修订状态，需按各法现行文本定位。
+- external-10:EXT-0166: 未指明具体条款；统计法最新修正日期需官方复核。
+- external-10:EXT-0173: 未指明具体条款。
+- external-11:EXT-0025: 未指明具体条款。
+- external-08:EXT-0011: 现行规范为市场主体登记管理条例。
+- external-08:EXT-0034: 旧条例已废止，现行法为治安管理处罚法。
+- external-08:EXT-0095: 未指明具体条款。
+- external-08:EXT-0119: 未指明具体条款。
+- external-09:EXT-0022: 旧条例已废止，现行法为治安管理处罚法。
+- external-09:EXT-0034: 旧条例已废止，现行法为学位法。
+- external-10:EXT-0026: 现行规范为市场主体登记管理条例。
+- external-09:EXT-0028: 法名不完整；现行规范为行政区划管理条例，条号未定位。
+- external-10:EXT-0087: 未能核验现行有效性与具体条文。
+- external-10:EXT-0101: 未能核验现行有效性与具体条文。
+- external-11:EXT-0001: 未定位2026年税则官方发布页。
+- external-11:EXT-0002: 未定位2026年税则官方发布页及版本。
+- external-11:EXT-0027: 未定位最新清单官方发布页及版本。
+- external-11:EXT-0026: 具体条约条款未在引用中指明；外交部条约数据库详情页未定位。
+- external-11:EXT-0030: 具体议定书条款未定位。
+- external-01:EXT-0056: 未指明具体法律。
+- external-01:EXT-0118: 未指明具体法律。
+- external-05:EXT-0191: 未指明具体法律。
+- external-06:EXT-0025: 未指明具体法律。
+- external-06:EXT-0061: 香港本地法律未具名，且不在内地语料范围。
+- external-06:EXT-0133: 澳门本地法律未具名，且不在内地语料范围。
+- external-01:EXT-0004: 未指明具体法律。
+- external-01:EXT-0005: 未指明具体法律；与 EXT-0004 重复。
+- external-01:EXT-0006: 未指明具体法律。
+- external-01:EXT-0007: 未指明具体法律；与 EXT-0006 重复。
+- external-01:EXT-0016: 未指明具体法律。
+- external-01:EXT-0117: 未指明具体法律。
+- external-04:EXT-0066: 未指明具体法律。
+- external-04:EXT-0067: 未指明具体法律。
+- external-04:EXT-0114: 未指明具体法律。
+- external-04:EXT-0115: 未指明具体法律。
+- external-01:EXT-0001: 未指明具体法律、行政法规。
+- external-01:EXT-0002: 未指明具体法律、行政法规。
+- external-01:EXT-0008: 未指明具体法律、法规。
+- external-01:EXT-0012: 未指明具体法律。
+- external-01:EXT-0078: 未指明具体法律、法规、规章。
+- external-01:EXT-0116: 未指明具体法律；关系强度需仲裁。
+- external-04:EXT-0064: 无具体外部规则可定位；候选按 application 处理过强。
+- external-04:EXT-0069: 无具体外部规则可定位；候选按 application 处理过强。
+- external-04:EXT-0071: 无具体外部规则可定位。
+- external-04:EXT-0073: 无具体外部规则可定位。
+- external-04:EXT-0074: 无具体外部规则可定位。
+- external-04:EXT-0075: 未指明具体法律。
+- external-04:EXT-0076: 无具体外部规则可定位。
+- external-04:EXT-0077: 未指明具体法律；属宪法对全国人大的立法授权。
+- external-04:EXT-0079: 未指明具体法律。
+- external-04:EXT-0080: 未指明具体法律。
+- external-04:EXT-0112: 无具体外部规则可定位；候选按 application 处理过强。
+- external-04:EXT-0117: 无具体外部规则可定位；候选按 application 处理过强。
+- external-04:EXT-0118: 未指明具体法律。
+- external-04:EXT-0120: 无具体外部规则可定位。
+- external-04:EXT-0121: 无具体外部规则可定位。
+- external-04:EXT-0123: 无具体外部规则可定位。
+- external-04:EXT-0124: 无具体外部规则可定位。
+- external-04:EXT-0125: 未指明具体法律。
+- external-04:EXT-0126: 无具体外部规则可定位。
+- external-04:EXT-0128: 未指明具体法律。
+- external-04:EXT-0130: 未指明具体法律。
+- external-04:EXT-0131: 未指明具体法律。
+- external-04:EXT-0169: 未指明具体法律；自指与外部依赖并存，关系强度需仲裁。
+- external-04:EXT-0173: 行为时法未具名，无法定位具体条文。
+- external-04:EXT-0174: 历史效力确认，无待适用条文；候选按 application 处理过强。
+- external-04:EXT-0175: 未指明具体法律。
+- external-05:EXT-0184: 未指明具体法律。
+- external-06:EXT-0062: 香港本地法律未具名，且不在内地语料范围。
+- external-06:EXT-0063: 香港本地法律未具名，且不在内地语料范围。
+- external-06:EXT-0136: 澳门本地法律未具名，且不在内地语料范围。
+- external-06:EXT-0137: 行为时澳门法律未具名，且不在内地语料范围。
+- external-08:EXT-0064: 无待适用条文；候选按 application 处理不当。
+- external-10:EXT-0135: 立法依据已废止，需改为生态环境法典；候选按 application 处理不当。
+- external-01:EXT-0013: 未指明具体法律；与 EXT-0012 重复。
+- external-01:EXT-0014: 未指明具体法律。
+- external-01:EXT-0015: 未指明具体法律、行政法规。
+- external-01:EXT-0017: 未指明具体法律；与 EXT-0016 重复。
+- external-01:EXT-0018: 未指明具体法律。
+- external-01:EXT-0019: 未指明具体法律。
+- external-01:EXT-0020: 未指明具体法律。
+- external-01:EXT-0021: 未指明具体法律。
+- external-01:EXT-0023: 未指明具体送达条款。
