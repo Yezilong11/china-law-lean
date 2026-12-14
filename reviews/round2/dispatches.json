@@ -101,6 +101,30 @@
       "terminal": "term_3456f76a-1d01-467b-947b-3c484171bb21",
       "count": 100,
       "status": "running"
+    },
+    {
+      "slice": "norm-c005",
+      "terminal": "term_68e69382-a17f-4cc6-a80c-df667f891547",
+      "count": 100,
+      "status": "running"
+    },
+    {
+      "slice": "norm-c006",
+      "terminal": "term_c30fffef-33c2-4550-863a-d44fd3feaf79",
+      "count": 100,
+      "status": "running"
+    },
+    {
+      "slice": "norm-c007",
+      "terminal": "term_4178d838-5d7d-4bf5-86fa-4beb1c39d967",
+      "count": 100,
+      "status": "running"
+    },
+    {
+      "slice": "norm-c008",
+      "terminal": "term_fbe1fb3d-2e55-4d54-b78b-2814a81883bd",
+      "count": 100,
+      "status": "running"
     }
   ]
 }

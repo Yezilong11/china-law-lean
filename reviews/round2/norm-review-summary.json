@@ -1,0 +1,2778 @@
+{
+  "schema_version": 1,
+  "reviewed": 100,
+  "expected": 26878,
+  "missing": 26778,
+  "by_verdict": {
+    "corrected": 86,
+    "rejected": 9,
+    "confirmed_correct": 5
+  },
+  "by_confidence": {
+    "medium": 13,
+    "high": 87
+  },
+  "corrections": [
+    {
+      "norm_id": "administrative-compulsion-law-2011-a1-p0-root-1",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:purpose:全国人民代表大会常务委员会:general:::制定本法",
+        "modality": "purpose",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "制定本法",
+        "action_text": "为了规范行政强制的设定和实施，保障和监督行政机关依法履行职责，维护公共利益和社会秩序，保护公民、法人和其他组织的合法权益，根据宪法，制定本法",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "目的条款的立法主体是全国人大常委会，'保障和监督行政机关'中的行政机关是目的对象而非立法主体；action_key 混入条号与目的全文，stage 不应为 execution，立法目的亦不宜作为适用条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a2-p0-root-2",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:未标明:general:::行政强制包括行政强制措施和行政强制执行",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "行政强制包括行政强制措施和行政强制执行",
+        "action_text": "本法所称行政强制，包括行政强制措施和行政强制执行",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "定义条款 stage 应为 general；action_key 残留'第二条'条号；定义内容不是适用条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a2-p1-root-3",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:行政机关:general:::行政强制措施是指行政机关在行政管理过程中为制止违法行为、防止证据损毁、避免危害发生、控制危险扩大等情形依法对公民的人身自由实施暂时性限制或者对公民、法人或者其他组织的财物实施暂时性控制的行为",
+        "modality": "definition",
+        "actor_role": "行政机关",
+        "action_key": "行政强制措施是指行政机关在行政管理过程中为制止违法行为、防止证据损毁、避免危害发生、控制危险扩大等情形依法对公民的人身自由实施暂时性限制或者对公民、法人或者其他组织的财物实施暂时性控制的行为",
+        "action_text": "行政强制措施，是指行政机关在行政管理过程中，为制止违法行为、防止证据损毁、避免危害发生、控制危险扩大等情形，依法对公民的人身自由实施暂时性限制，或者对公民、法人或者其他组织的财物实施暂时性控制的行为",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "定义条款 stage 应为 general；整句定义文本被重复写入 conditions，定义本身不是适用条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a2-p2-root-4",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:行政机关或者人民法院:general:::行政强制执行是指行政机关或者行政机关申请人民法院对不履行行政决定的公民、法人或者其他组织依法强制履行义务的行为",
+        "modality": "definition",
+        "actor_role": "行政机关或者人民法院",
+        "action_key": "行政强制执行是指行政机关或者行政机关申请人民法院对不履行行政决定的公民、法人或者其他组织依法强制履行义务的行为",
+        "action_text": "行政强制执行，是指行政机关或者行政机关申请人民法院，对不履行行政决定的公民、法人或者其他组织，依法强制履行义务的行为",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关或者人民法院",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "定义主体为'行政机关或者行政机关申请人民法院'，actor_role 仅写行政机关不完整；stage 应为 general；整句定义被误作条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a3-p0-root-5",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:procedure:未标明:general:::适用本法",
+        "modality": "procedure",
+        "actor_role": "未标明",
+        "action_key": "适用本法",
+        "action_text": "行政强制的设定和实施，适用本法",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "'行政强制的设定和实施，适用本法'是法律适用范围条款，stage 应为 general；action_key 混入条号，应仅为'适用本法'。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a3-p1-root-6",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:procedure:行政机关:general:positive:administrative-compulsion-law-2011#3/p1/root:21-93:发生或者即将发生自然灾害、事故灾难、公共卫生事件或者社会安全事件等突发事件::采取应急措施或者临时措施依照有关法律、行政法规的规定执行",
+        "modality": "procedure",
+        "actor_role": "行政机关",
+        "action_key": "采取应急措施或者临时措施依照有关法律、行政法规的规定执行",
+        "action_text": "发生或者即将发生自然灾害、事故灾难、公共卫生事件或者社会安全事件等突发事件，行政机关采取应急措施或者临时措施，依照有关法律、行政法规的规定执行",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "发生或者即将发生自然灾害、事故灾难、公共卫生事件或者社会安全事件等突发事件",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#3/p1/root:21-93"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "该款是突发事件应急/临时措施适用其他法律的除外规则，stage 应为 general；conditions 重复整句，应仅保留突发事件这一触发条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a3-p2-root-7",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:procedure:行政机关:general:::采取金融业审慎监管措施、进出境货物强制性技术监控措施依照有关法律、行政法规的规定执行",
+        "modality": "procedure",
+        "actor_role": "行政机关",
+        "action_key": "采取金融业审慎监管措施、进出境货物强制性技术监控措施依照有关法律、行政法规的规定执行",
+        "action_text": "行政机关采取金融业审慎监管措施、进出境货物强制性技术监控措施，依照有关法律、行政法规的规定执行",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "该款是金融审慎监管与进出境技术监控措施适用其他法律的除外规则，stage 应为 general；conditions 重复整句，措施本身已写入 action_key。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a4-p0-root-8",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政强制的设定机关和实施机关:general:::依照法定的权限、范围、条件和程序设定和实施行政强制",
+        "modality": "duty",
+        "actor_role": "行政强制的设定机关和实施机关",
+        "action_key": "依照法定的权限、范围、条件和程序设定和实施行政强制",
+        "action_text": "行政强制的设定和实施，应当依照法定的权限、范围、条件和程序",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政强制的设定机关和实施机关",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "义务主体是行政强制的设定机关和实施机关，而非'未标明'；action_key 原仅为状语残片，缺'设定和实施行政强制'；本条兼指设定与实施，stage 应为 general。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a5-p0-root-9",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政强制的设定机关和实施机关:general:::适当设定和实施行政强制",
+        "modality": "duty",
+        "actor_role": "行政强制的设定机关和实施机关",
+        "action_key": "适当设定和实施行政强制",
+        "action_text": "行政强制的设定和实施，应当适当",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政强制的设定机关和实施机关",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "'适当'是形容词残片，缺设定和实施对象；主体应为设定机关和实施机关；stage 应为 general。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a5-p0-root-11",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:行政强制的设定机关和实施机关:general:positive:administrative-compulsion-law-2011#5/p0/root:20-51:采用非强制手段可以达到行政管理目的::设定和实施行政强制",
+        "modality": "prohibition",
+        "actor_role": "行政强制的设定机关和实施机关",
+        "action_key": "设定和实施行政强制",
+        "action_text": "采用非强制手段可以达到行政管理目的的，不得设定和实施行政强制",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政强制的设定机关和实施机关",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "采用非强制手段可以达到行政管理目的",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#5/p0/root:20-51"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "'不得'是禁止而非许可；条件应为'采用非强制手段可以达到行政管理目的'，现误用前半句'行政强制的设定和实施'；inherited_from 自引用错误。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a6-p0-root-12",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:::坚持教育与强制相结合",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "坚持教育与强制相结合",
+        "action_text": "实施行政强制，应当坚持教育与强制相结合",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "主体应为实施行政强制的行政机关；'实施行政强制'是适用范围，不宜作条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a8-p0-root-14",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:right:公民、法人或者其他组织:pre_decision:::对行政机关实施行政强制享有陈述权、申辩权",
+        "modality": "right",
+        "actor_role": "公民、法人或者其他组织",
+        "action_key": "对行政机关实施行政强制享有陈述权、申辩权",
+        "action_text": "公民、法人或者其他组织对行政机关实施行政强制，享有陈述权、申辩权",
+        "consequence": "",
+        "stage": "pre_decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "公民、法人或者其他组织",
+        "stage": "pre_decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "'享有陈述权、申辩权'是权利而非 other；权利主体是公民、法人或者其他组织，不是仅公民；action_key 残留'第八条'条号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a8-p0-root-15",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:right:公民、法人或者其他组织:review:positive:administrative-compulsion-law-2011#8/p0/root:37-56:对行政机关实施行政强制::依法申请行政复议或者提起行政诉讼",
+        "modality": "right",
+        "actor_role": "公民、法人或者其他组织",
+        "action_key": "依法申请行政复议或者提起行政诉讼",
+        "action_text": "有权依法申请行政复议或者提起行政诉讼",
+        "consequence": "",
+        "stage": "review",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "公民、法人或者其他组织",
+        "stage": "review",
+        "conditions": [
+          {
+            "text": "对行政机关实施行政强制",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#8/p0/root:37-56"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "复议诉讼权主体不完整；该权利以'对行政机关实施行政强制'为前提，分号切分后应补该前提条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a8-p0-root-16",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:right:公民、法人或者其他组织:execution:positive:administrative-compulsion-law-2011#8/p0/root:56-84:因行政机关违法实施行政强制受到损害::依法要求赔偿",
+        "modality": "right",
+        "actor_role": "公民、法人或者其他组织",
+        "action_key": "依法要求赔偿",
+        "action_text": "因行政机关违法实施行政强制受到损害的，有权依法要求赔偿",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "公民、法人或者其他组织",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "因行政机关违法实施行政强制受到损害",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#8/p0/root:56-84"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "赔偿权利主体是受害的公民、法人或者其他组织，不是行政机关；其余字段与原文一致。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a8-p1-root-17",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:right:公民、法人或者其他组织:execution:positive:administrative-compulsion-law-2011#8/p1/root:85-137:因人民法院在强制执行中有违法行为或者扩大强制执行范围受到损害::依法要求赔偿",
+        "modality": "right",
+        "actor_role": "公民、法人或者其他组织",
+        "action_key": "依法要求赔偿",
+        "action_text": "公民、法人或者其他组织因人民法院在强制执行中有违法行为或者扩大强制执行范围受到损害的，有权依法要求赔偿",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "公民、法人或者其他组织",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "因人民法院在强制执行中有违法行为或者扩大强制执行范围受到损害",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#8/p1/root:85-137"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "权利主体遗漏'其他组织'；赔偿权主体应为受害的公民、法人或者其他组织，人民法院是侵权主体。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a9-p1-一-19",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:未标明:general:::限制公民人身自由",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "限制公民人身自由",
+        "action_text": "限制公民人身自由",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "分项是行政强制措施的法定种类，宜为 definition，actor=未标明，stage=general；action_key 残留序号'一'。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a9-p2-二-20",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:未标明:general:::查封场所、设施或者财物",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "查封场所、设施或者财物",
+        "action_text": "查封场所、设施或者财物",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "分项是法定种类，宜为 definition；actor 不应是'公民'；错误继承第（一）项条件，应删除；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a9-p3-三-21",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:未标明:general:::扣押财物",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "扣押财物",
+        "action_text": "扣押财物",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "分项是法定种类，宜为 definition；actor 不应是'公民'；错误继承第（一）项条件，应删除；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a9-p4-四-22",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:未标明:general:::冻结存款、汇款",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "冻结存款、汇款",
+        "action_text": "冻结存款、汇款",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "分项是法定种类，宜为 definition；actor 不应是'公民'；错误继承第（一）项条件，应删除；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a9-p5-五-23",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:未标明:general:::其他行政强制措施",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "其他行政强制措施",
+        "action_text": "其他行政强制措施",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "兜底分项是法定种类，宜为 definition；actor 不应是'公民'；错误继承第（一）项条件，应删除；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a10-p0-root-24",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:power:全国人民代表大会及其常务委员会:general:::设定行政强制措施",
+        "modality": "power",
+        "actor_role": "全国人民代表大会及其常务委员会",
+        "action_key": "设定行政强制措施",
+        "action_text": "行政强制措施由法律设定",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会及其常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "'行政强制措施由法律设定'是立法权限配置，设定主体为全国人大及其常委会，不是'法律'文本；宜为 power；action_key 残留条号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a10-p1-root-25",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:permission:国务院:general:positive:administrative-compulsion-law-2011#10/p1/root:17-88:尚未制定法律|positive:administrative-compulsion-law-2011#10/p1/root:17-88:属于国务院行政管理职权事项::设定除本法第九条第一项、第四项和应当由法律规定的行政强制措施以外的其他行政强制措施",
+        "modality": "permission",
+        "actor_role": "国务院",
+        "action_key": "设定除本法第九条第一项、第四项和应当由法律规定的行政强制措施以外的其他行政强制措施",
+        "action_text": "尚未制定法律，且属于国务院行政管理职权事项的，行政法规可以设定除本法第九条第一项、第四项和应当由法律规定的行政强制措施以外的其他行政强制措施",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国务院",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "尚未制定法律",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#10/p1/root:17-88"
+          },
+          {
+            "text": "属于国务院行政管理职权事项",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#10/p1/root:17-88"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "行政法规的制定主体是国务院；action_key 因'应当'被截断为'设定除本法第九条第一项、第四项和'，应补全除外范围。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a10-p2-root-27",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:permission:地方人民代表大会及其常务委员会:general:positive:administrative-compulsion-law-2011#10/p2/root:89-140:尚未制定法律、行政法规|positive:administrative-compulsion-law-2011#10/p2/root:89-140:属于地方性事务::设定本法第九条第二项、第三项的行政强制措施",
+        "modality": "permission",
+        "actor_role": "地方人民代表大会及其常务委员会",
+        "action_key": "设定本法第九条第二项、第三项的行政强制措施",
+        "action_text": "尚未制定法律、行政法规，且属于地方性事务的，地方性法规可以设定本法第九条第二项、第三项的行政强制措施",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "地方人民代表大会及其常务委员会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "尚未制定法律、行政法规",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#10/p2/root:89-140"
+          },
+          {
+            "text": "属于地方性事务",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#10/p2/root:89-140"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "地方性法规的制定主体是地方人大及其常委会，actor 不应是法规文本；action_key 与条件正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a10-p3-root-28",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:法律、法规以外的其他规范性文件:general:::设定行政强制措施",
+        "modality": "prohibition",
+        "actor_role": "法律、法规以外的其他规范性文件",
+        "action_key": "设定行政强制措施",
+        "action_text": "法律、法规以外的其他规范性文件不得设定行政强制措施",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "法律、法规以外的其他规范性文件",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "禁止对象是'法律、法规以外的其他规范性文件'，不是'法律'；conditions 与主体重复，应删除。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a11-p0-root-29",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:行政法规、地方性法规的制定机关:general:positive:administrative-compulsion-law-2011#11/p0/root:0-48:法律对行政强制措施的对象、条件、种类作了规定::作出扩大规定",
+        "modality": "prohibition",
+        "actor_role": "行政法规、地方性法规的制定机关",
+        "action_key": "作出扩大规定",
+        "action_text": "法律对行政强制措施的对象、条件、种类作了规定的，行政法规、地方性法规不得作出扩大规定",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政法规、地方性法规的制定机关",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "法律对行政强制措施的对象、条件、种类作了规定",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#11/p0/root:0-48"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "义务主体应为行政法规、地方性法规的制定机关，法规文本本身不是行为主体；其余正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a11-p1-root-30",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:行政法规、地方性法规的制定机关:general:positive:administrative-compulsion-law-2011#11/p1/root:49-84:法律中未设定行政强制措施:exception:administrative-compulsion-law-2011#11/p1/root:49-84:法律规定特定事项由行政法规规定具体管理措施:设定行政强制措施",
+        "modality": "prohibition",
+        "actor_role": "行政法规、地方性法规的制定机关",
+        "action_key": "设定行政强制措施",
+        "action_text": "法律中未设定行政强制措施的，行政法规、地方性法规不得设定行政强制措施",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "行政法规、地方性法规的制定机关",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "法律中未设定行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#11/p1/root:49-84"
+          }
+        ],
+        "exceptions": [
+          {
+            "text": "法律规定特定事项由行政法规规定具体管理措施",
+            "polarity": "exception",
+            "scope": "administrative-compulsion-law-2011#11/p1/root:49-84"
+          }
+        ],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "主体应为制定机关；本句但书是禁止的例外，应补入 exceptions 并标 priority=exception。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a11-p1-root-31",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:permission:国务院:general:positive:administrative-compulsion-law-2011#11/p1/root:84-158:法律规定特定事项由行政法规规定具体管理措施::设定除本法第九条第一项、第四项和应当由法律规定的行政强制措施以外的其他行政强制措施",
+        "modality": "permission",
+        "actor_role": "国务院",
+        "action_key": "设定除本法第九条第一项、第四项和应当由法律规定的行政强制措施以外的其他行政强制措施",
+        "action_text": "但是，法律规定特定事项由行政法规规定具体管理措施的，行政法规可以设定除本法第九条第一项、第四项和应当由法律规定的行政强制措施以外的其他行政强制措施",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "国务院",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "法律规定特定事项由行政法规规定具体管理措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#11/p1/root:84-158"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "行政法规制定主体是国务院；action_key 被'应当'截断；但书是本许可的适用条件，不应把整句重复为 exceptions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a12-p1-一-34",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:未标明:general:::加处罚款或者滞纳金",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "加处罚款或者滞纳金",
+        "action_text": "加处罚款或者滞纳金",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "分项是行政强制执行的法定方式，宜为 definition 而非 penalty；action_key 残留序号'一'。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a12-p2-二-35",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:未标明:general:::划拨存款、汇款",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "划拨存款、汇款",
+        "action_text": "划拨存款、汇款",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "分项是法定执行方式，宜为 definition；错误继承前一条件，应删除；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a12-p3-三-36",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:未标明:general:::拍卖或者依法处理查封、扣押的场所、设施或者财物",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "拍卖或者依法处理查封、扣押的场所、设施或者财物",
+        "action_text": "拍卖或者依法处理查封、扣押的场所、设施或者财物",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "分项是法定执行方式，宜为 definition；条件误用分项自身，应删除；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a12-p4-四-37",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:未标明:general:::排除妨碍、恢复原状",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "排除妨碍、恢复原状",
+        "action_text": "排除妨碍、恢复原状",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "分项是法定执行方式，宜为 definition；错误继承第（三）项条件，应删除；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a12-p5-五-38",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:未标明:general:::代履行",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "代履行",
+        "action_text": "代履行",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "分项是法定执行方式，宜为 definition；错误继承第（三）项条件，应删除；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a12-p6-六-39",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:definition:未标明:general:::其他强制执行方式",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "其他强制执行方式",
+        "action_text": "其他强制执行方式",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "兜底分项是法定执行方式，宜为 definition；错误继承第（三）项条件，应删除；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a13-p0-root-40",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:power:全国人民代表大会及其常务委员会:general:::设定行政强制执行",
+        "modality": "power",
+        "actor_role": "全国人民代表大会及其常务委员会",
+        "action_key": "设定行政强制执行",
+        "action_text": "行政强制执行由法律设定",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会及其常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "'行政强制执行由法律设定'是立法权限配置，主体为全国人大及其常委会，不是'法律'文本；宜为 power；action_key 残留条号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a13-p1-root-41",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:作出行政决定的行政机关:execution:positive:administrative-compulsion-law-2011#13/p1/root:18-58:法律没有规定行政机关强制执行::申请人民法院强制执行",
+        "modality": "duty",
+        "actor_role": "作出行政决定的行政机关",
+        "action_key": "申请人民法院强制执行",
+        "action_text": "法律没有规定行政机关强制执行的，作出行政决定的行政机关应当申请人民法院强制执行",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "作出行政决定的行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "法律没有规定行政机关强制执行",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#13/p1/root:18-58"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "义务主体是作出行政决定的行政机关，不是'法律'；行政决定已作出，向法院申请执行属执行阶段，stage 应为 execution。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a14-p0-root-42",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:起草单位:general:positive:administrative-compulsion-law-2011#14/p0/root:0-89:起草法律草案、法规草案，拟设定行政强制::采取听证会、论证会等形式听取意见并向制定机关说明设定该行政强制的必要性、可能产生的影响以及听取和采纳意见的情况",
+        "modality": "duty",
+        "actor_role": "起草单位",
+        "action_key": "采取听证会、论证会等形式听取意见并向制定机关说明设定该行政强制的必要性、可能产生的影响以及听取和采纳意见的情况",
+        "action_text": "起草法律草案、法规草案，拟设定行政强制的，起草单位应当采取听证会、论证会等形式听取意见，并向制定机关说明设定该行政强制的必要性、可能产生的影响以及听取和采纳意见的情况",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "起草单位",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "起草法律草案、法规草案，拟设定行政强制",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#14/p0/root:0-89"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "起草主体是起草单位，不是'法律'；本条是立法起草阶段，无对应枚举，stage 应为 general。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a15-p0-root-43",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政强制的设定机关:general:::定期对其设定的行政强制进行评价并对不适当的行政强制及时予以修改或者废止",
+        "modality": "duty",
+        "actor_role": "行政强制的设定机关",
+        "action_key": "定期对其设定的行政强制进行评价并对不适当的行政强制及时予以修改或者废止",
+        "action_text": "行政强制的设定机关应当定期对其设定的行政强制进行评价，并对不适当的行政强制及时予以修改或者废止",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政强制的设定机关",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "主体是行政强制的设定机关；原条件重复主体，应删除；设定后评价属一般监督，stage 应为 general。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a15-p1-root-44",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:permission:行政强制的实施机关:general:::对已设定的行政强制的实施情况及存在的必要性适时进行评价并将意见报告该行政强制的设定机关",
+        "modality": "permission",
+        "actor_role": "行政强制的实施机关",
+        "action_key": "对已设定的行政强制的实施情况及存在的必要性适时进行评价并将意见报告该行政强制的设定机关",
+        "action_text": "行政强制的实施机关可以对已设定的行政强制的实施情况及存在的必要性适时进行评价，并将意见报告该行政强制的设定机关",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政强制的实施机关",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "主体应为行政强制的实施机关；原条件重复主体，应删除；评价属一般监督，stage 应为 general。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a15-p2-root-45",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:permission:公民、法人或者其他组织:general:::向行政强制的设定机关和实施机关就行政强制的设定和实施提出意见和建议",
+        "modality": "permission",
+        "actor_role": "公民、法人或者其他组织",
+        "action_key": "向行政强制的设定机关和实施机关就行政强制的设定和实施提出意见和建议",
+        "action_text": "公民、法人或者其他组织可以向行政强制的设定机关和实施机关就行政强制的设定和实施提出意见和建议",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "公民、法人或者其他组织",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "主体遗漏'其他组织'；原条件误留实施机关，应删除；stage 应为 general。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a15-p2-root-46",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:有关机关:general:positive:administrative-compulsion-law-2011#15/p2/root:158-182:公民、法人或者其他组织提出意见和建议::认真研究论证并以适当方式予以反馈",
+        "modality": "duty",
+        "actor_role": "有关机关",
+        "action_key": "认真研究论证并以适当方式予以反馈",
+        "action_text": "有关机关应当认真研究论证，并以适当方式予以反馈",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "有关机关",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "公民、法人或者其他组织提出意见和建议",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#15/p2/root:158-182"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "条件应是公民、法人或者其他组织提出意见和建议；stage 应为 general。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a16-p0-root-47",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:power:行政机关:execution:positive:administrative-compulsion-law-2011#16/p0/root:0-38:履行行政管理职责::依照法律、法规的规定实施行政强制措施",
+        "modality": "power",
+        "actor_role": "行政机关",
+        "action_key": "依照法律、法规的规定实施行政强制措施",
+        "action_text": "行政机关履行行政管理职责，依照法律、法规的规定，实施行政强制措施",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "履行行政管理职责",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#16/p0/root:0-38"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "本条是行政机关履职时的实施权限，宜为 power；action_key 保留'依照法律、法规的规定'；'履行行政管理职责'为条件；stage=execution。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a17-p0-root-49",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:power:法律、法规规定的行政机关:execution:::在法定职权范围内实施行政强制措施",
+        "modality": "power",
+        "actor_role": "法律、法规规定的行政机关",
+        "action_key": "在法定职权范围内实施行政强制措施",
+        "action_text": "行政强制措施由法律、法规规定的行政机关在法定职权范围内实施",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "法律、法规规定的行政机关",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "实施主体是法律、法规规定的行政机关，不是'法律'；宜为 power；action_key 残留条号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a17-p0-root-50",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:行政机关:execution:::委托行政强制措施权",
+        "modality": "prohibition",
+        "actor_role": "行政机关",
+        "action_key": "委托行政强制措施权",
+        "action_text": "行政强制措施权不得委托",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "禁止主体是行政机关，不是'法律'；action_key '委托'是残片，应补'行政强制措施权'；条件误继承前句，应删除。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a17-p2-root-52",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:::由具备资格的行政执法人员实施行政强制措施",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "由具备资格的行政执法人员实施行政强制措施",
+        "action_text": "行政强制措施应当由行政机关具备资格的行政执法人员实施，其他人员不得实施",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "义务主体是行政机关；action_key 把'其他人员'拼入，应删除；条件误继承前句，应删除。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a17-p2-root-53",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:其他人员:execution:::实施行政强制措施",
+        "modality": "prohibition",
+        "actor_role": "其他人员",
+        "action_key": "实施行政强制措施",
+        "action_text": "行政强制措施应当由行政机关具备资格的行政执法人员实施，其他人员不得实施",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "其他人员",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "禁止主体是'其他人员'，action_key '实施'是残片，应补'行政强制措施'；条件误继承前句，应删除。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a18-p0-root-54",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:positive:administrative-compulsion-law-2011#18/p0/root:0-26:实施行政强制措施::遵守本法第十八条规定的程序",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "遵守本法第十八条规定的程序",
+        "action_text": "行政机关实施行政强制措施应当遵守下列规定",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "实施行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#18/p0/root:0-26"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "本条是程序总则，conditions '下列'为占位残片，应改为'实施行政强制措施'；action_key 应明确遵守第十八条程序。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a18-p1-一-55",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:pre_decision:positive:administrative-compulsion-law-2011#18/p1/一:27-49:实施行政强制措施前::实施前向行政机关负责人报告并经批准",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "实施前向行政机关负责人报告并经批准",
+        "action_text": "实施前须向行政机关负责人报告并经批准",
+        "consequence": "",
+        "stage": "pre_decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "pre_decision",
+        "conditions": [
+          {
+            "text": "实施行政强制措施前",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#18/p1/一:27-49"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "主体应为行政机关；'实施前'是时间条件而非行为；获批前属决定前程序，stage=pre_decision。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a18-p2-二-56",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:positive:administrative-compulsion-law-2011#18/p2/二:50-67:实施行政强制措施::由两名以上行政执法人员实施",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "由两名以上行政执法人员实施",
+        "action_text": "由两名以上行政执法人员实施",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "实施行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#18/p2/二:50-67"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "这是对行政机关实施人员的配置要求，宜为 duty、actor=行政机关；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a18-p3-三-57",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政执法人员:execution:positive:administrative-compulsion-law-2011#18/p3/三:68-80:实施行政强制措施::出示执法身份证件",
+        "modality": "duty",
+        "actor_role": "行政执法人员",
+        "action_key": "出示执法身份证件",
+        "action_text": "出示执法身份证件",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政执法人员",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "实施行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#18/p3/三:68-80"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "出示证件是行政执法人员的义务，宜为 duty；条件应为实施行政强制措施；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a18-p4-四-58",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:pre_decision:positive:administrative-compulsion-law-2011#18/p4/四:81-92:实施行政强制措施::通知当事人到场",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "通知当事人到场",
+        "action_text": "通知当事人到场",
+        "consequence": "",
+        "stage": "pre_decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "pre_decision",
+        "conditions": [
+          {
+            "text": "实施行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#18/p4/四:81-92"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "通知到场是行政机关义务；actor 不应是'当事人'；属决定前程序，stage=pre_decision。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a18-p5-五-59",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:pre_decision:positive:administrative-compulsion-law-2011#18/p5/五:93-135:实施行政强制措施::当场告知当事人采取行政强制措施的理由、依据以及当事人依法享有的权利、救济途径",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "当场告知当事人采取行政强制措施的理由、依据以及当事人依法享有的权利、救济途径",
+        "action_text": "当场告知当事人采取行政强制措施的理由、依据以及当事人依法享有的权利、救济途径",
+        "consequence": "",
+        "stage": "pre_decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "pre_decision",
+        "conditions": [
+          {
+            "text": "实施行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#18/p5/五:93-135"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "告知是行政机关义务；actor 不应是'当事人'；属决定前程序，stage=pre_decision。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a18-p6-六-60",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:pre_decision:positive:administrative-compulsion-law-2011#18/p6/六:136-151:实施行政强制措施::听取当事人的陈述和申辩",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "听取当事人的陈述和申辩",
+        "action_text": "听取当事人的陈述和申辩",
+        "consequence": "",
+        "stage": "pre_decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "pre_decision",
+        "conditions": [
+          {
+            "text": "实施行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#18/p6/六:136-151"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "听取陈述申辩是行政机关义务；actor 不应是'当事人'；stage=pre_decision。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a18-p7-七-61",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:positive:administrative-compulsion-law-2011#18/p7/七:152-162:实施行政强制措施::制作现场笔录",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "制作现场笔录",
+        "action_text": "制作现场笔录",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "实施行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#18/p7/七:152-162"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "制作笔录是行政机关实施中的义务，宜为 duty；actor 不应是'当事人'；stage=execution。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a18-p8-八-62",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:当事人和行政执法人员:execution:positive:administrative-compulsion-law-2011#18/p8/八:163-204:实施行政强制措施::现场笔录由当事人和行政执法人员签名或者盖章，当事人拒绝的在笔录中予以注明",
+        "modality": "duty",
+        "actor_role": "当事人和行政执法人员",
+        "action_key": "现场笔录由当事人和行政执法人员签名或者盖章，当事人拒绝的在笔录中予以注明",
+        "action_text": "现场笔录由当事人和行政执法人员签名或者盖章，当事人拒绝的，在笔录中予以注明",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "当事人和行政执法人员",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "实施行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#18/p8/八:163-204"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "签名盖章义务主体为当事人和执法人员；'当事人拒绝时注明'的义务宜拆分给执法人员，当前合并处理；actor 不应仅为当事人。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a18-p9-九-63",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:positive:administrative-compulsion-law-2011#18/p9/九:205-248:实施行政强制措施|positive:administrative-compulsion-law-2011#18/p9/九:205-248:当事人不到场::当事人不到场的，邀请见证人到场，由见证人和行政执法人员在现场笔录上签名或者盖章",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "当事人不到场的，邀请见证人到场，由见证人和行政执法人员在现场笔录上签名或者盖章",
+        "action_text": "当事人不到场的，邀请见证人到场，由见证人和行政执法人员在现场笔录上签名或者盖章",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "实施行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#18/p9/九:205-248"
+          },
+          {
+            "text": "当事人不到场",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#18/p9/九:205-248"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "邀请见证人是行政机关义务；条件应含'当事人不到场'；actor 不应仅为当事人；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a18-p10-十-64",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:positive:administrative-compulsion-law-2011#18/p10/十:249-265:实施行政强制措施::遵守法律、法规规定的其他程序",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "遵守法律、法规规定的其他程序",
+        "action_text": "法律、法规规定的其他程序",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "实施行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#18/p10/十:249-265"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "这是兜底程序义务，宜为 duty；条件应为实施行政强制措施，而非分项文本；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a19-p0-root-67",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:positive:administrative-compulsion-law-2011#19/p0/root:58-87:行政机关负责人认为不应当采取行政强制措施::立即解除行政强制措施",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "立即解除行政强制措施",
+        "action_text": "行政机关负责人认为不应当采取行政强制措施的，应当立即解除",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "行政机关负责人认为不应当采取行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#19/p0/root:58-87"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "条件应是负责人认为不应当采取；action 应为立即解除行政强制措施；原条件误继承第一款，action 原仅为条件残片。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a20-p0-root-68",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:positive:administrative-compulsion-law-2011#20/p0/root:0-57:依照法律规定实施限制公民人身自由的行政强制措施::履行本法第十八条规定的程序并遵守下列规定",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "履行本法第十八条规定的程序并遵守下列规定",
+        "action_text": "依照法律规定实施限制公民人身自由的行政强制措施，除应当履行本法第十八条规定的程序外，还应当遵守下列规定",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "依照法律规定实施限制公民人身自由的行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#20/p0/root:0-57"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "主体是行政机关，不是公民；action_key 截断为'...外还'；conditions '下列'是占位；应补第十八条程序与下列规定。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a20-p1-一-70",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:positive:administrative-compulsion-law-2011#20/p1/一:58-105:实施限制公民人身自由的行政强制措施::当场告知或者实施行政强制措施后立即通知当事人家属实施行政强制措施的行政机关、地点和期限",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "当场告知或者实施行政强制措施后立即通知当事人家属实施行政强制措施的行政机关、地点和期限",
+        "action_text": "当场告知或者实施行政强制措施后立即通知当事人家属实施行政强制措施的行政机关、地点和期限",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "实施限制公民人身自由的行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#20/p1/一:58-105"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "告知/通知义务主体是行政机关，不是当事人；条件是实施限制人身自由措施；该义务发生在实施时或实施后，stage=execution。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a20-p2-二-71",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政执法人员:execution:positive:administrative-compulsion-law-2011#20/p2/二:106-156:紧急情况下当场实施行政强制措施::在紧急情况下当场实施行政强制措施的，在返回行政机关后，立即向行政机关负责人报告并补办批准手续",
+        "modality": "duty",
+        "actor_role": "行政执法人员",
+        "action_key": "在紧急情况下当场实施行政强制措施的，在返回行政机关后，立即向行政机关负责人报告并补办批准手续",
+        "action_text": "在紧急情况下当场实施行政强制措施的，在返回行政机关后，立即向行政机关负责人报告并补办批准手续",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政执法人员",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "紧急情况下当场实施行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#20/p2/二:106-156"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "报告补批义务主体是行政执法人员，不是行政机关；条件与 action 基本正确；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a20-p3-三-72",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:positive:administrative-compulsion-law-2011#20/p3/三:157-170:实施限制公民人身自由的行政强制措施::遵守法律规定的其他程序",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "遵守法律规定的其他程序",
+        "action_text": "法律规定的其他程序",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "实施限制公民人身自由的行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#20/p3/三:157-170"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "兜底程序义务，宜为 duty；条件应为实施限制人身自由措施；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a20-p4-root-73",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:行政机关:execution:positive:administrative-compulsion-law-2011#20/p4/root:171-195:实施限制人身自由的行政强制措施::超过法定期限实施限制人身自由的行政强制措施",
+        "modality": "prohibition",
+        "actor_role": "行政机关",
+        "action_key": "超过法定期限实施限制人身自由的行政强制措施",
+        "action_text": "实施限制人身自由的行政强制措施不得超过法定期限",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "实施限制人身自由的行政强制措施",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#20/p4/root:171-195"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "禁止主体是行政机关，不是'法律'；action 应含'实施限制人身自由的行政强制措施'，原'超过法定期限'单独不成行为。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a20-p4-root-74",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:positive:administrative-compulsion-law-2011#20/p4/root:195-226:实施行政强制措施的目的已经达到或者条件已经消失::立即解除行政强制措施",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "立即解除行政强制措施",
+        "action_text": "实施行政强制措施的目的已经达到或者条件已经消失，应当立即解除",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "实施行政强制措施的目的已经达到或者条件已经消失",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#20/p4/root:195-226"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "解除主体是行政机关，不是'法律'；action 应含解除对象'行政强制措施'；条件正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a21-p0-root-76",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:pre_decision:positive:administrative-compulsion-law-2011#21/p0/root:0-56:违法行为涉嫌犯罪应当移送司法机关::将查封、扣押、冻结的财物一并移送并书面告知当事人",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "将查封、扣押、冻结的财物一并移送并书面告知当事人",
+        "action_text": "违法行为涉嫌犯罪应当移送司法机关的，行政机关应当将查封、扣押、冻结的财物一并移送，并书面告知当事人",
+        "consequence": "",
+        "stage": "pre_decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "pre_decision",
+        "conditions": [
+          {
+            "text": "违法行为涉嫌犯罪应当移送司法机关",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#21/p0/root:0-56"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "义务主体应为行政机关；条件应含'应当移送司法机关'；移送发生在行政处理过程中，stage=pre_decision 可保留。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a22-p0-root-77",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:法律、法规规定的行政机关:execution:::实施查封、扣押",
+        "modality": "duty",
+        "actor_role": "法律、法规规定的行政机关",
+        "action_key": "实施查封、扣押",
+        "action_text": "查封、扣押应当由法律、法规规定的行政机关实施，其他任何行政机关或者组织不得实施",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "法律、法规规定的行政机关",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "义务主体是法律、法规规定的行政机关；action_key 拼入'其他任何行政机关或者组织'，应改为实施查封、扣押。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a22-p0-root-78",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:其他任何行政机关或者组织:execution:::实施查封、扣押",
+        "modality": "prohibition",
+        "actor_role": "其他任何行政机关或者组织",
+        "action_key": "实施查封、扣押",
+        "action_text": "查封、扣押应当由法律、法规规定的行政机关实施，其他任何行政机关或者组织不得实施",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "其他任何行政机关或者组织",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "禁止主体是'其他任何行政机关或者组织'，不是仅'组织'；action '实施'是残片，应补查封、扣押。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a23-p0-root-79",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:行政机关:execution:::超出涉案范围查封、扣押场所、设施或者财物",
+        "modality": "prohibition",
+        "actor_role": "行政机关",
+        "action_key": "超出涉案范围查封、扣押场所、设施或者财物",
+        "action_text": "查封、扣押限于涉案的场所、设施或者财物，不得查封、扣押与违法行为无关的场所、设施或者财物",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "原 action 仅覆盖后半句，前半句'限于涉案范围'未体现；应概括为'超出涉案范围查封、扣押'；条件'查封、扣押限于涉案...'与行为同义反复，应删除；主体应为行政机关。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a23-p0-root-80",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:行政机关:execution:::查封、扣押公民个人及其所扶养家属的生活必需品",
+        "modality": "prohibition",
+        "actor_role": "行政机关",
+        "action_key": "查封、扣押公民个人及其所扶养家属的生活必需品",
+        "action_text": "不得查封、扣押公民个人及其所扶养家属的生活必需品",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "主体应为行政机关；条件错误继承前句'查封、扣押限于涉案...'，应删除。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a23-p1-root-81",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:行政机关:execution:positive:administrative-compulsion-law-2011#23/p1/root:77-111:当事人的场所、设施或者财物已被其他国家机关依法查封::重复查封",
+        "modality": "prohibition",
+        "actor_role": "行政机关",
+        "action_key": "重复查封",
+        "action_text": "当事人的场所、设施或者财物已被其他国家机关依法查封的，不得重复查封",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "当事人的场所、设施或者财物已被其他国家机关依法查封",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#23/p1/root:77-111"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "禁止主体是行政机关，不是当事人；'重复查封'是禁止行为；条件正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a24-p1-root-83",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:decision:positive:administrative-compulsion-law-2011#24/p1/root:57-74:决定实施查封、扣押::在查封、扣押决定书中载明法定事项",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "在查封、扣押决定书中载明法定事项",
+        "action_text": "查封、扣押决定书应当载明下列事项",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "决定实施查封、扣押",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#24/p1/root:57-74"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "conditions '下列'是占位残片；应改为'决定实施查封、扣押'；action_key 应明确载明法定事项。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a24-p2-一-84",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:decision:positive:administrative-compulsion-law-2011#24/p2/一:75-92:决定实施查封、扣押::在查封、扣押决定书中载明当事人的姓名或者名称、地址",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "在查封、扣押决定书中载明当事人的姓名或者名称、地址",
+        "action_text": "当事人的姓名或者名称、地址",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "决定实施查封、扣押",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#24/p2/一:75-92"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "法定记载事项从属于'应当载明'，宜各自成 duty；actor 应为行政机关而非当事人；stage=decision。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a24-p3-二-85",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:decision:positive:administrative-compulsion-law-2011#24/p3/二:93-111:决定实施查封、扣押::在查封、扣押决定书中载明查封、扣押的理由、依据和期限",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "在查封、扣押决定书中载明查封、扣押的理由、依据和期限",
+        "action_text": "查封、扣押的理由、依据和期限",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "决定实施查封、扣押",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#24/p3/二:93-111"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "法定记载事项，宜为 duty；actor 应为行政机关；stage=decision；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a24-p4-三-86",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:decision:positive:administrative-compulsion-law-2011#24/p4/三:112-137:决定实施查封、扣押::在查封、扣押决定书中载明查封、扣押场所、设施或者财物的名称、数量等",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "在查封、扣押决定书中载明查封、扣押场所、设施或者财物的名称、数量等",
+        "action_text": "查封、扣押场所、设施或者财物的名称、数量等",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "决定实施查封、扣押",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#24/p4/三:112-137"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "法定记载事项，宜为 duty；actor 应为行政机关；stage=decision；action_key 残留序号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a24-p5-四-87",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:decision:positive:administrative-compulsion-law-2011#24/p5/四:138-162:决定实施查封、扣押::在查封、扣押决定书中载明申请行政复议或者提起行政诉讼的途径和期限",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "在查封、扣押决定书中载明申请行政复议或者提起行政诉讼的途径和期限",
+        "action_text": "申请行政复议或者提起行政诉讼的途径和期限",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "决定实施查封、扣押",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#24/p5/四:138-162"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "法定记载事项，宜为 duty；这不是独立的复议诉讼权利规范，stage 不应为 review；actor 应为行政机关。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a24-p6-五-88",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:decision:positive:administrative-compulsion-law-2011#24/p6/五:163-180:决定实施查封、扣押::在查封、扣押决定书中载明行政机关的名称、印章和日期",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "在查封、扣押决定书中载明行政机关的名称、印章和日期",
+        "action_text": "行政机关的名称、印章和日期",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "决定实施查封、扣押",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#24/p6/五:163-180"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "法定记载事项，宜为 duty；actor 应为行政机关；stage=decision。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a24-p7-root-89",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:当事人和行政机关:decision:::分别保存查封、扣押清单一式二份",
+        "modality": "duty",
+        "actor_role": "当事人和行政机关",
+        "action_key": "分别保存查封、扣押清单一式二份",
+        "action_text": "查封、扣押清单一式二份，由当事人和行政机关分别保存",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "当事人和行政机关",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "清单一式二份由当事人和行政机关分别保存，宜为 duty；主体不完整；条件误继承第（五）项，应删除；stage=decision。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a25-p0-root-90",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:行政机关:execution::exception:administrative-compulsion-law-2011#25/p0/root:0-22:法律、行政法规另有规定:查封、扣押超过三十日",
+        "modality": "prohibition",
+        "actor_role": "行政机关",
+        "action_key": "查封、扣押超过三十日",
+        "action_text": "查封、扣押的期限不得超过三十日",
+        "consequence": "",
+        "stage": "execution",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [
+          {
+            "text": "法律、行政法规另有规定",
+            "polarity": "exception",
+            "scope": "administrative-compulsion-law-2011#25/p0/root:0-22"
+          }
+        ],
+        "time_scope": "三十日",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "主体应为行政机关；'期限'不是条件；本条但书'法律、行政法规另有规定的除外'是同段例外，应并入 exceptions；stage=execution。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a25-p0-root-91",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:permission:行政机关:execution:positive:administrative-compulsion-law-2011#25/p0/root:22-58:情况复杂|positive:administrative-compulsion-law-2011#25/p0/root:22-58:经行政机关负责人批准:exception:administrative-compulsion-law-2011#25/p0/root:22-58:法律、行政法规另有规定:延长查封、扣押期限",
+        "modality": "permission",
+        "actor_role": "行政机关",
+        "action_key": "延长查封、扣押期限",
+        "action_text": "情况复杂的，经行政机关负责人批准，可以延长，但是延长期限不得超过三十日",
+        "consequence": "",
+        "stage": "execution",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "情况复杂",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#25/p0/root:22-58"
+          },
+          {
+            "text": "经行政机关负责人批准",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#25/p0/root:22-58"
+          }
+        ],
+        "exceptions": [
+          {
+            "text": "法律、行政法规另有规定",
+            "polarity": "exception",
+            "scope": "administrative-compulsion-law-2011#25/p0/root:22-58"
+          }
+        ],
+        "time_scope": "三十日",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "action '延长但是延长期限'是残片；但书'延长期限不得超过三十日'是延长的上限，不是例外，应移入 action/time_scope；同段'法律、行政法规另有规定的除外'应补入例外。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a25-p0-root-92",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:行政机关:execution:positive:administrative-compulsion-law-2011#25/p0/root:22-58:情况复杂|positive:administrative-compulsion-law-2011#25/p0/root:22-58:经行政机关负责人批准:exception:administrative-compulsion-law-2011#25/p0/root:22-58:法律、行政法规另有规定:延长查封、扣押期限超过三十日",
+        "modality": "prohibition",
+        "actor_role": "行政机关",
+        "action_key": "延长查封、扣押期限超过三十日",
+        "action_text": "情况复杂的，经行政机关负责人批准，可以延长，但是延长期限不得超过三十日",
+        "consequence": "",
+        "stage": "execution",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "情况复杂",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#25/p0/root:22-58"
+          },
+          {
+            "text": "经行政机关负责人批准",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#25/p0/root:22-58"
+          }
+        ],
+        "exceptions": [
+          {
+            "text": "法律、行政法规另有规定",
+            "polarity": "exception",
+            "scope": "administrative-compulsion-law-2011#25/p0/root:22-58"
+          }
+        ],
+        "time_scope": "三十日",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "这是延长期限上限的禁止规范，action 应明确'延长超过三十日'；conditions 应含情况复杂和批准；补同段除外规定。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a25-p1-root-94",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:service:positive:administrative-compulsion-law-2011#25/p1/root:74-102:延长查封、扣押的决定::及时书面告知当事人并说明理由",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "及时书面告知当事人并说明理由",
+        "action_text": "延长查封、扣押的决定应当及时书面告知当事人，并说明理由",
+        "consequence": "",
+        "stage": "service",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "service",
+        "conditions": [
+          {
+            "text": "延长查封、扣押的决定",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#25/p1/root:74-102"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "告知主体是行政机关，不是'法律'；这是决定作出后的告知/送达义务，stage=service。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a25-p2-root-95",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:effect:未标明:execution:positive:administrative-compulsion-law-2011#25/p2/root:103-155:对物品需要进行检测、检验、检疫或者技术鉴定::查封、扣押的期间不包括检测、检验、检疫或者技术鉴定的期间",
+        "modality": "effect",
+        "actor_role": "未标明",
+        "action_key": "查封、扣押的期间不包括检测、检验、检疫或者技术鉴定的期间",
+        "action_text": "对物品需要进行检测、检验、检疫或者技术鉴定的，查封、扣押的期间不包括检测、检验、检疫或者技术鉴定的期间",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "对物品需要进行检测、检验、检疫或者技术鉴定",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#25/p2/root:103-155"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "该款是期间计算的法律效果，不是术语定义；actor 未标明；stage=execution。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a25-p2-root-96",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:positive:administrative-compulsion-law-2011#25/p2/root:155-186:对物品进行检测、检验、检疫或者技术鉴定::明确检测、检验、检疫或者技术鉴定的期间并书面告知当事人",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "明确检测、检验、检疫或者技术鉴定的期间并书面告知当事人",
+        "action_text": "检测、检验、检疫或者技术鉴定的期间应当明确，并书面告知当事人",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "对物品进行检测、检验、检疫或者技术鉴定",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#25/p2/root:155-186"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "义务主体是行政机关，不是'法律'；action 正确；stage=execution。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a25-p2-root-97",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:positive:administrative-compulsion-law-2011#25/p2/root:186-211:对物品进行检测、检验、检疫或者技术鉴定::承担检测、检验、检疫或者技术鉴定的费用",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "承担检测、检验、检疫或者技术鉴定的费用",
+        "action_text": "检测、检验、检疫或者技术鉴定的费用由行政机关承担",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "对物品进行检测、检验、检疫或者技术鉴定",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#25/p2/root:186-211"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "费用承担是行政机关的义务，宜为 duty；原条件重复整句，应仅保留检测等前提；stage=execution。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a26-p0-root-98",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:duty:行政机关:execution:::妥善保管查封、扣押的场所、设施或者财物",
+        "modality": "duty",
+        "actor_role": "行政机关",
+        "action_key": "妥善保管查封、扣押的场所、设施或者财物",
+        "action_text": "对查封、扣押的场所、设施或者财物，行政机关应当妥善保管，不得使用或者损毁",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "主体正确，但 stage 应为 execution；condition 混入主体'行政机关'，应删除；action_key 应含保管对象。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a26-p0-root-99",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:prohibition:行政机关:execution:::使用或者损毁查封、扣押的场所、设施或者财物",
+        "modality": "prohibition",
+        "actor_role": "行政机关",
+        "action_key": "使用或者损毁查封、扣押的场所、设施或者财物",
+        "action_text": "对查封、扣押的场所、设施或者财物，行政机关应当妥善保管，不得使用或者损毁",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "主体正确，但 stage 应为 execution；condition 混入主体，应删除；action_key 应含行为对象。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a26-p0-root-100",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:administrative-compulsion-law-2011:liability:行政机关:execution:positive:administrative-compulsion-law-2011#26/p0/root:43-58:对查封、扣押的场所、设施或者财物，行政机关应当妥善保管，不得使用或者损毁|positive:administrative-compulsion-law-2011#26/p0/root:43-58:造成损失::赔偿·未尽妥善保管义务或者使用、损毁查封、扣押财物造成损失",
+        "modality": "liability",
+        "actor_role": "行政机关",
+        "action_key": "赔偿·未尽妥善保管义务或者使用、损毁查封、扣押财物造成损失",
+        "action_text": "造成损失的，应当承担赔偿责任",
+        "consequence": "造成损失的，应当承担赔偿责任",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政机关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "对查封、扣押的场所、设施或者财物，行政机关应当妥善保管，不得使用或者损毁",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#26/p0/root:43-58"
+          },
+          {
+            "text": "造成损失",
+            "polarity": "positive",
+            "scope": "administrative-compulsion-law-2011#26/p0/root:43-58"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "赔偿责任主体正确，但 action_key 仅写对象，未含触发行为与损害；应保留保管义务违反与造成损失；stage=execution。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    }
+  ],
+  "rejected": [
+    {
+      "norm_id": "administrative-compulsion-law-2011-a5-p0-root-10",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "'可以'处于'可以达到行政管理目的的'条件从句，不构成许可；该实例与 root-11 同句重复，且 inherited_from 自引用，应拒绝。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a9-p0-root-18",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "'行政强制措施的种类：'是纯列表标题，无规范谓语，不构成独立规范，应拒绝；五种措施由各分项定义。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a10-p1-root-26",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "'应当由法律规定的行政强制措施'是 root-25 除外范围的一部分，不是独立义务；该实例由'应当'误触发，属残片，应拒绝。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a11-p1-root-32",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "该实例由但书中'应当由法律规定'误触发为 duty，与 root-31 同句重复，属残片，应拒绝。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a12-p0-root-33",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "'行政强制执行的方式：'是纯列表标题，无规范谓语，不构成独立规范，应拒绝。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a19-p0-root-66",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "'不应当'中的'应当'被误判为独立义务，action_key 仅为条件残片；该实例与 root-67 同句重复，应拒绝。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a20-p0-root-69",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "该实例由第二个'应当'产生，与 root-68 同句同义重复，应拒绝。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a21-p0-root-75",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "action_key '移送司法机关的行政机关'是条件+主体残片，无行为；该实例与 root-76 同句重复，应拒绝。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    },
+    {
+      "norm_id": "administrative-compulsion-law-2011-a25-p0-root-93",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "confidence": "high",
+      "evidence": "'法律、行政法规另有规定的除外'是纯除外片段，应并入 root-90/91/92 的 exceptions，不独立成规范。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf72f7a0613",
+      "slice": "norm-c001"
+    }
+  ],
+  "needs_legal_review": [],
+  "errors": []
+}
