@@ -19,6 +19,10 @@ def main() -> None:
     args = parser.parse_args()
     inventory = json.loads(INVENTORY.read_text(encoding="utf-8"))
     summary = json.loads(SUMMARY.read_text(encoding="utf-8"))
+    normalized = {}
+    for path in (ROOT / "data" / "normalized").glob("*.json"):
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        normalized[doc["id"]] = doc
     corrections = {row["norm_id"]: row for row in summary.get("corrections", [])}
     rejected = {row["norm_id"]: row for row in summary.get("rejected", [])}
     changed = []
@@ -39,7 +43,20 @@ def main() -> None:
             if review.get("corrected_applicability") is not None:
                 norm["applicability"] = review["corrected_applicability"]
             if review.get("corrected_quote") is not None:
-                norm["span"]["quote"] = review["corrected_quote"]
+                quote = review["corrected_quote"]
+                doc = normalized[norm["span"]["document"]]
+                article = next(
+                    a for a in doc["articles"]
+                    if a["number"] == norm["span"]["article"] and a.get("suffix", "") == norm["span"]["suffix"]
+                )
+                start = article["text"].find(quote)
+                if start < 0:
+                    raise ValueError(f"corrected quote not found for {norm_id}")
+                norm["span"]["start"] = start
+                norm["span"]["end"] = start + len(quote)
+                norm["span"]["quote"] = quote
+            if "corrected_inherited_from" in review:
+                norm["inherited_from"] = review["corrected_inherited_from"]
             norm["quote_sha256"] = hashlib.sha256(norm["span"]["quote"].encode("utf-8")).hexdigest()
             norm["review_status"] = "expert_corrected"
             norm["expert_review"] = {
