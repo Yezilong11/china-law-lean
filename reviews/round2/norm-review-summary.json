@@ -4,10 +4,9 @@
   "expected": 26878,
   "missing": 21178,
   "by_verdict": {
-    "corrected": 4816,
+    "corrected": 4817,
     "rejected": 668,
-    "confirmed_correct": 215,
-    "needs_legal_review": 1
+    "confirmed_correct": 215
   },
   "by_confidence": {
     "medium": 474,
@@ -158201,6 +158200,42 @@
       "slice": "norm-c053"
     },
     {
+      "norm_id": "civil-procedure-law-2021-a117-p5-root-342",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:civil-procedure-law-2021:permission:人民法院:execution::civil-procedure-law-2021#117/p5/root:247-265::对仍不履行协助义务者予以拘留",
+        "modality": "permission",
+        "actor_role": "人民法院",
+        "action_key": "对仍不履行协助义务的直接责任人员予以拘留",
+        "action_text": "对仍不履行协助义务的，可以予以拘留",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "人民法院",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "仍不履行协助义务",
+            "polarity": "positive",
+            "scope": "civil-procedure-law-2021#117/p5/root:247-265"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "civil-procedure-law-2021-a117-p5-root-341"
+      ],
+      "confidence": "medium",
+      "evidence": "仲裁：第一百一十七条第二款拘留权限主体是人民法院；拘留作为限制人身自由的强制措施只能适用于自然人，故规范对象应具体化为仍不履行协助义务的直接责任人员，而非将单位拟制为拘留对象。保留原文引文，动作键补足“直接责任人员”。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8081817ed766ea017ee6ab99ad1cbc",
+      "slice": "norm-c053"
+    },
+    {
       "norm_id": "civil-procedure-law-2021-a117-p5-root-343",
       "verdict": "corrected",
       "corrected_template": {
@@ -177027,43 +177062,6 @@
       "slice": "norm-c057"
     }
   ],
-  "needs_legal_review": [
-    {
-      "norm_id": "civil-procedure-law-2021-a117-p5-root-342",
-      "verdict": "needs_legal_review",
-      "corrected_template": {
-        "id": "tpl:civil-procedure-law-2021:permission:人民法院:execution::civil-procedure-law-2021#117/p5/root:247-265::对仍不履行协助义务者予以拘留",
-        "modality": "permission",
-        "actor_role": "人民法院",
-        "action_key": "对仍不履行协助义务者予以拘留",
-        "action_text": "对仍不履行协助义务的，可以予以拘留",
-        "consequence": "",
-        "stage": "execution",
-        "priority": ""
-      },
-      "corrected_applicability": {
-        "actor_role": "人民法院",
-        "stage": "execution",
-        "conditions": [
-          {
-            "text": "仍不履行协助义务",
-            "polarity": "positive",
-            "scope": "civil-procedure-law-2021#117/p5/root:247-265"
-          }
-        ],
-        "exceptions": [],
-        "time_scope": "",
-        "priority": ""
-      },
-      "corrected_quote": null,
-      "corrected_inherited_from": [
-        "civil-procedure-law-2021-a117-p5-root-341"
-      ],
-      "confidence": "medium",
-      "evidence": "需法律专业复核：第一百一十七条第二款：拘留权限主体是人民法院，但‘对仍不履行协助义务的’未明示对象，而拘留只能适用于自然人；暂按责任人员建模，须法律专业确认是否限于主要负责人/直接责任人员。 原文“对仍不履行协助义务的，可以予以拘留；”",
-      "official_url": "https://flk.npc.gov.cn/detail?id=ff8081817ed766ea017ee6ab99ad1cbc",
-      "slice": "norm-c053"
-    }
-  ],
+  "needs_legal_review": [],
   "errors": []
 }
