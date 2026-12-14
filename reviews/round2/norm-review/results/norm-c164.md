@@ -5,7 +5,7 @@
 ## 一、范围、方法与总体结论
 
 - 逐条比对切片、`inventory_v2.json` 对应实例及两份 `data/normalized/<document-id>.json` 条文；已读取 `major-defects.md/json` 与 `skipped-fragments.md/json`。
-- 100/100 条引文均为对应条文的逐字连续子串，quote 无偏差；无需 corrected_quote。
+- 100/100 条原引文均为对应条文的逐字连续子串；仅居民身份证法第23条施行/废止拆分时收窄了引文，其余无需 corrected_quote。
 - 100 条均为 `region=main`，`table` 均为空；两份文档在 inventory 中 `skipped_fragments` 均为空，不涉及 skipped-fragments 报告的附件/附表误隔离领域。
 - 官方文本来源为国家法律法规数据库，URL 见每行 `official_url`。未修改 inventory、黄金集、normalized 或源码。
 - 本片主要问题不是引文错误，而是主体错标、动作残片、阶段误标、条件误继承、列表引导句与分项重复，以及法律效果/权限被泛化为 other。
