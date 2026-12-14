@@ -4,10 +4,9 @@
   "expected": 26878,
   "missing": 3728,
   "by_verdict": {
-    "corrected": 20568,
+    "corrected": 20569,
     "rejected": 1869,
-    "confirmed_correct": 712,
-    "needs_legal_review": 1
+    "confirmed_correct": 712
   },
   "by_confidence": {
     "medium": 1708,
@@ -721226,6 +721225,33 @@
       "slice": "norm-c233"
     },
     {
+      "norm_id": "external-audit-ff8080816f3e9784016f424ff3ad04e9-a63-p1-root-226",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f424ff3ad04e9:definition:未标明:general:::注册标记包括和®",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "注册标记包括和®",
+        "action_text": "注册标记包括和®。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "confidence": "medium",
+      "evidence": "normalized《中华人民共和国商标法实施条例》第63条；inventory同名实例span 51-60，原quote与条文逐字一致，region=main、table={}。定义模态与一般阶段可成立，但normalized及仓内官方DOCX正文均作“注册标记包括和®。”，首个注册标记字形缺失；无法仅凭仓内文本确认应补“注/㊜”等具体字形，需以官方 facsimile 核定，故不提交猜测性corrected_quote。 仲裁：不猜测补字，保留原引文并按原句保守建模为definition；源文缺字作为source_quality问题记录。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f424ff3ad04e9",
+      "slice": "norm-c233"
+    },
+    {
       "norm_id": "external-audit-ff8080816f3e9784016f424ff3ad04e9-a63-p1-root-227",
       "verdict": "corrected",
       "corrected_template": {
@@ -723252,7 +723278,7 @@
       "norm_id": "external-audit-ff8080816f3e9784016f424ff3ad04e9-a86-p0-root-291",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-ff8080816f3e9784016f424ff3ad04e9:duty:商标代理机构:execution::positive:external-audit-ff8080816f3e9784016f424ff3ad04e9#86/p0/root:0-60:商标代理机构向商标局、商标评审委员会提交有关申请文件::加盖该代理机构公章并由相关商标代理从业人员签字",
+        "id": "tpl:external-audit-ff8080816f3e9784016f424ff3ad04e9:duty:商标代理机构:execution::positive:external-audit-ff8080816f3e9784016f424ff3ad04e9#86/p0/root:0-60:商标代理机构向商标局、商标评审委员会提交的有关申请文件::加盖该代理机构公章并由相关商标代理从业人员签字",
         "modality": "duty",
         "actor_role": "商标代理机构",
         "action_key": "加盖该代理机构公章并由相关商标代理从业人员签字",
@@ -723266,7 +723292,7 @@
         "stage": "execution",
         "conditions": [
           {
-            "text": "商标代理机构向商标局、商标评审委员会提交有关申请文件",
+            "text": "商标代理机构向商标局、商标评审委员会提交的有关申请文件",
             "polarity": "positive",
             "scope": "external-audit-ff8080816f3e9784016f424ff3ad04e9#86/p0/root:0-60"
           }
@@ -747501,18 +747527,6 @@
       "slice": "norm-c234"
     }
   ],
-  "needs_legal_review": [
-    {
-      "norm_id": "external-audit-ff8080816f3e9784016f424ff3ad04e9-a63-p1-root-226",
-      "verdict": "needs_legal_review",
-      "corrected_template": null,
-      "corrected_applicability": null,
-      "corrected_quote": null,
-      "confidence": "medium",
-      "evidence": "normalized《中华人民共和国商标法实施条例》第63条；inventory同名实例span 51-60，原quote与条文逐字一致，region=main、table={}。定义模态与一般阶段可成立，但normalized及仓内官方DOCX正文均作“注册标记包括和®。”，首个注册标记字形缺失；无法仅凭仓内文本确认应补“注/㊜”等具体字形，需以官方 facsimile 核定，故不提交猜测性corrected_quote。",
-      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f424ff3ad04e9",
-      "slice": "norm-c233"
-    }
-  ],
+  "needs_legal_review": [],
   "errors": []
 }
