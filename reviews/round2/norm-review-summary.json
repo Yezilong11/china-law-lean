@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "reviewed": 23150,
+  "reviewed": 23250,
   "expected": 26878,
-  "missing": 3728,
+  "missing": 3628,
   "by_verdict": {
-    "corrected": 20569,
+    "corrected": 20669,
     "rejected": 1869,
     "confirmed_correct": 712
   },
   "by_confidence": {
-    "medium": 1708,
-    "high": 21442
+    "medium": 1725,
+    "high": 21525
   },
   "corrections": [
     {
@@ -547459,6 +547459,32 @@
       "confidence": "high",
       "evidence": "原行把“噪声/工业噪声/超标1－3分贝”误作税目、计税单位、税额，section还错为固体废物，且漏掉下一段每月350元。应合并为完整第一档噪声税率行：section=[噪声]，税目=工业噪声，计税单位=每月，税额=350元，备注=超标1－3分贝。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "environmental_tax",
+        "region": "table",
+        "section": [
+          "噪声"
+        ],
+        "columns": [
+          {
+            "name": "税　　目",
+            "value": "工业噪声"
+          },
+          {
+            "name": "计税单位",
+            "value": "每月"
+          },
+          {
+            "name": "税　　额",
+            "value": "350元"
+          }
+        ],
+        "cells": [
+          "工业噪声",
+          "每月",
+          "350元"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -547498,6 +547524,32 @@
       "confidence": "high",
       "evidence": "原行把三格依次误作税目、计税单位、税额，还把下一档“超标7－9分贝”吞入本行。应重建为4—6分贝/700元行；尾部7—9分贝与a29-row-96的1400元合并。table应为section=[噪声]、税目=工业噪声、计税单位=每月、税额=700元、备注=超标4－6分贝。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "environmental_tax",
+        "region": "table",
+        "section": [
+          "噪声"
+        ],
+        "columns": [
+          {
+            "name": "税　　目",
+            "value": "工业噪声"
+          },
+          {
+            "name": "计税单位",
+            "value": "每月"
+          },
+          {
+            "name": "税　　额",
+            "value": "700元"
+          }
+        ],
+        "cells": [
+          "工业噪声",
+          "每月",
+          "700元"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -547537,6 +547589,96 @@
       "confidence": "high",
       "evidence": "原行以1400元起头并把10—12分贝/2800元拼入，列义全部错位。应合并上一行尾部“超标7－9分贝”与本源1400元，重建7—9分贝档；源中10—12分贝/2800元须另拆为新噪声税率实例。table应为section=[噪声]、税目=工业噪声、计税单位=每月、税额=1400元、备注=超标7－9分贝。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "environmental_tax",
+        "region": "table",
+        "section": [
+          "噪声"
+        ],
+        "columns": [
+          {
+            "name": "税　　目",
+            "value": "工业噪声"
+          },
+          {
+            "name": "计税单位",
+            "value": "每月"
+          },
+          {
+            "name": "税　　额",
+            "value": "1400元"
+          }
+        ],
+        "cells": [
+          "工业噪声",
+          "每月",
+          "1400元"
+        ]
+      },
+      "additional_norms": [
+        {
+          "id": "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a29-row-96-split1",
+          "template": {
+            "id": "tpl:external-audit-6bae366fd9f94fbf9450c48a68bfc68a:effect:未标明:general:::工业噪声超标10－12分贝每月2800元",
+            "modality": "effect",
+            "actor_role": "未标明",
+            "action_key": "工业噪声超标10－12分贝每月2800元",
+            "action_text": "工业噪声超标10－12分贝每月2800元",
+            "consequence": "",
+            "stage": "general",
+            "priority": ""
+          },
+          "span": {
+            "document": "external-audit-6bae366fd9f94fbf9450c48a68bfc68a",
+            "article": 29,
+            "suffix": "",
+            "paragraph": 39,
+            "item": "",
+            "start": 453,
+            "end": 471,
+            "quote": "超标10－12分贝\n每月2800元",
+            "region": "table"
+          },
+          "applicability": {
+            "actor_role": "未标明",
+            "stage": "general",
+            "conditions": [],
+            "exceptions": [],
+            "time_scope": "",
+            "priority": ""
+          },
+          "quote_sha256": "763612c108efe62902e8f1d179b8a87a8ad077786d99ae79c467b0ff89b5c266",
+          "inherited_from": [],
+          "source": "expert_split_v3",
+          "review_status": "expert_confirmed",
+          "table": {
+            "kind": "environmental_tax",
+            "region": "table",
+            "section": [
+              "噪声"
+            ],
+            "columns": [
+              {
+                "name": "税　　目",
+                "value": "工业噪声"
+              },
+              {
+                "name": "计税单位",
+                "value": "每月"
+              },
+              {
+                "name": "税　　额",
+                "value": "2800元"
+              }
+            ],
+            "cells": [
+              "工业噪声",
+              "每月",
+              "2800元"
+            ]
+          }
+        }
+      ],
       "slice": "norm-c178"
     },
     {
@@ -547576,6 +547718,32 @@
       "confidence": "high",
       "evidence": "原行把13—15分贝/5600元/16分贝以上三格错列为税目、单位、税额。应重建13—15分贝档；尾部“超标16分贝以上”与a29-row-98的11200元合并。table应为section=[噪声]、税目=工业噪声、计税单位=每月、税额=5600元、备注=超标13－15分贝。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "environmental_tax",
+        "region": "table",
+        "section": [
+          "噪声"
+        ],
+        "columns": [
+          {
+            "name": "税　　目",
+            "value": "工业噪声"
+          },
+          {
+            "name": "计税单位",
+            "value": "每月"
+          },
+          {
+            "name": "税　　额",
+            "value": "5600元"
+          }
+        ],
+        "cells": [
+          "工业噪声",
+          "每月",
+          "5600元"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -547615,6 +547783,32 @@
       "confidence": "high",
       "evidence": "孤立11200元缺少档位，不能独立成规则。应合并上一行尾部“超标16分贝以上”，重建最高档噪声税率行。table应为section=[噪声]、税目=工业噪声、计税单位=每月、税额=11200元、备注=超标16分贝以上。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "environmental_tax",
+        "region": "table",
+        "section": [
+          "噪声"
+        ],
+        "columns": [
+          {
+            "name": "税　　目",
+            "value": "工业噪声"
+          },
+          {
+            "name": "计税单位",
+            "value": "每月"
+          },
+          {
+            "name": "税　　额",
+            "value": "11200元"
+          }
+        ],
+        "cells": [
+          "工业噪声",
+          "每月",
+          "11200元"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -547651,6 +547845,14 @@
       "confidence": "high",
       "evidence": "附表二第一类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第一类水污染物]，并继承第八条附表执行规则。条件保留第一类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第一类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -547687,6 +547889,14 @@
       "confidence": "high",
       "evidence": "附表二第一类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第一类水污染物]，并继承第八条附表执行规则。条件保留第一类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第一类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -547723,6 +547933,14 @@
       "confidence": "high",
       "evidence": "附表二第一类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第一类水污染物]，并继承第八条附表执行规则。条件保留第一类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第一类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -547759,6 +547977,14 @@
       "confidence": "high",
       "evidence": "附表二第一类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第一类水污染物]，并继承第八条附表执行规则。条件保留第一类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第一类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -547795,6 +548021,14 @@
       "confidence": "high",
       "evidence": "附表二第一类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第一类水污染物]，并继承第八条附表执行规则。条件保留第一类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第一类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -547831,6 +548065,14 @@
       "confidence": "high",
       "evidence": "附表二第一类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第一类水污染物]，并继承第八条附表执行规则。条件保留第一类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第一类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -547867,6 +548109,14 @@
       "confidence": "high",
       "evidence": "附表二第一类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第一类水污染物]，并继承第八条附表执行规则。条件保留第一类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第一类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -547903,6 +548153,14 @@
       "confidence": "high",
       "evidence": "附表二第一类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第一类水污染物]，并继承第八条附表执行规则。条件保留第一类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第一类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -547939,6 +548197,14 @@
       "confidence": "high",
       "evidence": "附表二第一类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第一类水污染物]，并继承第八条附表执行规则。条件保留第一类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第一类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -547975,6 +548241,14 @@
       "confidence": "high",
       "evidence": "附表二第一类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第一类水污染物]，并继承第八条附表执行规则。条件保留第一类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第一类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548011,6 +548285,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548053,6 +548335,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。 本行属于COD/BOD5/TOC三指标只征一项备注的作用范围，应把该备注写入exceptions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548095,6 +548385,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。 本行属于COD/BOD5/TOC三指标只征一项备注的作用范围，应把该备注写入exceptions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548137,6 +548435,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。 本行属于COD/BOD5/TOC三指标只征一项备注的作用范围，应把该备注写入exceptions。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548173,6 +548479,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548209,6 +548523,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548245,6 +548567,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548281,6 +548611,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548317,6 +548655,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548353,6 +548699,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548389,6 +548743,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548425,6 +548787,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548461,6 +548831,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548497,6 +548875,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548533,6 +548919,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548569,6 +548963,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548605,6 +549007,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548641,6 +549051,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -548677,6 +549095,14 @@
       "confidence": "high",
       "evidence": "附表二第二类水污染物污染当量值行数值正确，但table.section为空，丢失类别；应设为section=[水污染物，第二类水污染物]，并继承第八条附表执行规则。条件保留第二类水污染物以避免与其他介质同污染物混淆。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "水污染物",
+          "第二类水污染物"
+        ]
+      },
       "slice": "norm-c178"
     },
     {
@@ -723068,10 +723494,10 @@
       "norm_id": "external-audit-ff8080816f3e9784016f424ff3ad04e9-a84-p2-一-284",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-ff8080816f3e9784016f424ff3ad04e9:duty:商标代理机构:execution::::交验工商行政管理登记证明文件或者司法行政部门批准设立律师事务所的证明文件并留存复印件",
+        "id": "tpl:external-audit-ff8080816f3e9784016f424ff3ad04e9:duty:商标代理机构:execution::::交验工商行政管理部门的登记证明文件或者司法行政部门批准设立律师事务所的证明文件并留存复印件",
         "modality": "duty",
         "actor_role": "商标代理机构",
-        "action_key": "交验工商行政管理登记证明文件或者司法行政部门批准设立律师事务所的证明文件并留存复印件",
+        "action_key": "交验工商行政管理部门的登记证明文件或者司法行政部门批准设立律师事务所的证明文件并留存复印件",
         "action_text": "交验工商行政管理部门的登记证明文件或者司法行政部门批准设立律师事务所的证明文件并留存复印件",
         "consequence": "",
         "stage": "execution",
@@ -723464,9 +723890,9 @@
       "norm_id": "external-audit-ff8080816f3e9784016f424ff3ad04e9-a89-p0-root-297",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-ff8080816f3e9784016f424ff3ad04e9:procedure:行为人所在地或者违法行为发生地县级以上工商行政管理部门:execution::positive:external-audit-ff8080816f3e9784016f424ff3ad04e9#89/p0/root:0-71:商标代理机构有商标法第六十八条规定行为::进行查处并将查处情况通报商标局",
+        "id": "tpl:external-audit-ff8080816f3e9784016f424ff3ad04e9:procedure:行为人所在地或者违法行为发生地的县级以上工商行政管理部门:execution::positive:external-audit-ff8080816f3e9784016f424ff3ad04e9#89/p0/root:0-71:商标代理机构有商标法第六十八条规定行为::进行查处并将查处情况通报商标局",
         "modality": "procedure",
-        "actor_role": "行为人所在地或者违法行为发生地县级以上工商行政管理部门",
+        "actor_role": "行为人所在地或者违法行为发生地的县级以上工商行政管理部门",
         "action_key": "进行查处并将查处情况通报商标局",
         "action_text": "商标代理机构有商标法第六十八条规定行为的，由行为人所在地或者违法行为发生地县级以上工商行政管理部门进行查处并将查处情况通报商标局",
         "consequence": "",
@@ -723474,7 +723900,7 @@
         "priority": ""
       },
       "corrected_applicability": {
-        "actor_role": "行为人所在地或者违法行为发生地县级以上工商行政管理部门",
+        "actor_role": "行为人所在地或者违法行为发生地的县级以上工商行政管理部门",
         "stage": "execution",
         "conditions": [
           {
@@ -725214,10 +725640,10 @@
       "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a19-p0-root-40",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:未标明:execution::::按照总参谋部颁发的《民兵军事训练大纲》进行民兵军事训练实施规范化训练",
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:未标明:execution::::按照总参谋部颁发的《民兵军事训练大纲》进行民兵军事训练并实施规范化训练",
         "modality": "duty",
         "actor_role": "未标明",
-        "action_key": "按照总参谋部颁发的《民兵军事训练大纲》进行民兵军事训练实施规范化训练",
+        "action_key": "按照总参谋部颁发的《民兵军事训练大纲》进行民兵军事训练并实施规范化训练",
         "action_text": "民兵军事训练应当按照总参谋部颁发的《民兵军事训练大纲》进行，实施规范化训练",
         "consequence": "",
         "stage": "execution",
@@ -725383,6 +725809,3092 @@
       "evidence": "第21条首句考核主体条文未明示，保留未标明；条件完整，具体考核实施阶段宜标 execution。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
       "slice": "norm-c234"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a21-p0-root-46",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:县人民武装部:execution::external-audit-ff8080816f3e9784016f4253f35d051a#21/p0/root:26-44:+参加军事训练的基干民兵经考核合格:::对考核合格的参加军事训练的基干民兵进行登记",
+        "modality": "duty",
+        "actor_role": "县人民武装部",
+        "action_key": "对考核合格的参加军事训练的基干民兵进行登记",
+        "action_text": "考核合格的，由县人民武装部进行登记。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "县人民武装部",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "参加军事训练的基干民兵经考核合格",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#21/p0/root:26-44"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-ff8080816f3e9784016f4253f35d051a-a21-p0-root-45"
+      ],
+      "confidence": "high",
+      "evidence": "normalized L184（第21条）；inventory span 26-44，原quote为连续子串，region=main、table={}。第二句是考核合格后的登记职责；主体应为县人民武装部，条件应承接首句“参加军事训练的基干民兵”，阶段为考核登记执行。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a21-p0-root-47",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:power:总参谋部:general::external-audit-ff8080816f3e9784016f4253f35d051a#21/p0/root:44-65:::制定民兵军事训练成绩评定标准",
+        "modality": "power",
+        "actor_role": "总参谋部",
+        "action_key": "制定民兵军事训练成绩评定标准",
+        "action_text": "民兵军事训练成绩评定标准，由总参谋部制定。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "总参谋部",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L184（第21条）；inventory span 44-65，原quote为连续子串，region=main、table={}。制定训练成绩评定标准是总参谋部的规范制定权限；原条件照抄上一句登记规则，且错误继承root-46。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a22-p0-root-48",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:县:execution::external-audit-ff8080816f3e9784016f4253f35d051a#22/p0/root:0-32:::逐步建立民兵军事训练基地并对民兵实行集中训练",
+        "modality": "duty",
+        "actor_role": "县",
+        "action_key": "逐步建立民兵军事训练基地并对民兵实行集中训练",
+        "action_text": "县应当逐步建立民兵军事训练基地，对民兵实行集中训练。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "县",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L192（第22条）；inventory span 0-32，原quote为连续子串，region=main、table={}。义务主体是县；建立训练基地与集中训练是执行阶段的两项并联动作，单行暂保留复合动作，工程上可拆分。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a22-p1-root-49",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:民兵军事训练基地:execution::external-audit-ff8080816f3e9784016f4253f35d051a#22/p1/root:33-67:::健全管理制度、完善基本设施并保障军事训练的需要",
+        "modality": "duty",
+        "actor_role": "民兵军事训练基地",
+        "action_key": "健全管理制度、完善基本设施并保障军事训练的需要",
+        "action_text": "民兵军事训练基地应当健全管理制度，完善基本设施，保障军事训练的需要。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "民兵军事训练基地",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L192（第22条）；inventory span 33-67，原quote为连续子串，region=main、table={}。主体明确为民兵军事训练基地；三项设施/管理要求均为其义务，无须继承上款。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a23-p0-root-50",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:未标明:general::external-audit-ff8080816f3e9784016f4253f35d051a#23/p0/root:0-26:::分级负责解决民兵军事训练的教材、器材",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "分级负责解决民兵军事训练的教材、器材",
+        "action_text": "民兵军事训练的教材、器材，分级负责解决。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L200（第23条）；inventory span 0-26，原quote为连续子串，region=main、table={}。这是教材器材保障责任的总括，主体未明示；动作应去掉条号，整句不应自指为条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a23-p0-root-51",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:总参谋部、省军区、军分区、县人民武装部:execution::external-audit-ff8080816f3e9784016f4253f35d051a#23/p0/root:26-86:::组织编印教材并配发部分制式训练器材；购置或者调整解决其余所需训练器材",
+        "modality": "duty",
+        "actor_role": "总参谋部、省军区、军分区、县人民武装部",
+        "action_key": "组织编印教材并配发部分制式训练器材；购置或者调整解决其余所需训练器材",
+        "action_text": "总参谋部负责组织编印教材和配发部分制式训练器材，其余所需的训练器材，由省军区、军分区、县人民武装部分别购置或者调整解决。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "总参谋部、省军区、军分区、县人民武装部",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-ff8080816f3e9784016f4253f35d051a-a23-p0-root-50"
+      ],
+      "confidence": "medium",
+      "evidence": "normalized L200（第23条）；inventory span 26-86，原quote为连续子串，region=main、table={}。主体为总参谋部及省军区、军分区、县人民武装部；编印配发与购置调整是两个分配分支，单行暂合并并继承总括root-50，建议工程拆分。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a23-p1-root-52",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:未标明:general::external-audit-ff8080816f3e9784016f4253f35d051a#23/p1/root:87-110:::严格管理民兵训练教材、器材",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "严格管理民兵训练教材、器材",
+        "action_text": "民兵训练教材、器材应当严格管理，不得挪作它用。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L200（第23条）；inventory span 87-110，原quote为连续子串，region=main、table={}。管理义务主体未明示，对象是民兵训练教材器材；不得继承上一句配备主体的条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a23-p1-root-53",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:prohibition:未标明:general::external-audit-ff8080816f3e9784016f4253f35d051a#23/p1/root:87-110:::将民兵训练教材、器材挪作它用",
+        "modality": "prohibition",
+        "actor_role": "未标明",
+        "action_key": "将民兵训练教材、器材挪作它用",
+        "action_text": "民兵训练教材、器材应当严格管理，不得挪作它用。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L200（第23条）；inventory span 87-110，原quote为连续子串，region=main、table={}。禁止挪作他用；主体未明示，动作应带对象，原配备条件错误。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a24-p0-root-54",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:当地人民政府:execution::external-audit-ff8080816f3e9784016f4253f35d051a#24/p0/root:0-63:+农村的民兵和民兵干部参加军事训练期间:::按照当地同等劳力的收入水平，采取平衡负担的办法给予误工补贴",
+        "modality": "duty",
+        "actor_role": "当地人民政府",
+        "action_key": "按照当地同等劳力的收入水平，采取平衡负担的办法给予误工补贴",
+        "action_text": "农村的民兵和民兵干部在参加军事训练期间，由当地人民政府采取平衡负担的办法，按照当地同等劳力的收入水平给予误工补贴。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "当地人民政府",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "农村的民兵和民兵干部参加军事训练期间",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#24/p0/root:0-63"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L208（第24条）；inventory span 0-63，原quote为连续子串，region=main、table={}。补贴义务主体是当地人民政府；农村民兵参加训练期间是适用条件，方式与标准保留在动作。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a24-p1-root-55",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:原单位:execution::external-audit-ff8080816f3e9784016f4253f35d051a#24/p1/root:64-110:+企业事业单位的民兵和民兵干部参加军事训练期间:::照发工资和奖金并保持原有福利待遇不变",
+        "modality": "duty",
+        "actor_role": "原单位",
+        "action_key": "照发工资和奖金并保持原有福利待遇不变",
+        "action_text": "企业事业单位的民兵和民兵干部在参加军事训练期间，由原单位照发工资和奖金，原有的福利待遇不变；",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "原单位",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "企业事业单位的民兵和民兵干部参加军事训练期间",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#24/p1/root:64-110"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L208（第24条）；inventory span 64-110，原quote为连续子串，region=main、table={}。工资奖金和福利待遇义务主体是原单位；企业事业单位民兵参加训练期间是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a24-p1-root-56",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:原单位:execution::external-audit-ff8080816f3e9784016f4253f35d051a#24/p1/root:110-140:+企业事业单位的民兵和民兵干部参加军事训练期间:::按照国家规定在有关项目中开支伙食补助和往返差旅费",
+        "modality": "duty",
+        "actor_role": "原单位",
+        "action_key": "按照国家规定在有关项目中开支伙食补助和往返差旅费",
+        "action_text": "其伙食补助和往返差旅费由原单位按照国家规定在有关项目中开支。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "原单位",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "企业事业单位的民兵和民兵干部参加军事训练期间",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#24/p1/root:110-140"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-ff8080816f3e9784016f4253f35d051a-a24-p1-root-55"
+      ],
+      "confidence": "high",
+      "evidence": "normalized L208（第24条）；inventory span 110-140，原quote为连续子串，region=main、table={}。开支义务主体是原单位而非国家；“其”承接上句训练期间，补继承root-55。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a24-p2-root-57",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:本单位（企业事业单位）:execution::external-audit-ff8080816f3e9784016f4253f35d051a#24/p2/root:141-170:+企业事业单位自行组织民兵活动:::负责解决本单位自行组织的民兵活动所需费用",
+        "modality": "duty",
+        "actor_role": "本单位（企业事业单位）",
+        "action_key": "负责解决本单位自行组织的民兵活动所需费用",
+        "action_text": "企业事业单位自行组织的民兵活动，所需费用由本单位负责解决。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "本单位（企业事业单位）",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "企业事业单位自行组织民兵活动",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#24/p2/root:141-170"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L208（第24条）；inventory span 141-170，原quote为连续子串，region=main、table={}。费用解决义务主体是本企业事业单位；自行组织活动是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a25-p0-root-58",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:总参谋部:general::external-audit-ff8080816f3e9784016f4253f35d051a#25/p0/root:0-29:::统一规划民兵武器装备的发展和配备",
+        "modality": "duty",
+        "actor_role": "总参谋部",
+        "action_key": "统一规划民兵武器装备的发展和配备",
+        "action_text": "民兵武器装备的发展和配备，由总参谋部统一规划。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "总参谋部",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L216（第25条）；inventory span 0-29，原quote为连续子串，region=main、table={}。统一规划主体是总参谋部；动作去掉条号，规划属于general。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a25-p0-root-59",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:军区、省军区、军分区和县人民武装部:execution::external-audit-ff8080816f3e9784016f4253f35d051a#25/p0/root:29-62:::根据上级规划进行配备和补充民兵武器装备",
+        "modality": "duty",
+        "actor_role": "军区、省军区、军分区和县人民武装部",
+        "action_key": "根据上级规划进行配备和补充民兵武器装备",
+        "action_text": "军区、省军区、军分区和县人民武装部根据上级的规划，进行配备和补充。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "军区、省军区、军分区和县人民武装部",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-ff8080816f3e9784016f4253f35d051a-a25-p0-root-58"
+      ],
+      "confidence": "high",
+      "evidence": "normalized L216（第25条）；inventory span 29-62，原quote为连续子串，region=main、table={}。配备补充主体为四级军事机关；以上级规划为依据，并继承root-58的武器装备配备语境。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a26-p0-root-60",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:未标明:execution::external-audit-ff8080816f3e9784016f4253f35d051a#26/p0/root:0-55:::根据基干民兵的组建计划和战备、执勤、军事训练的需要，做到保证重点、合理布局",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "根据基干民兵的组建计划和战备、执勤、军事训练的需要，做到保证重点、合理布局",
+        "action_text": "民兵武器装备的配备应当根据基干民兵的组建计划和战备、执勤、军事训练的需要，做到保证重点，合理布局。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L224（第26条）；inventory span 0-55，原quote为连续子串，region=main、table={}。配备义务主体未明示；组建计划和任务需要是动作依据，不应只保留“民兵武器装备的配备”作条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a27-p0-root-61",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:县人民武装部:execution::external-audit-ff8080816f3e9784016f4253f35d051a#27/p0/root:0-38:+民兵配属部队执行作战、支前任务:::配发作战、支前任务所需武器装备",
+        "modality": "duty",
+        "actor_role": "县人民武装部",
+        "action_key": "配发作战、支前任务所需武器装备",
+        "action_text": "民兵配属部队执行作战、支前任务所需武器装备，由县人民武装部配发；",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "县人民武装部",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "民兵配属部队执行作战、支前任务",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#27/p0/root:0-38"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L232（第27条）；inventory span 0-38，原quote为连续子串，region=main、table={}。配发义务主体是县人民武装部；民兵配属部队执行作战、支前任务是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a27-p0-root-62",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:所在部队:execution::external-audit-ff8080816f3e9784016f4253f35d051a#27/p0/root:38-52:+民兵配属部队执行作战、支前任务:+到达部队后:::补充武器装备",
+        "modality": "duty",
+        "actor_role": "所在部队",
+        "action_key": "补充武器装备",
+        "action_text": "到达部队后，由所在部队补充。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "所在部队",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "民兵配属部队执行作战、支前任务",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#27/p0/root:38-52"
+          },
+          {
+            "text": "到达部队后",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#27/p0/root:38-52"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-ff8080816f3e9784016f4253f35d051a-a27-p0-root-61"
+      ],
+      "confidence": "high",
+      "evidence": "normalized L232（第27条）；inventory span 38-52，原quote为连续子串，region=main、table={}。补充义务主体是所在部队；承接root-61并补“到达部队后”条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a28-p0-root-63",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:power:县人民武装部、军分区、省军区、军区、总参谋部:decision::external-audit-ff8080816f3e9784016f4253f35d051a#28/p0/root:0-69:::按照管辖范围批准民兵武器装备调动；跨军区调动或者调出民兵系统由总参谋部批准",
+        "modality": "power",
+        "actor_role": "县人民武装部、军分区、省军区、军区、总参谋部",
+        "action_key": "按照管辖范围批准民兵武器装备调动；跨军区调动或者调出民兵系统由总参谋部批准",
+        "action_text": "民兵武器装备的调动，按照管辖范围，分别由县人民武装部、军分区、省军区、军区批准，跨军区调动或者调出民兵系统的，由总参谋部批准。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "县人民武装部、军分区、省军区、军区、总参谋部",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L240（第28条）；inventory span 0-69，原quote为连续子串，region=main、table={}。本条配置调动批准权限，主体是各级批准机关而非未标明；跨军区/调出系统为总参谋部特别分支，单行保留复合权限，建议工程拆分。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a28-p1-root-64",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:prohibition:未标明:general::external-audit-ff8080816f3e9784016f4253f35d051a#28/p1/root:70-84:::擅自借出民兵武器装备",
+        "modality": "prohibition",
+        "actor_role": "未标明",
+        "action_key": "擅自借出民兵武器装备",
+        "action_text": "民兵武器装备，不得擅自借出。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L240（第28条）；inventory span 70-84，原quote为连续子串，region=main、table={}。禁止擅自借出；主体未明示，原调动批准条件与本句无关，清除继承。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a28-p1-root-65",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:未标明:decision::external-audit-ff8080816f3e9784016f4253f35d051a#28/p1/root:84-125:+因执勤、训练需要借用配发给民兵或者民兵组织的武器装备:::报经县人民武装部批准",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "报经县人民武装部批准",
+        "action_text": "因执勤、训练需要借用配发给民兵或者民兵组织的武器装备时，必须报经县人民武装部批准。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "因执勤、训练需要借用配发给民兵或者民兵组织的武器装备",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#28/p1/root:84-125"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L240（第28条）；inventory span 84-125，原quote为连续子串，region=main、table={}。报批义务主体为借用者（原文未明示）；执勤训练需要借用是条件，阶段为审批。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a29-p0-root-66",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:未标明:general::external-audit-ff8080816f3e9784016f4253f35d051a#29/p0/root:0-28:::按照总参谋部的规定保管民兵武器装备",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "按照总参谋部的规定保管民兵武器装备",
+        "action_text": "民兵武器装备的保管，按照总参谋部的规定办理。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L248（第29条）；inventory span 0-28，原quote为连续子串，region=main、table={}。保管按总参谋部规定办理；动作去掉条号，整句不是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a29-p1-root-67",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:保管民兵武器装备的单位:general::external-audit-ff8080816f3e9784016f4253f35d051a#29/p1/root:29-60:::设置坚固的库(室)并建立健全的管理制度",
+        "modality": "duty",
+        "actor_role": "保管民兵武器装备的单位",
+        "action_key": "设置坚固的库(室)并建立健全的管理制度",
+        "action_text": "保管民兵武器装备的单位，必须有坚固的库(室)、健全的管理制度。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "保管民兵武器装备的单位",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L248（第29条）；inventory span 29-60，原quote为连续子串，region=main、table={}。主体明确为保管民兵武器装备的单位；库室与管理制度是两项义务。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a29-p1-root-68",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:保管民兵武器装备的单位:general::external-audit-ff8080816f3e9784016f4253f35d051a#29/p1/root:60-86:::安排专人看管武器库(室)并配备报警、消防等安全设施",
+        "modality": "duty",
+        "actor_role": "保管民兵武器装备的单位",
+        "action_key": "安排专人看管武器库(室)并配备报警、消防等安全设施",
+        "action_text": "武器库(室)必须有专人看管，有报警、消防等安全设施。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "保管民兵武器装备的单位",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-ff8080816f3e9784016f4253f35d051a-a29-p1-root-67"
+      ],
+      "confidence": "high",
+      "evidence": "normalized L248（第29条）；inventory span 60-86，原quote为连续子串，region=main、table={}。延续root-67的保管单位义务；武器库(室)是处所对象，不是主体。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a30-p0-root-69",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:人民武装部门:decision::external-audit-ff8080816f3e9784016f4253f35d051a#30/p0/root:0-47:+按照有关规定:::按照有关规定审查批准掌握武器的民兵和民兵武器库(室)的看管人员",
+        "modality": "duty",
+        "actor_role": "人民武装部门",
+        "action_key": "按照有关规定审查批准掌握武器的民兵和民兵武器库(室)的看管人员",
+        "action_text": "掌握武器的民兵和民兵武器库(室)的看管人员，应当按照有关规定由人民武装部门审查批准。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "人民武装部门",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "按照有关规定",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#30/p0/root:0-47"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L256（第30条）；inventory span 0-47，原quote为连续子串，region=main、table={}。审查批准权在人民武装部门；被审查人员是对象，按照有关规定是条件。被动句的主体归属按审批机关处理。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a31-p0-root-70",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:县人民武装部:execution::external-audit-ff8080816f3e9784016f4253f35d051a#31/p0/root:0-30:+农村的民兵武器装备需要修理:::负责修理农村民兵武器装备",
+        "modality": "duty",
+        "actor_role": "县人民武装部",
+        "action_key": "负责修理农村民兵武器装备",
+        "action_text": "民兵武器装备的修理，农村的，由县人民武装部负责；",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "县人民武装部",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "农村的民兵武器装备需要修理",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#31/p0/root:0-30"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L264（第31条）；inventory span 0-30，原quote为连续子串，region=main、table={}。农村修理义务主体是县人民武装部；农村装备是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a31-p0-root-71",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:配有武器装备的单位:execution::external-audit-ff8080816f3e9784016f4253f35d051a#31/p0/root:30-47:+城市的民兵武器装备需要修理:::负责修理城市民兵武器装备",
+        "modality": "duty",
+        "actor_role": "配有武器装备的单位",
+        "action_key": "负责修理城市民兵武器装备",
+        "action_text": "城市的，由配有武器装备的单位负责。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "配有武器装备的单位",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "城市的民兵武器装备需要修理",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#31/p0/root:30-47"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L264（第31条）；inventory span 30-47，原quote为连续子串，region=main、table={}。城市修理义务主体是配有武器装备的单位；城市装备是条件，无须串行继承农村分支。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a31-p0-root-72",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:军分区、省军区、军区修械所(厂):execution::external-audit-ff8080816f3e9784016f4253f35d051a#31/p0/root:47-79:+上述单位不能修理的武器:::修理上述单位不能修理的武器",
+        "modality": "duty",
+        "actor_role": "军分区、省军区、军区修械所(厂)",
+        "action_key": "修理上述单位不能修理的武器",
+        "action_text": "上述单位不能修理的武器，由军分区、省军区、军区修械所(厂)修理。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "军分区、省军区、军区修械所(厂)",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "上述单位不能修理的武器",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#31/p0/root:47-79"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-ff8080816f3e9784016f4253f35d051a-a31-p0-root-70",
+        "external-audit-ff8080816f3e9784016f4253f35d051a-a31-p0-root-71"
+      ],
+      "confidence": "high",
+      "evidence": "normalized L264（第31条）；inventory span 47-79，原quote为连续子串，region=main、table={}。“上述单位”同时指农村/城市修理单位，应继承root-70和root-71；不能修理是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a32-p0-root-73",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:县人民武装部:execution::external-audit-ff8080816f3e9784016f4253f35d051a#32/p0/root:0-42:+上级赋予民兵战备执勤任务:::根据上级赋予的任务制定民兵战备执勤计划并具体组织实施",
+        "modality": "duty",
+        "actor_role": "县人民武装部",
+        "action_key": "根据上级赋予的任务制定民兵战备执勤计划并具体组织实施",
+        "action_text": "民兵战备执勤，由县人民武装部根据上级赋予的任务，制定计划，具体组织实施。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "县人民武装部",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "上级赋予民兵战备执勤任务",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#32/p0/root:0-42"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L272（第32条）；inventory span 0-42，原quote为连续子串，region=main、table={}。主体是县人民武装部；制定计划与组织实施是执行阶段并联动作。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a33-p0-root-74",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:陆海边防地区和其他战备重点地区的民兵组织:execution::external-audit-ff8080816f3e9784016f4253f35d051a#33/p0/root:0-64:+上级军事机关提出要求:::根据上级军事机关的要求与驻地的人民解放军和人民武装警察部队实行联防",
+        "modality": "duty",
+        "actor_role": "陆海边防地区和其他战备重点地区的民兵组织",
+        "action_key": "根据上级军事机关的要求与驻地的人民解放军和人民武装警察部队实行联防",
+        "action_text": "陆海边防地区和其他战备重点地区的民兵组织，应当根据上级军事机关的要求，与驻地的人民解放军和人民武装警察部队实行联防。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "陆海边防地区和其他战备重点地区的民兵组织",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "上级军事机关提出要求",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#33/p0/root:0-64"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L280（第33条）；inventory span 0-64，原quote为连续子串，region=main、table={}。主体是特定地区民兵组织；上级要求与联防动作保留。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a33-p1-root-75",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:民兵:execution::external-audit-ff8080816f3e9784016f4253f35d051a#33/p1/root:65-110:+发现敌人袭扰、空降和潜入等紧急情况:::在当地军事机关组织指挥下迅速进行围歼或者搜捕",
+        "modality": "duty",
+        "actor_role": "民兵",
+        "action_key": "在当地军事机关组织指挥下迅速进行围歼或者搜捕",
+        "action_text": "发现敌人袭扰、空降和潜入等紧急情况，民兵应当在当地军事机关组织指挥下迅速进行围歼或者搜捕。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "民兵",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "发现敌人袭扰、空降和潜入等紧急情况",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#33/p1/root:65-110"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L280（第33条）；inventory span 65-110，原quote为连续子串，region=main、table={}。紧急情况是触发条件，主体是民兵，阶段为执行。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a33-p2-root-76",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:民兵:execution::external-audit-ff8080816f3e9784016f4253f35d051a#33/p2/root:111-149:战时::配合部队作战，担负各项战斗勤务，支援前线，保护群众，保卫生产",
+        "modality": "duty",
+        "actor_role": "民兵",
+        "action_key": "配合部队作战，担负各项战斗勤务，支援前线，保护群众，保卫生产",
+        "action_text": "战时，民兵应当配合部队作战，担负各项战斗勤务，支援前线，保护群众，保卫生产。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "民兵",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "战时",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L280（第33条）；inventory span 111-149，原quote为连续子串，region=main、table={}。战时是时间范围而非普通条件；主体民兵，动作完整。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a33-p3-root-77",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:民兵:execution::external-audit-ff8080816f3e9784016f4253f35d051a#33/p3/root:150-167:::配合公安机关维护社会治安",
+        "modality": "duty",
+        "actor_role": "民兵",
+        "action_key": "配合公安机关维护社会治安",
+        "action_text": "民兵应当配合公安机关维护社会治安。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "民兵",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L280（第33条）；inventory span 150-167，原quote为连续子串，region=main、table={}。本款是平时维护治安义务，不应继承上款“战时”条件；清除错误条件和主体泛称。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a34-p0-root-78",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:未标明:execution::external-audit-ff8080816f3e9784016f4253f35d051a#34/p0/root:0-27:::爱惜民力，严加控制民兵勤务的组织",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "爱惜民力，严加控制民兵勤务的组织",
+        "action_text": "组织民兵担负勤务，应当爱惜民力，严加控制。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L288（第34条）；inventory span 0-27，原quote为连续子串，region=main、table={}。组织勤务义务主体未明示；爱惜民力、严加控制为动作。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a34-p1-root-79",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:军分区、省军区:decision::external-audit-ff8080816f3e9784016f4253f35d051a#34/p1/root:28-64:+战备需要:::根据战备需要提出设立陆海边防民兵固定哨所的方案并报省军区批准",
+        "modality": "duty",
+        "actor_role": "军分区、省军区",
+        "action_key": "根据战备需要提出设立陆海边防民兵固定哨所的方案并报省军区批准",
+        "action_text": "陆海边防民兵固定哨所的设立，由军分区根据战备需要提出方案，报省军区批准。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "军分区、省军区",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "战备需要",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#34/p1/root:28-64"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L288（第34条）；inventory span 28-64，原quote为连续子串，region=main、table={}。固定哨所设立由军分区提方案、省军区批准；主体与阶段均应明确，单行暂合并两项程序动作。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a34-p2-root-80",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:目标归属单位、省军区:decision::external-audit-ff8080816f3e9784016f4253f35d051a#34/p2/root:65-116:+使用民兵担负守护桥梁、隧道、仓库等重要目标勤务:+国家有关规定:::根据国家有关规定提出申请并报省军区批准",
+        "modality": "duty",
+        "actor_role": "目标归属单位、省军区",
+        "action_key": "根据国家有关规定提出申请并报省军区批准",
+        "action_text": "使用民兵担负守护桥梁、隧道、仓库等重要目标勤务，由目标归属单位根据国家有关规定提出申请，报省军区批准。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "目标归属单位、省军区",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "使用民兵担负守护桥梁、隧道、仓库等重要目标勤务",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#34/p2/root:65-116"
+          },
+          {
+            "text": "国家有关规定",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#34/p2/root:65-116"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L288（第34条）；inventory span 65-116，原quote为连续子串，region=main、table={}。主体是目标归属单位和省军区；原条件错抄固定哨所，改为守护重要目标勤务，单行暂合并申请与批准。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a34-p3-root-81",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:本地区军事领导指挥机关:decision::external-audit-ff8080816f3e9784016f4253f35d051a#34/p3/root:117-159:+民兵担负治安勤务:::报同级人民政府批准并报上级军事机关备案",
+        "modality": "duty",
+        "actor_role": "本地区军事领导指挥机关",
+        "action_key": "报同级人民政府批准并报上级军事机关备案",
+        "action_text": "民兵担负治安勤务，由本地区军事领导指挥机关报同级人民政府批准，并报上级军事机关备案。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "本地区军事领导指挥机关",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "民兵担负治安勤务",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#34/p3/root:117-159"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L288（第34条）；inventory span 117-159，原quote为连续子串，region=main、table={}。主体是本地区军事领导指挥机关；治安勤务是条件，批准与备案是两项程序动作，单行暂合并。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a34-p3-root-82",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:厂矿:decision::external-audit-ff8080816f3e9784016f4253f35d051a#34/p3/root:159-203:+在厂矿范围内使用民兵担负维护治安、保护生产方面的勤务:::批准在厂矿范围内使用民兵担负维护治安、保护生产方面的勤务，并报县人民武装部备案",
+        "modality": "duty",
+        "actor_role": "厂矿",
+        "action_key": "批准在厂矿范围内使用民兵担负维护治安、保护生产方面的勤务，并报县人民武装部备案",
+        "action_text": "在厂矿范围内，使用民兵担负维护治安、保护生产方面的勤务，由厂矿批准，报县人民武装部备案。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "厂矿",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "在厂矿范围内使用民兵担负维护治安、保护生产方面的勤务",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#34/p3/root:159-203"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L288（第34条）；inventory span 159-203，原quote为连续子串，region=main、table={}。厂矿范围内勤务由厂矿批准、报县人民武装部备案；原政府主体和整句自指条件错误，单行暂合并批准与备案。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a35-p0-root-83",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:使用单位:execution::external-audit-ff8080816f3e9784016f4253f35d051a#35/p0/root:0-28:::支付民兵担负勤务的报酬或者补助",
+        "modality": "duty",
+        "actor_role": "使用单位",
+        "action_key": "支付民兵担负勤务的报酬或者补助",
+        "action_text": "民兵担负勤务的报酬或者补助，由使用单位支付。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "使用单位",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L296（第35条）；inventory span 0-28，原quote为连续子串，region=main、table={}。支付义务主体是使用单位；动作去掉条号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a35-p1-root-84",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:目标归属单位:execution::external-audit-ff8080816f3e9784016f4253f35d051a#35/p1/root:29-112:+民兵守护重要目标执勤点:::解决民兵守护重要目标执勤点所需设施、经费以及执勤民兵相关补贴和抚恤费用",
+        "modality": "duty",
+        "actor_role": "目标归属单位",
+        "action_key": "解决民兵守护重要目标执勤点所需设施、经费以及执勤民兵相关补贴和抚恤费用",
+        "action_text": "民兵守护重要目标执勤点所需营房、营具、厨具和通信、照明、饮水、警戒等设施，以及执勤民兵的生活补贴、执勤用品、必要的文化用品、医疗、伤亡抚恤等经费，由目标归属单位解决。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "目标归属单位",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "民兵守护重要目标执勤点",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#35/p1/root:29-112"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L296（第35条）；inventory span 29-112，原quote为连续子串，region=main、table={}。解决设施经费义务主体是目标归属单位；守护重要目标执勤点是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a36-p0-root-85",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:未标明:execution::external-audit-ff8080816f3e9784016f4253f35d051a#36/p0/root:0-56:+民兵在参战、执行战勤任务、参加军事训练和维护社会治安中伤亡:::按照国家有关规定办理伤亡民兵的优待、安置和抚恤",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "按照国家有关规定办理伤亡民兵的优待、安置和抚恤",
+        "action_text": "对参战、执行战勤任务、参加军事训练和维护社会治安中伤亡民兵的优待、安置和抚恤，按照国家有关规定办理。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "民兵在参战、执行战勤任务、参加军事训练和维护社会治安中伤亡",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#36/p0/root:0-56"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L304（第36条）；inventory span 0-56，原quote为连续子串，region=main、table={}。优待安置抚恤按国家规定办理；主体未明示，伤亡情形是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a37-p0-root-86",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:未标明:general::external-audit-ff8080816f3e9784016f4253f35d051a#37/p0/root:0-47:::严格管理民兵事业费并专款专用",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "严格管理民兵事业费并专款专用",
+        "action_text": "民兵事业费是保障民兵建设的专项经费，是国家预算的组成部分，应当严格管理，专款专用。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L312（第37条）；inventory span 0-47，原quote为连续子串，region=main、table={}。管理义务主体未明示；基金性质说明不是条件，动作应完整。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a38-p0-root-87",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:省军区、军分区、县人民武装部:general::external-audit-ff8080816f3e9784016f4253f35d051a#38/p0/root:0-33:::按级负责管理民兵事业费",
+        "modality": "duty",
+        "actor_role": "省军区、军分区、县人民武装部",
+        "action_key": "按级负责管理民兵事业费",
+        "action_text": "民兵事业费由省军区、军分区、县人民武装部按级负责管理。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "省军区、军分区、县人民武装部",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L320（第38条）；inventory span 0-33，原quote为连续子串，region=main、table={}。管理主体为省军区、军分区、县人民武装部；按级负责，动作去掉条号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a38-p1-root-88",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:省军区:execution::external-audit-ff8080816f3e9784016f4253f35d051a#38/p1/root:34-93:年度::根据全年民兵工作任务向省人民政府编造民兵事业费年度指标预算，经批准后组织实施",
+        "modality": "duty",
+        "actor_role": "省军区",
+        "action_key": "根据全年民兵工作任务向省人民政府编造民兵事业费年度指标预算，经批准后组织实施",
+        "action_text": "民兵事业费的年度指标，由省军区根据全年民兵工作任务，向省(含自治区、直辖市，下同)人民政府编造预算，经批准后组织实施。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "省军区",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "年度",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L320（第38条）；inventory span 34-93，原quote为连续子串，region=main、table={}。编造预算并组织实施主体是省军区；年度写入time_scope，省人民政府是报送对象。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a38-p2-root-89",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:省军区后勤部、省财政厅(局):general::external-audit-ff8080816f3e9784016f4253f35d051a#38/p2/root:94-117:::建立财务领报关系",
+        "modality": "duty",
+        "actor_role": "省军区后勤部、省财政厅(局)",
+        "action_key": "建立财务领报关系",
+        "action_text": "省军区后勤部与省财政厅(局)建立财务领报关系。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "省军区后勤部、省财政厅(局)",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L320（第38条）；inventory span 94-117，原quote为连续子串，region=main、table={}。建立财务领报关系主体是省军区后勤部与省财政厅(局)，不是泛称政府。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a38-p2-root-90",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:省军区、军分区司令部和后勤部:general::external-audit-ff8080816f3e9784016f4253f35d051a#38/p2/root:117-156:::拟制经费分配和使用计划，管理并监督财务",
+        "modality": "duty",
+        "actor_role": "省军区、军分区司令部和后勤部",
+        "action_key": "拟制经费分配和使用计划，管理并监督财务",
+        "action_text": "省军区、军分区司令部负责拟制经费的分配和使用计划，后勤部负责财务的管理和监督。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "省军区、军分区司令部和后勤部",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L320（第38条）；inventory span 117-156，原quote为连续子串，region=main、table={}。司令部拟制计划、后勤部管理监督财务；主体应具体，单行保留两项分配职责，建议工程拆分。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a38-p3-root-91",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:县人民武装部:general::external-audit-ff8080816f3e9784016f4253f35d051a#38/p3/root:157-190:::作为基层开支单位直接掌管民兵事业费的使用",
+        "modality": "duty",
+        "actor_role": "县人民武装部",
+        "action_key": "作为基层开支单位直接掌管民兵事业费的使用",
+        "action_text": "县人民武装部是民兵事业费的基层开支单位，直接掌管民兵事业费的使用。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "县人民武装部",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L320（第38条）；inventory span 157-190，原quote为连续子串，region=main、table={}。县人民武装部是基层开支单位并掌管使用；不是政府泛称。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a39-p0-root-92",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:未标明:general::external-audit-ff8080816f3e9784016f4253f35d051a#39/p0/root:0-27:::将民兵事业费主要分配到县人民武装部使用",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "将民兵事业费主要分配到县人民武装部使用",
+        "action_text": "民兵事业费应当主要分配到县人民武装部使用。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L328（第39条）；inventory span 0-27，原quote为连续子串，region=main、table={}。分配义务主体未明示；动作完整，无conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a39-p0-root-93",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:prohibition:省军区、军分区:general::external-audit-ff8080816f3e9784016f4253f35d051a#39/p0/root:27-71:-民兵装备管理维修费:::使省军区、军分区两级留用的民兵事业费超过全省总指标的20%",
+        "modality": "prohibition",
+        "actor_role": "省军区、军分区",
+        "action_key": "使省军区、军分区两级留用的民兵事业费超过全省总指标的20%",
+        "action_text": "省军区、军分区两级留用的民兵事业费，除民兵装备管理维修费外，不得超过全省总指标的20%。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "省军区、军分区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [
+          {
+            "text": "民兵装备管理维修费",
+            "polarity": "exception",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#39/p0/root:27-71"
+          }
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L328（第39条）；inventory span 27-71，原quote为连续子串，region=main、table={}。20%上限是禁止性规范；主体省军区、军分区，民兵装备管理维修费应入exceptions，不能留在条件中。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a40-p0-root-94",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:未标明:general::external-audit-ff8080816f3e9784016f4253f35d051a#40/p0/root:0-45:::将民兵事业费主要用于民兵军事训练、武器装备管理维修、组织建设、政治工作等项开支",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "将民兵事业费主要用于民兵军事训练、武器装备管理维修、组织建设、政治工作等项开支",
+        "action_text": "民兵事业费主要用于民兵的军事训练、武器装备管理维修、组织建设、政治工作等项开支。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L336（第40条）；inventory span 0-45，原quote为连续子串，region=main、table={}。资金用途规范主体未明示；用途清单是动作内容，不是条件，去条号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a41-p0-root-95",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:power:省人民政府、省军区:general::external-audit-ff8080816f3e9784016f4253f35d051a#41/p0/root:0-35:::制定民兵事业费的使用和管理实施办法",
+        "modality": "power",
+        "actor_role": "省人民政府、省军区",
+        "action_key": "制定民兵事业费的使用和管理实施办法",
+        "action_text": "民兵事业费的使用和管理实施办法，由省人民政府、省军区制定。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "省人民政府、省军区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L344（第41条）；inventory span 0-35，原quote为连续子串，region=main、table={}。实施办法制定主体是省人民政府、省军区，属于power。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a41-p1-root-96",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:财政部、总参谋部、审计机关:review::external-audit-ff8080816f3e9784016f4253f35d051a#41/p1/root:36-78:::对民兵事业费的预算、决算和使用管理实施监督和审计",
+        "modality": "duty",
+        "actor_role": "财政部、总参谋部、审计机关",
+        "action_key": "对民兵事业费的预算、决算和使用管理实施监督和审计",
+        "action_text": "民兵事业费的预算、决算和使用管理，由财政部、总参谋部实施监督，并接受审计机关的审计。",
+        "consequence": "",
+        "stage": "review",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "财政部、总参谋部、审计机关",
+        "stage": "review",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L344（第41条）；inventory span 36-78，原quote为连续子串，region=main、table={}。监督与审计主体分别为财政部、总参谋部、审计机关；阶段为review，单行暂合并监督/审计，建议工程拆分。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a42-p0-root-97",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:军队:general::external-audit-ff8080816f3e9784016f4253f35d051a#42/p0/root:0-71:+民兵、民兵组织和人民武装干部在参战、支前中做出显著成绩:::参照《中国人民解放军纪律条令》规定的奖励项目和批准权限给予奖励",
+        "modality": "duty",
+        "actor_role": "军队",
+        "action_key": "参照《中国人民解放军纪律条令》规定的奖励项目和批准权限给予奖励",
+        "action_text": "民兵、民兵组织和人民武装干部在参战、支前中做出显著成绩的，参照《中国人民解放军纪律条令》规定的奖励项目和批准权限，由军队给予奖励；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "军队",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "民兵、民兵组织和人民武装干部在参战、支前中做出显著成绩",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#42/p0/root:0-71"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L352（第42条）；inventory span 0-71，原quote为连续子串，region=main、table={}。军队是奖励主体；显著成绩是条件，参照纪律条令是动作依据。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a42-p0-root-98",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:duty:地方人民政府、本地区的军事领导指挥机关:general::external-audit-ff8080816f3e9784016f4253f35d051a#42/p0/root:71-127:+在完成民兵工作或者执行维护社会治安等其他任务中做出显著成绩:::给予奖励",
+        "modality": "duty",
+        "actor_role": "地方人民政府、本地区的军事领导指挥机关",
+        "action_key": "给予奖励",
+        "action_text": "在完成民兵工作或者执行维护社会治安等其他任务中做出显著成绩的，由地方人民政府、本地区的军事领导指挥机关给予奖励。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "地方人民政府、本地区的军事领导指挥机关",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "在完成民兵工作或者执行维护社会治安等其他任务中做出显著成绩",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#42/p0/root:71-127"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L352（第42条）；inventory span 71-127，原quote为连续子串，region=main、table={}。奖励主体是地方人民政府和本地区军事领导指挥机关；显著成绩是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a43-p0-root-99",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:liability:应当参加民兵组织而拒绝参加的公民；拒绝、逃避军事训练和执行任务且经教育不改的民兵:execution::external-audit-ff8080816f3e9784016f4253f35d051a#43/p0/root:0-108:+公民依照本条例规定应当参加民兵组织而拒绝参加，或者民兵拒绝、逃避军事训练和执行任务经教育不改:::接受行政处分或者行政处罚并被强制履行兵役义务",
+        "modality": "liability",
+        "actor_role": "应当参加民兵组织而拒绝参加的公民；拒绝、逃避军事训练和执行任务且经教育不改的民兵",
+        "action_key": "接受行政处分或者行政处罚并被强制履行兵役义务",
+        "action_text": "依照本条例规定，公民应当参加民兵组织而拒绝参加的，民兵拒绝、逃避军事训练和执行任务经教育不改的，由人民武装部门提请民兵所在单位给予行政处分，或者提请地方人民政府有关部门给予行政处罚，并强制其履行兵役义务。",
+        "consequence": "由人民武装部门提请民兵所在单位给予行政处分，或者提请地方人民政府有关部门给予行政处罚，并强制其履行兵役义务",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "应当参加民兵组织而拒绝参加的公民；拒绝、逃避军事训练和执行任务且经教育不改的民兵",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "公民依照本条例规定应当参加民兵组织而拒绝参加，或者民兵拒绝、逃避军事训练和执行任务经教育不改",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#43/p0/root:0-108"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L360（第43条）；inventory span 0-108，原quote为连续子串，region=main、table={}。这是法律责任规范；责任主体为拒绝参加的公民及经教育不改的民兵，处分/处罚与强制履行写入consequence，触发条件保留备选关系，单行暂合并复合责任。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a43-p1-root-100",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:liability:民兵:execution::external-audit-ff8080816f3e9784016f4253f35d051a#43/p1/root:109-180:+民兵拒绝、逃避参军、参战、支前、维护社会治安等重大任务，或者在执行任务中因玩忽职守造成严重后果:::接受处罚",
+        "modality": "liability",
+        "actor_role": "民兵",
+        "action_key": "接受处罚",
+        "action_text": "民兵拒绝、逃避参军、参战、支前、维护社会治安等重大任务，或者在执行任务中因玩忽职守造成严重后果的，参照《中华人民共和国兵役法》的有关规定处罚；",
+        "consequence": "参照《中华人民共和国兵役法》的有关规定处罚",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "民兵",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "民兵拒绝、逃避参军、参战、支前、维护社会治安等重大任务，或者在执行任务中因玩忽职守造成严重后果",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#43/p1/root:109-180"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L360（第43条）；inventory span 109-180，原quote为连续子串，region=main、table={}。处罚责任主体是民兵；拒绝逃避重大任务或玩忽职守严重后果是备选条件，后果参照兵役法。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a43-p1-root-101",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:liability:民兵:execution::external-audit-ff8080816f3e9784016f4253f35d051a#43/p1/root:180-195:+民兵拒绝、逃避重大任务或者执行任务时玩忽职守造成严重后果，且构成犯罪:::被依法追究刑事责任",
+        "modality": "liability",
+        "actor_role": "民兵",
+        "action_key": "被依法追究刑事责任",
+        "action_text": "构成犯罪的，依法追究刑事责任。",
+        "consequence": "依法追究刑事责任",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "民兵",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "民兵拒绝、逃避重大任务或者执行任务时玩忽职守造成严重后果，且构成犯罪",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#43/p1/root:180-195"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-ff8080816f3e9784016f4253f35d051a-a43-p1-root-100"
+      ],
+      "confidence": "high",
+      "evidence": "normalized L360（第43条）；inventory span 180-195，原quote为连续子串，region=main、table={}。刑事责任主体是实施前款行为的民兵；继承root-100并补构成要件，不把整句复制为条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a44-p0-root-102",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:liability:违反本条例规定的单位、该单位负责人:execution::external-audit-ff8080816f3e9784016f4253f35d051a#44/p0/root:0-103:+单位违反本条例规定，拒绝建立或者擅自取消民兵组织，或者拒绝完成民兵工作任务:::被给予批评或者行政处罚、被责令限期改正；单位负责人被给予行政处分",
+        "modality": "liability",
+        "actor_role": "违反本条例规定的单位、该单位负责人",
+        "action_key": "被给予批评或者行政处罚、被责令限期改正；单位负责人被给予行政处分",
+        "action_text": "对违反本条例规定，拒绝建立或者擅自取消民兵组织，拒绝完成民兵工作任务的单位，由本地区军事领导指挥机关报同级人民政府批准，对该单位给予批评或者行政处罚，对该单位负责人给予行政处分，并责令限期改正。",
+        "consequence": "由本地区军事领导指挥机关报同级人民政府批准，对单位给予批评或者行政处罚，对单位负责人给予行政处分，并责令限期改正",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "违反本条例规定的单位、该单位负责人",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "单位违反本条例规定，拒绝建立或者擅自取消民兵组织，或者拒绝完成民兵工作任务",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e9784016f4253f35d051a#44/p0/root:0-103"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L368（第44条）；inventory span 0-103，原quote为连续子串，region=main、table={}。单位及负责人是责任主体；违法情形是条件，军事机关报批、批评/处罚、处分、责令改正均为法律后果，单行暂保留复合责任。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a45-p0-root-103",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:power:中国人民解放军总参谋部:general::external-audit-ff8080816f3e9784016f4253f35d051a#45/p0/root:0-26:::负责解释本条例",
+        "modality": "power",
+        "actor_role": "中国人民解放军总参谋部",
+        "action_key": "负责解释本条例",
+        "action_text": "本条例由中国人民解放军总参谋部负责解释。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中国人民解放军总参谋部",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L376（第45条）；inventory span 0-26，原quote为连续子串，region=main、table={}。解释权主体是中国人民解放军总参谋部；属于power，去条号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a46-p0-root-104",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:effect:未标明:general::external-audit-ff8080816f3e9784016f4253f35d051a#46/p0/root:0-23:1991年1月1日::本条例自1991年1月1日起施行",
+        "modality": "effect",
+        "actor_role": "未标明",
+        "action_key": "本条例自1991年1月1日起施行",
+        "action_text": "本条例自1991年1月1日起施行。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "1991年1月1日",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L384（第46条）；inventory span 0-23，原quote为连续子串，region=main、table={}。施行日期是法律效果；time_scope应为完整日期1991年1月1日。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e9784016f4253f35d051a-a46-p0-root-105",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e9784016f4253f35d051a:effect:未标明:general::external-audit-ff8080816f3e9784016f4253f35d051a#46/p0/root:23-49:自1991年1月1日起::1978年8月国防部颁布的《民兵工作条例》即行废止",
+        "modality": "effect",
+        "actor_role": "未标明",
+        "action_key": "1978年8月国防部颁布的《民兵工作条例》即行废止",
+        "action_text": "1978年8月国防部颁布的《民兵工作条例》即行废止。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "自1991年1月1日起",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-ff8080816f3e9784016f4253f35d051a-a46-p0-root-104"
+      ],
+      "confidence": "high",
+      "evidence": "normalized L384（第46条）；inventory span 23-49，原quote为连续子串，region=main、table={}。即行废止的时点承接本条施行日，1978年8月是被废止法规的颁布时间，不是本规范time_scope；继承root-104。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e9784016f4253f35d051a",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a1-p0-root-1",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:purpose:未标明:general::external-audit-ff8080816f3e98bd016f420639130314#1/p0/root:0-37:::制定本条例",
+        "modality": "purpose",
+        "actor_role": "未标明",
+        "action_key": "制定本条例",
+        "action_text": "为保证学校体育工作的正常开展，促进学生身心的健康成长，制定本条例。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L24（第1条）；inventory span 0-37，原quote为连续子串，region=main、table={}。立法目的条款保留purpose；动作仅“制定本条例”，目的留在action_text，整句不作条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a2-p0-root-2",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:definition:未标明:general::external-audit-ff8080816f3e98bd016f420639130314#2/p0/root:0-68:::学校体育工作是指普通中小学校、农业中学、职业中学、中等专业学校、普通高等学校的体育课教学、课外体育活动、课余体育训练和体育竞赛",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "学校体育工作是指普通中小学校、农业中学、职业中学、中等专业学校、普通高等学校的体育课教学、课外体育活动、课余体育训练和体育竞赛",
+        "action_text": "学校体育工作是指普通中小学校、农业中学、职业中学、中等专业学校、普通高等学校的体育课教学、课外体育活动、课余体育训练和体育竞赛。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L32（第2条）；inventory span 0-68，原quote为连续子串，region=main、table={}。定义条款动作应含完整定义内容并去条号；定义全文不是conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a3-p0-root-3",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:purpose:未标明:general::external-audit-ff8080816f3e98bd016f420639130314#3/p0/root:0-33:::增进学生身心健康、增强学生体质",
+        "modality": "purpose",
+        "actor_role": "未标明",
+        "action_key": "增进学生身心健康、增强学生体质",
+        "action_text": "学校体育工作的基本任务是：增进学生身心健康、增强学生体质；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L40（第3条）；inventory span 0-33，原quote为连续子串，region=main、table={}。基本任务第一项是目的性任务，不是可由未标明主体执行的other；去条号，清除自指条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a3-p0-root-4",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:purpose:未标明:general::external-audit-ff8080816f3e98bd016f420639130314#3/p0/root:33-59:::使学生掌握体育基本知识，培养学生体育运动能力和习惯",
+        "modality": "purpose",
+        "actor_role": "未标明",
+        "action_key": "使学生掌握体育基本知识，培养学生体育运动能力和习惯",
+        "action_text": "使学生掌握体育基本知识，培养学生体育运动能力和习惯；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-ff8080816f3e98bd016f420639130314-a3-p0-root-3"
+      ],
+      "confidence": "high",
+      "evidence": "normalized L40（第3条）；inventory span 33-59，原quote为连续子串，region=main、table={}。第二项任务继承总括root-3；不能把第一项任务作为条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a3-p0-root-5",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:purpose:未标明:general::external-audit-ff8080816f3e98bd016f420639130314#3/p0/root:59-82:::提高学生运动技术水平，为国家培养体育后备人才",
+        "modality": "purpose",
+        "actor_role": "未标明",
+        "action_key": "提高学生运动技术水平，为国家培养体育后备人才",
+        "action_text": "提高学生运动技术水平，为国家培养体育后备人才；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-ff8080816f3e98bd016f420639130314-a3-p0-root-3"
+      ],
+      "confidence": "high",
+      "evidence": "normalized L40（第3条）；inventory span 59-82，原quote为连续子串，region=main、table={}。第三项任务继承root-3；“为国家”是受益指向，国家不是行为主体。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a3-p0-root-6",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:purpose:未标明:general::external-audit-ff8080816f3e98bd016f420639130314#3/p0/root:82-116:::对学生进行品德教育，增强组织纪律性，培养学生的勇敢、顽强、进取精神",
+        "modality": "purpose",
+        "actor_role": "未标明",
+        "action_key": "对学生进行品德教育，增强组织纪律性，培养学生的勇敢、顽强、进取精神",
+        "action_text": "对学生进行品德教育，增强组织纪律性，培养学生的勇敢、顽强、进取精神。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-ff8080816f3e98bd016f420639130314-a3-p0-root-3"
+      ],
+      "confidence": "high",
+      "evidence": "normalized L40（第3条）；inventory span 82-116，原quote为连续子串，region=main、table={}。第四项任务继承root-3；组织不是条文明示主体，清除自指条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a4-p0-root-7",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:未标明:general::external-audit-ff8080816f3e98bd016f420639130314#4/p0/root:0-98:::坚持普及与提高相结合、体育锻炼与安全卫生相结合的原则，积极开展多种形式的强身健体活动，重视继承和发扬民族传统体育，注意吸取国外学校体育的有益经验，积极开展体育科学研究工作",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "坚持普及与提高相结合、体育锻炼与安全卫生相结合的原则，积极开展多种形式的强身健体活动，重视继承和发扬民族传统体育，注意吸取国外学校体育的有益经验，积极开展体育科学研究工作",
+        "action_text": "学校体育工作应当坚持普及与提高相结合、体育锻炼与安全卫生相结合的原则，积极开展多种形式的强身健体活动，重视继承和发扬民族传统体育，注意吸取国外学校体育的有益经验，积极开展体育科学研究工作。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L48（第4条）；inventory span 0-98，原quote为连续子串，region=main、table={}。原则与活动要求是学校体育工作义务；主体未明示，动作完整。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a5-p0-root-8",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:未标明:general::external-audit-ff8080816f3e98bd016f420639130314#5/p0/root:0-32:::面向全体学生，积极推行国家体育锻炼标准",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "面向全体学生，积极推行国家体育锻炼标准",
+        "action_text": "学校体育工作应当面向全体学生，积极推行国家体育锻炼标准。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L56（第5条）；inventory span 0-32，原quote为连续子串，region=main、table={}。面向全体并推行标准是义务；主体未明示。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a6-p0-root-9",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:教育行政部门、学校、体育行政部门:general::external-audit-ff8080816f3e98bd016f420639130314#6/p0/root:0-42:::在教育行政部门领导下由学校组织实施学校体育工作，并接受体育行政部门指导",
+        "modality": "duty",
+        "actor_role": "教育行政部门、学校、体育行政部门",
+        "action_key": "在教育行政部门领导下由学校组织实施学校体育工作，并接受体育行政部门指导",
+        "action_text": "学校体育工作在教育行政部门领导下，由学校组织实施，并接受体育行政部门的指导。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "教育行政部门、学校、体育行政部门",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L64（第6条）；inventory span 0-42，原quote为连续子串，region=main、table={}。本条配置教育行政部门领导、学校组织实施、体育行政部门指导；主体应为三者在动作中的角色，单行暂合并。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a7-p0-root-10",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:学校:execution::external-audit-ff8080816f3e98bd016f420639130314#7/p0/root:0-32:::根据教育行政部门的规定组织实施体育课教学活动",
+        "modality": "duty",
+        "actor_role": "学校",
+        "action_key": "根据教育行政部门的规定组织实施体育课教学活动",
+        "action_text": "学校应当根据教育行政部门的规定，组织实施体育课教学活动。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "学校",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L72（第7条）；inventory span 0-32，原quote为连续子串，region=main、table={}。主体是学校；根据教育部门规定实施教学是执行阶段义务。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a7-p1-root-11",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:普通中小学校、农业中学、职业中学、中等专业学校、普通高等学校:execution::external-audit-ff8080816f3e98bd016f420639130314#7/p1/root:33-80:+普通中小学校、农业中学、职业中学、中等专业学校各年级或者普通高等学校的一、二年级:::开设体育课",
+        "modality": "duty",
+        "actor_role": "普通中小学校、农业中学、职业中学、中等专业学校、普通高等学校",
+        "action_key": "开设体育课",
+        "action_text": "普通中小学校、农业中学、职业中学、中等专业学校各年级和普通高等学校的一、二年级必须开设体育课。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "普通中小学校、农业中学、职业中学、中等专业学校、普通高等学校",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "普通中小学校、农业中学、职业中学、中等专业学校各年级或者普通高等学校的一、二年级",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#7/p1/root:33-80"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L72（第7条）；inventory span 33-80，原quote为连续子串，region=main、table={}。开设体育课主体是列举学校；年级是适用范围而非time_scope，原“二年”删除。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a7-p1-root-12",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:普通高等学校:execution::external-audit-ff8080816f3e98bd016f420639130314#7/p1/root:80-102:+学生年级为三年级以上:::对三年级以上学生开设体育选修课",
+        "modality": "duty",
+        "actor_role": "普通高等学校",
+        "action_key": "对三年级以上学生开设体育选修课",
+        "action_text": "普通高等学校对三年级以上学生开设体育选修课。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "普通高等学校",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "学生年级为三年级以上",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#7/p1/root:80-102"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L72（第7条）；inventory span 80-102，原quote为连续子串，region=main、table={}。三年级以上学生选修课主体是普通高等学校；不得继承前一、二年级条件或把年级当期间。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a8-p0-root-13",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:未标明:execution::external-audit-ff8080816f3e98bd016f420639130314#8/p0/root:0-63:::遵循学生身心发展的规律",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "遵循学生身心发展的规律",
+        "action_text": "体育课教学应当遵循学生身心发展的规律，教学内容应当符合教学大纲的要求，符合学生年龄、性别特点和所在地区地理、气候条件。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L80（第8条）；inventory span 0-63，原quote为连续子串，region=main、table={}。首句动作仅遵循身心发展规律；原action_key混入下一分句且自引用，清除。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a8-p0-root-14",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:未标明:execution::external-audit-ff8080816f3e98bd016f420639130314#8/p0/root:0-63:::使教学内容符合教学大纲的要求以及学生年龄、性别特点和所在地区地理、气候条件",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "使教学内容符合教学大纲的要求以及学生年龄、性别特点和所在地区地理、气候条件",
+        "action_text": "体育课教学应当遵循学生身心发展的规律，教学内容应当符合教学大纲的要求，符合学生年龄、性别特点和所在地区地理、气候条件。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L80（第8条）；inventory span 0-63，原quote为连续子串，region=main、table={}。第二句是教学内容符合大纲及学生/地区条件；清除自引用，独立于首句。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a8-p1-root-15",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:未标明:execution::external-audit-ff8080816f3e98bd016f420639130314#8/p1/root:64-102:::使体育课的教学形式灵活多样，不断改进教学方法，改善教学条件，提高教学质量",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "使体育课的教学形式灵活多样，不断改进教学方法，改善教学条件，提高教学质量",
+        "action_text": "体育课的教学形式应当灵活多样，不断改进教学方法，改善教学条件，提高教学质量。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L80（第8条）；inventory span 64-102，原quote为连续子串，region=main、table={}。教学形式与改进方法/条件/质量是复合义务；原条件只是对象，主体未明示，不继承root-14。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a9-p0-root-16",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:definition:未标明:general::external-audit-ff8080816f3e98bd016f420639130314#9/p0/root:0-20:::体育课是学生毕业、升学考试科目",
+        "modality": "definition",
+        "actor_role": "未标明",
+        "action_key": "体育课是学生毕业、升学考试科目",
+        "action_text": "体育课是学生毕业、升学考试科目。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L88（第9条）；inventory span 0-20，原quote为连续子串，region=main、table={}。体育课作为毕业升学考试科目是法律定位，采用definition；去条号。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a9-p0-root-17",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:学生:execution::external-audit-ff8080816f3e98bd016f420639130314#9/p0/root:20-86:+学生因病、残免修体育课或者免除体育课考试:::持医院证明，经学校体育教研室(组)审核同意，报学校教务部门备案，并记入学生健康档案",
+        "modality": "duty",
+        "actor_role": "学生",
+        "action_key": "持医院证明，经学校体育教研室(组)审核同意，报学校教务部门备案，并记入学生健康档案",
+        "action_text": "学生因病、残免修体育课或者免除体育课考试的，必须持医院证明，经学校体育教研室(组)审核同意，并报学校教务部门备案，记入学生健康档案。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "学生",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "学生因病、残免修体育课或者免除体育课考试",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#9/p0/root:20-86"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L88（第9条）；inventory span 20-86，原quote为连续子串，region=main、table={}。义务主体是申请免修/免考的学生；病情残障是条件，证明审核备案归档为动作。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a10-p0-root-18",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:未标明:execution::external-audit-ff8080816f3e98bd016f420639130314#10/p0/root:0-32:::从实际情况出发，因地制宜，生动活泼地开展课外体育活动",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "从实际情况出发，因地制宜，生动活泼地开展课外体育活动",
+        "action_text": "开展课外体育活动应当从实际情况出发，因地制宜，生动活泼。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L96（第10条）；inventory span 0-32，原quote为连续子串，region=main、table={}。开展课外活动原则主体未明示；动作完整，阶段执行。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a10-p1-root-19",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:普通中小学校、农业中学、职业中学:execution::external-audit-ff8080816f3e98bd016f420639130314#10/p1/root:33-98:每天1小时|每周3次以上::每天安排课间操，每周安排3次以上课外体育活动，保证学生每天有1小时体育活动时间（含体育课）",
+        "modality": "duty",
+        "actor_role": "普通中小学校、农业中学、职业中学",
+        "action_key": "每天安排课间操，每周安排3次以上课外体育活动，保证学生每天有1小时体育活动时间（含体育课）",
+        "action_text": "普通中小学校、农业中学、职业中学每天应当安排课间操，每周安排3次以上课外体育活动，保证学生每天有1小时体育活动的时间(含体育课)。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "普通中小学校、农业中学、职业中学",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "每天1小时|每周3次以上",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L96（第10条）；inventory span 33-98，原quote为连续子串，region=main、table={}。主体为列举中小学；频次和每日时长写入time_scope，不再仅留1小时。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a10-p2-root-20",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:中等专业学校、普通高等学校:execution::external-audit-ff8080816f3e98bd016f420639130314#10/p2/root:99-147:-安排有体育课、劳动课的当天:每天::每天组织学生开展各种课外体育活动",
+        "modality": "duty",
+        "actor_role": "中等专业学校、普通高等学校",
+        "action_key": "每天组织学生开展各种课外体育活动",
+        "action_text": "中等专业学校、普通高等学校除安排有体育课、劳动课的当天外，每天应当组织学生开展各种课外体育活动。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中等专业学校、普通高等学校",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [
+          {
+            "text": "安排有体育课、劳动课的当天",
+            "polarity": "exception",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#10/p2/root:99-147"
+          }
+        ],
+        "time_scope": "每天",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L96（第10条）；inventory span 99-147，原quote为连续子串，region=main、table={}。主体为中等专业学校、普通高等学校；有体育课/劳动课当天是例外，每天是频次。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a11-p0-root-21",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:学校:execution::external-audit-ff8080816f3e98bd016f420639130314#11/p0/root:0-39:::在学生中认真推行国家体育锻炼标准的达标活动和等级运动员制度",
+        "modality": "duty",
+        "actor_role": "学校",
+        "action_key": "在学生中认真推行国家体育锻炼标准的达标活动和等级运动员制度",
+        "action_text": "学校应当在学生中认真推行国家体育锻炼标准的达标活动和等级运动员制度。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "学校",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L104（第11条）；inventory span 0-39，原quote为连续子串，region=main、table={}。主体是学校；推行达标活动和等级运动员制度是义务。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a11-p1-root-22",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:permission:学校:execution::external-audit-ff8080816f3e98bd016f420639130314#11/p1/root:40-80:+有条件:::根据条件有计划地组织学生远足、野营和举办夏(冬)令营等多种形式的体育活动",
+        "modality": "permission",
+        "actor_role": "学校",
+        "action_key": "根据条件有计划地组织学生远足、野营和举办夏(冬)令营等多种形式的体育活动",
+        "action_text": "学校可根据条件有计划地组织学生远足、野营和举办夏(冬)令营等多种形式的体育活动。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "学校",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "有条件",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#11/p1/root:40-80"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L104（第11条）；inventory span 40-80，原quote为连续子串，region=main、table={}。可以构成permission；主体学校，有条件为条件，去整句自指。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a12-p0-root-23",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:学校:execution::external-audit-ff8080816f3e98bd016f420639130314#12/p0/root:0-53:::在体育课教学和课外体育活动的基础上开展多种形式的课余体育训练，提高学生运动技术水平",
+        "modality": "duty",
+        "actor_role": "学校",
+        "action_key": "在体育课教学和课外体育活动的基础上开展多种形式的课余体育训练，提高学生运动技术水平",
+        "action_text": "学校应当在体育课教学和课外体育活动的基础上，开展多种形式的课余体育训练，提高学生的运动技术水平。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "学校",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L112（第12条）；inventory span 0-53，原quote为连续子串，region=main、table={}。主体是学校；训练与提高技术动作完整。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a12-p0-root-24",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:permission:有条件的普通中小学校、农业中学、职业中学、中等专业学校、普通高等学校:execution::external-audit-ff8080816f3e98bd016f420639130314#12/p0/root:53-127:+有条件:+普通中小学校、农业中学、职业中学、中等专业学校经省级教育行政部门批准:+普通高等学校经国家教育委员会批准:::开展培养优秀体育后备人才的训练",
+        "modality": "permission",
+        "actor_role": "有条件的普通中小学校、农业中学、职业中学、中等专业学校、普通高等学校",
+        "action_key": "开展培养优秀体育后备人才的训练",
+        "action_text": "有条件的普通中小学校、农业中学、职业中学、中等专业学校经省级教育行政部门批准，普通高等学校经国家教育委员会批准，可以开展培养优秀体育后备人才的训练。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "有条件的普通中小学校、农业中学、职业中学、中等专业学校、普通高等学校",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "有条件",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#12/p0/root:53-127"
+          },
+          {
+            "text": "普通中小学校、农业中学、职业中学、中等专业学校经省级教育行政部门批准",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#12/p0/root:53-127"
+          },
+          {
+            "text": "普通高等学校经国家教育委员会批准",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#12/p0/root:53-127"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L112（第12条）；inventory span 53-127，原quote为连续子串，region=main、table={}。可以构成permission；主体为符合条件的列举学校，批准机关是条件而非行为主体。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a13-p0-root-25",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:学校:execution::external-audit-ff8080816f3e98bd016f420639130314#13/p0/root:0-51:+学生参加课余体育训练:::安排好文化课学习，加强思想品德教育，并注意改善他们的营养",
+        "modality": "duty",
+        "actor_role": "学校",
+        "action_key": "安排好文化课学习，加强思想品德教育，并注意改善他们的营养",
+        "action_text": "学校对参加课余体育训练的学生，应当安排好文化课学习，加强思想品德教育，并注意改善他们的营养。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "学校",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "学生参加课余体育训练",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#13/p0/root:0-51"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L120（第13条）；inventory span 0-51，原quote为连续子串，region=main、table={}。主体是学校；参加课余训练的学生是条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a13-p0-root-26",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:permission:普通高等学校:decision::external-audit-ff8080816f3e98bd016f420639130314#13/p0/root:51-96:+学生运动水平较高、具有培养前途:+经国家教育委员会批准:::报国家教育委员会批准，适当延长学习年限",
+        "modality": "permission",
+        "actor_role": "普通高等学校",
+        "action_key": "报国家教育委员会批准，适当延长学习年限",
+        "action_text": "普通高等学校对运动水平较高、具有培养前途的学生，报国家教育委员会批准，可适当延长学习年限。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "普通高等学校",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "学生运动水平较高、具有培养前途",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#13/p0/root:51-96"
+          },
+          {
+            "text": "经国家教育委员会批准",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#13/p0/root:51-96"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L120（第13条）；inventory span 51-96，原quote为连续子串，region=main、table={}。可以延长学习年限是permission；主体普通高等学校，运动水平和前途及批准为条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a14-p0-root-27",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:未标明:execution::external-audit-ff8080816f3e98bd016f420639130314#14/p0/root:0-36:::贯彻小型多样、单项分散、基层为主、勤俭节约的原则",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "贯彻小型多样、单项分散、基层为主、勤俭节约的原则",
+        "action_text": "学校体育竞赛贯彻小型多样、单项分散、基层为主、勤俭节约的原则。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L128（第14条）；inventory span 0-36，原quote为连续子串，region=main、table={}。贯彻竞赛原则是义务；主体未明示，去条号与自指条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a14-p0-root-28",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:学校:execution::external-audit-ff8080816f3e98bd016f420639130314#14/p0/root:36-62:每学年至少一次::每学年至少举行一次以田径项目为主的全校性运动会",
+        "modality": "duty",
+        "actor_role": "学校",
+        "action_key": "每学年至少举行一次以田径项目为主的全校性运动会",
+        "action_text": "学校每学年至少举行一次以田径项目为主的全校性运动会。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "学校",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "每学年至少一次",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L128（第14条）；inventory span 36-62，原quote为连续子串，region=main、table={}。主体是学校；每学年至少一次写入time_scope，去自指条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a15-p0-root-29",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:未标明:execution::external-audit-ff8080816f3e98bd016f420639130314#15/p0/root:0-37:全国中学生运动会每3年一次|全国大学生运动会每4年一次::全国中学生运动会每3年举行一次，全国大学生运动会每4年举行一次",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "全国中学生运动会每3年举行一次，全国大学生运动会每4年举行一次",
+        "action_text": "全国中学生运动会每3年举行一次，全国大学生运动会每4年举行一次。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "全国中学生运动会每3年一次|全国大学生运动会每4年一次",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L136（第15条）；inventory span 0-37，原quote为连续子串，region=main、table={}。两个运动会频次不同，单行暂合并；主体未明示，频次完整入time_scope，建议工程拆分。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a15-p0-root-30",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:permission:国家教育委员会:decision::external-audit-ff8080816f3e98bd016f420639130314#15/p0/root:37-63:+特殊情况:::批准提前或者延期举行运动会",
+        "modality": "permission",
+        "actor_role": "国家教育委员会",
+        "action_key": "批准提前或者延期举行运动会",
+        "action_text": "特殊情况下，经国家教育委员会批准可提前或者延期举行。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家教育委员会",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "特殊情况",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#15/p0/root:37-63"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-ff8080816f3e98bd016f420639130314-a15-p0-root-29"
+      ],
+      "confidence": "high",
+      "evidence": "normalized L136（第15条）；inventory span 37-63，原quote为连续子串，region=main、table={}。批准提前/延期主体是国家教育委员会；特殊情况为条件，继承root-29以确定对象。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a15-p1-root-31",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:permission:国家教育委员会:execution::external-audit-ff8080816f3e98bd016f420639130314#15/p1/root:64-93:+根据需要:::安排学生参加国际学生体育竞赛",
+        "modality": "permission",
+        "actor_role": "国家教育委员会",
+        "action_key": "安排学生参加国际学生体育竞赛",
+        "action_text": "国家教育委员会根据需要，可以安排学生参加国际学生体育竞赛。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家教育委员会",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "根据需要",
+            "polarity": "positive",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#15/p1/root:64-93"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L136（第15条）；inventory span 64-93，原quote为连续子串，region=main、table={}。可以安排国际赛事是permission；主体国家教育委员会，需要为条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a16-p0-root-32",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:未标明:execution::external-audit-ff8080816f3e98bd016f420639130314#16/p0/root:0-38:::执行国家有关的体育竞赛制度和规定，树立良好的赛风",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "执行国家有关的体育竞赛制度和规定，树立良好的赛风",
+        "action_text": "学校体育竞赛应当执行国家有关的体育竞赛制度和规定，树立良好的赛风。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L144（第16条）；inventory span 0-38，原quote为连续子串，region=main、table={}。执行竞赛制度与树立赛风是义务；主体未明示，阶段执行。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a17-p0-root-33",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:体育教师:general::external-audit-ff8080816f3e98bd016f420639130314#17/p0/root:0-50:::热爱学校体育工作，具有良好的思想品德、文化素养，掌握体育教育的理论和教学方法",
+        "modality": "duty",
+        "actor_role": "体育教师",
+        "action_key": "热爱学校体育工作，具有良好的思想品德、文化素养，掌握体育教育的理论和教学方法",
+        "action_text": "体育教师应当热爱学校体育工作，具有良好的思想品德、文化素养，掌握体育教育的理论和教学方法。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "体育教师",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L152（第17条）；inventory span 0-50，原quote为连续子串，region=main、table={}。主体是体育教师；品德素养与理论方法是任职要求，动作完整。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a18-p0-root-34",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:学校:general::external-audit-ff8080816f3e98bd016f420639130314#18/p0/root:0-67:::在各级教育行政部门核定的教师总编制数内，按照教学计划中体育课授课时数所占比例和课余体育活动需要配备体育教师",
+        "modality": "duty",
+        "actor_role": "学校",
+        "action_key": "在各级教育行政部门核定的教师总编制数内，按照教学计划中体育课授课时数所占比例和课余体育活动需要配备体育教师",
+        "action_text": "学校应当在各级教育行政部门核定的教师总编制数内，按照教学计划中体育课授课时数所占的比例和开展课余体育活动的需要配备体育教师。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "学校",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L160（第18条）；inventory span 0-67，原quote为连续子串，region=main、table={}。主体是学校；编制内按比例和需要配备教师，条件已写入动作。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a18-p0-root-35",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:学校:general::external-audit-ff8080816f3e98bd016f420639130314#18/p0/root:67-99:-普通小学:::根据学校女生数量配备一定比例的女体育教师",
+        "modality": "duty",
+        "actor_role": "学校",
+        "action_key": "根据学校女生数量配备一定比例的女体育教师",
+        "action_text": "除普通小学外，学校应当根据学校女生数量配备一定比例的女体育教师。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "学校",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [
+          {
+            "text": "普通小学",
+            "polarity": "exception",
+            "scope": "external-audit-ff8080816f3e98bd016f420639130314#18/p0/root:67-99"
+          }
+        ],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L160（第18条）；inventory span 67-99，原quote为连续子串，region=main、table={}。主体是学校；普通小学是例外，不能继承root-34作为条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a18-p0-root-36",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:承担培养优秀体育后备人才训练任务的学校:general::external-audit-ff8080816f3e98bd016f420639130314#18/p0/root:99-133:::相应增加体育教师配备",
+        "modality": "duty",
+        "actor_role": "承担培养优秀体育后备人才训练任务的学校",
+        "action_key": "相应增加体育教师配备",
+        "action_text": "承担培养优秀体育后备人才训练任务的学校，体育教师的配备应当相应增加。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "承担培养优秀体育后备人才训练任务的学校",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L160（第18条）；inventory span 99-133，原quote为连续子串，region=main、table={}。主体是承担后备人才培养训练任务的学校；相应增加教师配备，不再继承上一分句。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a19-p0-root-37",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:各级教育行政部门和学校:execution::external-audit-ff8080816f3e98bd016f420639130314#19/p0/root:0-33:::有计划地安排体育教师进修培训",
+        "modality": "duty",
+        "actor_role": "各级教育行政部门和学校",
+        "action_key": "有计划地安排体育教师进修培训",
+        "action_text": "各级教育行政部门和学校应当有计划地安排体育教师进修培训。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "各级教育行政部门和学校",
+        "stage": "execution",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L168（第19条）；inventory span 0-33，原quote为连续子串，region=main、table={}。主体是各级教育行政部门和学校；安排进修培训是义务。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a19-p0-root-38",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:未标明:general::external-audit-ff8080816f3e98bd016f420639130314#19/p0/root:33-62:::对体育教师的职务聘任、工资待遇与其他任课教师同等对待",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "对体育教师的职务聘任、工资待遇与其他任课教师同等对待",
+        "action_text": "对体育教师的职务聘任、工资待遇应当与其他任课教师同等对待。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L168（第19条）；inventory span 33-62，原quote为连续子串，region=main、table={}。职务聘任和工资同等对待义务主体未明示；原部门泛称无依据，清除对象自指条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a19-p0-root-39",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:有关部门:general::external-audit-ff8080816f3e98bd016f420639130314#19/p0/root:62-96:::按照国家有关规定妥善解决体育教师的工作服装和粮食定量",
+        "modality": "duty",
+        "actor_role": "有关部门",
+        "action_key": "按照国家有关规定妥善解决体育教师的工作服装和粮食定量",
+        "action_text": "按照国家有关规定，有关部门应当妥善解决体育教师的工作服装和粮食定量。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "有关部门",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "normalized L168（第19条）；inventory span 62-96，原quote为连续子串，region=main、table={}。主体是有关部门；按照国家有关规定是动作依据，原上一句条件错误。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
+    },
+    {
+      "norm_id": "external-audit-ff8080816f3e98bd016f420639130314-a19-p1-root-40",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-ff8080816f3e98bd016f420639130314:duty:未标明:general::external-audit-ff8080816f3e98bd016f420639130314#19/p1/root:97-135:::计算体育教师组织课间操(早操)、课外体育活动和课余训练、体育竞赛的工作量",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "计算体育教师组织课间操(早操)、课外体育活动和课余训练、体育竞赛的工作量",
+        "action_text": "体育教师组织课间操(早操)、课外体育活动和课余训练、体育竞赛应当计算工作量。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "normalized L168（第19条）；inventory span 97-135，原quote为连续子串，region=main、table={}。工作量计算义务主体未明示；组织各类活动是计量范围，不是上一款职务聘任条件。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3e98bd016f420639130314",
+      "slice": "norm-c235"
     }
   ],
   "rejected": [
