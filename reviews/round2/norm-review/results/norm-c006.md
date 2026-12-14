@@ -1,0 +1,83 @@
+# norm-c006 规范复核
+
+- 总数：100
+
+- corrected: 73
+- rejected: 25
+- confirmed_correct: 2
+
+## 需工程修复
+
+- administrative-licensing-law-2003-a71-p0-root-222: 主体与动作基本正确，但 conditions 末尾混入主体“有关机关”；触发条件应仅为“违反本法第十七条规定设定的行政许可”。
+- administrative-licensing-law-2003-a72-p0-root-223: “责令改正”的义务主体是上级行政机关或者监察机关，不是被追责的行政机关；modality 应为 duty。原 conditions 仅写“有下列情形之一”，应展开第（一）至（六）项并与触发行为合并。
+- administrative-licensing-law-2003-a72-p0-root-224: 责任主体应为直接负责的主管人员和其他直接责任人员；条件应承接第72条主干违法行为并增加“情节严重”，不能重复处分后果。inherited_from 应指向 a72-p0-root-223。
+- administrative-licensing-law-2003-a73-p0-root-231: 责任主体是办理行政许可、实施监督检查并索取/收受财物或谋取其他利益的行政机关工作人员，不是泛称行政机关；条件应保留违法行为和“构成犯罪”，stage 宜为 general 而非 investigation。
+- administrative-licensing-law-2003-a73-p0-root-232: 责任主体应为行政机关工作人员；条件应承接同一违法行为并改为“尚不构成犯罪”，不能把前句刑责结果作为本句条件。inherited_from 应指向 a73-p0-root-231。
+- administrative-licensing-law-2003-a74-p0-root-233: 主干包含责令改正与行政处分两个后果，当前仅以 procedure 合并并不正确；本实例保留“责令改正”义务，主体应为上级行政机关或者监察机关，条件展开第（一）至（三）项。行政处分应另拆责任实例。
+- administrative-licensing-law-2003-a74-p0-root-234: 刑事责任主体应为实施第74条违法行为的直接责任人员，不是行政机关；条件应承接第74条触发情形并增加“构成犯罪”。inherited_from 应指向 a74-p0-root-233。
+- administrative-licensing-law-2003-a75-p0-root-238: “责令退还非法收取的费用”的义务主体是上级行政机关或者监察机关，modality 应为 duty；条件应仅为擅自收费或不按法定项目、标准收费，不能重复整句后果。
+- administrative-licensing-law-2003-a75-p0-root-239: 责任主体应为直接负责的主管人员和其他直接责任人员；条件承接违法收费，不应重复处分后果。inherited_from 应指向 a75-p0-root-238。
+- administrative-licensing-law-2003-a75-p1-root-240: “予以追缴”是截留、挪用、私分等违法行为的法律后果，modality 应为 liability/effect 而非 other；条文未明定追缴机关，actor 取“未标明”，conditions 仅保留违法行为。
+- administrative-licensing-law-2003-a75-p1-root-241: 责任主体应为直接负责的主管人员和其他直接责任人员；条件承接截留、挪用、私分等违法行为，不应重复处分后果。inherited_from 应指向 a75-p1-root-240。
+- administrative-licensing-law-2003-a75-p1-root-242: 刑事责任主体是实施截留、挪用、私分等行为的单位或者个人，不是泛称“人员”；条件应承接同一违法行为并增加“构成犯罪”，不应把行政处分作为前置条件。inherited_from 应指向 a75-p1-root-240。
+- administrative-licensing-law-2003-a77-p0-root-244: 主干包含责令改正与行政处分两个后果；本实例保留责令改正义务，主体应为上级行政机关或者监察机关，条件为不依法履行监督职责或监督不力并造成严重后果。stage 不宜为 execution，行政处分应另拆。
+- administrative-licensing-law-2003-a77-p0-root-245: 刑事责任主体应为相关直接责任人员，不是行政机关；条件应承接监督违法并造成严重后果，另加“构成犯罪”。inherited_from 应指向 a77-p0-root-244。
+- administrative-licensing-law-2003-a78-p0-root-246: 这是行政机关对隐瞒/虚假申请的法定义务性处置，modality 应为 duty 而非 other；stage 应为申请受理/决定前的 pre_decision，条件仅保留违法申请行为。
+- administrative-licensing-law-2003-a78-p0-root-247: 禁止主体是行政许可申请人，不是行政机关；条件应承接隐瞒/虚假申请并限定为直接关系公共安全、人身健康、生命财产安全事项，time_scope 保留一年。inherited_from 应指向 a78-p0-root-246。
+- administrative-licensing-law-2003-a79-p0-root-248: 主体、动作正确，但 conditions 末尾混入主体“行政机关”；触发条件应为被许可人以欺骗、贿赂等不正当手段取得行政许可。
+- administrative-licensing-law-2003-a79-p0-root-249: 禁止主体是申请人，不是行政机关；条件应承接以欺骗、贿赂等不正当手段取得行政许可，并限定取得的许可属于直接关系公共安全、人身健康、生命财产安全事项。inherited_from 应指向 a79-p0-root-248。
+- administrative-licensing-law-2003-a79-p0-root-250: 刑事责任主体是被许可人，不是行政机关；条件应为以欺骗、贿赂等不正当手段取得行政许可且构成犯罪，原conditions把行政处罚、再次申请禁止等无关后果全部串入。inherited_from 应指向 a79-p0-root-248。
+- administrative-licensing-law-2003-a80-p0-root-251: 主体与动作正确，但 conditions 仅写“下列”；应展开第（一）至（四）项作为被许可人违法行为的择一触发条件。
+- administrative-licensing-law-2003-a80-p0-root-252: 刑事责任主体是被许可人，不是行政机关；条件应承接第80条违法行为并增加“构成犯罪”，不能把行政处罚作为刑责前置条件。inherited_from 应指向 a80-p0-root-251。
+- administrative-licensing-law-2003-a81-p0-root-258: 主体与复合动作正确，但 conditions 被截断为“擅自从事依法”；应补足“公民、法人或者其他组织未经行政许可，擅自从事依法应当取得行政许可的活动”。stage 宜为 execution。
+- administrative-licensing-law-2003-a81-p0-root-259: 刑事责任主体是未经许可擅自从事依法应当取得行政许可活动的公民、法人或者其他组织，不是行政机关；条件只保留该违法行为和构成犯罪，删除制止、处罚等过程条件。inherited_from 应指向 a81-p0-root-258。
+- administrative-licensing-law-2003-a82-p0-root-260: 本条是期间计算的法律效果，modality 应为 effect 而非 other；action_key 不应混入条号，conditions 不应重复整句，time_scope 应记录“以工作日计算，不含法定节假日”。
+- administrative-licensing-law-2003-a83-p0-root-261: 施行日期是法律效果，modality 应为 effect；action_key 去除条号，time_scope 统一为完整生效日期“2004年7月1日起”，不宜拆成“2004年|7月|1日”。
+- administrative-licensing-law-2003-a83-p1-root-262: 主体与动作正确，但 conditions 末尾混入“制定机关”；条件应为“本法施行前有关行政许可的规定”，time_scope 记录“本法施行前”。
+- administrative-licensing-law-2003-a83-p1-root-263: “不符合本法规定的”指前款有关规定，主语是规定本身而非制定机关；本条是施行衔接法律效果，modality=effect、stage=general。条件应承接 root-262，time_scope 为自本法施行之日（2004年7月1日）起；inherited_from 应指向 a83-p1-root-262。
+- administrative-licensing-law-2019-a1-p0-root-1: 目的条款的立法主体是全国人大常委会，“公民”是权益保护对象；action_key 应为“制定本法”，目的全文不应写入 conditions。
+- administrative-licensing-law-2019-a2-p0-root-2: 定义主体行政机关可接受；action_key 去除条号，定义全文不应重复写入 conditions。
+- administrative-licensing-law-2019-a3-p0-root-3: 适用范围条款的 action_key 应为“适用本法”，conditions 不应重复整句；modality=procedure、stage=general 可接受。
+- administrative-licensing-law-2019-a3-p1-root-4: 这是对第3条适用范围的除外，条件应为对其他机关或其直接管理事业单位的人事、财务、外事等事项的审批；priority 应标 exception，inherited_from 宜指向 a3-p0-root-3。
+- administrative-licensing-law-2019-a4-p0-root-5: 义务主体是行政许可设定机关和实施机关，不是未标明；action_key 原仅状语，缺“设定和实施行政许可”行为核心。
+- administrative-licensing-law-2019-a5-p0-root-6: 义务主体是行政许可设定机关和实施机关，不是未标明；动作与 stage=general 正确。
+- administrative-licensing-law-2019-a5-p1-root-7: 义务主体应为有关行政许可规定的制定机关；action_key 不应仅为“公布”，并补对象。inherited_from 指向一般原则 root-6 非必要，宜清空。
+- administrative-licensing-law-2019-a5-p1-root-8: 禁止主体是实施行政许可的机关；action_key 原为宾语残片，条件仅保留“规定未经公布”。inherited_from 指向 root-7 正确。
+- administrative-licensing-law-2019-a5-p1-root-9: 义务主体是行政许可实施机关，不是个人；action_key 补“行政许可的实施和结果”，国家秘密、商业秘密、个人隐私应进入 exceptions 并标 priority=exception。
+- administrative-licensing-law-2019-a5-p1-root-10: 主体遗漏“参与专家评审等的人员”；action_key 混入但书，条件混入主体。条件应为“未经申请人同意”，但书拆为两项 exceptions，priority=exception。
+- administrative-licensing-law-2019-a5-p1-root-11: “允许……提出异议”的权利主体是申请人，不是行政机关；action_key 补足“提出异议”，time_scope 记录“合理期限”。
+- administrative-licensing-law-2019-a5-p2-root-12: 当前实例可保留为禁止规范，条件应为“符合法定条件、标准”，不能把主体和平等权利全文混入条件。原quote同时含申请人平等权利与禁止歧视，宜另拆平等权实例；本行只修正现存禁止实例。
+- administrative-licensing-law-2019-a6-p0-root-13: 义务主体是实施行政许可的机关，不是未标明；action_key 与 stage=general 可接受。
+- administrative-licensing-law-2019-a7-p0-root-14: 这是陈述权、申辩权，modality 应为 right；主体应补“法人或者其他组织”，action_key 去除条号。
+- administrative-licensing-law-2019-a7-p0-root-15: 主体应补全“公民、法人或者其他组织”；分号切分后应继承“对行政机关实施行政许可”的语境条件，inherited_from 宜指向 a7-p0-root-14。
+- administrative-licensing-law-2019-a7-p0-root-16: 赔偿权利主体是合法权益受损害的公民、法人或者其他组织，不是行政机关；条件与 stage=review 可接受。
+- administrative-licensing-law-2019-a8-p0-root-17: 禁止主体和动作正确，但 conditions 混入主体及“受法律保护”背景；条件应为公民、法人或者其他组织依法取得行政许可。原quote前半句为权利保护，宜另拆权利实例。
+- administrative-licensing-law-2019-a8-p1-root-18: 权限主体和动作正确；条件应拆为“法律/法规/规章修改废止或客观情况重大变化”与“为了公共利益的需要”，删除条件末尾主体。
+- administrative-licensing-law-2019-a8-p1-root-19: 补偿条件应明确由 root-18 的依法变更/撤回行为引起并造成财产损失，不能只写“由此”；inherited_from 应指向 a8-p1-root-18。
+- administrative-licensing-law-2019-a9-p0-root-20: 主干是“不得转让”，modality 应为 prohibition，主体是行政许可持有人/被许可人，不是“法律”；“法律、法规规定依照法定条件和程序可以转让”是例外，应进入 exceptions 并标 priority=exception。
+- administrative-licensing-law-2019-a10-p0-root-21: 主体应补地域级别限定“县级以上”，不能仅标“政府”；动作、stage=investigation 和空条件正确。
+- administrative-licensing-law-2019-a11-p0-root-23: 义务主体是行政许可设定机关，不是未标明；动作与 stage=general 正确。
+- administrative-licensing-law-2019-a12-p0-root-24: 主干权限成立，但 conditions 仅写“下列”；应展开第（一）至（六）项。一般设定权限未在本句指明具体机关，actor 保留“未标明”。
+- administrative-licensing-law-2019-a13-p0-root-31: “可以不设行政许可”权限成立，但 conditions 仅写“下列”；应展开第（一）至（四）项。一般主体未在句中明确，actor 保留“未标明”。
+- administrative-licensing-law-2019-a14-p0-root-36: “法律”是规范载体，不是行为主体；应映射为制定法律的全国人民代表大会及其常务委员会。条件补“本法第十二条所列事项”。
+- administrative-licensing-law-2019-a14-p0-root-37: “行政法规”是规范载体，权限主体应为国务院；条件补“本法第十二条所列事项”和“尚未制定法律”，删除条件末尾主体。
+- administrative-licensing-law-2019-a14-p1-root-38: 主体、权限和动作正确；conditions 仅应保留“必要时”，不应混入主体“国务院”。
+- administrative-licensing-law-2019-a14-p1-root-39: 条件应明确是 root-38 以决定方式设定许可实施后；“除临时性行政许可事项外”应进入 exceptions 并标 priority=exception。inherited_from 应指向 a14-p1-root-38。
+- administrative-licensing-law-2019-a15-p0-root-40: “地方性法规”是规范载体，权限主体应为地方人民代表大会及其常务委员会；条件补“本法第十二条所列事项”和“尚未制定法律、行政法规”。
+- administrative-licensing-law-2019-a15-p0-root-41: 主体应取规章制定机关省、自治区、直辖市人民政府；条件保留“尚未制定法律、行政法规和地方性法规”“因行政管理的需要”“确需立即实施行政许可”，删除条件末尾“人民政府规章”。
+- administrative-licensing-law-2019-a15-p0-root-42: 主体、动作和触发条件正确；time_scope 精确为“实施满一年”。由于 quote 未明言主体，inherited_from 应指向 a15-p0-root-41。
+- administrative-licensing-law-2019-a15-p1-root-43: 主体应由规范载体映射为地方人大及其常委会和省、自治区、直辖市人民政府；action_key 补完整禁止对象。原conditions误承临时性许可满一年，应清空。
+- administrative-licensing-law-2019-a15-p1-root-45: 禁止主体应映射为地方人大及其常委会和省、自治区、直辖市人民政府；action_key 正确，但原conditions误承临时性许可满一年，应清空。
+- administrative-licensing-law-2019-a15-p1-root-46: 禁止主体是地方性法规和省、自治区、直辖市人民政府规章的制定机关，不是规范文本本身；动作与条件“其设定的行政许可”正确。
+- administrative-licensing-law-2019-a15-p1-root-47: 这是同句第二个独立禁止规范，拆分正确；但 actor 应为与 root-46 相同的地方性法规和省、自治区、直辖市人民政府规章制定机关，不是企业。条件保留“其设定的行政许可”，inherited_from 宜指向 a15-p1-root-46。
+- administrative-licensing-law-2019-a16-p0-root-48: “行政法规”的制定主体是国务院；条件“在法律设定的行政许可事项范围内”应进入 conditions，不能只留在 action_key。
+- administrative-licensing-law-2019-a16-p1-root-49: “地方性法规”的制定主体是地方人民代表大会及其常务委员会；条件“在法律、行政法规设定的行政许可事项范围内”应进入 conditions。
+- administrative-licensing-law-2019-a16-p2-root-50: “规章”的制定主体不是地方性法规；依文义可抽象为有权制定规章的机关。条件“在上位法设定的行政许可事项范围内”应进入 conditions。
+- administrative-licensing-law-2019-a16-p3-root-51: 禁止主体是法规、规章的制定机关，不是地方性法规文本；条件“对实施上位法设定的行政许可作出的具体规定”正确。
+- administrative-licensing-law-2019-a16-p3-root-52: 禁止主体是法规、规章的制定机关，不是地方性法规文本；条件“对行政许可条件作出的具体规定”正确。
+- administrative-licensing-law-2019-a17-p0-root-53: 禁止主体是其他规范性文件的制定机关，不是文件文本；“除本法第十四条、第十五条规定的外”是例外，应移入 exceptions 并标 priority=exception，conditions 清空。
+- administrative-licensing-law-2019-a18-p0-root-54: 义务主体是行政许可设定机关，不是未标明；动作与 stage=general 正确。
+- administrative-licensing-law-2019-a19-p0-root-55: 义务主体是起草单位，不是省、自治区、直辖市人民政府；条件保留“起草法律草案、法规草案和省、自治区、直辖市人民政府规章草案，拟设定行政许可”，删除条件末尾主体。
+- administrative-licensing-law-2019-a20-p0-root-56: 义务主体是行政许可的设定机关，不是未标明，也不应把主体写入 conditions；time_scope 记录“定期”。
+- administrative-licensing-law-2019-a20-p0-root-57: 义务主体是行政许可的设定机关，不是未标明；条件和 inherited_from 指向 root-56 正确。
+- administrative-licensing-law-2019-a20-p1-root-58: 主体应补全为“行政许可的实施机关”；conditions 不应重复主体，time_scope 记录“适时”。
