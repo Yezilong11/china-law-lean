@@ -23,7 +23,7 @@
 
 本片没有 `confirmed_correct`：每个保留实例至少在 modality、actor_role、action_key、stage、conditions、exceptions、time_scope、priority、consequence 或 inherited_from 中有一项实质问题；**并非引文错误**。
 
-修正后模态分布：duty=16、permission=7、definition=12、right=28、prohibition=10、effect=1、procedure=3、applicability=2、power=21。
+修正后模态分布：duty=16、permission=7、definition=12、right=28、prohibition=10、effect=1、procedure=5、power=21。
 
 修正后阶段分布：general=68、review=4、investigation=1、execution=27。
 
@@ -65,10 +65,10 @@
 
 1. **主体词典与上下文补足**：增加澳门特别行政区、中央人民政府主管部门、各司司长、代理行政长官、有效旅行证件持有人、第（一）至（六）项所列永久性居民等角色；第55条省略主体按同条上下文补足。
 2. **动作清洗**：去条号、项号、整句自指和“下列”占位；拆分“除……外”“并由”“并报”“建议……”等连接结构；禁止把“根据/依照/与……抵触”等关系词单独当作动作。
-3. **模态词典**：权利=right，义务=duty，裁量许可=permission，法定职权=power，身份/范围=definition，法律效果=effect，程序=procedure，附件/法律指引=applicability，禁止=prohibition。
+3. **模态词典**：权利=right，义务=duty，裁量许可=permission，法定职权=power，身份/范围=definition，法律效果=effect，程序/适用指引=procedure，禁止=prohibition。
 4. **条件与继承**：清理第28条拘留/监禁条件向后两款污染；第52、54条枚举项直接继承主干；清除第49条自引用；第50条所有职权项补主干继承。
 5. **期间与例外**：第24条连续七年、第46条连续二十年、第48条五年、第49条任职期、第51条九十日/三十日、第54条三十日、第55条一百二十日均保留；第29、32、33、40条但书进入 exceptions。
-6. **附件适用指引**：root-103、root-142 使用 applicability；若现有枚举不支持，应映射为 procedure/reference，而不能退回 other 或以“法律”为主体。
+6. **附件适用指引**：root-103、root-142 使用 procedure/reference 口径；若后续 schema 增加专门 reference 模态，可从 procedure 细化，而不能退回 other 或以“法律”为主体。
 
 ## 六、置信度与法律复核
 
@@ -139,7 +139,7 @@
 | 55 | `external-audit-2c909fdd678bf17901678bf5d0280195-a45-p1-root-100` | 45 | corrected | duty | 澳门特别行政区行政长官 | 依照本法规定对中央人民政府和澳门特别行政区负责 | high | 这是行政长官的负责义务；原 procedure/政府 错误，条件错抄前句，补主体并仅保留本法依据。 |
 | 56 | `external-audit-2c909fdd678bf17901678bf5d0280195-a46-p0-root-101` | 46 | corrected | definition | 未标明 | 担任澳门特别行政区行政长官 | high | 本句规定行政长官任职资格；以定义表达，分解年龄、居住期限和身份三项要件，去条号并删除整句自指条件。 |
 | 57 | `external-audit-2c909fdd678bf17901678bf5d0280195-a47-p0-root-102` | 47 | corrected | procedure | 澳门特别行政区、中央人民政府 | 在当地通过选举或协商产生澳门特别行政区行政长官，并由中央人民政府任命 | medium | 本句含本地选举/协商产生和中央任命两个程序环节；原 actor=政府 过粗，本行保留复合程序，工程侧可再拆。 |
-| 58 | `external-audit-2c909fdd678bf17901678bf5d0280195-a47-p1-root-103` | 47 | corrected | applicability | 澳门特别行政区 | 依照附件一《澳门特别行政区行政长官的产生办法》确定行政长官产生办法 | high | 本句是附件一对行政长官产生办法的适用指引，不是 other；以 applicability 表达并继承第47条产生任命主干。 |
+| 58 | `external-audit-2c909fdd678bf17901678bf5d0280195-a47-p1-root-103` | 47 | corrected | procedure | 澳门特别行政区 | 依照附件一《澳门特别行政区行政长官的产生办法》确定行政长官产生办法 | high | 本句是附件一对行政长官产生办法的适用指引，不是 other；以 procedure 表达并继承第47条产生任命主干。 |
 | 59 | `external-audit-2c909fdd678bf17901678bf5d0280195-a48-p0-root-104` | 48 | corrected | definition | 未标明 | 澳门特别行政区行政长官任期五年，可连任一次 | high | 本句界定任期和连任限制；原 other/未标明 可改为 definition，去条号并保留五年期间。 |
 | 60 | `external-audit-2c909fdd678bf17901678bf5d0280195-a49-p0-root-105` | 49 | corrected | prohibition | 澳门特别行政区行政长官 | 具有外国居留权 | high | 本句禁止行政长官任职期间具有外国居留权；原主体未标明且 inherited_from 自引用，应清除自引用并补足主体和期间。 |
 | 61 | `external-audit-2c909fdd678bf17901678bf5d0280195-a49-p0-root-106` | 49 | corrected | prohibition | 澳门特别行政区行政长官 | 从事私人赢利活动 | high | 本句是独立的营利活动禁止；补行政长官主体和任职期间，取消对相邻禁止实例的串联继承。 |
@@ -178,7 +178,7 @@
 | 94 | `external-audit-2c909fdd678bf17901678bf5d0280195-a54-p2-二-139` | 54 | corrected | duty | 澳门特别行政区行政长官 | 辞职 | high | 第（二）项是辞职条件分支；原 other、动作条件化和继承前一项均错误，改为辞职义务并直接继承主干，保留三十日。 |
 | 95 | `external-audit-2c909fdd678bf17901678bf5d0280195-a54-p3-三-140` | 54 | corrected | duty | 澳门特别行政区行政长官 | 辞职 | high | 第（三）项是辞职条件分支；动作改辞职，补主体并直接继承义务主干，不串联第（二）项。 |
 | 96 | `external-audit-2c909fdd678bf17901678bf5d0280195-a55-p0-root-141` | 55 | corrected | procedure | 各司司长 | 按各司的排列顺序临时代理行政长官职务 | high | 本句是短期不能履职时的职务代理安排；主体是各司司长而非未标明，动作去条号并保留排列顺序和期间。 |
-| 97 | `external-audit-2c909fdd678bf17901678bf5d0280195-a55-p0-root-142` | 55 | corrected | applicability | 澳门特别行政区 | 依法规定各司的排列顺序 | medium | 本句是排列顺序的法律适用指引，不是 other/法律；本行以 applicability 表达并继承职务代理主干，具体立法主体可由工程侧细化。 |
+| 97 | `external-audit-2c909fdd678bf17901678bf5d0280195-a55-p0-root-142` | 55 | corrected | procedure | 澳门特别行政区 | 依法规定各司的排列顺序 | medium | 本句是排列顺序的法律适用指引，不是 other/法律；本行以 procedure 表达并继承职务代理主干，具体立法主体可由工程侧细化。 |
 | 98 | `external-audit-2c909fdd678bf17901678bf5d0280195-a55-p1-root-143` | 55 | corrected | duty | 澳门特别行政区 | 依照本法第四十七条的规定产生新的行政长官 | medium | 本句规定出缺后产生新行政长官的期限义务；原文省略主体，本行以澳门特别行政区为程序承担者，条件与期限分离。 |
 | 99 | `external-audit-2c909fdd678bf17901678bf5d0280195-a55-p1-root-144` | 55 | corrected | procedure | 各司司长 | 依照本条第一款办理行政长官出缺期间的职务代理，并报中央人民政府批准 | high | 本句是出缺期间代理及报批程序；主体由第一款补足为各司司长，动作去整句自指并继承代理主干。 |
 | 100 | `external-audit-2c909fdd678bf17901678bf5d0280195-a55-p1-root-145` | 55 | corrected | duty | 代理行政长官 | 遵守本法第四十九条的规定 | high | 这是代理行政长官遵守第49条的义务；原 other/政府 错误，补代理行政长官主体并删除整句自指条件。 |
