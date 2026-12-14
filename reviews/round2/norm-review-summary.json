@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "reviewed": 16150,
+  "reviewed": 16250,
   "expected": 26878,
-  "missing": 10728,
+  "missing": 10628,
   "by_verdict": {
-    "corrected": 14271,
-    "rejected": 1369,
-    "confirmed_correct": 510
+    "corrected": 14343,
+    "rejected": 1387,
+    "confirmed_correct": 520
   },
   "by_confidence": {
-    "medium": 1261,
-    "high": 14889
+    "medium": 1262,
+    "high": 14988
   },
   "corrections": [
     {
@@ -500218,7 +500218,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a43-p0-root-103",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:procedure:未标明:general:positive:external-audit-2c909fdd678bf17901678bf70e16059b#43/p0/root:0-72:管道重点保护部位需要由中国人民武装武警部队负责守卫::依照中华人民共和国人民武装警察法和国务院中央军事委员会的有关规定执行",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:procedure:未标明:general:positive:external-audit-2c909fdd678bf17901678bf70e16059b#43/p0/root:0-72:管道重点保护部位需要由中国人民武装警察部队负责守卫::依照中华人民共和国人民武装警察法和国务院中央军事委员会的有关规定执行",
         "modality": "procedure",
         "actor_role": "未标明",
         "action_key": "依照《中华人民共和国人民武装警察法》和国务院、中央军事委员会的有关规定执行",
@@ -500231,7 +500231,7 @@
         "actor_role": "未标明",
         "stage": "general",
         "conditions": [
-          "管道重点保护部位需要由中国人民武装武警部队负责守卫"
+          "管道重点保护部位需要由中国人民武装警察部队负责守卫"
         ],
         "exceptions": [],
         "time_scope": "",
@@ -500936,7 +500936,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a50-p0-root-126",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:procedure:县级以上地方人民政府主管管道保护工作的部门:execution:positive:external-audit-2c909fdd678bf17901678bf70e16059b#50/p0/root:0-93:未依照本法规定对管道进行巡护、检测和维修|对不符合安全使用条件的管道未及时更新、改造或者停止使用|未依照本法规定设置、修复或者更新有关管道标志|未依照本法规定将管道竣工测量图报人民政府主管管道保护工作的部门备案|未制定本企业管道事故应急预案，或者未将本企业管道事故应急预案报人民政府主管管道保护工作的部门备案|发生管道事故，未采取有效措施消除或者减轻事故危害|未对停止运行、封存、报废的管道采取必要的安全防护措施::责令限期改正",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:procedure:县级以上地方人民政府主管管道保护工作的部门:execution:positive:external-audit-2c909fdd678bf17901678bf70e16059b#50/p0/root:0-335:未依照本法规定对管道进行巡护、检测和维修|对不符合安全使用条件的管道未及时更新、改造或者停止使用|未依照本法规定设置、修复或者更新有关管道标志|未依照本法规定将管道竣工测量图报人民政府主管管道保护工作的部门备案|未制定本企业管道事故应急预案，或者未将本企业管道事故应急预案报人民政府主管管道保护工作的部门备案|发生管道事故，未采取有效措施消除或者减轻事故危害|未对停止运行、封存、报废的管道采取必要的安全防护措施::责令限期改正",
         "modality": "procedure",
         "actor_role": "县级以上地方人民政府主管管道保护工作的部门",
         "action_key": "责令限期改正",
@@ -500961,7 +500961,7 @@
         "time_scope": "限期",
         "priority": ""
       },
-      "corrected_quote": "第五十条　管道企业有下列行为之一的，由县级以上地方人民政府主管管道保护工作的部门责令限期改正；逾期不改正的，处二万元以上十万元以下的罚款；对直接负责的主管人员和其他直接责任人员给予处分：",
+      "corrected_quote": "第五十条　管道企业有下列行为之一的，由县级以上地方人民政府主管管道保护工作的部门责令限期改正；逾期不改正的，处二万元以上十万元以下的罚款；对直接负责的主管人员和其他直接责任人员给予处分：\n（一）未依照本法规定对管道进行巡护、检测和维修的；\n（二）对不符合安全使用条件的管道未及时更新、改造或者停止使用的；\n（三）未依照本法规定设置、修复或者更新有关管道标志的；\n（四）未依照本法规定将管道竣工测量图报人民政府主管管道保护工作的部门备案的；\n（五）未制定本企业管道事故应急预案，或者未将本企业管道事故应急预案报人民政府主管管道保护工作的部门备案的；\n（六）发生管道事故，未采取有效措施消除或者减轻事故危害的；\n（七）未对停止运行、封存、报废的管道采取必要的安全防护措施的。",
       "corrected_inherited_from": [],
       "confidence": "high",
       "evidence": "normalized 第50条；inventory span 0—47，原quote逐字一致、region=main、table={}。处罚主体是主管管道保护工作的部门，不是管道企业；删除‘下列’占位，把七项违法情形全部并入条件，引文扩展至同条连续原文0—335。",
@@ -501005,7 +501005,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a50-p0-root-128",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:liability:直接负责的主管人员和其他直接责任人员:execution:positive:external-audit-2c909fdd678bf17901678bf70e16059b#50/p0/root:69-93:有本条第一款第（一）至（七）项行为之一|逾期不改正::受到处分",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:liability:直接负责的主管人员和其他直接责任人员:execution:positive:external-audit-2c909fdd678bf17901678bf70e16059b#50/p0/root:69-93:有本条第一款第（一）至（七）项行为之一::受到处分",
         "modality": "liability",
         "actor_role": "直接负责的主管人员和其他直接责任人员",
         "action_key": "受到处分",
@@ -501018,19 +501018,18 @@
         "actor_role": "直接负责的主管人员和其他直接责任人员",
         "stage": "execution",
         "conditions": [
-          "有本条第一款第（一）至（七）项行为之一",
-          "逾期不改正"
+          "有本条第一款第（一）至（七）项行为之一"
         ],
         "exceptions": [],
-        "time_scope": "逾期不改正",
+        "time_scope": "",
         "priority": ""
       },
       "corrected_quote": null,
       "corrected_inherited_from": [
         "external-audit-2c909fdd678bf17901678bf70e16059b-a50-p0-root-126"
       ],
-      "confidence": "medium",
-      "evidence": "normalized 第50条；inventory span 69—93，原quote逐字一致、region=main、table={}。处分承受主体是直接负责的主管人员和其他直接责任人员；条件继承七项违法情形及逾期不改正，不再把处分本身复述为条件。",
+      "confidence": "high",
+      "evidence": "normalized 第50条；inventory span 69—93，原quote逐字一致、region=main、table={}。处分承受主体是直接负责的主管人员和其他直接责任人员；条件继承七项违法情形。条文未把‘逾期不改正’明示为处分前提，故不叠加该条件，也不再把处分本身复述为条件。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c163"
     },
@@ -501390,7 +501389,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf70e16059b-a54-p0-root-147",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:procedure:县级以上地方人民政府主管管道保护工作的部门:execution:positive:external-audit-2c909fdd678bf17901678bf70e16059b#54/p0/root:0-70:擅自开启、关闭管道阀门|移动、毁损、涂改管道标志|在埋地管道上方巡查便道上行驶重型车辆|在地面管道线路、架空管道线路和管桥上行走或者放置重物|阻碍依法进行的管道建设::责令改正",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf70e16059b:procedure:县级以上地方人民政府主管管道保护工作的部门:execution:positive:external-audit-2c909fdd678bf17901678bf70e16059b#54/p0/root:0-178:擅自开启、关闭管道阀门|移动、毁损、涂改管道标志|在埋地管道上方巡查便道上行驶重型车辆|在地面管道线路、架空管道线路和管桥上行走或者放置重物|阻碍依法进行的管道建设::责令改正",
         "modality": "procedure",
         "actor_role": "县级以上地方人民政府主管管道保护工作的部门",
         "action_key": "责令改正",
@@ -501413,7 +501412,7 @@
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": "第五十四条　违反本法规定，有下列行为之一的，由县级以上地方人民政府主管管道保护工作的部门责令改正；情节严重的，处二百元以上一千元以下的罚款：",
+      "corrected_quote": "第五十四条　违反本法规定，有下列行为之一的，由县级以上地方人民政府主管管道保护工作的部门责令改正；情节严重的，处二百元以上一千元以下的罚款：\n（一）擅自开启、关闭管道阀门的；\n（二）移动、毁损、涂改管道标志的；\n（三）在埋地管道上方巡查便道上行驶重型车辆的；\n（四）在地面管道线路、架空管道线路和管桥上行走或者放置重物的；\n（五）阻碍依法进行的管道建设的。",
       "corrected_inherited_from": [],
       "confidence": "high",
       "evidence": "normalized 第54条；inventory span 0—49，原quote逐字一致、region=main、table={}。执法主体是主管管道保护工作的部门；删除‘下列’占位，把五项行为并入条件，引文扩展至同条连续原文0—178。",
@@ -505830,6 +505829,2515 @@
       "evidence": "检查权主体是税务机关，不是未标明；六项检查事项作为子条件继承。",
       "official_url": "https://flk.npc.gov.cn/detail?id=external-audit-2c909fdd678bf17901678bf78cff0785",
       "slice": "norm-c165"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a4-p0-root-9",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:国务院邮政管理部门:general:::对全国的邮政普遍服务和邮政市场实施监督管理",
+        "modality": "duty",
+        "actor_role": "国务院邮政管理部门",
+        "action_key": "对全国的邮政普遍服务和邮政市场实施监督管理",
+        "action_text": "国务院邮政管理部门负责对全国的邮政普遍服务和邮政市场实施监督管理。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国务院邮政管理部门",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第4条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a4-p0-root-9（span 0-37）。主体应为国务院邮政管理部门而非泛称国务院；“负责”配置法定监管职责，模态归为duty；条号不进入动作，监管对象和地域作为条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a4-p1-root-10",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:省、自治区、直辖市邮政管理机构:general:::对本行政区域的邮政普遍服务和邮政市场实施监督管理",
+        "modality": "duty",
+        "actor_role": "省、自治区、直辖市邮政管理机构",
+        "action_key": "对本行政区域的邮政普遍服务和邮政市场实施监督管理",
+        "action_text": "省、自治区、直辖市邮政管理机构负责对本行政区域的邮政普遍服务和邮政市场实施监督管理。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "省、自治区、直辖市邮政管理机构",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第4条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a4-p1-root-10（span 38-80）。主体是省级邮政管理机构而非泛称机构；删除整句自指条件，保留本行政区域这一适用范围。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a4-p2-root-11",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:按照国务院规定设立的省级以下邮政管理机构:general:::对本辖区的邮政普遍服务和邮政市场实施监督管理",
+        "modality": "duty",
+        "actor_role": "按照国务院规定设立的省级以下邮政管理机构",
+        "action_key": "对本辖区的邮政普遍服务和邮政市场实施监督管理",
+        "action_text": "按照国务院规定设立的省级以下邮政管理机构负责对本辖区的邮政普遍服务和邮政市场实施监督管理。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "按照国务院规定设立的省级以下邮政管理机构",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第4条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a4-p2-root-11（span 81-126）。“按照国务院规定设立”是机构限定语，国务院不是监管行为主体；模态不是程序而是职责，条件改为本辖区。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a4-p3-root-12",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:国务院邮政管理部门、省、自治区、直辖市邮政管理机构以及省级以下邮政管理机构（以下统称邮政管理部门）:general:::遵循公开、公平、公正以及鼓励竞争、促进发展的原则",
+        "modality": "duty",
+        "actor_role": "国务院邮政管理部门、省、自治区、直辖市邮政管理机构以及省级以下邮政管理机构（以下统称邮政管理部门）",
+        "action_key": "遵循公开、公平、公正以及鼓励竞争、促进发展的原则",
+        "action_text": "邮政管理部门对邮政市场实施监督管理，应当遵循公开、公平、公正以及鼓励竞争、促进发展的原则。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国务院邮政管理部门、省、自治区、直辖市邮政管理机构以及省级以下邮政管理机构（以下统称邮政管理部门）",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第4条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a4-p3-root-12（span 127-215）。原条件错承第三款省级以下机构设置句；实际主体为条内统称的邮政管理部门，适用条件是“对邮政市场实施监督管理”。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a5-p0-root-13",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:other:邮政企业:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#5/p0:0-28:国务院规定范围内的信件寄递业务::专营国务院规定范围内的信件寄递业务",
+        "modality": "other",
+        "actor_role": "邮政企业",
+        "action_key": "专营国务院规定范围内的信件寄递业务",
+        "action_text": "国务院规定范围内的信件寄递业务，由邮政企业专营。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "国务院规定范围内的信件寄递业务",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#5/p0:0-28"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第5条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a5-p0-root-13（span 0-28）。本条配置法定专营地位，不是国务院的行政行为；主体改为邮政企业，国务院规定范围作为条件，删除条号。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a6-p0-root-14",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:general:::加强服务质量管理，完善安全保障措施，为用户提供迅速、准确、安全、方便的服务",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "加强服务质量管理，完善安全保障措施，为用户提供迅速、准确、安全、方便的服务",
+        "action_text": "邮政企业应当加强服务质量管理，完善安全保障措施，为用户提供迅速、准确、安全、方便的服务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第6条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a6-p0-root-14（span 0-48）。将泛称企业精确为邮政企业；义务及三项动作完整，原引文准确。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a7-p0-root-15",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政管理部门、公安机关、国家安全机关和海关:general:::相互配合，建立健全安全保障机制，加强对邮政通信与信息安全的监督管理，确保邮政通信与信息安全",
+        "modality": "duty",
+        "actor_role": "邮政管理部门、公安机关、国家安全机关和海关",
+        "action_key": "相互配合，建立健全安全保障机制，加强对邮政通信与信息安全的监督管理，确保邮政通信与信息安全",
+        "action_text": "邮政管理部门、公安机关、国家安全机关和海关应当相互配合，建立健全安全保障机制，加强对邮政通信与信息安全的监督管理，确保邮政通信与信息安全。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政管理部门、公安机关、国家安全机关和海关",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第7条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a7-p0-root-15（span 0-73）。原主体“国家”掩盖四个并列义务主体；改为原文机关全名，动作和模态不变。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a8-p2-root-18",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:未标明:execution:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#8/p2:100-154:建设城市新区、独立工矿区、开发区、住宅区或者对旧城区进行改建::同时建设配套的提供邮政普遍服务的邮政设施",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "同时建设配套的提供邮政普遍服务的邮政设施",
+        "action_text": "建设城市新区、独立工矿区、开发区、住宅区或者对旧城区进行改建，应当同时建设配套的提供邮政普遍服务的邮政设施。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "建设城市新区、独立工矿区、开发区、住宅区或者对旧城区进行改建",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#8/p2:100-154"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第8条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a8-p2-root-18（span 100-154）。原主体错承上一款地方各级人民政府；本条只规定建设触发情形，未明示建设主体，保留未标明并补全五类触发条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a8-p3-root-19",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:other:未标明:general:::提供邮政普遍服务的邮政设施等组成的邮政网络是国家重要的通信基础设施",
+        "modality": "other",
+        "actor_role": "未标明",
+        "action_key": "提供邮政普遍服务的邮政设施等组成的邮政网络是国家重要的通信基础设施",
+        "action_text": "提供邮政普遍服务的邮政设施等组成的邮政网络是国家重要的通信基础设施。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第8条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a8-p3-root-19（span 155-189）。这是法律地位宣告，不是国家的作为义务；主体未标明，删除整句自指条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a9-p0-root-20",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:未标明:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#9/p0:0-22:邮政设施::邮政设施按照国家规定的标准设置",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "邮政设施按照国家规定的标准设置",
+        "action_text": "邮政设施应当按照国家规定的标准设置。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "邮政设施",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#9/p0:0-22"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第9条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a9-p0-root-20（span 0-22）。原动作缺少受规制对象；将“邮政设施”纳入动作并保留未标明主体，国家规定标准是动作依据。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a9-p1-root-21",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:较大的车站、机场、港口、高等院校和宾馆:general:::设置提供邮政普遍服务的邮政营业场所",
+        "modality": "duty",
+        "actor_role": "较大的车站、机场、港口、高等院校和宾馆",
+        "action_key": "设置提供邮政普遍服务的邮政营业场所",
+        "action_text": "较大的车站、机场、港口、高等院校和宾馆应当设置提供邮政普遍服务的邮政营业场所。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "较大的车站、机场、港口、高等院校和宾馆",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第9条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a9-p1-root-21（span 23-62）。五类场所是义务主体而非单纯条件；原对上一款的继承不承担本款主体功能，予以清除。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a9-p2-root-22",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:pre_decision:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#9/p2:63-94:邮政企业设置、撤销邮政营业场所::事先书面告知邮政管理部门",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "事先书面告知邮政管理部门",
+        "action_text": "邮政企业设置、撤销邮政营业场所，应当事先书面告知邮政管理部门。",
+        "consequence": "",
+        "stage": "pre_decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "pre_decision",
+        "conditions": [
+          {
+            "text": "邮政企业设置、撤销邮政营业场所",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#9/p2:63-94"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第9条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a9-p2-root-22（span 63-94）。原条件错承上一款场所清单；实际触发条件是邮政企业设置或撤销营业场所，阶段为事先告知。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a9-p2-root-23",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:pre_decision:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#9/p2:94-129:撤销提供邮政普遍服务的邮政营业场所::经邮政管理部门批准并予以公告",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "经邮政管理部门批准并予以公告",
+        "action_text": "撤销提供邮政普遍服务的邮政营业场所，应当经邮政管理部门批准并予以公告。",
+        "consequence": "",
+        "stage": "pre_decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "pre_decision",
+        "conditions": [
+          {
+            "text": "撤销提供邮政普遍服务的邮政营业场所",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#9/p2:94-129"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第9条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a9-p2-root-23（span 94-129）。主体、撤销条件、批准与公告两项要求均正确；清理动作表述并保留事先决定阶段。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a10-p0-root-24",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:机关、企业事业单位:general:::设置接收邮件的场所",
+        "modality": "duty",
+        "actor_role": "机关、企业事业单位",
+        "action_key": "设置接收邮件的场所",
+        "action_text": "机关、企业事业单位应当设置接收邮件的场所。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "机关、企业事业单位",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第10条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a10-p0-root-24（span 0-25）。原主体仅标事业单位，遗漏机关和企业单位；改为原文完整并列主体。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a10-p0-root-25",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:未标明:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#10/p0:25-50:农村地区::逐步设置村邮站或者其他接收邮件的场所",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "逐步设置村邮站或者其他接收邮件的场所",
+        "action_text": "农村地区应当逐步设置村邮站或者其他接收邮件的场所。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "农村地区",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#10/p0:25-50"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第10条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a10-p0-root-25（span 25-50）。原主体事业单位错误；本条未明确设置主体，农村地区是适用条件，“逐步”须保留。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a10-p1-root-26",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:未标明:execution:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#10/p1:51-84:建设城镇居民楼::设置接收邮件的信报箱，并按照国家规定的标准验收",
+        "modality": "duty",
+        "actor_role": "未标明",
+        "action_key": "设置接收邮件的信报箱，并按照国家规定的标准验收",
+        "action_text": "建设城镇居民楼应当设置接收邮件的信报箱，并按照国家规定的标准验收。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "建设城镇居民楼",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#10/p1:51-84"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第10条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a10-p1-root-26（span 51-84）。原主体事业单位错误；本条未明示建设或验收主体，补入“建设城镇居民楼”条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a10-p1-root-27",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:procedure:邮政管理部门:execution:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#10/p1:84-119:建设单位未按照国家规定的标准设置信报箱::责令限期改正",
+        "modality": "procedure",
+        "actor_role": "邮政管理部门",
+        "action_key": "责令限期改正",
+        "action_text": "建设单位未按照国家规定的标准设置信报箱的，由邮政管理部门责令限期改正。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政管理部门",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "建设单位未按照国家规定的标准设置信报箱",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#10/p1:84-119"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第10条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a10-p1-root-27（span 84-119）。行政处理主体是邮政管理部门，建设单位是违法行为人；条件只保留违法触发情形，动作删除混入的主体和后果。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a10-p1-root-28",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:procedure:邮政管理部门:execution:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#10/p1:119-162:建设单位逾期未改正::指定其他单位设置信报箱",
+        "modality": "procedure",
+        "actor_role": "邮政管理部门",
+        "action_key": "指定其他单位设置信报箱",
+        "action_text": "逾期未改正的，由邮政管理部门指定其他单位设置信报箱，所需费用由该居民楼的建设单位承担。",
+        "consequence": "所需费用由该居民楼的建设单位承担",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政管理部门",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "建设单位逾期未改正",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#10/p1:119-162"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf7bb6307f3-a10-p1-root-27"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第10条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a10-p1-root-28（span 119-162）。原模态other过泛；这是逾期不改正后的行政处理，费用承担应进入consequence，并继承上一行政处理规则。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a12-p0-root-30",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:城乡规划主管部门:pre_decision:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#12/p0:0-74:征收邮政营业场所或者邮件处理场所::根据保障邮政普遍服务的要求，对邮政营业场所或者邮件处理场所的重新设置作出妥善安排",
+        "modality": "duty",
+        "actor_role": "城乡规划主管部门",
+        "action_key": "根据保障邮政普遍服务的要求，对邮政营业场所或者邮件处理场所的重新设置作出妥善安排",
+        "action_text": "征收邮政营业场所或者邮件处理场所的，城乡规划主管部门应当根据保障邮政普遍服务的要求，对邮政营业场所或者邮件处理场所的重新设置作出妥善安排。",
+        "consequence": "",
+        "stage": "pre_decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "城乡规划主管部门",
+        "stage": "pre_decision",
+        "conditions": [
+          {
+            "text": "征收邮政营业场所或者邮件处理场所",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#12/p0:0-74"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第12条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a12-p0-root-30（span 0-74）。主体是城乡规划主管部门；征收是触发条件，安排重新设置是征收前义务，阶段改为pre_decision。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a12-p0-root-31",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:prohibition:征收主体:pre_decision:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#12/p0:74-88:未作出妥善安排前::征收邮政营业场所或者邮件处理场所",
+        "modality": "prohibition",
+        "actor_role": "征收主体",
+        "action_key": "征收邮政营业场所或者邮件处理场所",
+        "action_text": "未作出妥善安排前，不得征收邮政营业场所或者邮件处理场所。",
+        "consequence": "",
+        "stage": "pre_decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "征收主体",
+        "stage": "pre_decision",
+        "conditions": [
+          {
+            "text": "未作出妥善安排前",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#12/p0:74-88"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf7bb6307f3-a12-p0-root-30"
+      ],
+      "confidence": "medium",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第12条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a12-p0-root-31（span 74-88）。原动作仅“征收”过泛；补足对象，主体按上下文为征收主体，并继承妥善安排义务。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a12-p1-root-32",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:pre_decision:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#12/p1:89-134:邮政营业场所或者邮件处理场所重新设置前::采取措施，保证邮政普遍服务的正常进行",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "采取措施，保证邮政普遍服务的正常进行",
+        "action_text": "邮政营业场所或者邮件处理场所重新设置前，邮政企业应当采取措施，保证邮政普遍服务的正常进行。",
+        "consequence": "",
+        "stage": "pre_decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "pre_decision",
+        "conditions": [
+          {
+            "text": "邮政营业场所或者邮件处理场所重新设置前",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#12/p1:89-134"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第12条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a12-p1-root-32（span 89-134）。原条件末尾混入主体；清理为重新设置前的时间条件，阶段为pre_decision。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a13-p0-root-33",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:general:::对其设置的邮政设施进行经常性维护，保证邮政设施的正常使用",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "对其设置的邮政设施进行经常性维护，保证邮政设施的正常使用",
+        "action_text": "邮政企业应当对其设置的邮政设施进行经常性维护，保证邮政设施的正常使用。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第13条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a13-p0-root-33（span 0-40）。将泛称企业精确为邮政企业；经常性维护和保证正常使用两项义务完整。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a13-p1-root-34",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:prohibition:任何单位和个人:general:::损毁邮政设施或者影响邮政设施的正常使用",
+        "modality": "prohibition",
+        "actor_role": "任何单位和个人",
+        "action_key": "损毁邮政设施或者影响邮政设施的正常使用",
+        "action_text": "任何单位和个人不得损毁邮政设施或者影响邮政设施的正常使用。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "任何单位和个人",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第13条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a13-p1-root-34（span 41-70）。原主体仅个人，遗漏单位；禁止行为及一般阶段正确。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a14-p0-root-35",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:other:邮政企业:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#14/p0:0-16:国内报刊、图书等出版物发行|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#14/p0:0-16:国家规定的其他业务|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#14/p0:0-16:邮件寄递|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#14/p0:0-16:邮政汇兑、邮政储蓄|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#14/p0:0-16:邮票发行以及集邮票品制作、销售::经营邮件寄递、邮政汇兑、邮政储蓄、邮票发行以及集邮票品制作销售、国内报刊图书等出版物发行和国家规定的其他业务",
+        "modality": "other",
+        "actor_role": "邮政企业",
+        "action_key": "经营邮件寄递、邮政汇兑、邮政储蓄、邮票发行以及集邮票品制作销售、国内报刊图书等出版物发行和国家规定的其他业务",
+        "action_text": "第十四条　邮政企业经营下列业务：\n（一）邮件寄递；\n（二）邮政汇兑、邮政储蓄；\n（三）邮票发行以及集邮票品制作、销售；\n（四）国内报刊、图书等出版物发行；\n（五）国家规定的其他业务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "邮件寄递",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#14/p0:0-16"
+          },
+          {
+            "text": "邮政汇兑、邮政储蓄",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#14/p0:0-16"
+          },
+          {
+            "text": "邮票发行以及集邮票品制作、销售",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#14/p0:0-16"
+          },
+          {
+            "text": "国内报刊、图书等出版物发行",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#14/p0:0-16"
+          },
+          {
+            "text": "国家规定的其他业务",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#14/p0:0-16"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": "第十四条　邮政企业经营下列业务：\n（一）邮件寄递；\n（二）邮政汇兑、邮政储蓄；\n（三）邮票发行以及集邮票品制作、销售；\n（四）国内报刊、图书等出版物发行；\n（五）国家规定的其他业务。",
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a14-p0-root-35（span 0-16）。本条是邮政企业经营业务范围的单一授权性规则；将五个清单项并入总括规范，删除占位条件“下列”和条号污染。 原quote与normalized/inventory逐字一致，region=main、table={}。 corrected_quote扩展为同条完整连续原文，用于合并清单成员。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p1-root-42",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#15/p1:62-123:按照国家规定::按照国家规定办理机要通信、国家规定报刊的发行，以及义务兵平常信函、盲人读物和革命烈士遗物的免费寄递等特殊服务业务",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "按照国家规定办理机要通信、国家规定报刊的发行，以及义务兵平常信函、盲人读物和革命烈士遗物的免费寄递等特殊服务业务",
+        "action_text": "邮政企业按照国家规定办理机要通信、国家规定报刊的发行，以及义务兵平常信函、盲人读物和革命烈士遗物的免费寄递等特殊服务业务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "按照国家规定",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#15/p1:62-123"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第15条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p1-root-42（span 62-123）。原文“办理”配置特殊服务义务，不是程序模态；“按照国家规定”为执行依据，删除整句自指条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p2-root-43",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:prohibition:邮政企业:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#15/p2:124-160:未经邮政管理部门批准:exception:external-audit-2c909fdd678bf17901678bf7bb6307f3#15/p2:124-160:经邮政管理部门批准:停止办理或者限制办理前两款规定的业务",
+        "modality": "prohibition",
+        "actor_role": "邮政企业",
+        "action_key": "停止办理或者限制办理前两款规定的业务",
+        "action_text": "未经邮政管理部门批准，邮政企业不得停止办理或者限制办理前两款规定的业务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "未经邮政管理部门批准",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#15/p2:124-160"
+          }
+        ],
+        "exceptions": [
+          {
+            "text": "经邮政管理部门批准",
+            "polarity": "exception",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#15/p2:124-160"
+          }
+        ],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p0-root-41",
+        "external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p1-root-42"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第15条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p2-root-43（span 124-160）。禁止模态和主体正确；“前两款”需继承普遍服务与特殊服务范围，批准例外应进入exceptions而非普通条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p2-root-45",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#15/p2:160-219:因不可抗力或者其他特殊原因暂时停止办理或者限制办理::及时公告，采取相应的补救措施，并向邮政管理部门报告",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "及时公告，采取相应的补救措施，并向邮政管理部门报告",
+        "action_text": "因不可抗力或者其他特殊原因暂时停止办理或者限制办理的，邮政企业应当及时公告，采取相应的补救措施，并向邮政管理部门报告。",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "因不可抗力或者其他特殊原因暂时停止办理或者限制办理",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#15/p2:160-219"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p2-root-43"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第15条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p2-root-45（span 160-219）。原条件错承“未经批准”；实际触发条件是不可抗力或其他特殊原因导致暂时停止、限制办理，本条是禁止规则的法定例外程序。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p3-root-46",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:国务院邮政管理部门会同国务院有关部门:general:::制定邮政普遍服务标准",
+        "modality": "duty",
+        "actor_role": "国务院邮政管理部门会同国务院有关部门",
+        "action_key": "制定邮政普遍服务标准",
+        "action_text": "邮政普遍服务标准，由国务院邮政管理部门会同国务院有关部门制定。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国务院邮政管理部门会同国务院有关部门",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第15条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p3-root-46（span 220-251）。原条件错承未经批准句；制定标准是协同立法/规则制定职责，主体应保留“会同国务院有关部门”。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p3-root-47",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:国务院邮政管理部门:general:::制定邮政普遍服务监督管理的具体办法",
+        "modality": "duty",
+        "actor_role": "国务院邮政管理部门",
+        "action_key": "制定邮政普遍服务监督管理的具体办法",
+        "action_text": "邮政普遍服务监督管理的具体办法，由国务院邮政管理部门制定。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国务院邮政管理部门",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第15条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p3-root-47（span 251-280）。原other过泛；这是国务院邮政管理部门的法定制定职责，删除整句自指条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a16-p0-root-48",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:国家:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#16/p0:0-44:邮政企业提供邮政普遍服务、特殊服务::对邮政企业提供邮政普遍服务、特殊服务给予补贴，并加强对补贴资金使用的监督",
+        "modality": "duty",
+        "actor_role": "国家",
+        "action_key": "对邮政企业提供邮政普遍服务、特殊服务给予补贴，并加强对补贴资金使用的监督",
+        "action_text": "国家对邮政企业提供邮政普遍服务、特殊服务给予补贴，并加强对补贴资金使用的监督。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "邮政企业提供邮政普遍服务、特殊服务",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#16/p0:0-44"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第16条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a16-p0-root-48（span 0-44）。本条设定补贴与监督两项国家职责，模态应为duty；删除条号和整句自指条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a17-p0-root-49",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:other:国家:general:::设立邮政普遍服务基金",
+        "modality": "other",
+        "actor_role": "国家",
+        "action_key": "设立邮政普遍服务基金",
+        "action_text": "国家设立邮政普遍服务基金。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a17-p0-root-49（span 0-18）。这是设立基金的法律安排，other可保留；删除条号污染，动作补足宾语。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a17-p0-root-50",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:国务院财政部门会同国务院有关部门:general:::制定邮政普遍服务基金征收、使用和监督管理的具体办法，报国务院批准后公布施行",
+        "modality": "duty",
+        "actor_role": "国务院财政部门会同国务院有关部门",
+        "action_key": "制定邮政普遍服务基金征收、使用和监督管理的具体办法，报国务院批准后公布施行",
+        "action_text": "邮政普遍服务基金征收、使用和监督管理的具体办法由国务院财政部门会同国务院有关部门制定，报国务院批准后公布施行。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国务院财政部门会同国务院有关部门",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a17-p0-root-50（span 18-73）。原主体国务院过泛；制定、报批、公布是连贯法定职责，动作保留完整流程，删除整句自指条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a19-p0-root-52",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#19/p0:0-38:在城市::每周的营业时间不少于六天，投递邮件每天至少一次",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "每周的营业时间不少于六天，投递邮件每天至少一次",
+        "action_text": "邮政企业在城市每周的营业时间应当不少于六天，投递邮件每天至少一次。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "在城市",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#19/p0:0-38"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第19条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a19-p0-root-52（span 0-38）。原动作缺少“营业时间”宾语并压合两项频次；地域“城市”应入条件，主体明确为邮政企业。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a19-p0-root-53",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#19/p0:38-75:在乡、镇人民政府所在地::每周的营业时间不少于五天，投递邮件每周至少五次",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "每周的营业时间不少于五天，投递邮件每周至少五次",
+        "action_text": "在乡、镇人民政府所在地每周的营业时间应当不少于五天，投递邮件每周至少五次。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "在乡、镇人民政府所在地",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#19/p0:38-75"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf7bb6307f3-a19-p0-root-52"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第19条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a19-p0-root-53（span 38-75）。原主体政府错误；乡、镇人民政府所在地是服务地域而非义务主体，承前款主体为邮政企业。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a19-p1-root-54",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:permission:国务院邮政管理部门:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#19/p1:76-131:交通不便的边远地区和乡、镇其他地区|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#19/p1:76-131:每周的营业时间以及投递邮件的频次::另行规定交通不便的边远地区和乡、镇其他地区的营业时间及投递邮件频次",
+        "modality": "permission",
+        "actor_role": "国务院邮政管理部门",
+        "action_key": "另行规定交通不便的边远地区和乡、镇其他地区的营业时间及投递邮件频次",
+        "action_text": "邮政企业在交通不便的边远地区和乡、镇其他地区每周的营业时间以及投递邮件的频次，国务院邮政管理部门可以另行规定。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国务院邮政管理部门",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "交通不便的边远地区和乡、镇其他地区",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#19/p1:76-131"
+          },
+          {
+            "text": "每周的营业时间以及投递邮件的频次",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#19/p1:76-131"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第19条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a19-p1-root-54（span 76-131）。原主体国务院过泛；可以另行规定是国务院邮政管理部门的权限，适用地区与事项应完整入条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a22-p0-root-57",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:procedure:邮政企业:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#22/p0:0-63:邮政企业采用其提供的格式条款确定与用户的权利义务::该格式条款适用《中华人民共和国合同法》关于合同格式条款的规定",
+        "modality": "procedure",
+        "actor_role": "邮政企业",
+        "action_key": "该格式条款适用《中华人民共和国合同法》关于合同格式条款的规定",
+        "action_text": "邮政企业采用其提供的格式条款确定与用户的权利义务的，该格式条款适用《中华人民共和国合同法》关于合同格式条款的规定。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "邮政企业采用其提供的格式条款确定与用户的权利义务",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#22/p0:0-63"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第22条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a22-p0-root-57（span 0-63）。这是格式条款的适用指引，不是调查程序；保留procedure作为适用规则，主体为邮政企业，条件只保留采用格式条款情形，删除条号。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a23-p0-root-58",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:用户:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#23/p0:0-37:用户交寄邮件::清楚、准确地填写收件人姓名、地址和邮政编码",
+        "modality": "duty",
+        "actor_role": "用户",
+        "action_key": "清楚、准确地填写收件人姓名、地址和邮政编码",
+        "action_text": "用户交寄邮件，应当清楚、准确地填写收件人姓名、地址和邮政编码。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "用户",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "用户交寄邮件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#23/p0:0-37"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第23条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a23-p0-root-58（span 0-37）。原主体未标明不准确；原文明确义务人为用户，交寄邮件是适用条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a23-p0-root-59",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:general:::在邮政营业场所免费为用户提供邮政编码查询服务",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "在邮政营业场所免费为用户提供邮政编码查询服务",
+        "action_text": "邮政企业应当在邮政营业场所免费为用户提供邮政编码查询服务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第23条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a23-p0-root-59（span 37-66）。将泛称企业精确为邮政企业；免费查询义务完整。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a23-p1-root-60",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#23/p1:67-97:根据国务院邮政管理部门制定的编制规则::根据国务院邮政管理部门制定的编制规则编制邮政编码",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "根据国务院邮政管理部门制定的编制规则编制邮政编码",
+        "action_text": "邮政编码由邮政企业根据国务院邮政管理部门制定的编制规则编制。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "根据国务院邮政管理部门制定的编制规则",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#23/p1:67-97"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第23条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a23-p1-root-60（span 67-97）。这是邮政企业的法定编制职责，other改为duty；编制规则作为条件，删除整句自指。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a23-p1-root-61",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政管理部门:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#23/p1:97-121:依法|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#23/p1:97-121:邮政编码的编制和使用::依法对邮政编码的编制和使用实施监督",
+        "modality": "duty",
+        "actor_role": "邮政管理部门",
+        "action_key": "依法对邮政编码的编制和使用实施监督",
+        "action_text": "邮政管理部门依法对邮政编码的编制和使用实施监督。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政管理部门",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "邮政编码的编制和使用",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#23/p1:97-121"
+          },
+          {
+            "text": "依法",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#23/p1:97-121"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第23条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a23-p1-root-61（span 97-121）。这是邮政管理部门的法定监督职责，other改为duty；监督对象入条件，删除整句自指。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a24-p0-root-62",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业；用户:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#24/p0:0-64:用户交寄邮件|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#24/p0:0-64:邮政企业收寄邮件::遵守法律、行政法规以及国务院和国务院有关部门关于禁止寄递或者限制寄递物品的规定",
+        "modality": "duty",
+        "actor_role": "邮政企业；用户",
+        "action_key": "遵守法律、行政法规以及国务院和国务院有关部门关于禁止寄递或者限制寄递物品的规定",
+        "action_text": "邮政企业收寄邮件和用户交寄邮件，应当遵守法律、行政法规以及国务院和国务院有关部门关于禁止寄递或者限制寄递物品的规定。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业；用户",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "邮政企业收寄邮件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#24/p0:0-64"
+          },
+          {
+            "text": "用户交寄邮件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#24/p0:0-64"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第24条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a24-p0-root-62（span 0-64）。原动作截断于“关于”；补全禁止/限制寄递物品规定，主体包括邮政企业与用户，并分别保留收寄、交寄条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a25-p1-root-65",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:permission:邮政企业:investigation:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#25/p1:29-69:对用户交寄的信件|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#25/p1:29-69:必要时::要求用户开拆，进行验视",
+        "modality": "permission",
+        "actor_role": "邮政企业",
+        "action_key": "要求用户开拆，进行验视",
+        "action_text": "对用户交寄的信件，必要时邮政企业可以要求用户开拆，进行验视，但不得检查信件内容。",
+        "consequence": "",
+        "stage": "investigation",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "investigation",
+        "conditions": [
+          {
+            "text": "对用户交寄的信件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#25/p1:29-69"
+          },
+          {
+            "text": "必要时",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#25/p1:29-69"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第25条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a25-p1-root-65（span 29-69）。原动作以“但”残片结尾；权限仅为要求开拆验视，条件保留信件类型与必要时，不得检查内容另由root-66承载。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a25-p1-root-66",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:prohibition:邮政企业:investigation:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#25/p1:29-69:对用户交寄的信件|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#25/p1:29-69:必要时::检查信件内容",
+        "modality": "prohibition",
+        "actor_role": "邮政企业",
+        "action_key": "检查信件内容",
+        "action_text": "对用户交寄的信件，必要时邮政企业可以要求用户开拆，进行验视，但不得检查信件内容。",
+        "consequence": "",
+        "stage": "investigation",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "investigation",
+        "conditions": [
+          {
+            "text": "对用户交寄的信件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#25/p1:29-69"
+          },
+          {
+            "text": "必要时",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#25/p1:29-69"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第25条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a25-p1-root-66（span 29-69）。禁止模态和动作正确；条件删除混入的主体，仅保留信件验视语境与必要时。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a25-p1-root-67",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:other:邮政企业:investigation:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#25/p1:69-86:用户拒绝开拆::不予收寄",
+        "modality": "other",
+        "actor_role": "邮政企业",
+        "action_key": "不予收寄",
+        "action_text": "用户拒绝开拆的，邮政企业不予收寄。",
+        "consequence": "",
+        "stage": "investigation",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "investigation",
+        "conditions": [
+          {
+            "text": "用户拒绝开拆",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#25/p1:69-86"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第25条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a25-p1-root-67（span 69-86）。这是用户拒绝开拆后的法律效果，other可保留；条件只保留拒绝开拆，动作删除整句自指数值和主体。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a25-p2-root-69",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:other:邮政企业:investigation:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#25/p2:112-129:用户拒绝验视::不予收寄",
+        "modality": "other",
+        "actor_role": "邮政企业",
+        "action_key": "不予收寄",
+        "action_text": "用户拒绝验视的，邮政企业不予收寄。",
+        "consequence": "",
+        "stage": "investigation",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "investigation",
+        "conditions": [
+          {
+            "text": "用户拒绝验视",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#25/p2:112-129"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第25条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a25-p2-root-69（span 112-129）。这是拒绝验视后的法律效果，other可保留；条件只保留拒绝验视，动作清理为“不予收寄”。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a26-p0-root-71",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#26/p0:0-45:邮政企业发现邮件内夹带禁止寄递或者限制寄递的物品::按照国家有关规定处理",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "按照国家有关规定处理",
+        "action_text": "邮政企业发现邮件内夹带禁止寄递或者限制寄递的物品的，应当按照国家有关规定处理。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "邮政企业发现邮件内夹带禁止寄递或者限制寄递的物品",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#26/p0:0-45"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第26条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a26-p0-root-71（span 0-45）。原条件缺失；补入发现邮件内夹带禁止或限制寄递物品这一触发情形，duty与主体正确。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a26-p1-root-72",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:procedure:海关:execution:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#26/p1:46-81:进出境邮件中夹带国家禁止进出境或者限制进出境的物品::依法处理",
+        "modality": "procedure",
+        "actor_role": "海关",
+        "action_key": "依法处理",
+        "action_text": "进出境邮件中夹带国家禁止进出境或者限制进出境的物品的，由海关依法处理。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "海关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "进出境邮件中夹带国家禁止进出境或者限制进出境的物品",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#26/p1:46-81"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第26条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a26-p1-root-72（span 46-81）。原禁止模态错误；“由海关依法处理”是执法处理程序，主体为海关，条件为进出境邮件夹带禁止或限制物品。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a27-p0-root-73",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:铁路、公路、水路、航空等运输企业:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#27/p0:0-73:对提供邮政普遍服务的邮政企业交运的邮件::优先安排运输",
+        "modality": "duty",
+        "actor_role": "铁路、公路、水路、航空等运输企业",
+        "action_key": "优先安排运输",
+        "action_text": "对提供邮政普遍服务的邮政企业交运的邮件，铁路、公路、水路、航空等运输企业应当优先安排运输。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "铁路、公路、水路、航空等运输企业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "对提供邮政普遍服务的邮政企业交运的邮件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#27/p0:0-73"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第27条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a27-p0-root-73（span 0-73）。原动作把下一分句主体“车站、港口、机场”拼入；本实例只保留运输企业优先安排运输，适用对象为普遍服务邮件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a27-p0-root-74",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:车站、港口、机场:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#27/p0:0-73:对提供邮政普遍服务的邮政企业交运的邮件::安排装卸场所和出入通道",
+        "modality": "duty",
+        "actor_role": "车站、港口、机场",
+        "action_key": "安排装卸场所和出入通道",
+        "action_text": "对提供邮政普遍服务的邮政企业交运的邮件，车站、港口、机场应当安排装卸场所和出入通道。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "车站、港口、机场",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "对提供邮政普遍服务的邮政企业交运的邮件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#27/p0:0-73"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第27条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a27-p0-root-74（span 0-73）。本实例主体是车站、港口、机场，不是运输企业；条件删除混入的运输企业，保留普遍服务邮件对象。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a28-p1-root-77",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:permission:邮政企业:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#28/p1:36-122:在确保安全的前提下|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#28/p1:36-122:带有邮政专用标志的车辆运递邮件|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#28/p1:36-122:确需通过公安机关交通管理部门划定的禁行路段或者确需在禁止停车的地点停车|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#28/p1:36-122:经公安机关交通管理部门同意::通行或者停车",
+        "modality": "permission",
+        "actor_role": "邮政企业",
+        "action_key": "通行或者停车",
+        "action_text": "带有邮政专用标志的车辆运递邮件，确需通过公安机关交通管理部门划定的禁行路段或者确需在禁止停车的地点停车的，经公安机关交通管理部门同意，在确保安全的前提下，可以通行或者停车。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "带有邮政专用标志的车辆运递邮件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#28/p1:36-122"
+          },
+          {
+            "text": "确需通过公安机关交通管理部门划定的禁行路段或者确需在禁止停车的地点停车",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#28/p1:36-122"
+          },
+          {
+            "text": "经公安机关交通管理部门同意",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#28/p1:36-122"
+          },
+          {
+            "text": "在确保安全的前提下",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#28/p1:36-122"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第28条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a28-p1-root-77（span 36-122）。原主体部门错误；权限归属带有邮政专用标志车辆运递邮件的邮政企业，四项条件须完整保留。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a28-p2-root-78",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:prohibition:邮政企业:general:::利用带有邮政专用标志的车船从事邮件运递以外的经营性活动",
+        "modality": "prohibition",
+        "actor_role": "邮政企业",
+        "action_key": "利用带有邮政专用标志的车船从事邮件运递以外的经营性活动",
+        "action_text": "邮政企业不得利用带有邮政专用标志的车船从事邮件运递以外的经营性活动。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第28条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a28-p2-root-78（span 123-189）。禁止模态和第一动作正确；原条件错承上一款禁行路段，予以清除。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a28-p2-root-79",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:prohibition:邮政企业:general:::以出租等方式允许其他单位或者个人使用带有邮政专用标志的车船",
+        "modality": "prohibition",
+        "actor_role": "邮政企业",
+        "action_key": "以出租等方式允许其他单位或者个人使用带有邮政专用标志的车船",
+        "action_text": "邮政企业不得以出租等方式允许其他单位或者个人使用带有邮政专用标志的车船。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第28条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a28-p2-root-79（span 123-189）。原动作截断为“以出租等方式”；补全允许他人使用行为，并清除错承的禁行路段条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a29-p0-root-81",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:other:未标明:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#29/p0:0-26:邮件通过海上运输时::不参与分摊共同海损",
+        "modality": "other",
+        "actor_role": "未标明",
+        "action_key": "不参与分摊共同海损",
+        "action_text": "邮件通过海上运输时，不参与分摊共同海损。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "邮件通过海上运输时",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#29/p0:0-26"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第29条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a29-p0-root-81（span 0-26）。这是共同海损分摊的法定排除效果，other可保留；邮件是适用对象不是行为主体，删除条号和整句自指条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a30-p0-root-82",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:海关:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#30/p0:0-52:依照《中华人民共和国海关法》的规定|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#30/p0:0-52:进出境的国际邮袋、邮件集装箱和国际邮递物品::依照《中华人民共和国海关法》的规定，对进出境的国际邮袋、邮件集装箱和国际邮递物品实施监管",
+        "modality": "duty",
+        "actor_role": "海关",
+        "action_key": "依照《中华人民共和国海关法》的规定，对进出境的国际邮袋、邮件集装箱和国际邮递物品实施监管",
+        "action_text": "海关依照《中华人民共和国海关法》的规定，对进出境的国际邮袋、邮件集装箱和国际邮递物品实施监管。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "海关",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "进出境的国际邮袋、邮件集装箱和国际邮递物品",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#30/p0:0-52"
+          },
+          {
+            "text": "依照《中华人民共和国海关法》的规定",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#30/p0:0-52"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第30条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a30-p0-root-82（span 0-52）。原主体未标明错误；海关是监管主体，监管对象入条件，删除条号；法定监管职责归为duty。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a31-p0-root-83",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:进出境检验检疫机构:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#31/p0:0-30:依法|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#31/p0:0-30:进出境邮件::依法实施进出境邮件的检疫",
+        "modality": "duty",
+        "actor_role": "进出境检验检疫机构",
+        "action_key": "依法实施进出境邮件的检疫",
+        "action_text": "进出境邮件的检疫，由进出境检验检疫机构依法实施。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "进出境检验检疫机构",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "进出境邮件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#31/p0:0-30"
+          },
+          {
+            "text": "依法",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#31/p0:0-30"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第31条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a31-p0-root-83（span 0-30）。原动作含条号且主体只泛标机构；改为进出境检验检疫机构，检疫对象与依法条件入applicability。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a32-p0-root-84",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:other:邮政企业:general:::采取按址投递、用户领取或者与用户协商的其他方式投递邮件",
+        "modality": "other",
+        "actor_role": "邮政企业",
+        "action_key": "采取按址投递、用户领取或者与用户协商的其他方式投递邮件",
+        "action_text": "邮政企业采取按址投递、用户领取或者与用户协商的其他方式投递邮件。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第32条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a32-p0-root-84（span 0-38）。这是投递方式的授权性安排，other可保留；删除条号污染和整句自指条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a32-p1-root-85",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:机关、企业事业单位、住宅小区管理单位等:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#32/p1:39-74:邮政企业投递邮件::为邮政企业投递邮件提供便利",
+        "modality": "duty",
+        "actor_role": "机关、企业事业单位、住宅小区管理单位等",
+        "action_key": "为邮政企业投递邮件提供便利",
+        "action_text": "机关、企业事业单位、住宅小区管理单位等应当为邮政企业投递邮件提供便利。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "机关、企业事业单位、住宅小区管理单位等",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "邮政企业投递邮件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#32/p1:39-74"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第32条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a32-p1-root-85（span 39-74）。原主体仅事业单位过窄；改为原文并列主体，条件只保留投递协助语境，清除上一款错承条件。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a32-p1-root-86",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:单位用户:service:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#32/p1:74-95:单位用户地址变更::及时通知邮政企业",
+        "modality": "duty",
+        "actor_role": "单位用户",
+        "action_key": "及时通知邮政企业",
+        "action_text": "单位用户地址变更的，应当及时通知邮政企业。",
+        "consequence": "",
+        "stage": "service",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "单位用户",
+        "stage": "service",
+        "conditions": [
+          {
+            "text": "单位用户地址变更",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#32/p1:74-95"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第32条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a32-p1-root-86（span 74-95）。原主体事业单位过窄；单位用户是义务主体，地址变更是触发条件，service阶段正确。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a33-p0-root-87",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p0:0-27:无法投递的邮件::退回寄件人",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "退回寄件人",
+        "action_text": "邮政企业对无法投递的邮件，应当退回寄件人。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "无法投递的邮件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p0:0-27"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第33条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a33-p0-root-87（span 0-27）。原字段语义正确；清理条件中混入的主体，使条件仅保留“无法投递的邮件”。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a33-p1-root-88",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:execution:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:28-85:在邮政管理部门的监督下|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:28-85:无人认领|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:28-85:无法投递又无法退回的信件|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:28-85:自邮政企业确认无法退回之日起超过六个月::在邮政管理部门的监督下销毁",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "在邮政管理部门的监督下销毁",
+        "action_text": "无法投递又无法退回的信件，自邮政企业确认无法退回之日起超过六个月无人认领的，由邮政企业在邮政管理部门的监督下销毁。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "无法投递又无法退回的信件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:28-85"
+          },
+          {
+            "text": "自邮政企业确认无法退回之日起超过六个月",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:28-85"
+          },
+          {
+            "text": "无人认领",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:28-85"
+          },
+          {
+            "text": "在邮政管理部门的监督下",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:28-85"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "自邮政企业确认无法退回之日起超过六个月",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第33条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a33-p1-root-88（span 28-85）。这是满足期限和无人认领条件后的销毁义务，不是other；时间起算、信件类型、监督条件分别保留。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a33-p1-root-89",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:execution:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:85-117:无法投递又无法退回的其他邮件::按照国务院邮政管理部门的规定处理",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "按照国务院邮政管理部门的规定处理",
+        "action_text": "无法投递又无法退回的其他邮件，按照国务院邮政管理部门的规定处理。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "无法投递又无法退回的其他邮件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:85-117"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第33条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a33-p1-root-89（span 85-117）。原主体国务院错误；承前为邮政企业的处理义务，国务院邮政管理部门是规则制定者，条件为其他邮件无法投递又无法退回。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a33-p1-root-90",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:procedure:海关:execution:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:117-161:依照《中华人民共和国海关法》的规定|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:117-161:无法投递又无法退回的进境国际邮递物品::依照《中华人民共和国海关法》的规定处理",
+        "modality": "procedure",
+        "actor_role": "海关",
+        "action_key": "依照《中华人民共和国海关法》的规定处理",
+        "action_text": "其中无法投递又无法退回的进境国际邮递物品，由海关依照《中华人民共和国海关法》的规定处理。",
+        "consequence": "",
+        "stage": "execution",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "海关",
+        "stage": "execution",
+        "conditions": [
+          {
+            "text": "无法投递又无法退回的进境国际邮递物品",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:117-161"
+          },
+          {
+            "text": "依照《中华人民共和国海关法》的规定",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#33/p1:117-161"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf7bb6307f3-a33-p1-root-89"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第33条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a33-p1-root-90（span 117-161）。原主体国务院错误；本条是进境国际邮递物品的特殊处理规则，主体为海关，并继承上一分句“无法投递又无法退回”语境。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a34-p0-root-91",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政汇款的收款人:service:::自收到汇款通知之日起六十日内，凭有效身份证件到邮政企业兑领汇款",
+        "modality": "duty",
+        "actor_role": "邮政汇款的收款人",
+        "action_key": "自收到汇款通知之日起六十日内，凭有效身份证件到邮政企业兑领汇款",
+        "action_text": "邮政汇款的收款人应当自收到汇款通知之日起六十日内，凭有效身份证件到邮政企业兑领汇款。",
+        "consequence": "",
+        "stage": "service",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政汇款的收款人",
+        "stage": "service",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "自收到汇款通知之日起六十日内",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第34条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a34-p0-root-91（span 0-48）。原主体未标明错误；收款人是义务主体，通知到达日起算六十日应完整进入time_scope。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a34-p1-root-92",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:service:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#34/p1:49-72:收款人逾期未兑领的汇款::退回汇款人",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "退回汇款人",
+        "action_text": "收款人逾期未兑领的汇款，由邮政企业退回汇款人。",
+        "consequence": "",
+        "stage": "service",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "service",
+        "conditions": [
+          {
+            "text": "收款人逾期未兑领的汇款",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#34/p1:49-72"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf7bb6307f3-a34-p0-root-91"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第34条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a34-p1-root-92（span 49-72）。这是逾期未兑领后的退汇义务，不是other；逾期条件需继承六十日兑领期限。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a34-p1-root-93",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业:service:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#34/p1:72-130:汇款人自收到退汇通知之日起一年内未领取|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#34/p1:72-130:自兑领汇款期限届满之日起一年内无法退回汇款人::上缴国库",
+        "modality": "duty",
+        "actor_role": "邮政企业",
+        "action_key": "上缴国库",
+        "action_text": "自兑领汇款期限届满之日起一年内无法退回汇款人，或者汇款人自收到退汇通知之日起一年内未领取的汇款，由邮政企业上缴国库。",
+        "consequence": "",
+        "stage": "service",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业",
+        "stage": "service",
+        "conditions": [
+          {
+            "text": "自兑领汇款期限届满之日起一年内无法退回汇款人",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#34/p1:72-130"
+          },
+          {
+            "text": "汇款人自收到退汇通知之日起一年内未领取",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#34/p1:72-130"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "自兑领汇款期限届满之日起一年内；自汇款人收到退汇通知之日起一年内",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf7bb6307f3-a34-p0-root-91",
+        "external-audit-2c909fdd678bf17901678bf7bb6307f3-a34-p1-root-92"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第34条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a34-p1-root-93（span 72-130）。这是两种择一触发情形下的上缴义务，不是other；分别保留两个一年期间及起算点，并继承退汇规则。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a35-p0-root-94",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:prohibition:任何单位和个人:general:::私自开拆、隐匿、毁弃他人邮件",
+        "modality": "prohibition",
+        "actor_role": "任何单位和个人",
+        "action_key": "私自开拆、隐匿、毁弃他人邮件",
+        "action_text": "任何单位和个人不得私自开拆、隐匿、毁弃他人邮件。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "任何单位和个人",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第35条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a35-p0-root-94（span 0-30）。原主体仅个人，遗漏单位；禁止行为完整。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a35-p1-root-95",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:prohibition:邮政企业及其从业人员:general::exception:external-audit-2c909fdd678bf17901678bf7bb6307f3#35/p1:31-75:法律另有规定:向任何单位或者个人泄露用户使用邮政服务的信息",
+        "modality": "prohibition",
+        "actor_role": "邮政企业及其从业人员",
+        "action_key": "向任何单位或者个人泄露用户使用邮政服务的信息",
+        "action_text": "除法律另有规定外，邮政企业及其从业人员不得向任何单位或者个人泄露用户使用邮政服务的信息。",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业及其从业人员",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [
+          {
+            "text": "法律另有规定",
+            "polarity": "exception",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#35/p1:31-75"
+          }
+        ],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第35条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a35-p1-root-95（span 31-75）。原主体仅人员，遗漏邮政企业；exceptions应只记“法律另有规定”，不能把整句禁止规范填入例外。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a36-p0-root-96",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:permission:公安机关、国家安全机关或者检察机关:investigation:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#36/p0:0-79:依法|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#36/p0:0-79:因国家安全或者追查刑事犯罪的需要::依法检查、扣留有关邮件",
+        "modality": "permission",
+        "actor_role": "公安机关、国家安全机关或者检察机关",
+        "action_key": "依法检查、扣留有关邮件",
+        "action_text": "因国家安全或者追查刑事犯罪的需要，公安机关、国家安全机关或者检察机关可以依法检查、扣留有关邮件。",
+        "consequence": "",
+        "stage": "investigation",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "公安机关、国家安全机关或者检察机关",
+        "stage": "investigation",
+        "conditions": [
+          {
+            "text": "因国家安全或者追查刑事犯罪的需要",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#36/p0:0-79"
+          },
+          {
+            "text": "依法",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#36/p0:0-79"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第36条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a36-p0-root-96（span 0-79）。原主体截断为“公安机关、国家”；补全三机关，条件保留国家安全或追查刑事犯罪需要及依法要求。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a36-p0-root-97",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:permission:公安机关、国家安全机关或者检察机关:investigation:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#36/p0:0-79:依法|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#36/p0:0-79:因国家安全或者追查刑事犯罪的需要::要求邮政企业提供相关用户使用邮政服务的信息",
+        "modality": "permission",
+        "actor_role": "公安机关、国家安全机关或者检察机关",
+        "action_key": "要求邮政企业提供相关用户使用邮政服务的信息",
+        "action_text": "因国家安全或者追查刑事犯罪的需要，公安机关、国家安全机关或者检察机关可以要求邮政企业提供相关用户使用邮政服务的信息。",
+        "consequence": "",
+        "stage": "investigation",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "公安机关、国家安全机关或者检察机关",
+        "stage": "investigation",
+        "conditions": [
+          {
+            "text": "因国家安全或者追查刑事犯罪的需要",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#36/p0:0-79"
+          },
+          {
+            "text": "依法",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#36/p0:0-79"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第36条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a36-p0-root-97（span 0-79）。原主体截断；补全三机关，条件与检查扣留权限相同，动作完整。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a36-p0-root-98",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:duty:邮政企业和有关单位:investigation:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#36/p0:79-104:公安机关、国家安全机关或者检察机关依法检查、扣留有关邮件或者要求提供用户使用邮政服务的信息|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#36/p0:79-104:因国家安全或者追查刑事犯罪的需要::配合，并对有关情况予以保密",
+        "modality": "duty",
+        "actor_role": "邮政企业和有关单位",
+        "action_key": "配合，并对有关情况予以保密",
+        "action_text": "邮政企业和有关单位应当配合，并对有关情况予以保密。",
+        "consequence": "",
+        "stage": "investigation",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "邮政企业和有关单位",
+        "stage": "investigation",
+        "conditions": [
+          {
+            "text": "因国家安全或者追查刑事犯罪的需要",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#36/p0:79-104"
+          },
+          {
+            "text": "公安机关、国家安全机关或者检察机关依法检查、扣留有关邮件或者要求提供用户使用邮政服务的信息",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#36/p0:79-104"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf7bb6307f3-a36-p0-root-96",
+        "external-audit-2c909fdd678bf17901678bf7bb6307f3-a36-p0-root-97"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第36条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a36-p0-root-98（span 79-104）。原主体仅企业，遗漏有关单位；条件应继承两项侦查权限的触发语境，而不是混入三机关作为条件主体。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p0-root-99",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:prohibition:任何单位和个人:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31:宣扬邪教或者迷信的内容|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31:散布淫秽、赌博、恐怖信息或者教唆犯罪的内容|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31:散布谣言扰乱社会秩序，破坏社会稳定的内容|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31:泄露国家秘密的内容|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31:法律、行政法规禁止的其他内容|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31:煽动民族仇恨、民族歧视，破坏民族团结的内容|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31:煽动颠覆国家政权、推翻社会主义制度或者分裂国家、破坏国家统一，危害国家安全的内容::利用邮件寄递含有下列内容的物品",
+        "modality": "prohibition",
+        "actor_role": "任何单位和个人",
+        "action_key": "利用邮件寄递含有下列内容的物品",
+        "action_text": "第三十七条　任何单位和个人不得利用邮件寄递含有下列内容的物品：\n（一）煽动颠覆国家政权、推翻社会主义制度或者分裂国家、破坏国家统一，危害国家安全的；\n（二）泄露国家秘密的；\n（三）散布谣言扰乱社会秩序，破坏社会稳定的；\n（四）煽动民族仇恨、民族歧视，破坏民族团结的；\n（五）宣扬邪教或者迷信的；\n（六）散布淫秽、赌博、恐怖信息或者教唆犯罪的；\n（七）法律、行政法规禁止的其他内容。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "任何单位和个人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "煽动颠覆国家政权、推翻社会主义制度或者分裂国家、破坏国家统一，危害国家安全的内容",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31"
+          },
+          {
+            "text": "泄露国家秘密的内容",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31"
+          },
+          {
+            "text": "散布谣言扰乱社会秩序，破坏社会稳定的内容",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31"
+          },
+          {
+            "text": "煽动民族仇恨、民族歧视，破坏民族团结的内容",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31"
+          },
+          {
+            "text": "宣扬邪教或者迷信的内容",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31"
+          },
+          {
+            "text": "散布淫秽、赌博、恐怖信息或者教唆犯罪的内容",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31"
+          },
+          {
+            "text": "法律、行政法规禁止的其他内容",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#37/p0:0-31"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": "第三十七条　任何单位和个人不得利用邮件寄递含有下列内容的物品：\n（一）煽动颠覆国家政权、推翻社会主义制度或者分裂国家、破坏国家统一，危害国家安全的；\n（二）泄露国家秘密的；\n（三）散布谣言扰乱社会秩序，破坏社会稳定的；\n（四）煽动民族仇恨、民族歧视，破坏民族团结的；\n（五）宣扬邪教或者迷信的；\n（六）散布淫秽、赌博、恐怖信息或者教唆犯罪的；\n（七）法律、行政法规禁止的其他内容。",
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第37条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p0-root-99（span 0-31）。本条是单一禁止规范；将七项内容并入总括规则，删除占位条件“下列”，七项作为禁止内容清单完整保留。 原quote与normalized/inventory逐字一致，region=main、table={}。 corrected_quote扩展为同条完整连续原文，用于合并清单成员。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a38-p0-root-107",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf7bb6307f3:prohibition:任何单位和个人:general:positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#38/p0:0-21:伪造邮政专用品或者倒卖伪造的邮政专用品|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#38/p0:0-21:冒用邮政企业名义或者邮政专用标志|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#38/p0:0-21:扰乱邮政营业场所正常秩序|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#38/p0:0-21:阻碍邮政企业从业人员投递邮件|positive:external-audit-2c909fdd678bf17901678bf7bb6307f3#38/p0:0-21:非法拦截、强登、扒乘带有邮政专用标志的车辆::实施下列行为",
+        "modality": "prohibition",
+        "actor_role": "任何单位和个人",
+        "action_key": "实施下列行为",
+        "action_text": "第三十八条　任何单位和个人不得有下列行为：\n（一）扰乱邮政营业场所正常秩序；\n（二）阻碍邮政企业从业人员投递邮件；\n（三）非法拦截、强登、扒乘带有邮政专用标志的车辆；\n（四）冒用邮政企业名义或者邮政专用标志；\n（五）伪造邮政专用品或者倒卖伪造的邮政专用品。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "任何单位和个人",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "扰乱邮政营业场所正常秩序",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#38/p0:0-21"
+          },
+          {
+            "text": "阻碍邮政企业从业人员投递邮件",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#38/p0:0-21"
+          },
+          {
+            "text": "非法拦截、强登、扒乘带有邮政专用标志的车辆",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#38/p0:0-21"
+          },
+          {
+            "text": "冒用邮政企业名义或者邮政专用标志",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#38/p0:0-21"
+          },
+          {
+            "text": "伪造邮政专用品或者倒卖伪造的邮政专用品",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf7bb6307f3#38/p0:0-21"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": "第三十八条　任何单位和个人不得有下列行为：\n（一）扰乱邮政营业场所正常秩序；\n（二）阻碍邮政企业从业人员投递邮件；\n（三）非法拦截、强登、扒乘带有邮政专用标志的车辆；\n（四）冒用邮政企业名义或者邮政专用标志；\n（五）伪造邮政专用品或者倒卖伪造的邮政专用品。",
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第38条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a38-p0-root-107（span 0-21）。本条是单一禁止规范；将五项行为全部并入总括规则，删除占位条件“下列”，主体恢复任何单位和个人。 原quote与normalized/inventory逐字一致，region=main、table={}。 corrected_quote扩展为同条完整连续原文，用于合并清单成员。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
     }
   ],
   "rejected": [
@@ -521807,7 +524315,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": null,
       "confidence": "high",
-      "evidence": "normalized 第50条；inventory span 94—119，原quote逐字一致、region=main、table={}。normalized 第50条；inventory span 94—119。本项只是第50条第一款第（一）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
+      "evidence": "normalized 第50条；inventory span 94—119，原quote逐字一致、region=main、table={}。本项只是第50条第一款第（一）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c163"
     },
@@ -521819,7 +524327,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": null,
       "confidence": "high",
-      "evidence": "normalized 第50条；inventory span 120—152，原quote逐字一致、region=main、table={}。normalized 第50条；inventory span 120—152。本项只是第50条第一款第（二）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
+      "evidence": "normalized 第50条；inventory span 120—152，原quote逐字一致、region=main、table={}。本项只是第50条第一款第（二）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c163"
     },
@@ -521831,7 +524339,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": null,
       "confidence": "high",
-      "evidence": "normalized 第50条；inventory span 153—180，原quote逐字一致、region=main、table={}。normalized 第50条；inventory span 153—180。本项只是第50条第一款第（三）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
+      "evidence": "normalized 第50条；inventory span 153—180，原quote逐字一致、region=main、table={}。本项只是第50条第一款第（三）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c163"
     },
@@ -521843,7 +524351,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": null,
       "confidence": "high",
-      "evidence": "normalized 第50条；inventory span 181—219，原quote逐字一致、region=main、table={}。normalized 第50条；inventory span 181—219。本项只是第50条第一款第（四）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
+      "evidence": "normalized 第50条；inventory span 181—219，原quote逐字一致、region=main、table={}。本项只是第50条第一款第（四）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c163"
     },
@@ -521855,7 +524363,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": null,
       "confidence": "high",
-      "evidence": "normalized 第50条；inventory span 220—273，原quote逐字一致、region=main、table={}。normalized 第50条；inventory span 220—273。本项只是第50条第一款第（五）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
+      "evidence": "normalized 第50条；inventory span 220—273，原quote逐字一致、region=main、table={}。本项只是第50条第一款第（五）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c163"
     },
@@ -521867,7 +524375,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": null,
       "confidence": "high",
-      "evidence": "normalized 第50条；inventory span 274—303，原quote逐字一致、region=main、table={}。normalized 第50条；inventory span 274—303。本项只是第50条第一款第（六）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
+      "evidence": "normalized 第50条；inventory span 274—303，原quote逐字一致、region=main、table={}。本项只是第50条第一款第（六）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c163"
     },
@@ -521879,7 +524387,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": null,
       "confidence": "high",
-      "evidence": "normalized 第50条；inventory span 304—335，原quote逐字一致、region=main、table={}。normalized 第50条；inventory span 304—335。本项只是第50条第一款第（七）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
+      "evidence": "normalized 第50条；inventory span 304—335，原quote逐字一致、region=main、table={}。本项只是第50条第一款第（七）项违法情形，没有独立处罚谓语；已并入 a50-p0-root-126 的 conditions，并由 root-127/128 继承，拒绝独立成例。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c163"
     },
@@ -521891,7 +524399,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": null,
       "confidence": "high",
-      "evidence": "normalized 第54条；inventory span 71—87，原quote逐字一致、region=main、table={}。normalized 第54条；inventory span 71—87。本项只是第54条第一款第（一）项违法情形，没有独立处罚谓语；已并入 a54-p0-root-147 的 conditions，并由 root-148 继承，拒绝独立成例。",
+      "evidence": "normalized 第54条；inventory span 71—87，原quote逐字一致、region=main、table={}。本项只是第54条第一款第（一）项违法情形，没有独立处罚谓语；已并入 a54-p0-root-147 的 conditions，并由 root-148 继承，拒绝独立成例。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c163"
     },
@@ -521903,7 +524411,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": null,
       "confidence": "high",
-      "evidence": "normalized 第54条；inventory span 88—105，原quote逐字一致、region=main、table={}。normalized 第54条；inventory span 88—105。本项只是第54条第一款第（二）项违法情形，没有独立处罚谓语；已并入 a54-p0-root-147 的 conditions，并由 root-148 继承，拒绝独立成例。",
+      "evidence": "normalized 第54条；inventory span 88—105，原quote逐字一致、region=main、table={}。本项只是第54条第一款第（二）项违法情形，没有独立处罚谓语；已并入 a54-p0-root-147 的 conditions，并由 root-148 继承，拒绝独立成例。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c163"
     },
@@ -521915,7 +524423,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": null,
       "confidence": "high",
-      "evidence": "normalized 第54条；inventory span 106—129，原quote逐字一致、region=main、table={}。normalized 第54条；inventory span 106—129。本项只是第54条第一款第（三）项违法情形，没有独立处罚谓语；已并入 a54-p0-root-147 的 conditions，并由 root-148 继承，拒绝独立成例。",
+      "evidence": "normalized 第54条；inventory span 106—129，原quote逐字一致、region=main、table={}。本项只是第54条第一款第（三）项违法情形，没有独立处罚谓语；已并入 a54-p0-root-147 的 conditions，并由 root-148 继承，拒绝独立成例。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c163"
     },
@@ -521927,7 +524435,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": null,
       "confidence": "high",
-      "evidence": "normalized 第54条；inventory span 130—161，原quote逐字一致、region=main、table={}。normalized 第54条；inventory span 130—161。本项只是第54条第一款第（四）项违法情形，没有独立处罚谓语；已并入 a54-p0-root-147 的 conditions，并由 root-148 继承，拒绝独立成例。",
+      "evidence": "normalized 第54条；inventory span 130—161，原quote逐字一致、region=main、table={}。本项只是第54条第一款第（四）项违法情形，没有独立处罚谓语；已并入 a54-p0-root-147 的 conditions，并由 root-148 继承，拒绝独立成例。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c163"
     },
@@ -521939,9 +524447,225 @@
       "corrected_quote": null,
       "corrected_inherited_from": null,
       "confidence": "high",
-      "evidence": "normalized 第54条；inventory span 162—178，原quote逐字一致、region=main、table={}。normalized 第54条；inventory span 162—178。本项只是第54条第一款第（五）项违法情形，没有独立处罚谓语；已并入 a54-p0-root-147 的 conditions，并由 root-148 继承，拒绝独立成例。",
+      "evidence": "normalized 第54条；inventory span 162—178，原quote逐字一致、region=main、table={}。本项只是第54条第一款第（五）项违法情形，没有独立处罚谓语；已并入 a54-p0-root-147 的 conditions，并由 root-148 继承，拒绝独立成例。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf70e16059b",
       "slice": "norm-c163"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a14-p1-一-36",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a14-p1-一-36（span 17-25）。“邮件寄递”只是第14条经营业务清单成员，无独立谓语或独立规范效果；拒绝碎片实例，已并入a14-p0-root-35的完整业务范围及扩展引文。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a14-p2-二-37",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a14-p2-二-37（span 26-39）。“邮政汇兑、邮政储蓄”只是第14条经营业务清单成员，无独立谓语或独立规范效果；拒绝碎片实例，已并入a14-p0-root-35的完整业务范围及扩展引文。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a14-p3-三-38",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a14-p3-三-38（span 40-59）。“邮票发行以及集邮票品制作、销售”只是第14条经营业务清单成员，无独立谓语或独立规范效果；拒绝碎片实例，已并入a14-p0-root-35的完整业务范围及扩展引文。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a14-p4-四-39",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a14-p4-四-39（span 60-77）。“国内报刊、图书等出版物发行”只是第14条经营业务清单成员，无独立谓语或独立规范效果；拒绝碎片实例，已并入a14-p0-root-35的完整业务范围及扩展引文。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a14-p5-五-40",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a14-p5-五-40（span 78-91）。“国家规定的其他业务”只是第14条经营业务清单成员，无独立谓语或独立规范效果；拒绝碎片实例，已并入a14-p0-root-35的完整业务范围及扩展引文。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p2-root-44",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第15条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a15-p2-root-44（span 160-219）。与a15-p2-root-45同quote、同span。本条只有“应当及时公告、采取补救措施、报告”的义务，没有独立禁止规范；原禁止模态和动作残片应拒绝，由root-45承载。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a24-p0-root-63",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第24条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a24-p0-root-63（span 0-64）。与a24-p0-root-62同quote、同span。全句只有一个“应当遵守”义务，“禁止寄递或者限制寄递”是所遵守规定的名称，不另生禁止规范；拒绝重复且主体错误的实例。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a26-p0-root-70",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第26条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a26-p0-root-70（span 0-45）。与a26-p0-root-71同quote、同span。全句只有“应当按照国家有关规定处理”的义务，“禁止寄递或者限制寄递”是物品属性，不另生禁止规范；拒绝重复且动作残片的实例。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a28-p1-root-76",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第28条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a28-p1-root-76（span 36-122）。与a28-p1-root-77同quote、同span。句末“可以通行或者停车”才是否定解除后的许可；“禁止停车的地点”是地点描述，不构成独立禁止规范。原禁止实例拒绝，由root-77承载。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a28-p2-root-80",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第28条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a28-p2-root-80（span 123-189）。与a28-p2-root-79同quote、同span。第二分句仍是“不得”禁止，不是许可；原permission实例拒绝，由root-79承载完整禁止规则。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p1-一-100",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第37条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p1-一-100（span 32-74）。“煽动颠覆国家政权等危害国家安全”只是第37条禁止内容清单成员，不能独立成为other或另一禁止规范；拒绝碎片实例，已并入a37-p0-root-99的完整禁止范围及扩展引文。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p2-二-101",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第37条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p2-二-101（span 75-86）。“泄露国家秘密”只是第37条禁止内容清单成员，不能独立成为other或另一禁止规范；拒绝碎片实例，已并入a37-p0-root-99的完整禁止范围及扩展引文。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p3-三-102",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第37条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p3-三-102（span 87-109）。“散布谣言扰乱社会秩序”只是第37条禁止内容清单成员，不能独立成为other或另一禁止规范；拒绝碎片实例，已并入a37-p0-root-99的完整禁止范围及扩展引文。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p4-四-103",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第37条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p4-四-103（span 110-133）。“煽动民族仇恨、民族歧视”只是第37条禁止内容清单成员，不能独立成为other或另一禁止规范；拒绝碎片实例，已并入a37-p0-root-99的完整禁止范围及扩展引文。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p5-五-104",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第37条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p5-五-104（span 134-147）。“宣扬邪教或者迷信”只是第37条禁止内容清单成员，不能独立成为other或另一禁止规范；拒绝碎片实例，已并入a37-p0-root-99的完整禁止范围及扩展引文。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p6-六-105",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第37条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p6-六-105（span 148-171）。“散布淫秽、赌博、恐怖信息或者教唆犯罪”只是第37条禁止内容清单成员，不能独立成为other或另一禁止规范；拒绝碎片实例，已并入a37-p0-root-99的完整禁止范围及扩展引文。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p7-七-106",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第37条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a37-p7-七-106（span 172-190）。“法律、行政法规禁止的其他内容”只是第37条禁止内容清单成员，不能独立成为other或另一禁止规范；拒绝碎片实例，已并入a37-p0-root-99的完整禁止范围及扩展引文。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf7bb6307f3-a38-p1-一-108",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf7bb6307f3.json 第38条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf7bb6307f3-a38-p1-一-108（span 22-38）。“扰乱邮政营业场所正常秩序”只是第38条禁止行为清单成员，无独立谓语；拒绝碎片实例，已并入a38-p0-root-107的完整禁止范围及扩展引文。 原quote与normalized/inventory逐字一致，region=main、table={}。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7bb6307f3",
+      "slice": "norm-c167"
     }
   ],
   "needs_legal_review": [],
