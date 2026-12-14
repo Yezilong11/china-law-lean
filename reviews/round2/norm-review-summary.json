@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "reviewed": 15900,
+  "reviewed": 15950,
   "expected": 26878,
-  "missing": 10978,
+  "missing": 10928,
   "by_verdict": {
-    "corrected": 14047,
+    "corrected": 14097,
     "rejected": 1357,
     "confirmed_correct": 496
   },
   "by_confidence": {
-    "medium": 1239,
-    "high": 14661
+    "medium": 1242,
+    "high": 14708
   },
   "corrections": [
     {
@@ -467615,6 +467615,1607 @@
       "slice": "norm-c150a"
     },
     {
+      "norm_id": "criminal-procedure-law-2018-a308-p3-root-1048",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:criminal-procedure-law-2018:procedure:军队保卫部门、中国海警局、监狱:general:positive:criminal-procedure-law-2018#308/p3/root:86-118:positive:criminal-procedure-law-2018#308/p3/root:86-118:办理刑事案件:::办理刑事案件时适用本法的有关规定",
+        "modality": "procedure",
+        "actor_role": "军队保卫部门、中国海警局、监狱",
+        "action_key": "办理刑事案件时适用本法的有关规定",
+        "action_text": "军队保卫部门、中国海警局、监狱办理刑事案件，适用本法的有关规定。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "军队保卫部门、中国海警局、监狱",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "办理刑事案件",
+            "polarity": "positive",
+            "scope": "criminal-procedure-law-2018#308/p3/root:86-118"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/criminal-procedure-law-2018.json 第308条；data/semantic/inventory_v2.json 实例 criminal-procedure-law-2018-a308-p3-root-1048 span 86-118，原quote与条文连续原文及quote_sha256一致。第三百零八条第四款是三类机关办理刑事案件时适用刑事诉讼法的跨程序规则，不是仅属execution的办案行为；主体须列明军队保卫部门、中国海警局、监狱，办理刑事案件为条件，阶段改general。 原字段差异=actor_role、action_key、stage、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a1-p0-root-1",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:definition:香港特别行政区:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#1/p0/root:0-27::::香港特别行政区是中华人民共和国不可分离的部分",
+        "modality": "definition",
+        "actor_role": "香港特别行政区",
+        "action_key": "香港特别行政区是中华人民共和国不可分离的部分",
+        "action_text": "香港特别行政区是中华人民共和国不可分离的部分。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第1条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a1-p0-root-1 span 0-27，原quote与条文连续原文及quote_sha256一致。第一条是香港特别行政区宪法地位的定性句，不是可由未标明主体实施的禁止规范；“不可分离”是地位属性，原action_key“分离的部分”割裂了否定语境。改为definition，主体为香港特别行政区，删除条号。 原字段差异=modality、actor_role、action_key、action_text。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a2-p0-root-2",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:全国人民代表大会:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#2/p0/root:0-58:positive:external-audit-2c909fdd678bf17901678bf5c6680131#2/p0/root:0-58:依照本法的规定:::授权香港特别行政区依照本法的规定实行高度自治",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "授权香港特别行政区依照本法的规定实行高度自治",
+        "action_text": "全国人民代表大会授权香港特别行政区依照本法的规定实行高度自治。",
+        "consequence": "香港特别行政区享有行政管理权、立法权、独立的司法权和终审权",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "依照本法的规定",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#2/p0/root:0-58"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第2条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a2-p0-root-2 span 0-58，原quote与条文连续原文及quote_sha256一致。第二条配置全国人民代表大会的授权及香港特别行政区的高度自治权，宜用power而非procedure；授权动作为核心，所列四项权力作为授予后果，依照本法规定作为条件。 原字段差异=modality、action_key、action_text、consequence、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a3-p0-root-3",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:definition:香港特别行政区的行政机关和立法机关:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#3/p0/root:0-40:positive:external-audit-2c909fdd678bf17901678bf5c6680131#3/p0/root:0-40:依照本法有关规定:::由香港永久性居民依照本法有关规定组成",
+        "modality": "definition",
+        "actor_role": "香港特别行政区的行政机关和立法机关",
+        "action_key": "由香港永久性居民依照本法有关规定组成",
+        "action_text": "香港特别行政区的行政机关和立法机关由香港永久性居民依照本法有关规定组成。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区的行政机关和立法机关",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "依照本法有关规定",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#3/p0/root:0-40"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第3条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a3-p0-root-3 span 0-40，原quote与条文连续原文及quote_sha256一致。第三条界定行政机关和立法会的组成，不是行政机关单方实施的程序；被组成的机关是定义主体，香港永久性居民是组成人员，依照本法有关规定为条件。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a4-p0-root-4",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#4/p0/root:0-35:positive:external-audit-2c909fdd678bf17901678bf5c6680131#4/p0/root:0-35:依法:::依法保障香港特别行政区居民和其他人的权利和自由",
+        "modality": "duty",
+        "actor_role": "香港特别行政区",
+        "action_key": "依法保障香港特别行政区居民和其他人的权利和自由",
+        "action_text": "香港特别行政区依法保障香港特别行政区居民和其他人的权利和自由。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "依法",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#4/p0/root:0-35"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第4条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a4-p0-root-4 span 0-35，原quote与条文连续原文及quote_sha256一致。第四条对香港特别行政区设定权利自由保障职责，宜用duty；原actor未标明，action_key含条号且条件整句自指。依法作为约束条件保留。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a5-p0-root-5",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#5/p0/root:0-47::::不实行社会主义制度和政策，保持原有的资本主义制度和生活方式",
+        "modality": "effect",
+        "actor_role": "香港特别行政区",
+        "action_key": "不实行社会主义制度和政策，保持原有的资本主义制度和生活方式",
+        "action_text": "香港特别行政区不实行社会主义制度和政策，保持原有的资本主义制度和生活方式。",
+        "consequence": "五十年不变",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "五十年",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第5条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a5-p0-root-5 span 0-47，原quote与条文连续原文及quote_sha256一致。第五条是制度与生活方式五十年不变的法律效果，同时含“不实行”的禁止性内容和“保持”的肯定性内容；本行以effect承载复合保障，五十年进入time_scope，不变作为后果。工程上可再拆为禁止实行与保持效果两例。 原字段差异=modality、actor_role、action_key、action_text、consequence、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a6-p0-root-6",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#6/p0/root:0-21:positive:external-audit-2c909fdd678bf17901678bf5c6680131#6/p0/root:0-21:依法:::依法保护私有财产权",
+        "modality": "duty",
+        "actor_role": "香港特别行政区",
+        "action_key": "依法保护私有财产权",
+        "action_text": "香港特别行政区依法保护私有财产权。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "依法",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#6/p0/root:0-21"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第6条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a6-p0-root-6 span 0-21，原quote与条文连续原文及quote_sha256一致。第六条设定香港特别行政区保护私有财产权的职责，宜用duty；主体补为香港特别行政区，动作去条号，依法保留为约束条件。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a7-p0-root-7",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区政府:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#7/p0/root:0-85:positive:external-audit-2c909fdd678bf17901678bf5c6680131#7/p0/root:0-85:香港特别行政区境内的土地和自然资源属于国家所有:::管理、使用、开发、出租或批给个人、法人或团体使用或开发香港特别行政区境内的土地和自然资源",
+        "modality": "power",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "管理、使用、开发、出租或批给个人、法人或团体使用或开发香港特别行政区境内的土地和自然资源",
+        "action_text": "香港特别行政区政府负责管理、使用、开发、出租或批给个人、法人或团体使用或开发香港特别行政区境内的土地和自然资源。",
+        "consequence": "其收入全归香港特别行政区政府支配",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "香港特别行政区境内的土地和自然资源属于国家所有",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#7/p0/root:0-85"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第7条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a7-p0-root-7 span 0-85，原quote与条文连续原文及quote_sha256一致。第七条的核心是香港特别行政区政府对土地和自然资源的管理、使用、开发、出租或批给权力；国家所有是权属前提，收入归政府支配是法律后果。原actor只标国家、动作含条号并吞并全句。工程上可将国家所有、政府权力、收入归属分别成例。 原字段差异=modality、actor_role、action_key、action_text、consequence、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a8-p0-root-8",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:未标明:general:exception:external-audit-2c909fdd678bf17901678bf5c6680131#8/p0/root:0-65:positive:external-audit-2c909fdd678bf17901678bf5c6680131#8/p0/root:0-65:香港原有法律，即普通法、衡平法、条例、附属立法和习惯法:exception:external-audit-2c909fdd678bf17901678bf5c6680131#8/p0/root:0-65:同本法相抵触|exception:external-audit-2c909fdd678bf17901678bf5c6680131#8/p0/root:0-65:经香港特别行政区的立法机关作出修改::香港原有法律予以保留",
+        "modality": "effect",
+        "actor_role": "未标明",
+        "action_key": "香港原有法律予以保留",
+        "action_text": "香港原有法律，即普通法、衡平法、条例、附属立法和习惯法，予以保留。",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "香港原有法律，即普通法、衡平法、条例、附属立法和习惯法",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#8/p0/root:0-65"
+          }
+        ],
+        "exceptions": [
+          {
+            "text": "同本法相抵触",
+            "polarity": "exception",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#8/p0/root:0-65"
+          },
+          {
+            "text": "经香港特别行政区的立法机关作出修改",
+            "polarity": "exception",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#8/p0/root:0-65"
+          }
+        ],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第8条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a8-p0-root-8 span 0-65，原quote与条文连续原文及quote_sha256一致。第八条是香港原有法律保留的法律效果，不是以“法律”为行为人的other；原有法律范围作为条件，抵触本法或经立法机关修改是两个并列例外，均应进入exceptions。 原字段差异=modality、actor_role、action_key、action_text、priority、conditions、exceptions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a9-p0-root-9",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区的行政机关、立法机关和司法机关:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#9/p0/root:0-50::::除使用中文外，还可使用英文",
+        "modality": "permission",
+        "actor_role": "香港特别行政区的行政机关、立法机关和司法机关",
+        "action_key": "除使用中文外，还可使用英文",
+        "action_text": "香港特别行政区的行政机关、立法机关和司法机关除使用中文外，还可使用英文。",
+        "consequence": "英文也是正式语文",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区的行政机关、立法机关和司法机关",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第9条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a9-p0-root-9 span 0-50，原quote与条文连续原文及quote_sha256一致。第九条“还可使用英文”是对三类机关的语言使用许可，不是other；英文的正式语文地位作为独立法律效果保留。“除使用中文外”是追加性语境，不是排除英文的例外。 原字段差异=modality、actor_role、action_key、action_text、consequence、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a10-p0-root-10",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#10/p0/root:0-45::::除悬挂中华人民共和国国旗和国徽外，还可使用香港特别行政区区旗和区徽",
+        "modality": "permission",
+        "actor_role": "香港特别行政区",
+        "action_key": "除悬挂中华人民共和国国旗和国徽外，还可使用香港特别行政区区旗和区徽",
+        "action_text": "香港特别行政区除悬挂中华人民共和国国旗和国徽外，还可使用香港特别行政区区旗和区徽。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第10条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a10-p0-root-10 span 0-45，原quote与条文连续原文及quote_sha256一致。第十条第一款配置香港特别行政区使用区旗、区徽的许可，宜用permission；悬挂国旗国徽与使用区旗区徽是并列要求，不是例外关系。动作去条号并保留完整追加语境。 原字段差异=modality、actor_role、action_key、action_text。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a10-p1-root-11",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:definition:香港特别行政区区旗:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#10/p1/root:46-68::::香港特别行政区的区旗是五星花蕊的紫荆花红旗",
+        "modality": "definition",
+        "actor_role": "香港特别行政区区旗",
+        "action_key": "香港特别行政区的区旗是五星花蕊的紫荆花红旗",
+        "action_text": "香港特别行政区的区旗是五星花蕊的紫荆花红旗。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区区旗",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a10-p0-root-10"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第10条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a10-p1-root-11 span 46-68，原quote与条文连续原文及quote_sha256一致。第十条第二款界定区旗形制，属于definition而非other；主体为区旗，删除整句自指条件，并继承第一款区旗使用规则10。 原字段差异=modality、actor_role、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a10-p2-root-12",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:definition:香港特别行政区区徽:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#10/p2/root:69-120::::香港特别行政区的区徽，中间是五星花蕊的紫荆花，周围写有“中华人民共和国香港特别行政区”和英文“香港”",
+        "modality": "definition",
+        "actor_role": "香港特别行政区区徽",
+        "action_key": "香港特别行政区的区徽，中间是五星花蕊的紫荆花，周围写有“中华人民共和国香港特别行政区”和英文“香港”",
+        "action_text": "香港特别行政区的区徽，中间是五星花蕊的紫荆花，周围写有“中华人民共和国香港特别行政区”和英文“香港”。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区区徽",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a10-p0-root-10"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第10条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a10-p2-root-12 span 69-120，原quote与条文连续原文及quote_sha256一致。第十条第三款界定区徽形制，属于definition；主体为区徽，动作保留完整图案与文字说明，删除自指条件。区徽定义应直接继承第一款使用规则10，而非中间区旗定义11。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a11-p0-root-13",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:other:香港特别行政区:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#11/p0/root:0-98:positive:external-audit-2c909fdd678bf17901678bf5c6680131#11/p0/root:0-98:根据中华人民共和国宪法第三十一条:::香港特别行政区的制度和政策，包括社会、经济制度，有关保障居民的基本权利和自由的制度，行政管理、立法和司法方面的制度，以及有关政策，均以本法的规定为依据",
+        "modality": "other",
+        "actor_role": "香港特别行政区",
+        "action_key": "香港特别行政区的制度和政策，包括社会、经济制度，有关保障居民的基本权利和自由的制度，行政管理、立法和司法方面的制度，以及有关政策，均以本法的规定为依据",
+        "action_text": "根据中华人民共和国宪法第三十一条，香港特别行政区的制度和政策，包括社会、经济制度，有关保障居民的基本权利和自由的制度，行政管理、立法和司法方面的制度，以及有关政策，均以本法的规定为依据。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "根据中华人民共和国宪法第三十一条",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#11/p0/root:0-98"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第11条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a11-p0-root-13 span 0-98，原quote与条文连续原文及quote_sha256一致。第十一条第一款规定香港特别行政区制度和政策的宪法及本法依据，不是术语定义；以other承载该宪法性依据规则，主体为香港特别行政区，宪法第三十一条为条件，动作去条号并保留完整范围。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a11-p1-root-14",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:prohibition:香港特别行政区立法机关:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#11/p1/root:99-128::::制定同本法相抵触的法律",
+        "modality": "prohibition",
+        "actor_role": "香港特别行政区立法机关",
+        "action_key": "制定同本法相抵触的法律",
+        "action_text": "香港特别行政区立法机关不得制定同本法相抵触的法律。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区立法机关",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第11条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a11-p1-root-14 span 99-128，原quote与条文连续原文及quote_sha256一致。第十一条第二款的禁止主体是香港特别行政区立法机关，不是作为规范对象的“法律”；禁止动作应完整表达为制定抵触本法的法律，原条件残句“均”删除。 原字段差异=actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a12-p0-root-15",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:definition:香港特别行政区:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#12/p0/root:0-48::::香港特别行政区是中华人民共和国的一个享有高度自治权的地方行政区域，直辖于中央人民政府",
+        "modality": "definition",
+        "actor_role": "香港特别行政区",
+        "action_key": "香港特别行政区是中华人民共和国的一个享有高度自治权的地方行政区域，直辖于中央人民政府",
+        "action_text": "香港特别行政区是中华人民共和国的一个享有高度自治权的地方行政区域，直辖于中央人民政府。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第12条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a12-p0-root-15 span 0-48，原quote与条文连续原文及quote_sha256一致。第十二条定性香港特别行政区的行政区域地位及与中央人民政府的关系，属于definition；政府不是该地位句的行为主体，动作去条号并删除整句自指条件。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a13-p0-root-16",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:中央人民政府:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#13/p0/root:0-31::::负责管理与香港特别行政区有关的外交事务",
+        "modality": "duty",
+        "actor_role": "中央人民政府",
+        "action_key": "负责管理与香港特别行政区有关的外交事务",
+        "action_text": "中央人民政府负责管理与香港特别行政区有关的外交事务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第13条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a13-p0-root-16 span 0-31，原quote与条文连续原文及quote_sha256一致。第十三条第一款为中央人民政府配置外交事务管理职责，宜用duty而非other；主体具体化为中央人民政府，动作去条号，外交事务范围保留在动作中。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a13-p1-root-17",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:procedure:中华人民共和国外交部:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#13/p1/root:32-56::::在香港设立机构处理外交事务",
+        "modality": "procedure",
+        "actor_role": "中华人民共和国外交部",
+        "action_key": "在香港设立机构处理外交事务",
+        "action_text": "中华人民共和国外交部在香港设立机构处理外交事务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国外交部",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第13条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a13-p1-root-17 span 32-56，原quote与条文连续原文及quote_sha256一致。第十三条第二款规定外交部在港设立机构处理外交事务的组织程序；行为主体是中华人民共和国外交部，不是泛称机构，动作去整句自指条件。 原字段差异=modality、actor_role、action_key、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a13-p2-root-18",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:中央人民政府:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#13/p2/root:57-88:positive:external-audit-2c909fdd678bf17901678bf5c6680131#13/p2/root:57-88:依照本法:::授权香港特别行政区依照本法自行处理有关的对外事务",
+        "modality": "power",
+        "actor_role": "中央人民政府",
+        "action_key": "授权香港特别行政区依照本法自行处理有关的对外事务",
+        "action_text": "中央人民政府授权香港特别行政区依照本法自行处理有关的对外事务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "依照本法",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#13/p2/root:57-88"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a13-p0-root-16"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第13条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a13-p2-root-18 span 57-88，原quote与条文连续原文及quote_sha256一致。第十三条第三款是中央人民政府授权香港特别行政区处理对外事务的权力配置，宜用power；香港特别行政区是授权对象，依照本法为条件，并继承第一款外交事务职责语境16。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p0-root-19",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:中央人民政府:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#14/p0/root:0-26::::负责管理香港特别行政区的防务",
+        "modality": "duty",
+        "actor_role": "中央人民政府",
+        "action_key": "负责管理香港特别行政区的防务",
+        "action_text": "中央人民政府负责管理香港特别行政区的防务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p0-root-19 span 0-26，原quote与条文连续原文及quote_sha256一致。第十四条第一款为中央人民政府配置防务管理职责，宜用duty；动作去条号，主体具体化为中央人民政府，不再使用泛称政府。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p1-root-20",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区政府:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#14/p1/root:27-53::::负责维持香港特别行政区的社会治安",
+        "modality": "duty",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "负责维持香港特别行政区的社会治安",
+        "action_text": "香港特别行政区政府负责维持香港特别行政区的社会治安。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p1-root-20 span 27-53，原quote与条文连续原文及quote_sha256一致。第十四条第二款为香港特别行政区政府配置维持社会治安职责，宜用duty；主体与动作完整，删除整句自指条件。 原字段差异=modality、actor_role、action_key、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p2-root-21",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:prohibition:中央人民政府派驻香港特别行政区负责防务的军队:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#14/p2/root:54-92::::干预香港特别行政区的地方事务",
+        "modality": "prohibition",
+        "actor_role": "中央人民政府派驻香港特别行政区负责防务的军队",
+        "action_key": "干预香港特别行政区的地方事务",
+        "action_text": "中央人民政府派驻香港特别行政区负责防务的军队不干预香港特别行政区的地方事务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府派驻香港特别行政区负责防务的军队",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p2-root-21 span 54-92，原quote与条文连续原文及quote_sha256一致。第十四条第三款首句是驻军不干预地方事务的禁止规范，原other误判；禁止主体是驻军而非政府，动作保留干预对象，不需要另设条件。 原字段差异=modality、actor_role、action_key、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p2-root-22",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:香港特别行政区政府:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#14/p2/root:92-132:positive:external-audit-2c909fdd678bf17901678bf5c6680131#14/p2/root:92-132:在必要时:::向中央人民政府请求驻军协助维持社会治安和救助灾害",
+        "modality": "permission",
+        "actor_role": "香港特别行政区政府",
+        "action_key": "向中央人民政府请求驻军协助维持社会治安和救助灾害",
+        "action_text": "香港特别行政区政府在必要时，可向中央人民政府请求驻军协助维持社会治安和救助灾害。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区政府",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "在必要时",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#14/p2/root:92-132"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p2-root-22 span 92-132，原quote与条文连续原文及quote_sha256一致。第十四条第三款第二句“可”赋予香港特别行政区政府必要时请求驻军协助的许可，不是other；必要时为实质条件，中央人民政府是请求接收方，动作去重复主体。 原字段差异=modality、actor_role、action_key、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p3-root-23",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:驻军人员:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#14/p3/root:133-164::::遵守全国性的法律",
+        "modality": "duty",
+        "actor_role": "驻军人员",
+        "action_key": "遵守全国性的法律",
+        "action_text": "驻军人员须遵守全国性的法律。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "驻军人员",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p3-root-23 span 133-164，原quote与条文连续原文及quote_sha256一致。第十四条第四款第一分支是驻军人员遵守全国性法律的义务；原动作截成“遵守全国性的法律外还”并把上一句请求驻军条件错误继承。本分支只承载全国性法律义务。 原字段差异=actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p3-root-24",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:驻军人员:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#14/p3/root:133-164::::遵守香港特别行政区的法律",
+        "modality": "duty",
+        "actor_role": "驻军人员",
+        "action_key": "遵守香港特别行政区的法律",
+        "action_text": "驻军人员还须遵守香港特别行政区的法律。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "驻军人员",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p3-root-23"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p3-root-24 span 133-164，原quote与条文连续原文及quote_sha256一致。第十四条第四款第二分支是驻军人员遵守香港特别行政区法律的义务；主体不是法律，原请求驻军条件必须删除。“除……外，还”表示累积义务而非例外，保留与root-23的分例并继承其加法语境。 原字段差异=actor_role、action_text、conditions、inherited_from。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a14-p4-root-25",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:中央人民政府:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#14/p4/root:165-179::::负担驻军费用",
+        "modality": "duty",
+        "actor_role": "中央人民政府",
+        "action_key": "负担驻军费用",
+        "action_text": "驻军费用由中央人民政府负担。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第14条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a14-p4-root-25 span 165-179，原quote与条文连续原文及quote_sha256一致。第十四条第五款设定中央人民政府负担驻军费用的义务，宜用duty；费用承担不以前款“必要时请求驻军”为条件，原跨句条件删除。 原字段差异=modality、actor_role、action_key、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a15-p0-root-26",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:中央人民政府:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#15/p0/root:0-45:positive:external-audit-2c909fdd678bf17901678bf5c6680131#15/p0/root:0-45:依照本法第四章的规定:::任命香港特别行政区行政长官和行政机关的主要官员",
+        "modality": "power",
+        "actor_role": "中央人民政府",
+        "action_key": "任命香港特别行政区行政长官和行政机关的主要官员",
+        "action_text": "中央人民政府依照本法第四章的规定任命香港特别行政区行政长官和行政机关的主要官员。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "依照本法第四章的规定",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#15/p0/root:0-45"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第15条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a15-p0-root-26 span 0-45，原quote与条文连续原文及quote_sha256一致。第十五条配置中央人民政府依第四章任命行政长官和主要官员的权力，宜用power；任命属于决定阶段，第四章规定为条件，动作去条号。 原字段差异=modality、actor_role、action_key、action_text、stage、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a16-p0-root-27",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#16/p0/root:0-46:positive:external-audit-2c909fdd678bf17901678bf5c6680131#16/p0/root:0-46:依照本法的有关规定:::依照本法的有关规定自行处理香港特别行政区的行政事务",
+        "modality": "power",
+        "actor_role": "香港特别行政区",
+        "action_key": "依照本法的有关规定自行处理香港特别行政区的行政事务",
+        "action_text": "香港特别行政区依照本法的有关规定自行处理香港特别行政区的行政事务。",
+        "consequence": "享有行政管理权",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "依照本法的有关规定",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#16/p0/root:0-46"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第16条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a16-p0-root-27 span 0-46，原quote与条文连续原文及quote_sha256一致。第十六条配置香港特别行政区行政管理权，不是未标明主体的procedure；自行处理行政事务为动作，依照本法有关规定为条件，享有行政管理权作为权力后果。 原字段差异=modality、actor_role、action_key、action_text、consequence、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p0-root-28",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p0/root:0-18::::享有立法权",
+        "modality": "power",
+        "actor_role": "香港特别行政区",
+        "action_key": "享有立法权",
+        "action_text": "香港特别行政区享有立法权。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p0-root-28 span 0-18，原quote与条文连续原文及quote_sha256一致。第十七条第一款是香港特别行政区立法权配置，宜用power而非other；主体补为香港特别行政区，动作去条号。 原字段差异=modality、actor_role、action_key、action_text。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p1-root-29",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区立法机关:record_review:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p1/root:19-54::::将制定的法律报全国人民代表大会常务委员会备案",
+        "modality": "duty",
+        "actor_role": "香港特别行政区立法机关",
+        "action_key": "将制定的法律报全国人民代表大会常务委员会备案",
+        "action_text": "香港特别行政区立法机关制定的法律须报全国人民代表大会常务委员会备案。",
+        "consequence": "",
+        "stage": "record_review",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区立法机关",
+        "stage": "record_review",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p1-root-29 span 19-54，原quote与条文连续原文及quote_sha256一致。第十七条第二款首句是立法机关将制定的法律报备案的义务，不是以法律为主体的duty；主体改为立法机关，备案动作补完整对象，阶段为record_review。 原字段差异=actor_role、action_key、action_text、stage、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p1-root-30",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:香港特别行政区立法机关制定的法律:record_review:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p1/root:54-66::::备案不影响该法律的生效",
+        "modality": "effect",
+        "actor_role": "香港特别行政区立法机关制定的法律",
+        "action_key": "备案不影响该法律的生效",
+        "action_text": "备案不影响该法律的生效。",
+        "consequence": "",
+        "stage": "record_review",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区立法机关制定的法律",
+        "stage": "record_review",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p1-root-29"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p1-root-30 span 54-66，原quote与条文连续原文及quote_sha256一致。第十七条第二款第二句是备案对法律生效的法律效果，不是procedure；主体为已制定的法律，动作保留备案与生效的关系，并继承备案义务29。 原字段差异=modality、actor_role、stage、conditions、inherited_from。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-31",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:全国人民代表大会常务委员会:record_review:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:67-170:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:67-170:在征询其所属的香港特别行政区基本法委员会后|positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:67-170:认为香港特别行政区立法机关制定的任何法律不符合本法关于中央管理的事务及中央和香港特别行政区的关系的条款:::将有关法律发回",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "将有关法律发回",
+        "action_text": "全国人民代表大会常务委员会在征询其所属的香港特别行政区基本法委员会后，如认为香港特别行政区立法机关制定的任何法律不符合本法关于中央管理的事务及中央和香港特别行政区的关系的条款，可将有关法律发回。",
+        "consequence": "不作修改",
+        "stage": "record_review",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "record_review",
+        "conditions": [
+          {
+            "text": "在征询其所属的香港特别行政区基本法委员会后",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:67-170"
+          },
+          {
+            "text": "认为香港特别行政区立法机关制定的任何法律不符合本法关于中央管理的事务及中央和香港特别行政区的关系的条款",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:67-170"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-31 span 67-170，原quote与条文连续原文及quote_sha256一致。第十七条第三款首句配置全国人大常委会发回法律的权力，宜用power；征询程序与认定不符合相关条款是两项条件，发回为动作，不作修改是权力边界而非独立例外。阶段为备案审查。 原字段差异=modality、action_key、action_text、consequence、stage、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-32",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:经全国人民代表大会常务委员会发回的法律:record_review:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:170-194:positive:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:170-194:经全国人民代表大会常务委员会发回:::立即失效",
+        "modality": "effect",
+        "actor_role": "经全国人民代表大会常务委员会发回的法律",
+        "action_key": "立即失效",
+        "action_text": "经全国人民代表大会常务委员会发回的法律立即失效。",
+        "consequence": "",
+        "stage": "record_review",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "经全国人民代表大会常务委员会发回的法律",
+        "stage": "record_review",
+        "conditions": [
+          {
+            "text": "经全国人民代表大会常务委员会发回",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:170-194"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "立即",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-31"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-32 span 170-194，原quote与条文连续原文及quote_sha256一致。第十七条第三款第二句是发回行为的法律效果，不是全国人大常委会自身的other行为；主体为被发回的法律，发回为条件，立即为时间范围，并继承发回权31。 原字段差异=modality、actor_role、action_key、stage、conditions、time_scope、inherited_from。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-33",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:该法律的失效:record_review:exception:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:194-223::exception:external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:194-223:香港特别行政区的法律另有规定::无溯及力",
+        "modality": "effect",
+        "actor_role": "该法律的失效",
+        "action_key": "无溯及力",
+        "action_text": "该法律的失效，除香港特别行政区的法律另有规定外，无溯及力。",
+        "consequence": "",
+        "stage": "record_review",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "该法律的失效",
+        "stage": "record_review",
+        "conditions": [],
+        "exceptions": [
+          {
+            "text": "香港特别行政区的法律另有规定",
+            "polarity": "exception",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#17/p2/root:194-223"
+          }
+        ],
+        "time_scope": "不溯及既往",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-32"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第17条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a17-p2-root-33 span 194-223，原quote与条文连续原文及quote_sha256一致。第十七条第三款第三句是失效不溯及既往的法律效果；香港特别行政区法律另有规定是但书例外，原例外文本残损须修正。本句继承发回法律立即失效32，时间范围明确为不溯及既往。 原字段差异=modality、actor_role、action_key、stage、conditions、exceptions、time_scope、inherited_from。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a18-p0-root-34",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:definition:香港特别行政区:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#18/p0/root:0-55::::在香港特别行政区实行的法律为本法以及本法第八条规定的香港原有法律和香港特别行政区立法机关制定的法律",
+        "modality": "definition",
+        "actor_role": "香港特别行政区",
+        "action_key": "在香港特别行政区实行的法律为本法以及本法第八条规定的香港原有法律和香港特别行政区立法机关制定的法律",
+        "action_text": "在香港特别行政区实行的法律为本法以及本法第八条规定的香港原有法律和香港特别行政区立法机关制定的法律。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第18条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a18-p0-root-34 span 0-55，原quote与条文连续原文及quote_sha256一致。第十八条第一款界定香港特别行政区实行的法律范围，属于definition/applicability规则，不是以法律为行为人的other；主体为香港特别行政区，动作去条号并保留三类法律渊源。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a18-p1-root-35",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:effect:未标明:general:exception:external-audit-2c909fdd678bf17901678bf5c6680131#18/p1/root:56-84::exception:external-audit-2c909fdd678bf17901678bf5c6680131#18/p1/root:56-84:列于本法附件三::全国性法律除列于本法附件三者外，不在香港特别行政区实施",
+        "modality": "effect",
+        "actor_role": "未标明",
+        "action_key": "全国性法律除列于本法附件三者外，不在香港特别行政区实施",
+        "action_text": "全国性法律除列于本法附件三者外，不在香港特别行政区实施。",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [
+          {
+            "text": "列于本法附件三",
+            "polarity": "exception",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#18/p1/root:56-84"
+          }
+        ],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第18条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a18-p1-root-35 span 56-84，原quote与条文连续原文及quote_sha256一致。第十八条第二款首句设定全国性法律不在香港实施的适用效果，附件三列名法律是明确例外；不是法律主体的other，动作去条号并把例外从整句条件中分离。 原字段差异=modality、actor_role、action_key、priority、conditions、exceptions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a18-p1-root-36",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:procedure:香港特别行政区:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#18/p1/root:84-115:positive:external-audit-2c909fdd678bf17901678bf5c6680131#18/p1/root:84-115:凡列于本法附件三之法律:::在当地公布或立法实施列于本法附件三的法律",
+        "modality": "procedure",
+        "actor_role": "香港特别行政区",
+        "action_key": "在当地公布或立法实施列于本法附件三的法律",
+        "action_text": "凡列于本法附件三之法律，由香港特别行政区在当地公布或立法实施。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "凡列于本法附件三之法律",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#18/p1/root:84-115"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a18-p1-root-35"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第18条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a18-p1-root-36 span 84-115，原quote与条文连续原文及quote_sha256一致。第十八条第二款第二句规定附件三法律的当地公布或立法实施程序，主体是香港特别行政区而非法律；附件三列名为条件，属于对上一句不实施规则的例外分支，阶段为decision。 原字段差异=modality、actor_role、action_key、stage、conditions、inherited_from。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a18-p2-root-37",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:全国人民代表大会常务委员会:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#18/p2/root:116-227:positive:external-audit-2c909fdd678bf17901678bf5c6680131#18/p2/root:116-227:在征询其所属的香港特别行政区基本法委员会和香港特别行政区政府的意见后|positive:external-audit-2c909fdd678bf17901678bf5c6680131#18/p2/root:116-227:任何列入附件三的法律，限于有关国防、外交和其他按本法规定不属于香港特别行政区自治范围的法律:::对列于本法附件三的法律作出增减",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "对列于本法附件三的法律作出增减",
+        "action_text": "全国人民代表大会常务委员会在征询其所属的香港特别行政区基本法委员会和香港特别行政区政府的意见后，可对列于本法附件三的法律作出增减。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "在征询其所属的香港特别行政区基本法委员会和香港特别行政区政府的意见后",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#18/p2/root:116-227"
+          },
+          {
+            "text": "任何列入附件三的法律，限于有关国防、外交和其他按本法规定不属于香港特别行政区自治范围的法律",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#18/p2/root:116-227"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第18条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a18-p2-root-37 span 116-227，原quote与条文连续原文及quote_sha256一致。第十八条第三款配置全国人大常委会增减附件三法律的权力，宜用power；征询委员会和特区政府意见、列入法律的国防外交及非自治范围限制均为条件，不能把整句作为自指条件。 原字段差异=modality、action_key、action_text、stage、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a18-p3-root-38",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:permission:中央人民政府:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#18/p3/root:228-334:positive:external-audit-2c909fdd678bf17901678bf5c6680131#18/p3/root:228-334:全国人民代表大会常务委员会决定宣布战争状态，或者因香港特别行政区内发生香港特别行政区政府不能控制的危及国家统一或安全的动乱而决定香港特别行政区进入紧急状态:::发布命令将有关全国性法律在香港特别行政区实施",
+        "modality": "permission",
+        "actor_role": "中央人民政府",
+        "action_key": "发布命令将有关全国性法律在香港特别行政区实施",
+        "action_text": "全国人民代表大会常务委员会决定宣布战争状态或因香港特别行政区内发生香港特别行政区政府不能控制的危及国家统一或安全的动乱而决定香港特别行政区进入紧急状态，中央人民政府可发布命令将有关全国性法律在香港特别行政区实施。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "全国人民代表大会常务委员会决定宣布战争状态，或者因香港特别行政区内发生香港特别行政区政府不能控制的危及国家统一或安全的动乱而决定香港特别行政区进入紧急状态",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#18/p3/root:228-334"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第18条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a18-p3-root-38 span 228-334，原quote与条文连续原文及quote_sha256一致。第十八条第四款包含全国人大常委会决定战争状态或紧急状态、中央人民政府发布命令实施全国性法律两个规范层。本行以中央人民政府的permission为主规范，把两种前置换成一个析取条件，动作不再混入决定主体。工程上宜另拆全国人大常委会的两项决定权。 原字段差异=modality、actor_role、action_key、stage、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a19-p0-root-39",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#19/p0/root:0-25::::享有独立的司法权和终审权",
+        "modality": "power",
+        "actor_role": "香港特别行政区",
+        "action_key": "享有独立的司法权和终审权",
+        "action_text": "香港特别行政区享有独立的司法权和终审权。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第19条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a19-p0-root-39 span 0-25，原quote与条文连续原文及quote_sha256一致。第十九条第一款配置香港特别行政区独立司法权和终审权，宜用power；主体补为香港特别行政区，动作去条号。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a19-p1-root-40",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区法院:general:exception:external-audit-2c909fdd678bf17901678bf5c6680131#19/p1/root:26-83::exception:external-audit-2c909fdd678bf17901678bf5c6680131#19/p1/root:26-83:继续保持香港原有法律制度和原则对法院审判权所作的限制::对香港特别行政区所有的案件行使审判权",
+        "modality": "power",
+        "actor_role": "香港特别行政区法院",
+        "action_key": "对香港特别行政区所有的案件行使审判权",
+        "action_text": "香港特别行政区法院对香港特别行政区所有的案件均有审判权。",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区法院",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [
+          {
+            "text": "继续保持香港原有法律制度和原则对法院审判权所作的限制",
+            "polarity": "exception",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#19/p1/root:26-83"
+          }
+        ],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第19条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a19-p1-root-40 span 26-83，原quote与条文连续原文及quote_sha256一致。第十九条第二款是香港特别行政区法院的审判权配置，宜用power；原有法律制度和原则对审判权的限制是“除……外”的例外，应进入exceptions，不能以法律为主体。 原字段差异=modality、actor_role、action_key、action_text、priority、conditions、exceptions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a19-p2-root-41",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:prohibition:香港特别行政区法院:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#19/p2/root:84-109::::对国防、外交等国家行为行使管辖权",
+        "modality": "prohibition",
+        "actor_role": "香港特别行政区法院",
+        "action_key": "对国防、外交等国家行为行使管辖权",
+        "action_text": "香港特别行政区法院对国防、外交等国家行为无管辖权。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区法院",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a19-p1-root-40"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第19条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a19-p2-root-41 span 84-109，原quote与条文连续原文及quote_sha256一致。第十九条第三款首句是对法院管辖权的排除，宜用prohibition；主体是法院，国家行为是排除对象，原条件错抄第二款一般审判权。该禁令继承一般审判权40作为例外语境。 原字段差异=modality、actor_role、action_key、conditions、inherited_from。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a19-p2-root-42",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:香港特别行政区法院:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#19/p2/root:109-176:positive:external-audit-2c909fdd678bf17901678bf5c6680131#19/p2/root:109-176:在审理案件中遇有涉及国防、外交等国家行为的事实问题:::取得行政长官就涉及国防、外交等国家行为的事实问题发出的证明文件",
+        "modality": "duty",
+        "actor_role": "香港特别行政区法院",
+        "action_key": "取得行政长官就涉及国防、外交等国家行为的事实问题发出的证明文件",
+        "action_text": "香港特别行政区法院在审理案件中遇有涉及国防、外交等国家行为的事实问题，应取得行政长官就该等问题发出的证明文件。",
+        "consequence": "上述文件对法院有约束力",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区法院",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "在审理案件中遇有涉及国防、外交等国家行为的事实问题",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#19/p2/root:109-176"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第19条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a19-p2-root-42 span 109-176，原quote与条文连续原文及quote_sha256一致。第十九条第三款第二句是法院在审理中取得证明文件的义务，不是以国家为主体的other；法院为主体，审理中遇国家行为事实问题为条件，文件约束力作为后果，阶段为decision。 原字段差异=modality、actor_role、action_key、action_text、consequence、stage、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a19-p2-root-43",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:行政长官:pre_decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#19/p2/root:176-203:positive:external-audit-2c909fdd678bf17901678bf5c6680131#19/p2/root:176-203:在发出证明文件前:::取得中央人民政府的证明书",
+        "modality": "duty",
+        "actor_role": "行政长官",
+        "action_key": "取得中央人民政府的证明书",
+        "action_text": "行政长官在发出证明文件前，须取得中央人民政府的证明书。",
+        "consequence": "",
+        "stage": "pre_decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "行政长官",
+        "stage": "pre_decision",
+        "conditions": [
+          {
+            "text": "在发出证明文件前",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#19/p2/root:176-203"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "发出证明文件前",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a19-p2-root-42"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第19条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a19-p2-root-43 span 176-203，原quote与条文连续原文及quote_sha256一致。第十九条第三款第三句的义务主体是行政长官，不是国家；取得中央人民政府证明书是发出证明文件的前置条件，时间范围与阶段均应体现发出前，并继承法院所需证明文件42。 原字段差异=actor_role、action_text、stage、conditions、time_scope、inherited_from。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a20-p0-root-44",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:power:香港特别行政区:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#20/p0/root:0-52:positive:external-audit-2c909fdd678bf17901678bf5c6680131#20/p0/root:0-52:全国人民代表大会和全国人民代表大会常务委员会及中央人民政府授予的其他权力:::享有其他权力",
+        "modality": "power",
+        "actor_role": "香港特别行政区",
+        "action_key": "享有其他权力",
+        "action_text": "香港特别行政区可享有全国人民代表大会和全国人民代表大会常务委员会及中央人民政府授予的其他权力。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "全国人民代表大会和全国人民代表大会常务委员会及中央人民政府授予的其他权力",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#20/p0/root:0-52"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第20条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a20-p0-root-44 span 0-52，原quote与条文连续原文及quote_sha256一致。第二十条是香港特别行政区享有额外授予权力的授权规范，宜用power；全国人大、全国人大常委会和中央人民政府是授权主体而非本条行为主体，授予范围为条件。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a21-p0-root-45",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:right:香港特别行政区居民中的中国公民:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#21/p0/root:0-33:positive:external-audit-2c909fdd678bf17901678bf5c6680131#21/p0/root:0-33:依法:::依法参与国家事务的管理",
+        "modality": "right",
+        "actor_role": "香港特别行政区居民中的中国公民",
+        "action_key": "依法参与国家事务的管理",
+        "action_text": "香港特别行政区居民中的中国公民依法参与国家事务的管理。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区居民中的中国公民",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "依法",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#21/p0/root:0-33"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第21条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a21-p0-root-45 span 0-33，原quote与条文连续原文及quote_sha256一致。第二十一条第一款确认香港居民中的中国公民参与国家事务管理的权利，宜用right；主体不能泛称公民，动作去条号，依法为条件。 原字段差异=modality、actor_role、action_key、action_text、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a21-p1-root-46",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:procedure:香港特别行政区居民中的中国公民:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#21/p1/root:34-111:positive:external-audit-2c909fdd678bf17901678bf5c6680131#21/p1/root:34-111:根据全国人民代表大会确定的名额和代表产生办法:::在香港选出香港特别行政区的全国人民代表大会代表",
+        "modality": "procedure",
+        "actor_role": "香港特别行政区居民中的中国公民",
+        "action_key": "在香港选出香港特别行政区的全国人民代表大会代表",
+        "action_text": "根据全国人民代表大会确定的名额和代表产生办法，由香港特别行政区居民中的中国公民在香港选出香港特别行政区的全国人民代表大会代表。",
+        "consequence": "参加最高国家权力机关的工作",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "香港特别行政区居民中的中国公民",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "根据全国人民代表大会确定的名额和代表产生办法",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#21/p1/root:34-111"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a21-p0-root-45"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第21条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a21-p1-root-46 span 34-111，原quote与条文连续原文及quote_sha256一致。第二十一条第二款规定全国人大代表的选举程序，选举主体是香港居民中的中国公民，不是全国人大；名额和产生办法为条件，代表参加最高国家权力机关工作为后果，阶段为decision并继承参与国家事务权利45。 原字段差异=modality、actor_role、action_key、action_text、consequence、stage、conditions、inherited_from。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a22-p0-root-47",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:prohibition:中央人民政府所属各部门、各省、自治区、直辖市:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#22/p0/root:0-52::::干预香港特别行政区根据本法自行管理的事务",
+        "modality": "prohibition",
+        "actor_role": "中央人民政府所属各部门、各省、自治区、直辖市",
+        "action_key": "干预香港特别行政区根据本法自行管理的事务",
+        "action_text": "中央人民政府所属各部门、各省、自治区、直辖市均不得干预香港特别行政区根据本法自行管理的事务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央人民政府所属各部门、各省、自治区、直辖市",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第22条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a22-p0-root-47 span 0-52，原quote与条文连续原文及quote_sha256一致。第二十二条第一款禁止中央各部门和各省、自治区、直辖市干预特区自治事务；禁止模态正确，但actor不能只标部门，须保留完整并列主体，动作已准确。 原字段差异=actor_role、action_text。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a22-p1-root-48",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:中央各部门、各省、自治区、直辖市:decision:positive:external-audit-2c909fdd678bf17901678bf5c6680131#22/p1/root:53-109:positive:external-audit-2c909fdd678bf17901678bf5c6680131#22/p1/root:53-109:如需在香港特别行政区设立机构:::征得香港特别行政区政府同意并经中央人民政府批准",
+        "modality": "duty",
+        "actor_role": "中央各部门、各省、自治区、直辖市",
+        "action_key": "征得香港特别行政区政府同意并经中央人民政府批准",
+        "action_text": "中央各部门、各省、自治区、直辖市如需在香港特别行政区设立机构，须征得香港特别行政区政府同意并经中央人民政府批准。",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央各部门、各省、自治区、直辖市",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "如需在香港特别行政区设立机构",
+            "polarity": "positive",
+            "scope": "external-audit-2c909fdd678bf17901678bf5c6680131#22/p1/root:53-109"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第22条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a22-p1-root-48 span 53-109，原quote与条文连续原文及quote_sha256一致。第二十二条第二款设定在港设立机构须获特区政府同意和中央人民政府批准的义务；义务主体是中央各部门及地方行政区，不是待设机构，批准阶段为decision。 原字段差异=actor_role、action_text、stage、conditions。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
+      "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a22-p2-root-49",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5c6680131:duty:中央各部门、各省、自治区、直辖市在香港特别行政区设立的一切机构及其人员:general:positive:external-audit-2c909fdd678bf17901678bf5c6680131#22/p2/root:110-160::::遵守香港特别行政区的法律",
+        "modality": "duty",
+        "actor_role": "中央各部门、各省、自治区、直辖市在香港特别行政区设立的一切机构及其人员",
+        "action_key": "遵守香港特别行政区的法律",
+        "action_text": "中央各部门、各省、自治区、直辖市在香港特别行政区设立的一切机构及其人员均须遵守香港特别行政区的法律。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中央各部门、各省、自治区、直辖市在香港特别行政区设立的一切机构及其人员",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "external-audit-2c909fdd678bf17901678bf5c6680131-a22-p1-root-48"
+      ],
+      "confidence": "high",
+      "evidence": "data/normalized/external-audit-2c909fdd678bf17901678bf5c6680131.json 第22条；data/semantic/inventory_v2.json 实例 external-audit-2c909fdd678bf17901678bf5c6680131-a22-p2-root-49 span 110-160，原quote与条文连续原文及quote_sha256一致。第二十二条第三款义务主体包括在港设立的一切机构及其人员，不能只标人员；遵守特区法律的动作正确，条件残句删除，并继承在港设立机构语境48。 原字段差异=actor_role、action_text、conditions、inherited_from。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf5c6680131",
+      "slice": "norm-c150b"
+    },
+    {
       "norm_id": "external-audit-2c909fdd678bf17901678bf5c6680131-a62-p3-三-150",
       "verdict": "corrected",
       "corrected_template": {
@@ -491027,7 +492628,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf5d73701a9-a16-p1-一-55",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf5d73701a9:power:中央军事委员会主席:decision:positive:external-audit-2c909fdd678bf17901678bf5d73701a9#16/p1/一:29-62:首次授予军官军衔::批准授予上将、中将、少将、大校、上校",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5d73701a9:power:中央军事委员会主席:decision:positive:external-audit-2c909fdd678bf17901678bf5d73701a9#16/p0/root:0-28:首次授予军官军衔::批准授予上将、中将、少将、大校、上校",
         "modality": "power",
         "actor_role": "中央军事委员会主席",
         "action_key": "批准授予上将、中将、少将、大校、上校",
@@ -491043,7 +492644,7 @@
           {
             "text": "首次授予军官军衔",
             "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5d73701a9#16/p1/一:29-62"
+            "scope": "external-audit-2c909fdd678bf17901678bf5d73701a9#16/p0/root:0-28"
           }
         ],
         "exceptions": [],
@@ -491063,7 +492664,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf5d73701a9-a16-p2-二-56",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf5d73701a9:power:人民解放军各总部、大军区、军兵种或者其他相当于大军区级单位的正职首长:decision:positive:external-audit-2c909fdd678bf17901678bf5d73701a9#16/p2/二:63-112:首次授予军官军衔::批准授予中校、少校",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5d73701a9:power:人民解放军各总部、大军区、军兵种或者其他相当于大军区级单位的正职首长:decision:positive:external-audit-2c909fdd678bf17901678bf5d73701a9#16/p0/root:0-28:首次授予军官军衔::批准授予中校、少校",
         "modality": "power",
         "actor_role": "人民解放军各总部、大军区、军兵种或者其他相当于大军区级单位的正职首长",
         "action_key": "批准授予中校、少校",
@@ -491079,7 +492680,7 @@
           {
             "text": "首次授予军官军衔",
             "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5d73701a9#16/p2/二:63-112"
+            "scope": "external-audit-2c909fdd678bf17901678bf5d73701a9#16/p0/root:0-28"
           }
         ],
         "exceptions": [],
@@ -491099,7 +492700,7 @@
       "norm_id": "external-audit-2c909fdd678bf17901678bf5d73701a9-a16-p3-三-57",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:external-audit-2c909fdd678bf17901678bf5d73701a9:power:集团军或者其他有军官职务任免权的军级单位的正职首长:decision:positive:external-audit-2c909fdd678bf17901678bf5d73701a9#16/p3/三:113-156:首次授予军官军衔::批准授予上尉、中尉、少尉",
+        "id": "tpl:external-audit-2c909fdd678bf17901678bf5d73701a9:power:集团军或者其他有军官职务任免权的军级单位的正职首长:decision:positive:external-audit-2c909fdd678bf17901678bf5d73701a9#16/p0/root:0-28:首次授予军官军衔::批准授予上尉、中尉、少尉",
         "modality": "power",
         "actor_role": "集团军或者其他有军官职务任免权的军级单位的正职首长",
         "action_key": "批准授予上尉、中尉、少尉",
@@ -491115,7 +492716,7 @@
           {
             "text": "首次授予军官军衔",
             "polarity": "positive",
-            "scope": "external-audit-2c909fdd678bf17901678bf5d73701a9#16/p3/三:113-156"
+            "scope": "external-audit-2c909fdd678bf17901678bf5d73701a9#16/p0/root:0-28"
           }
         ],
         "exceptions": [],
