@@ -81,7 +81,7 @@
 | 17 | `a13-p0-root-41` | 13 | corrected | high | duty / 对外劳务合作企业 / general | 第13条主干义务正确，但applicability遗漏同款但书；应将“与国外雇主约定由国外雇主购买”并入exceptions，避免孤立适用时过度扩张 |
 | 18 | `a13-p0-root-42` | 13 | rejected | high | 拒绝并合并至root-41 exceptions | 第13条“但是……除外”只是root-41保险义务的例外，没有独立行为模态；拒绝独立实例，将该但书合并入root-41的exceptions并标exception |
 | 19 | `a14-p0-root-43` | 14 | confirmed_correct | high | 保持 duty / 企业 / general | 第14条第一款duty、actor=企业、action_key及stage=general与原文一致；办理出境和协助国外手续完整，无额外条件或例外，quote与inventory span 0-51逐字一致。 |
-| 20 | `a14-p1-root-44` | 14 | corrected | high | duty / 对外劳务合作企业 / general | 第14条第二款报告义务主体是对外劳务合作企业，不是“人员”；conditions去掉主体赘语，仅保留“组织劳务人员出境后” |
+| 20 | `a14-p1-root-44` | 14 | corrected | high | duty / 对外劳务合作企业 / general | 第14条第二款报告义务主体是对外劳务合作企业，不是“人员”；conditions去掉主体赘语，仅保留“对外劳务合作企业组织劳务人员出境后” |
 | 21 | `a15-p0-root-45` | 15 | corrected | high | duty / 对外劳务合作企业、劳务人员 / general | 第15条第一款义务主体包括对外劳务合作企业和劳务人员，原actor=人员遗漏企业 |
 | 22 | `a15-p1-root-46` | 15 | corrected | high | prohibition / 对外劳务合作企业、劳务人员 / general | 第15条第二款禁止主体同样包括企业和劳务人员，原actor=人员过窄 |
 | 23 | `a16-p0-root-47` | 16 | confirmed_correct | high | 保持 duty / 企业 / general | 第16条第一款跟踪、协助、反映义务的duty、actor=企业、action_key及stage=general与原文一致，无附加条件或例外，quote与inventory span 0-75逐字一致。 |
