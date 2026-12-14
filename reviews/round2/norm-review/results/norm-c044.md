@@ -28,7 +28,7 @@
 |---|---:|---|
 | modality | 29 | other/procedure/definition 泛化，效果、权利、义务、责任或列表权限误判 |
 | actor_role | 53 | 明确主体遗漏、对象/机构/法规文本错绑、复合主体截断 |
-| action_key | 80 | 条号序号残留、连接词截断、条件或主体混入动作、对象缺失 |
+| action_key | 79 | 条号序号残留、连接词截断、条件或主体混入动作、对象缺失 |
 | stage | 45 | 证据调查、送达、裁判、执行、复议与一般阶段错配 |
 | conditions | 97 | 整句重复、主体混入、“下列”占位、跨句污染、累积或或然要件丢失 |
 | exceptions | 1 | 但书未结构化或仅存“除外”残片 |
@@ -57,7 +57,7 @@
 | 保留拆分 | root-239/240 | 第86条两种留置方式是替代方案，root-240不继承root-239的步骤。 |
 | 保留拆分 | root-253/254 | 第94条审判员一人主持与合议庭主持是并列许可；root-254的“尽可能就地”义务后续宜另拆。 |
 | 保留拆分 | root-258/259/260 | 第96条自愿义务、禁止强迫、协议内容不得违法是三个独立规范。 |
-| 保留拆分 | root-272/273 | 第100条财产保全、责令作为、禁止作为是法院权力的三个分支，root-273改为permission。 |
+| 保留拆分 | root-272/273 | 第100条法院权力拆为财产保全与责令作为（root-272）、禁止作为（root-273）两个不重叠分支；root-273改为permission。 |
 | 拒绝重复碎片 | root-229 | 第83条同一引文已由root-230完整表示为顺延申请许可；root-229是无禁止内容的条件残片，拒绝。 |
 | 列表分项保留并继承 | root-266—269、root-290—292、root-294—295 | 均为条首权限/义务的适用条件，不另造other规范；分别继承root-265、root-289、root-293。 |
 | 建议后续拆分 | root-216、root-228、root-231、root-254、root-263 | 分别涉及出示证件/邀请、在途时间/交邮、回证/签收、主持许可/就地义务、署名用印/送达；受一行一条结果限制，本轮以完整复合字段保留，不丢规范内容。 |
@@ -76,7 +76,7 @@
 | 2 | `civil-procedure-law-2017-a74-p0-root-201` | corrected | high | 第74条第二句“由该当事人先行垫付”是程序性义务，不是other；条件不应重复整句，阶段改为general，并继承root-200的必要费用和误工损失范围。 |
 | 3 | `civil-procedure-law-2017-a74-p0-root-202` | corrected | high | 第74条第三句的垫付主体是人民法院，不是当事人；“没有申请”与“人民法院通知作证”两个触发事实应分开，阶段general，并继承root-200的费用范围。 |
 | 4 | `civil-procedure-law-2017-a75-p0-root-203` | corrected | high | 第75条首句主体和义务正确，但stage=pre_decision把证据审查误作决定前程序；应为investigation，条件删除主体重复，动作补足审查对象。 |
-| 5 | `civil-procedure-law-2017-a75-p1-root-204` | corrected | high | 第75条次句是当事人拒绝陈述不影响法院认定事实的法律效果，不是other；主体应为人民法院，条件只保留拒绝陈述，阶段为证据审查。 |
+| 5 | `civil-procedure-law-2017-a75-p1-root-204` | corrected | high | 第75条次句是当事人拒绝陈述不影响法院认定事实的法律效果，不是other；动作保留“不影响”的效果语义，主体应为人民法院，条件只保留拒绝陈述，阶段为证据审查。 |
 | 6 | `civil-procedure-law-2017-a76-p0-root-205` | corrected | high | 第76条首句许可主体和动作正确，但stage=general过泛；鉴定申请属证据调查阶段，且“查明事实的专门性问题”应入条件。 |
 | 7 | `civil-procedure-law-2017-a76-p0-root-206` | corrected | high | 第76条第二句“由双方当事人协商确定”是程序义务，不是other；条件只保留申请鉴定，动作去掉整句重复。 |
 | 8 | `civil-procedure-law-2017-a76-p0-root-207` | corrected | high | 第76条第三句主体是人民法院，协商不成是触发条件；指定对象“具备资格的鉴定人”承接root-206，故继承该实例而非把整句塞入条件。 |
@@ -110,7 +110,7 @@
 | 36 | `civil-procedure-law-2017-a85-p0-root-235` | corrected | high | 第85条第三句“应当由……签收”的义务主体是列名签收人，不是组织；动作补签收诉讼文书，继承直接送达语境。 |
 | 37 | `civil-procedure-law-2017-a85-p0-root-236` | corrected | high | 第85条第四句许可主体是送达人，不是组织；条件保留有诉讼代理人，动作明确送交代理人签收，继承root-233。 |
 | 38 | `civil-procedure-law-2017-a85-p0-root-237` | corrected | high | 第85条第五句是代收送达程序，主体为送达人；条件只保留已指定代收人，动作去掉整句重复并继承root-233。 |
-| 39 | `civil-procedure-law-2017-a85-p1-root-238` | corrected | high | 第85条次款是代收签收日期规则，主体未明示；条件不应重复整个日期效果，四类代收人须完整保留，并继承直接送达语境。 |
+| 39 | `civil-procedure-law-2017-a85-p1-root-238` | corrected | high | 第85条次款是代收签收日期规则，主体未明示；动作用“签收人”概括四类代收人，条件完整保留具体范围，避免把“代收人”窄化为仅指定代收人，并继承直接送达语境。 |
 | 40 | `civil-procedure-law-2017-a86-p0-root-239` | corrected | high | 第86条首句是留置送达的许可程序，主体为送达人；原条件末尾混入主体，动作应完整保留邀请、说明、记明、签名和留置步骤。 |
 | 41 | `civil-procedure-law-2017-a86-p0-root-240` | corrected | high | 第86条次句是与root-239并列的替代留置方式，不是其继承步骤；主体为送达人，拒绝接收为条件，视为送达效果放入consequence。 |
 | 42 | `civil-procedure-law-2017-a87-p0-root-241` | corrected | high | 第87条首句主体和许可正确，但动作吞入但书、例外仅存“除外”且主规则误标priority=exception；应把三类文书放入exceptions，主规则priority留空。 |
@@ -137,14 +137,14 @@
 | 63 | `civil-procedure-law-2017-a97-p0-root-262` | corrected | high | 第97条第二句义务主体是人民法院，原review阶段不当；写明内容属调解书制作，条件为制作调解书并继承root-261。 |
 | 64 | `civil-procedure-law-2017-a97-p1-root-263` | corrected | medium | 第97条第二款是署名、用印和送达的复合程序，主体不能只写人员；条件限定制作调解书，阶段service，继承root-261，后续宜拆为制作完成与送达两段。 |
 | 65 | `civil-procedure-law-2017-a97-p2-root-264` | corrected | high | 第97条第三款是签收导致调解书生效的法律效果，不是other；主体为双方当事人，签收条件与时间范围分列，继承root-263的送达语境。 |
-| 66 | `civil-procedure-law-2017-a98-p0-root-265` | corrected | high | 第98条主干许可正确，但“下列”不是实质条件；应保留调解达成协议及四类案件范围，具体案件类型由分项继承本实例。 |
+| 66 | `civil-procedure-law-2017-a98-p0-root-265` | corrected | high | 第98条主干许可正确，但“下列”不是实质条件；动作只保留不制作调解书，调解达成协议及四类案件范围入条件，具体案件类型由分项继承本实例。 |
 | 67 | `civil-procedure-law-2017-a98-p1-一-266` | corrected | high | 第98条第（一）项是“可以不制作调解书”的适用案件，不是other；继承主干权限并补调解和好离婚案件条件，阶段保持general。 |
 | 68 | `civil-procedure-law-2017-a98-p2-二-267` | corrected | high | 第98条第（二）项应继承条首不制作调解书的许可，不能作为孤立other；条件限定调解维持收养关系。 |
 | 69 | `civil-procedure-law-2017-a98-p3-三-268` | corrected | high | 第98条第（三）项是许可适用情形，不是execution阶段的other；继承root-265并补能够即时履行条件。 |
 | 70 | `civil-procedure-law-2017-a98-p4-四-269` | corrected | high | 第98条第（四）项是兜底适用情形，不是execution阶段的other；继承root-265并保留其他不需要制作调解书的案件条件。 |
 | 71 | `civil-procedure-law-2017-a98-p5-root-270` | corrected | high | 第98条末款义务主体是人民法院，原execution不当；动作只取记入笔录，签名或盖章后生效的效果放入consequence，并继承不制作调解书的主干。 |
 | 72 | `civil-procedure-law-2017-a99-p0-root-271` | corrected | high | 第99条义务主体和动作正确；条件删除末尾主体并保留两项或然触发，阶段decision，及时写入time_scope。 |
-| 73 | `civil-procedure-law-2017-a100-p0-root-272` | corrected | high | 第100条首句许可主体正确，但动作在“或者”后截断；应完整保留财产保全、责令作为和禁止作为三种裁定，并拆分案件风险与申请条件。 |
+| 73 | `civil-procedure-law-2017-a100-p0-root-272` | corrected | high | 第100条首句许可主体正确，原动作在“或者”后截断；本实例保留财产保全与责令作为两个分支，禁止作为由root-273独立承载，并拆分案件风险与申请条件。 |
 | 74 | `civil-procedure-law-2017-a100-p0-root-273` | corrected | high | 第100条同句禁止作为是法院可裁定的权力分支，不是法院自身负禁止义务；原prohibition与主体不匹配，改为permission并保留相同条件。 |
 | 75 | `civil-procedure-law-2017-a100-p0-root-274` | corrected | high | 第100条第二句是法院依职权的保全许可；原条件截断且遗漏首款案件风险语境，应补案件范围、无申请和必要时三项。 |
 | 76 | `civil-procedure-law-2017-a100-p1-root-275` | corrected | high | 第100条第二款许可主体和动作正确，但原条件错误承袭“当事人没有提出申请”；应改为法院采取保全措施，驳回效果放入consequence。 |
@@ -165,9 +165,9 @@
 | 91 | `civil-procedure-law-2017-a106-p1-一-290` | corrected | high | 第106条第（一）项是先予执行权限的适用案件，不是other；继承root-289并补费用追索范围，阶段为decision。 |
 | 92 | `civil-procedure-law-2017-a106-p2-二-291` | corrected | high | 第106条第（二）项应继承条首先予执行许可，不能作为孤立other；条件限定追索劳动报酬。 |
 | 93 | `civil-procedure-law-2017-a106-p3-三-292` | corrected | high | 第106条第（三）项是紧急先予执行的适用情形，不是execution阶段的other；继承root-289并保留情况紧急条件。 |
-| 94 | `civil-procedure-law-2017-a107-p0-root-293` | corrected | high | 第107条主干是法院裁定先予执行应符合的累积条件，不是“符合下列条件”的抽象动作；三项条件完整列入，分项继续继承本实例。 |
-| 95 | `civil-procedure-law-2017-a107-p1-一-294` | corrected | high | 第107条第（一）项包含两项累积要件，不是other；应继承主干义务并保留权利义务明确与严重影响两项条件，阶段为decision。 |
-| 96 | `civil-procedure-law-2017-a107-p2-二-295` | corrected | high | 第107条第（二）项是裁定先予执行的义务条件，不是execution阶段的other；条件补为被申请人有履行能力并继承root-293。 |
+| 94 | `civil-procedure-law-2017-a107-p0-root-293` | corrected | high | 第107条主干要求法院裁定先予执行时符合累积条件，并非只要条件成立就义务裁定；动作改为使裁定符合法定条件，三项条件完整列入，分项继续继承本实例。 |
+| 95 | `civil-procedure-law-2017-a107-p1-一-294` | corrected | high | 第107条第（一）项包含两项累积要件，不是other；继承主干“使裁定符合法定条件”的义务并保留两项条件，不表述为法院必须裁定先予执行。 |
+| 96 | `civil-procedure-law-2017-a107-p2-二-295` | corrected | high | 第107条第（二）项是裁定先予执行的义务条件，不是execution阶段的other；条件补为被申请人有履行能力，继承root-293的法定条件义务。 |
 | 97 | `civil-procedure-law-2017-a107-p3-root-296` | corrected | high | 第107条第三款首句许可主体和动作正确，但“下列”不是条件；应改为裁定先予执行，驳回效果放入consequence并继承root-293。 |
 | 98 | `civil-procedure-law-2017-a107-p3-root-297` | corrected | medium | 第107条末句是申请人败诉后的赔偿责任，不是人民法院的duty；主体改为申请人，条件保留败诉，赔偿后果放入consequence，阶段暂归general。 |
 | 99 | `civil-procedure-law-2017-a108-p0-root-298` | corrected | high | 第108条首句许可主体和动作正确，但stage=decision不符复议救济；应为review，条件删除主体重复并保留不服裁定。 |
