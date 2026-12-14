@@ -42,6 +42,12 @@
       "terminal": "term_6e549ee3-2122-43bf-af07-0fbe32f6e660",
       "count": 120,
       "status": "running"
+    },
+    {
+      "slice": "external-06",
+      "terminal": "term_ad8cd6a0-a636-440c-9eba-ab78c0600065",
+      "count": 120,
+      "status": "running"
     }
   ]
 }
