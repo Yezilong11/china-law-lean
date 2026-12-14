@@ -4,10 +4,9 @@
   "expected": 26878,
   "missing": 11528,
   "by_verdict": {
-    "corrected": 13535,
+    "corrected": 13536,
     "rejected": 1341,
-    "confirmed_correct": 473,
-    "needs_legal_review": 1
+    "confirmed_correct": 473
   },
   "by_confidence": {
     "medium": 1189,
@@ -466893,6 +466892,85 @@
       "slice": "norm-c150a"
     },
     {
+      "norm_id": "criminal-procedure-law-2018-a300-p1-root-1027",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:criminal-procedure-law-2018:right:犯罪嫌疑人、被告人的近亲属和其他利害关系人:review:positive:criminal-procedure-law-2018#300/p1/root:88-144:人民法院依照前款规定作出裁定::提出上诉",
+        "modality": "right",
+        "actor_role": "犯罪嫌疑人、被告人的近亲属和其他利害关系人",
+        "action_key": "提出上诉",
+        "action_text": "提出上诉",
+        "consequence": "",
+        "stage": "review",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "犯罪嫌疑人、被告人的近亲属和其他利害关系人",
+        "stage": "review",
+        "conditions": [
+          {
+            "text": "人民法院依照前款规定作出裁定",
+            "polarity": "positive",
+            "scope": "criminal-procedure-law-2018#300/p1/root:88-144"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": "对于人民法院依照前款规定作出的裁定，犯罪嫌疑人、被告人的近亲属和其他利害关系人或者人民检察院可以提出上诉、抗诉。",
+      "corrected_inherited_from": null,
+      "confidence": "high",
+      "evidence": "仲裁：第三百条第二款包含两类主体和两个独立程序权利。近亲属和其他利害关系人提出上诉，人民检察院提出抗诉；二者均以人民法院依照前款规定作出裁定为条件，阶段为review。已拆为两个规范实例。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
+      "additional_norms": [
+        {
+          "id": "criminal-procedure-law-2018-a300-p1-root-1027-split1",
+          "template": {
+            "id": "tpl:criminal-procedure-law-2018:right:人民检察院:review:positive:criminal-procedure-law-2018#300/p1/root:88-144:人民法院依照前款规定作出裁定::提出抗诉",
+            "modality": "right",
+            "actor_role": "人民检察院",
+            "action_key": "提出抗诉",
+            "action_text": "提出抗诉",
+            "consequence": "",
+            "stage": "review",
+            "priority": ""
+          },
+          "span": {
+            "document": "criminal-procedure-law-2018",
+            "article": 300,
+            "suffix": "",
+            "paragraph": 1,
+            "item": "",
+            "start": 88,
+            "end": 144,
+            "quote": "对于人民法院依照前款规定作出的裁定，犯罪嫌疑人、被告人的近亲属和其他利害关系人或者人民检察院可以提出上诉、抗诉。",
+            "region": "main"
+          },
+          "applicability": {
+            "actor_role": "人民检察院",
+            "stage": "review",
+            "conditions": [
+              {
+                "text": "人民法院依照前款规定作出裁定",
+                "polarity": "positive",
+                "scope": "criminal-procedure-law-2018#300/p1/root:88-144"
+              }
+            ],
+            "exceptions": [],
+            "time_scope": "",
+            "priority": ""
+          },
+          "quote_sha256": "351992dafd419c31e9d13a19ba4de2c3a3f313e252cce6bf203ba02ddd119007",
+          "inherited_from": [],
+          "source": "expert_split_v3",
+          "review_status": "expert_confirmed",
+          "table": {}
+        }
+      ],
+      "slice": "norm-c150a"
+    },
+    {
       "norm_id": "criminal-procedure-law-2018-a301-p0-root-1028",
       "verdict": "corrected",
       "corrected_template": {
@@ -497166,19 +497244,6 @@
       "slice": "norm-c157"
     }
   ],
-  "needs_legal_review": [
-    {
-      "norm_id": "criminal-procedure-law-2018-a300-p1-root-1027",
-      "verdict": "needs_legal_review",
-      "corrected_template": null,
-      "corrected_applicability": null,
-      "corrected_quote": null,
-      "corrected_inherited_from": null,
-      "confidence": "high",
-      "evidence": "第300条第二款必须按主体/动作拆分：①犯罪嫌疑人、被告人的近亲属和其他利害关系人提出上诉；②人民检察院提出抗诉。两者均以人民法院依照第300条第一款作出裁定为条件，阶段均为review。现实例只标人民检察院并把上诉、抗诉合并，单条corrected_template无法无损表达两个规则，故留待结构性法律复核。",
-      "official_url": "https://flk.npc.gov.cn/detail?id=ff8080816f135f46016f1d1b81b01351",
-      "slice": "norm-c150a"
-    }
-  ],
+  "needs_legal_review": [],
   "errors": []
 }
