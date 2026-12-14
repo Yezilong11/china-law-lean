@@ -155,6 +155,70 @@
       "count": 100,
       "status": "provider_subscription_ended",
       "error": "OpenCode Go subscription ended; HTTP 403 permission_error; isRetryable=false"
+    },
+    {
+      "slice": "norm-c003",
+      "agent": "step5-norm-c003",
+      "provider": "DeepSeek Harness",
+      "model": "step-5",
+      "count": 100,
+      "status": "running"
+    },
+    {
+      "slice": "norm-c004",
+      "agent": "step5-norm-c004",
+      "provider": "DeepSeek Harness",
+      "model": "step-5",
+      "count": 100,
+      "status": "running"
+    },
+    {
+      "slice": "norm-c005",
+      "agent": "step5-norm-c005",
+      "provider": "DeepSeek Harness",
+      "model": "step-5",
+      "count": 100,
+      "status": "running"
+    },
+    {
+      "slice": "real-cases",
+      "agent": "step5-real-cases",
+      "provider": "DeepSeek Harness",
+      "model": "step-5",
+      "count": 60,
+      "status": "running"
+    },
+    {
+      "slice": "norm-c006",
+      "agent": "step5-norm-c006",
+      "provider": "DeepSeek Harness",
+      "model": "step-5",
+      "count": 100,
+      "status": "running"
+    },
+    {
+      "slice": "norm-c007",
+      "agent": "step5-norm-c007",
+      "provider": "DeepSeek Harness",
+      "model": "step-5",
+      "count": 100,
+      "status": "running"
+    },
+    {
+      "slice": "norm-c008",
+      "agent": "step5-norm-c008",
+      "provider": "DeepSeek Harness",
+      "model": "step-5",
+      "count": 100,
+      "status": "running"
+    },
+    {
+      "slice": "norm-c009",
+      "agent": "step5-norm-c009",
+      "provider": "DeepSeek Harness",
+      "model": "step-5",
+      "count": 100,
+      "status": "running"
     }
   ]
 }
