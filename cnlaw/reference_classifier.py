@@ -19,6 +19,12 @@ from pathlib import Path
 BOOK_RE = re.compile(r"《([^》]+)》")
 LAW_SUFFIX_RE = re.compile(r"(?:法|法典)$")
 REGULATION_SUFFIX_RE = re.compile(r"(?:条例|规定|办法|细则|解释|通则)")
+TREATY_TITLE_RE = re.compile(r"(?:议定书|公约|条约|国际协定)$")
+RULE_TITLE_RE = re.compile(r"(?:规定|办法|细则|通则)$")
+NORM_DOC_TITLE_RE = re.compile(
+    r"(?:通知|公告|意见|决定|命令|规则|规程|标准|规范|条令|宪章|药典|声明)$"
+)
+PARTY_CHARTER_RE = re.compile(r"(?:共产党|中国共产党)[^。；;]{0,8}章程$")
 
 # Decision order 1: invalid spans and non-legal objects.
 NON_LAW_TITLE_RE = re.compile(
@@ -38,8 +44,7 @@ REPEAL_RE = re.compile(
 
 # Decision order 4: internal references (mask, do not short-circuit whole sentence).
 INTERNAL_RE = re.compile(
-    r"本法|本条例|本规定|本办法|本细则|本条|本章|本节|本编|本附件|前款|前条|"
-    r"第一款|第二款|第三款|第四款|第五款"
+    r"本法|本条例|本规定|本办法|本细则|本条|本章|本节|本编|本附件|前款|前条"
 )
 
 # Decision order 5: private autonomy.
@@ -51,7 +56,8 @@ PRIVATE_AUTONOMY_RE = re.compile(
 
 # Decision order 7-9: foreign law, treaty, judicial interpretation.
 FOREIGN_RE = re.compile(
-    r"外国法|该国法律|所在国法律|本国法|住所地法|经常居所地法|行为地法|法院地法|准据法"
+    r"外国法|该国法律|所在国法律|所在国家(?:或者地区)?法律|本国法|住所地法|"
+    r"经常居所地法|行为地法|法院地法|准据法"
 )
 TREATY_RE = re.compile(r"国际条约|国际协定|缔结或者参加的条约|缔结或参加的条约|参加的条约|议定书|公约|条约|协定")
 TREATY_BARE_RE = re.compile(r"外国法院|外国仲裁机构|国外仲裁机构|承认和执行|互惠")
@@ -68,16 +74,41 @@ APPLY_STRUCT_RE = re.compile(
 AUTHORITY_RE = re.compile(
     r"应当由法律规定|由法律规定|法律授权|法律规定由|法律规定的其他|法律保留|"
     r"法律、行政法规对[^。；;]{0,40}有规定|法律对[^。；;]{0,40}有(?:特别)?规定|"
+    r"法律对[^。；;]{0,30}作出[^。；;]{0,20}规定|"
     r"不得违背[^。；;]{0,24}(?:基本原则|规定)|不得对[^。；;]{0,40}作出变通|"
     r"专门就[^。；;]{0,24}作出(?:的)?规定"
 )
 RESERVATION_RE = re.compile(
-    r"(?:法律、行政法规|法律、法规|法律|行政法规|法规|规章|有关[^。；;，,]{0,12}法律|相关法律)"
-    r"(?:、行政法规)?[^。；;]{0,24}另有规定"
+    r"(?:法律、行政法规|法律、法规|法律|行政法规|法规(?!定)|规章|有关[^。；;，,]{0,12}法律|相关法律)"
+    r"(?:、行政法规)?[^。；;]{0,60}另有[^。；;]{0,8}规定"
 )
 RESERVATION_STRUCT_RE = re.compile(
-    r"从其规定|依照其规定|适用其规定|另行规定|另作规定|除外|除[^。；;]{0,40}外"
+    r"从其规定|依照其规定|依照规定|适用其规定|适用规定|按照其规定|另行规定|另作规定|除外|除[^。；;]{0,60}外"
 )
+# "法律、行政法规规定须经……的，依照其规定" - statutory delegation to an
+# external source without the word 另有.
+DELEGATION_RE = re.compile(
+    r"(?:法律、行政法规|法律、法规|法律|行政法规|法规(?!定))"
+    r"[^。；;]{0,60}(?:的)?[，,]?(?:依照|适用|按照)其规定"
+)
+# "除法律、法规规定……的外" - proviso that lets external law change the rule.
+EXCEPTION_RE = re.compile(
+    r"除[^。；;]{0,40}(?:法律|法规(?!定)|行政法规)[^。；;]{0,60}外"
+)
+# "法律规定属于国家所有" / "法律规定不得……" / "法律规定的机关和组织" etc.:
+# the content of the norm is supplied by another statute.
+STATUTORY_REFERENCE_RE = re.compile(
+    r"法律规定(?:属于|专属于)|"
+    r"法律规定[^。；;]{0,25}其他情形|"
+    r"法律规定(?:可以|应当|不得|禁止|需要|没有规定|未规定)[^。；;]{0,20}|"
+    r"法律规定[^。；;]{0,20}(?:除外|不在此限)|"
+    r"法律规定(?:的)?[^。；;]{0,10}(?:机关|组织)"
+)
+LEGAL_ALTERNATIVE_RE = re.compile(
+    r"非依法律规定|法律规定(?:或者|、)(?:当事人|合同|公司章程|合伙)|法律(?:没有|未)规定"
+)
+COMPLIANCE_RE = re.compile(r"(?:不)?符合法律规定的?")
+VIOLATION_LAW_RE = re.compile(r"违反法律、行政法规[^。；;]{0,12}规定")
 
 # Decision order 13-14: generic application vs. mere mention.
 GENERIC_LEGAL_RE = re.compile(
@@ -93,17 +124,20 @@ GENERIC_CONTENT_RE = re.compile(
     r"收取|缴纳|申请|实行|批准|认定|解释"
 )
 MENTION_GUARD_RE = re.compile(
-    r"独立(?:行使|进行|审判|检察)|独立审判|独立行使审判|独立行使检察|起诉权利|"
-    r"法定的权限|法定权限|权限和程序|实行合议|合议|回避|公开审判|两审终审|"
-    r"法律规定的范围内|依法履职|依法履行职责|依照法定权限|依法独立"
+    r"独立行使审判权|独立行使检察权|独立行使审判|独立行使检察|独立进行审判|独立进行检察|"
+    r"独立审判|起诉权利|"
+    r"实行合议|合议|回避|公开审判|两审终审|法律规定的权限和程序|法律规定的范围内|"
+    r"依法履职|依法履行职责|依照法定权限|依法独立"
 )
 WEAK_GENERIC_RE = re.compile(r"依法|依照法定|违反法律规定|法律规定的范围内|法律规定的程序|法律规定独立")
 
 # Application markers used to decide whether a named source is actually applied.
 NAMED_APPLY_RE = re.compile(
-    r"依照|按照|适用|依据|根据|参照|以[^。；;]{0,12}为准|办理|行使|给予|确定|执行|"
+    r"依照|按照|适用|依据|根据|参照|符合|遵守|违反|属于|具有|履行|所称|"
+    r"以[^。；;]{0,12}为准|办理|行使|给予|确定|执行|"
     r"缴纳|收取|处罚|登记|批准|解释|归入|列入"
 )
+NAMED_STATUTORY_RE = re.compile(r"有《[^》]+》[^。；;]{0,16}(?:规定|所列|法定)")
 
 PRIORITY = [
     "foreign_law",
@@ -182,7 +216,13 @@ _SOURCE_KIND = {
 
 BARE_LAW_RE = re.compile(
     r"(国家赔偿法|行政处罚法|行政许可法|行政强制法|民事诉讼法|刑事诉讼法|行政诉讼法|"
-    r"民法典|公司法|证券法|劳动合同法|道路交通安全法|海洋环境保护法|立法法|民族区域自治法|宪法)"
+    r"民法典|公司法|证券法|劳动合同法|道路交通安全法|海洋环境保护法|立法法|民族区域自治法|"
+    r"宪法|刑法|监察法|商标法|渔业法|合同法|执业医师法|传染病防治法|治安管理处罚法|"
+    r"国务院组织法|邮政法|兵役法|著作权法|药品管理法|固体废物污染环境防治法|"
+    r"环境保护法|城乡规划法|土地管理法|选举法|审计法|预算法|海关法|税收征收管理法|"
+    r"价格法|反垄断法|反不正当竞争法|消费者权益保护法|食品安全法|安全生产法|"
+    r"矿产资源法|水法|森林法|草原法|野生动物保护法|社会保险法|工会法|教育法|"
+    r"科学技术进步法|农业法|种子法|动物防疫法|国境卫生检疫法|中医药法|慈善法)"
 )
 
 
@@ -273,27 +313,34 @@ def _titles(text: str) -> list[str]:
 
 
 def _title_kind(title: str) -> tuple[str | None, str | None]:
-    """Return (role, source_kind). role is 'object' for non-legal objects."""
+    """Return (role, source_kind). role is 'object' for non-legal objects.
+
+    Legal suffixes win over object-word substrings: 《安全生产许可证条例》 is a
+    regulation even though the title contains 许可证, and 《中华人民共和国合同法》
+    is a law even though it contains 合同.
+    """
     if not title:
         return None, None
-    if NON_LAW_TITLE_RE.search(title):
-        return "object", None
     if re.search(r"税则|清单|名录|目录", title):
         return "list", "normative_list"
-    if re.search(r"议定书|公约|条约|国际协定", title):
+    if TREATY_TITLE_RE.search(title):
         return "treaty", "international_treaty"
     if "解释" in title:
         return "judicial", "judicial_interpretation"
+    if PARTY_CHARTER_RE.search(title):
+        return "normdoc", "department_normative_document"
     if re.search(r"(?:省|市|自治区|县|州)[^。；;]{0,20}(?:条例|规定|办法|细则)", title):
         return "local", "local_rule"
     if LAW_SUFFIX_RE.search(title):
         return "law", "law"
     if re.search(r"条例$", title):
         return "regulation", "administrative_regulation"
-    if re.search(r"(?:规定|办法|细则|通则)$", title):
+    if RULE_TITLE_RE.search(title):
         return "rule", "department_rule"
-    if re.search(r"(?:通知|公告|意见|决定)$", title):
+    if NORM_DOC_TITLE_RE.search(title):
         return "normdoc", "department_normative_document"
+    if NON_LAW_TITLE_RE.search(title):
+        return "object", None
     return None, None
 
 
@@ -314,25 +361,24 @@ def _named_sources(text: str) -> tuple[list[str], dict[str, str], bool]:
             continue
         sources.append(title)
         kinds[title] = kind or "other"
-    bare = {
-        "宪法": "law",
-        "民法典": "law",
-        "刑法": "law",
-        "民族区域自治法": "law",
-        "立法法": "law",
-        "国家赔偿法": "law",
-        "行政处罚法": "law",
-        "行政许可法": "law",
-        "行政强制法": "law",
-        "民事诉讼法": "law",
-        "刑事诉讼法": "law",
-        "行政诉讼法": "law",
-        "公司法": "law",
-        "证券法": "law",
-        "劳动合同法": "law",
-        "道路交通安全法": "law",
-        "海洋环境保护法": "law",
-    }
+    bare = dict.fromkeys(
+        (
+            "宪法", "民法典", "刑法", "监察法", "民族区域自治法", "立法法",
+            "国家赔偿法", "行政处罚法", "行政许可法", "行政强制法",
+            "民事诉讼法", "刑事诉讼法", "行政诉讼法", "公司法", "证券法",
+            "劳动合同法", "合同法", "道路交通安全法", "海洋环境保护法",
+            "商标法", "渔业法", "执业医师法", "传染病防治法", "治安管理处罚法",
+            "国务院组织法", "邮政法", "兵役法", "著作权法", "药品管理法",
+            "固体废物污染环境防治法", "环境保护法", "城乡规划法", "土地管理法",
+            "选举法", "审计法", "预算法", "海关法", "税收征收管理法",
+            "价格法", "反垄断法", "反不正当竞争法", "消费者权益保护法",
+            "食品安全法", "安全生产法", "矿产资源法", "水法", "森林法",
+            "草原法", "野生动物保护法", "社会保险法", "工会法", "教育法",
+            "科学技术进步法", "农业法", "种子法", "动物防疫法",
+            "国境卫生检疫法", "中医药法", "慈善法",
+        ),
+        "law",
+    )
     for name, kind in bare.items():
         if name in text and not any(name in source for source in sources):
             if BOOK_RE.search(text) and any(name in title for title in _titles(text)):
@@ -377,9 +423,17 @@ def _classify_clause(clause: str) -> list[_Fragment]:
 
     generic_phrase = bool(GENERIC_LEGAL_RE.search(clause) or GENERIC_DELEGATION_ALT_RE.search(clause))
     mention_guard = bool(MENTION_GUARD_RE.search(clause))
+    external_exception = bool(EXCEPTION_RE.search(clause))
+    delegation = bool(DELEGATION_RE.search(clause))
     reservation = bool(
-        RESERVATION_RE.search(clause) and RESERVATION_STRUCT_RE.search(clause)
+        (RESERVATION_RE.search(clause) and RESERVATION_STRUCT_RE.search(clause))
+        or delegation
+        or (external_exception and not is_repeal)
     )
+    statutory_reference = bool(STATUTORY_REFERENCE_RE.search(clause))
+    legal_alternative = bool(LEGAL_ALTERNATIVE_RE.search(clause))
+    compliance = bool(COMPLIANCE_RE.search(clause))
+    law_violation = bool(VIOLATION_LAW_RE.search(clause))
     authority = bool(AUTHORITY_RE.search(clause))
     foreign = bool(FOREIGN_RE.search(clause))
     treaty_bare = bool(TREATY_BARE_RE.search(clause))
@@ -430,7 +484,9 @@ def _classify_clause(clause: str) -> list[_Fragment]:
                 continue
             elif role == "judicial":
                 continue
-            if role in {"law", "regulation", "rule", "local", "normdoc"} and NAMED_APPLY_RE.search(clause):
+            if role in {"law", "regulation", "rule", "local", "normdoc"} and (
+                NAMED_APPLY_RE.search(clause) or NAMED_STATUTORY_RE.search(clause)
+            ):
                 category = {
                     "law": "named_law",
                     "regulation": "named_administrative_regulation",
@@ -444,7 +500,7 @@ def _classify_clause(clause: str) -> list[_Fragment]:
                 ))
         for match in BARE_LAW_RE.finditer(clause):
             name = match.group(1)
-            if name in sources and any(name in title for title in book_titles):
+            if any(name in title for title in book_titles):
                 continue
             if re.search(r"(?:依照|按照|适用|依据|根据|参照)[^。；;]{0,8}" + re.escape(name), clause):
                 fragments.append(_Fragment(
@@ -456,8 +512,14 @@ def _classify_clause(clause: str) -> list[_Fragment]:
     if authority:
         fragments.append(_Fragment("authority", sources=external_titles, reason="法律保留、授权或变通权限限制"))
     if reservation:
+        if delegation:
+            reservation_reason = "法律规定特定事项依照其规定，属外部法源保留"
+        elif external_exception:
+            reservation_reason = "除法律、法规另有规定外，属外部例外保留"
+        else:
+            reservation_reason = "法律、行政法规另有规定，允许外部法改变默认效果"
         fragments.append(_Fragment(
-            "reservation", sources=external_titles, reason="法律、行政法规另有规定，允许外部法改变默认效果",
+            "reservation", sources=external_titles, reason=reservation_reason,
             exception_scope={
                 "kind": "external_exception",
                 "source": "reservation",
@@ -470,6 +532,11 @@ def _classify_clause(clause: str) -> list[_Fragment]:
         ))
 
     # Decision order 13/14: generic application vs. mention.
+    if statutory_reference or legal_alternative or compliance or law_violation:
+        fragments.append(_Fragment(
+            "generic_application",
+            reason="法律规定的内容补足构成要件、范围、条件或责任，属概括外部适用",
+        ))
     if generic_phrase and not reservation:
         if mention_guard:
             fragments.append(_Fragment(
@@ -510,6 +577,10 @@ def _merge(reason_fragments: list[_Fragment]) -> ReferenceClassification:
                 sources.append(source)
             if fragment.source_kind and source not in kinds:
                 kinds[source] = fragment.source_kind
+        if fragment.reason and fragment.reason not in reasons:
+            reasons.append(fragment.reason)
+        if fragment.exception_scope and exception_scope is None:
+            exception_scope = fragment.exception_scope
     for source in sources:
         if source not in kinds:
             _, kind = _title_kind(source)
@@ -519,10 +590,6 @@ def _merge(reason_fragments: list[_Fragment]) -> ReferenceClassification:
                 kinds[source] = "law"
             elif re.search(r"条例$", source):
                 kinds[source] = "administrative_regulation"
-        if fragment.reason and fragment.reason not in reasons:
-            reasons.append(fragment.reason)
-        if fragment.exception_scope and exception_scope is None:
-            exception_scope = fragment.exception_scope
 
     if not categories:
         categories = ["none"]

@@ -1,0 +1,1056 @@
+{
+  "schema_version": 1,
+  "policy_version": "external-policy-1.0.0",
+  "date": "2026-12-14",
+  "scope": {
+    "modified": [
+      "cnlaw/reference_classifier.py",
+      "tests/test_external_policy.py",
+      "reviews/round2/classifier-recall.md",
+      "reviews/round2/classifier-recall.json"
+    ],
+    "generated_by_harness": [
+      "reviews/engineering/external-policy-evaluation.json"
+    ],
+    "not_modified": [
+      "data/semantic/gold/candidates.jsonl",
+      "reviews/legal-experts/external-policy.json",
+      "auditor"
+    ]
+  },
+  "before": {
+    "tp": 700,
+    "tn": 1028,
+    "fp": 137,
+    "fn": 257,
+    "precision": 0.83632,
+    "recall": 0.731452,
+    "accuracy": 0.814326,
+    "f1": 0.780379
+  },
+  "after": {
+    "tp": 875,
+    "tn": 1012,
+    "fp": 153,
+    "fn": 82,
+    "precision": 0.851167,
+    "recall": 0.914316,
+    "accuracy": 0.889255,
+    "f1": 0.881612,
+    "total": 2122
+  },
+  "historical_baseline": {
+    "confusion": {
+      "tp": 809,
+      "tn": 966,
+      "fp": 191,
+      "fn": 156
+    },
+    "precision": 0.809,
+    "recall": 0.8383419689119171,
+    "accuracy": 0.8364750235626767,
+    "note": "Gold labels contain cross-slice policy inconsistency for generic legal mentions; metrics are a conservative reference, not ground truth legal accuracy."
+  },
+  "fn_cause_distribution_before": {
+    "named_title_marker": 49,
+    "statutory_reference": 46,
+    "bare_law": 44,
+    "reservation_delegation_exception": 25,
+    "legislative_basis_policy_false": 25,
+    "mention_guard_policy": 13,
+    "extraction_artifact": 11,
+    "other_residual": 9,
+    "generic_application": 7,
+    "bare_violation_mention_policy": 7,
+    "named_reference_without_application_marker": 6,
+    "unspecified_subject_policy": 5,
+    "authority": 2,
+    "constitutional_mention_policy": 2,
+    "implementation_basis_policy_false": 2,
+    "foreign_law": 2,
+    "legal_autonomy_alternative_not_matched": 1,
+    "repeal_policy_false": 1
+  },
+  "fixed_by_rule_family": {
+    "named_title_marker": 49,
+    "statutory_reference": 46,
+    "bare_law": 44,
+    "reservation_delegation_exception": 25,
+    "generic_application": 7,
+    "authority": 2,
+    "foreign_law": 2
+  },
+  "residual_by_cause": {
+    "legislative_basis_policy_false": 25,
+    "mention_guard_policy": 13,
+    "extraction_artifact": 11,
+    "other_residual": 9,
+    "bare_violation_mention_policy": 7,
+    "named_reference_without_application_marker": 6,
+    "unspecified_subject_policy": 5,
+    "constitutional_mention_policy": 2,
+    "implementation_basis_policy_false": 2,
+    "legal_autonomy_alternative_not_matched": 1,
+    "repeal_policy_false": 1
+  },
+  "added_fp": 16,
+  "added_fp_by_rule_family": {
+    "statutory_reference": 15,
+    "named_title_marker": 1
+  },
+  "sub_metrics": {
+    "before": {
+      "named_dependency_recall": 0.734835,
+      "named_dependency_total": 577,
+      "generic_precision": 0.773987,
+      "generic_predicted": 469,
+      "basis_mention_false_negatives": {
+        "mention": 47,
+        "basis": 25
+      }
+    },
+    "after": {
+      "named_dependency_recall": 0.894281,
+      "named_dependency_total": 577,
+      "generic_precision": 0.782214,
+      "generic_predicted": 551,
+      "basis_mention_false_negatives": {
+        "mention": 23,
+        "basis": 25
+      },
+      "corpus_presence_distribution": {
+        "unknown": 678,
+        "not_applicable": 1094,
+        "in_corpus": 143,
+        "out_of_corpus": 207
+      }
+    }
+  },
+  "category_tp": {
+    "generic_application": 293,
+    "named_law": 251,
+    "reservation": 138,
+    "authority": 79,
+    "named_administrative_regulation": 27,
+    "named_normative_document": 26,
+    "foreign_law": 25,
+    "treaty": 23,
+    "named_department_rule": 10,
+    "normative_list": 3,
+    "judicial_interpretation": 0
+  },
+  "rules": [
+    {
+      "id": "R1",
+      "name": "标题类型按法律后缀优先判定",
+      "syntactic_condition": "`_title_kind` 先匹配法/法典、条例、规定/办法/细则、条约、解释、通知/公告/意见/决定/规则/规程/标准/规范/条令/宪章/药典/声明，再判断证书/合同/章程等对象词；新增中国共产党章程例外",
+      "categories": "named_*、normative_list、treaty、judicial_interpretation",
+      "fixes": "标题类型误判（《合同法》被判合同、《安全生产许可证条例》被判许可证）；条令/规则/药典/标准/宪章/通知未识别"
+    },
+    {
+      "id": "R2",
+      "name": "标题旁适用标记扩展",
+      "syntactic_condition": "`NAMED_APPLY_RE` 增加 符合/遵守/违反/属于/具有/履行/所称；新增 `NAMED_STATUTORY_RE`：有《X》……规定/所列/法定",
+      "categories": "named_law / named_administrative_regulation / named_department_rule / named_local_rule / named_normative_document",
+      "fixes": "“符合《证券法》”“遵守《通知》”“有《公司法》第146条规定的情形”等被漏报"
+    },
+    {
+      "id": "R3",
+      "name": "无书名号法律简称白名单",
+      "syntactic_condition": "`BARE_LAW_RE` 与 `_named_sources` 的 bare 表扩充：刑法、商标法、监察法、渔业法、合同法、执业医师法、传染病防治法、治安管理处罚法、国务院组织法等，仍要求 8 字内出现 依照/按照/适用/依据/根据/参照",
+      "categories": "named_law",
+      "fixes": "“依照刑法关于……罪”“依照商标法第N条”“依照传染病防治法”等未识别"
+    },
+    {
+      "id": "R4",
+      "name": "保留/授权/例外结构",
+      "syntactic_condition": "`RESERVATION_RE` 距离放宽到 60 字并允许“另有……规定”；`RESERVATION_STRUCT_RE` 增加 依照规定/适用规定/按照其规定；新增 `DELEGATION_RE`（法律……的，依照其规定）与 `EXCEPTION_RE`（除法律、法规……外，且非废止句）；`法规(?!定)` 避免“本法规定”误配",
+      "categories": "reservation",
+      "fixes": "“法律、行政法规规定须经批准……依照其规定”“另有规定……从其规定”“除法律、法规……外”等"
+    },
+    {
+      "id": "R5",
+      "name": "法律规定的实质补足",
+      "syntactic_condition": "新增 `STATUTORY_REFERENCE_RE`：法律规定属于/专属于、其他情形、可以/应当/不得/禁止/需要、除外/不在此限、法律规定的机关/组织",
+      "categories": "generic_application",
+      "fixes": "“法律规定专属于国家所有”“法律规定不得兼任”“法律规定的机关和组织”“法律规定担保物权消灭的其他情形”等"
+    },
+    {
+      "id": "R6",
+      "name": "法律与自治/契约并列",
+      "syntactic_condition": "新增 `LEGAL_ALTERNATIVE_RE`：非依法律规定、法律规定或者/、当事人（合同/章程/合伙）、法律没有/未规定",
+      "categories": "generic_application（与 private_autonomy 并存）",
+      "fixes": "“法律规定或者当事人约定不得留置”（法律分支为真，自治分支仍为 false）"
+    },
+    {
+      "id": "R7",
+      "name": "符合/违反法律的补足",
+      "syntactic_condition": "新增 `COMPLIANCE_RE`（(不)符合法律规定）与 `VIOLATION_LAW_RE`（违反法律、行政法规……规定）",
+      "categories": "generic_application",
+      "fixes": "“经审查，符合法律规定的”“违反法律、行政法规的规定”等"
+    },
+    {
+      "id": "R8",
+      "name": "内部指代片段收窄",
+      "syntactic_condition": "`INTERNAL_RE` 删除独立的“第一款……第五款”，保留本法/本条例/本条/前款等；第N款不再单独冒充内部引用",
+      "categories": "internal_reference 片段",
+      "fixes": "“依照商标法第四十九条第二款”被误标 internal_reference"
+    },
+    {
+      "id": "R9",
+      "name": "提及守卫精确化",
+      "syntactic_condition": "`MENTION_GUARD_RE` 只保留 独立行使/进行审判权、检察权、起诉权利、合议/回避/公开审判/两审终审、法律规定的权限和程序、法律规定的范围内；删除裸“法定权限”“权限和程序”“独立进行”",
+      "categories": "generic_mention vs generic_application",
+      "fixes": "审计/监察独立行使监督权、医疗事故鉴定“独立进行”被误判 mention"
+    },
+    {
+      "id": "R10",
+      "name": "外国法变体",
+      "syntactic_condition": "`FOREIGN_RE` 增加 所在国家（或者地区）法律",
+      "categories": "foreign_law",
+      "fixes": "对外劳务合作条例中的“用工项目所在国家或者地区法律”"
+    },
+    {
+      "id": "R11",
+      "name": "解释字段修复",
+      "syntactic_condition": "`_merge` 将 reason/exception_scope 收集移出 sources 循环，无 sources 的片段也能输出原因",
+      "categories": "可解释性",
+      "fixes": "此前泛指片段 reason 为空"
+    }
+  ],
+  "remaining_fn": [
+    {
+      "review_key": "external-01:EXT-0037",
+      "document": "administrative-licensing-law-2003",
+      "article": 24,
+      "cause": "extraction_artifact",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国行政许可法》第24条：委托机关应当将受委托行政机关和受委托实施行政许可的内容予以公告。"
+    },
+    {
+      "review_key": "external-01:EXT-0060",
+      "document": "administrative-licensing-law-2019",
+      "article": 24,
+      "cause": "extraction_artifact",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国行政许可法》第24条：委托机关应当将受委托行政机关和受委托实施行政许可的内容予以公告。"
+    },
+    {
+      "review_key": "external-01:EXT-0083",
+      "document": "administrative-punishment-law-2021",
+      "article": 20,
+      "cause": "extraction_artifact",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国行政处罚法》第20条：行政机关不得委托其他组织或者个人实施行政处罚。"
+    },
+    {
+      "review_key": "external-01:EXT-0084",
+      "document": "administrative-punishment-law-2021",
+      "article": 20,
+      "cause": "extraction_artifact",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国行政处罚法》第20条：委托书应当载明委托的具体事项、权限、期限等内容。"
+    },
+    {
+      "review_key": "external-01:EXT-0085",
+      "document": "administrative-punishment-law-2021",
+      "article": 20,
+      "cause": "extraction_artifact",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国行政处罚法》第20条：委托行政机关和受委托组织应当将委托书向社会公布。"
+    },
+    {
+      "review_key": "external-01:EXT-0094",
+      "document": "administrative-punishment-law-2021",
+      "article": 41,
+      "cause": "extraction_artifact",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国行政处罚法》第41条：电子技术监控设备记录违法事实应当真实、清晰、完整、准确。"
+    },
+    {
+      "review_key": "external-01:EXT-0095",
+      "document": "administrative-punishment-law-2021",
+      "article": 41,
+      "cause": "extraction_artifact",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国行政处罚法》第41条：行政机关应当审核记录内容是否符合要求；"
+    },
+    {
+      "review_key": "external-01:EXT-0150",
+      "document": "civil-code-2020",
+      "article": 131,
+      "cause": "legal_autonomy_alternative_not_matched",
+      "predicted_category": "private_autonomy",
+      "predicted_function": "none",
+      "reason": "自治文件或当事人约定片段",
+      "evidence": "《中华人民共和国民法典》第131条：第一百三十一条　民事主体行使权利时，应当履行法律规定的和当事人约定的义务。"
+    },
+    {
+      "review_key": "external-01:EXT-0172",
+      "document": "civil-code-2020",
+      "article": 199,
+      "cause": "extraction_artifact",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国民法典》第199条：存续期间届满，撤销权、解除权等权利消灭。"
+    },
+    {
+      "review_key": "external-01:EXT-0183",
+      "document": "civil-code-2020",
+      "article": 243,
+      "cause": "mention_guard_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "纯合法性宣示或原则性依法表述，未补足规范内容",
+      "evidence": "《中华人民共和国民法典》第243条：第二百四十三条　为了公共利益的需要，依照法律规定的权限和程序可以征收集体所有的土地和组织、个人的房屋以及其他不动产。"
+    },
+    {
+      "review_key": "external-01:EXT-0184",
+      "document": "civil-code-2020",
+      "article": 243,
+      "cause": "mention_guard_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "纯合法性宣示或原则性依法表述，未补足规范内容",
+      "evidence": "《中华人民共和国民法典》第243条：第二百四十三条　为了公共利益的需要，依照法律规定的权限和程序可以征收集体所有的土地和组织、个人的房屋以及其他不动产。"
+    },
+    {
+      "review_key": "external-01:EXT-0185",
+      "document": "civil-code-2020",
+      "article": 244,
+      "cause": "mention_guard_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "《中华人民共和国民法典》第244条：不得违反法律规定的权限和程序征收集体所有的土地。"
+    },
+    {
+      "review_key": "external-01:EXT-0189",
+      "document": "civil-code-2020",
+      "article": 246,
+      "cause": "extraction_artifact",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国民法典》第246条：国有财产由国务院代表国家行使所有权。"
+    },
+    {
+      "review_key": "external-02:EXT-0057",
+      "document": "civil-code-2020",
+      "article": 511,
+      "cause": "unspecified_subject_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "依法应当执行政府定价或者政府指导价的，依照规定履行。"
+    },
+    {
+      "review_key": "external-02:EXT-0107",
+      "document": "civil-code-2020",
+      "article": 1109,
+      "cause": "unspecified_subject_policy",
+      "predicted_category": "internal_reference",
+      "predicted_function": "none",
+      "reason": "同法内部引用片段；证书、表单、证照或文书名称片段",
+      "evidence": "前款规定的证明材料应当经收养人所在国外交机关或者外交机关授权的机构认证，并经中华人民共和国驻该国使领馆认证，但是国家另有规定的除外。"
+    },
+    {
+      "review_key": "external-02:EXT-0122",
+      "document": "civil-code-2020",
+      "article": 1230,
+      "cause": "other_residual",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "第一千二百三十条　因污染环境、破坏生态发生纠纷，行为人应当就法律规定的不承担责任或者减轻责任的情形及其行为与损害之间不存在因果关系承担举证责任。"
+    },
+    {
+      "review_key": "external-02:EXT-0123",
+      "document": "civil-code-2020",
+      "article": 1232,
+      "cause": "bare_violation_mention_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "第一千二百三十二条　侵权人违反法律规定故意污染环境、破坏生态造成严重后果的，被侵权人有权请求相应的惩罚性赔偿。"
+    },
+    {
+      "review_key": "external-02:EXT-0131",
+      "document": "civil-procedure-law-2017",
+      "article": 13,
+      "cause": "mention_guard_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "当事人有权在法律规定的范围内处分自己的民事权利和诉讼权利。"
+    },
+    {
+      "review_key": "external-02:EXT-0136",
+      "document": "civil-procedure-law-2017",
+      "article": 96,
+      "cause": "bare_violation_mention_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "调解协议的内容不得违反法律规定。"
+    },
+    {
+      "review_key": "external-02:EXT-0155",
+      "document": "civil-procedure-law-2017",
+      "article": 200,
+      "cause": "bare_violation_mention_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "（九）违反法律规定，剥夺当事人辩论权利的；"
+    },
+    {
+      "review_key": "external-02:EXT-0159",
+      "document": "civil-procedure-law-2017",
+      "article": 225,
+      "cause": "bare_violation_mention_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "第二百二十五条　当事人、利害关系人认为执行行为违反法律规定的，可以向负责执行的人民法院提出书面异议。"
+    },
+    {
+      "review_key": "external-02:EXT-0174",
+      "document": "civil-procedure-law-2021",
+      "article": 13,
+      "cause": "mention_guard_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "当事人有权在法律规定的范围内处分自己的民事权利和诉讼权利。"
+    },
+    {
+      "review_key": "external-02:EXT-0179",
+      "document": "civil-procedure-law-2021",
+      "article": 43,
+      "cause": "bare_violation_mention_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "当事人认为案件由审判员一人独任审理违反法律规定的，可以向人民法院提出异议。"
+    },
+    {
+      "review_key": "external-02:EXT-0181",
+      "document": "civil-procedure-law-2021",
+      "article": 99,
+      "cause": "bare_violation_mention_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "调解协议的内容不得违反法律规定。"
+    },
+    {
+      "review_key": "external-02:EXT-0200",
+      "document": "civil-procedure-law-2021",
+      "article": 207,
+      "cause": "bare_violation_mention_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "（九）违反法律规定，剥夺当事人辩论权利的；"
+    },
+    {
+      "review_key": "external-03:EXT-0188",
+      "document": "company-law-2023",
+      "article": 14,
+      "cause": "other_residual",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "法律规定公司不得成为对所投资企业的债务承担连带责任的出资人的，从其规定。"
+    },
+    {
+      "review_key": "external-04:EXT-0065",
+      "document": "constitution-1982",
+      "article": 8,
+      "cause": "mention_guard_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "《中华人民共和国宪法（1982年）》第8条：参加农村集体经济组织的劳动者，有权在法律规定的范围内经营自留地、自留山、家庭副业和饲养自留畜。"
+    },
+    {
+      "review_key": "external-04:EXT-0070",
+      "document": "constitution-1982",
+      "article": 11,
+      "cause": "other_residual",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国宪法（1982年）》第11条：第十一条　在法律规定范围内的城乡劳动者个体经济，是社会主义公有制经济的补充。"
+    },
+    {
+      "review_key": "external-04:EXT-0072",
+      "document": "constitution-1982",
+      "article": 16,
+      "cause": "mention_guard_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "《中华人民共和国宪法（1982年）》第16条：第十六条　国营企业在服从国家的统一领导和全面完成国家计划的前提下，在法律规定的范围内，有经营管理的自主权。"
+    },
+    {
+      "review_key": "external-04:EXT-0078",
+      "document": "constitution-1982",
+      "article": 33,
+      "cause": "constitutional_mention_policy",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国宪法（1982年）》第33条：任何公民享有宪法和法律规定的权利，同时必须履行宪法和法律规定的义务。"
+    },
+    {
+      "review_key": "external-04:EXT-0109",
+      "document": "constitution-1982",
+      "article": 126,
+      "cause": "mention_guard_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "纯合法性宣示或原则性依法表述，未补足规范内容",
+      "evidence": "《中华人民共和国宪法（1982年）》第126条：第一百二十六条　人民法院依照法律规定独立行使审判权，不受行政机关、社会团体和个人的干涉。"
+    },
+    {
+      "review_key": "external-04:EXT-0111",
+      "document": "constitution-1982",
+      "article": 131,
+      "cause": "mention_guard_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "纯合法性宣示或原则性依法表述，未补足规范内容",
+      "evidence": "《中华人民共和国宪法（1982年）》第131条：第一百三十一条　人民检察院依照法律规定独立行使检察权，不受行政机关、社会团体和个人的干涉。"
+    },
+    {
+      "review_key": "external-04:EXT-0113",
+      "document": "constitution-2018",
+      "article": 8,
+      "cause": "mention_guard_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "《中华人民共和国宪法（2018年修正文本）》第8条：参加农村集体经济组织的劳动者，有权在法律规定的范围内经营自留地、自留山、家庭副业和饲养自留畜。"
+    },
+    {
+      "review_key": "external-04:EXT-0119",
+      "document": "constitution-2018",
+      "article": 11,
+      "cause": "other_residual",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国宪法（2018年修正文本）》第11条：第十一条　在法律规定范围内的个体经济、私营经济等非公有制经济，是社会主义市场经济的重要组成部分。"
+    },
+    {
+      "review_key": "external-04:EXT-0122",
+      "document": "constitution-2018",
+      "article": 16,
+      "cause": "mention_guard_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "《中华人民共和国宪法（2018年修正文本）》第16条：第十六条　国有企业在法律规定的范围内有权自主经营。"
+    },
+    {
+      "review_key": "external-04:EXT-0129",
+      "document": "constitution-2018",
+      "article": 33,
+      "cause": "constitutional_mention_policy",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国宪法（2018年修正文本）》第33条：任何公民享有宪法和法律规定的权利，同时必须履行宪法和法律规定的义务。"
+    },
+    {
+      "review_key": "external-04:EXT-0165",
+      "document": "constitution-2018",
+      "article": 131,
+      "cause": "mention_guard_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "纯合法性宣示或原则性依法表述，未补足规范内容",
+      "evidence": "《中华人民共和国宪法（2018年修正文本）》第131条：第一百三十一条　人民法院依照法律规定独立行使审判权，不受行政机关、社会团体和个人的干涉。"
+    },
+    {
+      "review_key": "external-04:EXT-0167",
+      "document": "constitution-2018",
+      "article": 136,
+      "cause": "mention_guard_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "纯合法性宣示或原则性依法表述，未补足规范内容",
+      "evidence": "《中华人民共和国宪法（2018年修正文本）》第136条：第一百三十六条　人民检察院依照法律规定独立行使检察权，不受行政机关、社会团体和个人的干涉。"
+    },
+    {
+      "review_key": "external-04:EXT-0176",
+      "document": "criminal-law-2009",
+      "article": 30,
+      "cause": "other_residual",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "《中华人民共和国刑法》第30条：第三十条　公司、企业、事业单位、机关、团体实施的危害社会的行为，法律规定为单位犯罪的，应当负刑事责任。"
+    },
+    {
+      "review_key": "external-04:EXT-0186",
+      "document": "criminal-law-2009",
+      "article": 86,
+      "cause": "unspecified_subject_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "《中华人民共和国刑法》第86条：被假释的犯罪分子，在假释考验期限内，有违反法律、行政法规或者国务院公安部门有关假释的监督管理规定的行为，尚未构成新的犯罪的，应当依照法定程序撤销假释，收监执行未执行完毕的刑罚。"
+    },
+    {
+      "review_key": "external-05:EXT-0090",
+      "document": "criminal-law-2020",
+      "article": 86,
+      "cause": "unspecified_subject_policy",
+      "predicted_category": "generic_mention",
+      "predicted_function": "mention",
+      "reason": "原则性依法表述，未指向可定位外部法源",
+      "evidence": "被假释的犯罪分子，在假释考验期限内，有违反法律、行政法规或者国务院有关部门关于假释的监督管理规定的行为，尚未构成新的犯罪的，应当依照法定程序撤销假释，收监执行未执行完毕的刑罚。"
+    },
+    {
+      "review_key": "external-06:EXT-0122",
+      "document": "external-audit-2c909fdd678bf17901678bf5c6680131",
+      "article": 160,
+      "cause": "extraction_artifact",
+      "predicted_category": "internal_reference",
+      "predicted_function": "none",
+      "reason": "同法内部引用片段；未发现外部法引用",
+      "evidence": "中华人民共和国香港特别行政区基本法（第160条）「除香港特别行政区选举法列明者外，有关团体和企业须获得其所在界别分组相应资格后持续运作三年以上方可成为该界别分组选民。」"
+    },
+    {
+      "review_key": "external-06:EXT-0124",
+      "document": "external-audit-2c909fdd678bf17901678bf5c6680131",
+      "article": 160,
+      "cause": "extraction_artifact",
+      "predicted_category": "internal_reference",
+      "predicted_function": "none",
+      "reason": "同法内部引用片段；未发现外部法引用",
+      "evidence": "中华人民共和国香港特别行政区基本法（第160条）「除香港特别行政区选举法列明者外，有关团体和企业须获得其所在界别相应资格后持续运作三年以上方可成为该界别选民。」"
+    },
+    {
+      "review_key": "external-07:EXT-0004",
+      "document": "中国人民解放军军官军衔条例",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "第一条　根据《中华人民共和国宪法》和《中华人民共和国兵役法》的有关规定，制定本条例。"
+    },
+    {
+      "review_key": "external-07:EXT-0007",
+      "document": "中华人民共和国海岛保护法",
+      "article": 26,
+      "cause": "other_residual",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "确需建造的，应当依照有关城乡规划、土地管理、环境保护等法律、法规的规定执行。"
+    },
+    {
+      "review_key": "external-07:EXT-0041",
+      "document": "中华人民共和国居民身份证法",
+      "article": 23,
+      "cause": "named_reference_without_application_marker",
+      "predicted_category": "internal_reference",
+      "predicted_function": "none",
+      "reason": "同法内部引用片段；废止或施行条款片段",
+      "evidence": "第二十三条　本法自2004年1月1日起施行，《中华人民共和国居民身份证条例》同时废止。"
+    },
+    {
+      "review_key": "external-07:EXT-0049",
+      "document": "中华人民共和国税收征收管理法",
+      "article": 20,
+      "cause": "other_residual",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "纳税人、扣缴义务人的财务、会计制度或者财务、会计处理办法与国务院或者国务院财政、税务主管部门有关税收的规定抵触的，依照国务院或者国务院财政、税务主管部门有关税收的规定计算应纳税款、代扣代缴和代收代缴税款。"
+    },
+    {
+      "review_key": "external-07:EXT-0104",
+      "document": "中华人民共和国保险法",
+      "article": 133,
+      "cause": "other_residual",
+      "predicted_category": "internal_reference",
+      "predicted_function": "none",
+      "reason": "同法内部引用片段",
+      "evidence": "第一百三十三条　保险监督管理机构依照本法和国务院规定的职责，遵循依法、公开、公正的原则，对保险业实施监督管理，维护保险市场秩序，保护投保人、被保险人和受益人的合法权益。"
+    },
+    {
+      "review_key": "external-07:EXT-0134",
+      "document": "中华人民共和国中医药法",
+      "article": 60,
+      "cause": "other_residual",
+      "predicted_category": "internal_reference",
+      "predicted_function": "none",
+      "reason": "同法内部引用片段",
+      "evidence": "军队的中医药管理，由军队卫生主管部门依照本法和军队有关规定组织实施。"
+    },
+    {
+      "review_key": "external-07:EXT-0135",
+      "document": "中华人民共和国中医药法",
+      "article": 61,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "第六十一条　民族自治地方可以根据《中华人民共和国民族区域自治法》和本法的有关规定，结合实际，制定促进和规范本地方少数民族医药事业发展的办法。"
+    },
+    {
+      "review_key": "external-07:EXT-0160",
+      "document": "中华人民共和国船舶吨税法",
+      "article": 22,
+      "cause": "repeal_policy_false",
+      "predicted_category": "repeal_commencement",
+      "predicted_function": "historical",
+      "reason": "废止或施行条款片段",
+      "evidence": "2011年12月5日国务院公布的《中华人民共和国船舶吨税暂行条例》同时废止。"
+    },
+    {
+      "review_key": "external-07:EXT-0177",
+      "document": "计算机软件保护条例",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "第一条　为了保护计算机软件著作权人的权益，调整计算机软件在开发、传播和使用中发生的利益关系，鼓励计算机软件的开发与应用，促进软件产业和国民经济信息化的发展，根据《中华人民共和国著作权法》，制定本条例。"
+    },
+    {
+      "review_key": "external-07:EXT-0199",
+      "document": "中华人民共和国邮政法实施细则",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "第一条　根据《中华人民共和国邮政法》(以下简称《邮政法》)的规定，制定本实施细则。"
+    },
+    {
+      "review_key": "external-07:EXT-0200",
+      "document": "中华人民共和国邮政法实施细则",
+      "article": 4,
+      "cause": "unspecified_subject_policy",
+      "predicted_category": "no_reference_span",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "第四条　未经邮政企业委托，任何单位或者个人不得经营信函、明信片或者其他具有信件性质的物品的寄递业务，但国务院另有规定的除外。"
+    },
+    {
+      "review_key": "external-08:EXT-0035",
+      "document": "external-audit-ff8080816f3cbb3c016f40dd0536080e",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "第一条　为了加强对规划的环境影响评价工作，提高规划的科学性，从源头预防环境污染和生态破坏，促进经济、社会和环境的全面协调可持续发展，根据《中华人民共和国环境影响评价法》，制定本条例。"
+    },
+    {
+      "review_key": "external-08:EXT-0044",
+      "document": "external-audit-ff8080816f3cbb3c016f40dea19f087a",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "第一条　为了加强医疗废物的安全管理，防止疾病传播，保护环境，保障人体健康，根据《中华人民共和国传染病防治法》和《中华人民共和国固体废物污染环境防治法》，制定本条例。"
+    },
+    {
+      "review_key": "external-08:EXT-0048",
+      "document": "external-audit-ff8080816f3cbb3c016f40df32460884",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "第一条　为了防治船舶及其有关作业活动污染海洋环境，根据《中华人民共和国海洋环境保护法》，制定本条例。"
+    },
+    {
+      "review_key": "external-08:EXT-0054",
+      "document": "external-audit-ff8080816f3cbb3c016f40df32460884",
+      "article": 74,
+      "cause": "named_reference_without_application_marker",
+      "predicted_category": "none",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "第七十四条　县级以上人民政府渔业主管部门负责渔港水域内非军事船舶和渔港水域外渔业船舶污染海洋环境的监督管理，负责保护渔业水域生态环境工作，负责调查处理《中华人民共和国海洋环境保护法》第五条第四款规定的渔业污染事故。"
+    },
+    {
+      "review_key": "external-08:EXT-0056",
+      "document": "external-audit-ff8080816f3cbb3c016f40e063d508c7",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "第一条　为了加强对放射性物品运输的安全管理，保障人体健康，保护环境，促进核能、核技术的开发与和平利用，根据《中华人民共和国放射性污染防治法》，制定本条例。"
+    },
+    {
+      "review_key": "external-08:EXT-0062",
+      "document": "external-audit-ff8080816f3cbb3c016f40e3cfa70969",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "第一条　为了提高乡村医生的职业道德和业务素质，加强乡村医生从业管理，保护乡村医生的合法权益，保障村民获得初级卫生保健服务，根据《中华人民共和国执业医师法》(以下称执业医师法)的规定，制定本条例。"
+    },
+    {
+      "review_key": "external-08:EXT-0075",
+      "document": "external-audit-ff8080816f3cbb3c016f40ee9ee50c0f",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "第一条　为了严格规范安全生产条件，进一步加强安全生产监督管理，防止和减少生产安全事故，根据《中华人民共和国安全生产法》的有关规定，制定本条例。"
+    },
+    {
+      "review_key": "external-08:EXT-0077",
+      "document": "external-audit-ff8080816f3cbb3c016f40f31d430d8b",
+      "article": 1,
+      "cause": "implementation_basis_policy_false",
+      "predicted_category": "internal_reference",
+      "predicted_function": "none",
+      "reason": "同法内部引用片段",
+      "evidence": "第一条　为实施《中华人民共和国海洋环境保护法》，防止海洋石油勘探开发对海洋环境的污染损害，特制定本条例。"
+    },
+    {
+      "review_key": "external-08:EXT-0089",
+      "document": "external-audit-ff8080816f3cbb3c016f40f93dba0f16",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "第一条　为了加强对危险废物收集、贮存和处置经营活动的监督管理，防治危险废物污染环境，根据《中华人民共和国固体废物污染环境防治法》，制定本办法。"
+    },
+    {
+      "review_key": "external-08:EXT-0094",
+      "document": "external-audit-ff8080816f3cbb3c016f40fe730c106d",
+      "article": 1,
+      "cause": "implementation_basis_policy_false",
+      "predicted_category": "internal_reference",
+      "predicted_function": "none",
+      "reason": "同法内部引用片段",
+      "evidence": "第一条　为实施《中华人民共和国海洋环境保护法》，严格控制向海洋倾倒废弃物，防止对海洋环境的污染损害，保持生态平衡，保护海洋资源，促进海洋事业的发展，特制定本条例。"
+    },
+    {
+      "review_key": "external-08:EXT-0096",
+      "document": "external-audit-ff8080816f3cbb3c016f40fe730c106d",
+      "article": 15,
+      "cause": "named_reference_without_application_marker",
+      "predicted_category": "none",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "第十五条　倾倒废弃物的船舶、航空器、平台和其他载运工具，凡属《中华人民共和国海洋环境保护法》第八十九条、第九十一条规定的情形，可免于承担赔偿责任。"
+    },
+    {
+      "review_key": "external-08:EXT-0105",
+      "document": "external-audit-ff8080816f3cbb3c016f41099ee712ca",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "第一条　为了加强对放射性废物的安全管理，保护环境，保障人体健康，根据《中华人民共和国放射性污染防治法》，制定本条例。"
+    },
+    {
+      "review_key": "external-08:EXT-0120",
+      "document": "external-audit-ff8080816f3cbb3c016f41103e211490",
+      "article": 49,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "外派海员类(不含渔业船员)对外劳务合作的管理办法，由国务院交通运输主管部门根据《中华人民共和国船员条例》以及本条例的有关规定另行制定。"
+    },
+    {
+      "review_key": "external-08:EXT-0139",
+      "document": "external-audit-ff8080816f3cbb3c016f41168ef4165f",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "第一条　根据《中华人民共和国执业医师法》(以下简称《执业医师法》)的规定，制定本办法。"
+    },
+    {
+      "review_key": "external-08:EXT-0158",
+      "document": "external-audit-ff8080816f3cbb3c016f412396fc1973",
+      "article": 1,
+      "cause": "named_reference_without_application_marker",
+      "predicted_category": "internal_reference",
+      "predicted_function": "none",
+      "reason": "同法内部引用片段",
+      "evidence": "第一条　为贯彻落实《中共中央关于教育体制改革的决定》，加快发展地方教育事业，扩大地方教育经费的资金来源，特制定本规定。"
+    },
+    {
+      "review_key": "external-09:EXT-0012",
+      "document": "external-audit-ff8080816f3cbb3c016f414169611f09",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖；未发现外部法引用",
+      "evidence": "《中国公民因私事往来香港地区或者澳门地区的暂行管理办法》第1条：第一条　根据《中华人民共和国公民出境入境管理法》第十七条的规定，制定本办法。｜外部引用：《中华人民共和国公民出境入境管理法》 第十七条"
+    },
+    {
+      "review_key": "external-09:EXT-0018",
+      "document": "external-audit-ff8080816f3cbb3c016f414212f61f1c",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖；未发现外部法引用",
+      "evidence": "《行政区划管理条例》第1条：第一条　为了加强行政区划的管理，根据《中华人民共和国宪法》和《中华人民共和国地方各级人民代表大会和地方各级人民政府组织法》、《中华人民共和国民族区域自治法》的有关规定，制定本条例。｜外部引用：《中华人民共和国宪法》《中华人民共和国地方各级人民代表大会和地方各级人民政府组织法》《中华人民共和国民族区域自治法》 有关规定"
+    },
+    {
+      "review_key": "external-09:EXT-0024",
+      "document": "external-audit-ff8080816f3cbb3c016f415620d42280",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖；未发现外部法引用",
+      "evidence": "《医疗用毒性药品管理办法》第1条：第一条　为加强医疗用毒性药品的管理，防止中毒或死亡事故的发生，根据《中华人民共和国药品管理法》的规定，制定本办法。｜外部引用：《中华人民共和国药品管理法》 有关规定"
+    },
+    {
+      "review_key": "external-09:EXT-0027",
+      "document": "external-audit-ff8080816f3cbb3c016f41585aaa22a1",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖；未发现外部法引用",
+      "evidence": "《扫除文盲工作条例》第1条：第一条　为了提高中华民族的文化素质，促进社会主义物质文明和精神文明建设，根据《中华人民共和国宪法》的有关规定，制定本条例。｜外部引用：《中华人民共和国宪法》 有关规定"
+    },
+    {
+      "review_key": "external-09:EXT-0163",
+      "document": "external-audit-ff8080816f3e9784016f41d53efd00b7",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖",
+      "evidence": "《防治海洋工程建设项目污染损害海洋环境管理条例》第1条：第一条　为了防治和减轻海洋工程建设项目(以下简称海洋工程)污染损害海洋环境，维护海洋生态平衡，保护海洋资源，根据《中华人民共和国海洋环境保护法》，制定本条例。｜外部引用：《中华人民共和国海洋环境保护法》 制定依据"
+    },
+    {
+      "review_key": "external-10:EXT-0023",
+      "document": "external-audit-ff8080816f3e9784016f424f1b4a04d9",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖；未发现外部法引用",
+      "evidence": "废弃电器电子产品回收处理管理条例第1条：第一条　为了规范废弃电器电子产品的回收处理活动，促进资源综合利用和循环经济发展，保护环境，保障人体健康，根据《中华人民共和国清洁生产促进法》和《中华人民共和国固体废物污染环境防治法》的有关规定，制定本条例。｜触发：中华人民共和国清洁生产促进法、中华人民共和国固体废物污染环境防治法"
+    },
+    {
+      "review_key": "external-10:EXT-0028",
+      "document": "external-audit-ff8080816f3e9784016f424ff3ad04e9",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖；未发现外部法引用",
+      "evidence": "中华人民共和国商标法实施条例第1条：第一条　根据《中华人民共和国商标法》(以下简称商标法)，制定本条例。｜触发：中华人民共和国商标法"
+    },
+    {
+      "review_key": "external-10:EXT-0072",
+      "document": "external-audit-ff8080816f3e9784016f4253f35d051a",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖；未发现外部法引用",
+      "evidence": "民兵工作条例第1条：第一条　为了做好民兵工作，加强国防后备力量建设，根据《中华人民共和国兵役法》的有关规定，制定本条例。｜触发：中华人民共和国兵役法"
+    },
+    {
+      "review_key": "external-10:EXT-0093",
+      "document": "external-audit-ff8080816f3e98bd016f423fc6ee03e1",
+      "article": 2,
+      "cause": "named_reference_without_application_marker",
+      "predicted_category": "none",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "奥林匹克标志保护条例第2条：(六)《奥林匹克宪章》和相关奥林匹克运动会主办城市合同中规定的其他与在中国境内举办的奥林匹克运动会有关的标志。｜触发：《奥林匹克宪章》及主办城市合同"
+    },
+    {
+      "review_key": "external-10:EXT-0123",
+      "document": "external-audit-ff808081777d07c50177b8d5366638be",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖；未发现外部法引用",
+      "evidence": "中华人民共和国渔业法实施细则第1条：第一条　根据《中华人民共和国渔业法》(以下简称《渔业法》)第三十四条的规定，制定本实施细则。｜触发：中华人民共和国渔业法"
+    },
+    {
+      "review_key": "external-10:EXT-0124",
+      "document": "external-audit-ff808081777d07c50177b8d5366638be",
+      "article": 2,
+      "cause": "named_reference_without_application_marker",
+      "predicted_category": "none",
+      "predicted_function": "none",
+      "reason": "未发现外部法引用",
+      "evidence": "中华人民共和国渔业法实施细则第2条：第二条　《渔业法》及本实施细则中下列用语的含义是：｜触发：中华人民共和国渔业法"
+    },
+    {
+      "review_key": "external-10:EXT-0142",
+      "document": "external-audit-ff8081817ab22e0c017abd51fda1054a",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖；未发现外部法引用",
+      "evidence": "中国人民解放军选举全国人民代表大会和县级以上地方各级人民代表大会代表的办法第1条：第一条　根据《中华人民共和国宪法》和《中华人民共和国全国人民代表大会和地方各级人民代表大会选举法》的有关规定，制定本办法。｜触发：中华人民共和国宪法、中华人民共和国全国人民代表大会和地方各级人民代表大会选举法"
+    },
+    {
+      "review_key": "external-10:EXT-0165",
+      "document": "external-audit-ff80818180e0a61301811e3e6c391f6f",
+      "article": 1,
+      "cause": "legislative_basis_policy_false",
+      "predicted_category": "legislative_basis",
+      "predicted_function": "basis",
+      "reason": "句法主干为根据或依据《X》制定本法，不是适用型依赖；未发现外部法引用",
+      "evidence": "中华人民共和国海关统计条例第1条：第一条　为了科学、有效地开展海关统计工作，保障海关统计的准确性、及时性、完整性，根据《中华人民共和国海关法》和《中华人民共和国统计法》的有关规定，制定本条例。｜触发：中华人民共和国海关法、中华人民共和国统计法"
+    }
+  ],
+  "target": {
+    "recall_threshold": 0.9,
+    "precision_threshold": 0.8,
+    "recall_achieved": 0.914316,
+    "precision_achieved": 0.851167,
+    "passed": true
+  },
+  "tests": {
+    "command": "python -m pytest -q",
+    "passed": 98,
+    "failed": 0
+  },
+  "gold_labels_modified": false
+}

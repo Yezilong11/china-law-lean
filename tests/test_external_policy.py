@@ -89,6 +89,92 @@ class ExternalPolicyRegressionTests(unittest.TestCase):
         self.assertTrue(result.reason)
 
 
+class RecallRuleRegressionTests(unittest.TestCase):
+    """Assertions frozen by the round-two classifier recall pass."""
+
+    def test_statutory_delegation_is_reservation(self) -> None:
+        result = classify_reference("设立法人，法律、行政法规规定须经有关机关批准的，依照其规定。")
+        self.assertTrue(result.is_external)
+        self.assertEqual(result.category, "reservation")
+
+    def test_statutory_allocation_of_state_property(self) -> None:
+        result = classify_reference("法律规定专属于国家所有的不动产和动产，任何组织或者个人不能取得所有权。")
+        self.assertTrue(result.is_external)
+        self.assertEqual(result.category, "generic_application")
+
+    def test_legal_alternative_keeps_legal_prong(self) -> None:
+        result = classify_reference("法律规定或者当事人约定不得留置的动产，不得留置。")
+        self.assertTrue(result.is_external)
+        self.assertIn("private_autonomy", result.all_categories)
+        self.assertIn("generic_application", result.all_categories)
+
+    def test_wide_reservation_subject(self) -> None:
+        result = classify_reference("法律、行政法规以及国务院决定对有限责任公司注册资本实缴另有规定的，从其规定。")
+        self.assertTrue(result.is_external)
+        self.assertEqual(result.category, "reservation")
+
+    def test_external_exception_proviso(self) -> None:
+        result = classify_reference("依法取得的行政许可，除法律、法规规定依照法定条件和程序可以转让的外，不得转让。")
+        self.assertTrue(result.is_external)
+        self.assertEqual(result.category, "reservation")
+
+    def test_regulation_title_containing_license_word(self) -> None:
+        result = classify_reference("应当依照《安全生产许可证条例》的规定对其进行查验")
+        self.assertTrue(result.is_external)
+        self.assertEqual(result.category, "named_administrative_regulation")
+        self.assertIn("certificate_form", result.all_categories)
+
+    def test_law_title_containing_contract_word(self) -> None:
+        result = classify_reference("该格式条款适用《中华人民共和国合同法》关于合同格式条款的规定")
+        self.assertTrue(result.is_external)
+        self.assertEqual(result.category, "named_law")
+
+    def test_normative_document_title_forms(self) -> None:
+        result = classify_reference("依照《中国共产党章程》和有关规定执行")
+        self.assertTrue(result.is_external)
+        self.assertEqual(result.category, "named_normative_document")
+
+    def test_bare_criminal_law_reference(self) -> None:
+        result = classify_reference("依照刑法关于受贿罪、滥用职权罪或者其他罪的规定，依法追究刑事责任")
+        self.assertTrue(result.is_external)
+        self.assertEqual(result.category, "named_law")
+
+    def test_bare_trademark_law_paragraph_reference(self) -> None:
+        result = classify_reference("依照商标法第四十九条第二款规定申请撤销国际注册商标")
+        self.assertTrue(result.is_external)
+        self.assertEqual(result.category, "named_law")
+
+    def test_compliance_with_named_law(self) -> None:
+        result = classify_reference("公司发行公司债券应当符合《中华人民共和国证券法》规定的发行条件")
+        self.assertTrue(result.is_external)
+        self.assertEqual(result.category, "named_law")
+
+    def test_audit_independence_is_external_but_trial_is_mention(self) -> None:
+        audit = classify_reference("审计机关依照法律规定独立行使审计监督权")
+        trial = classify_reference("人民法院依照法律规定对民事案件独立进行审判")
+        self.assertTrue(audit.is_external)
+        self.assertEqual(audit.category, "generic_application")
+        self.assertFalse(trial.is_external)
+        self.assertEqual(trial.category, "generic_mention")
+
+    def test_scope_and_permission_phrases_stay_mention(self) -> None:
+        result = classify_reference(
+            "为了公共利益的需要，依照法律规定的权限和程序征收、征用不动产或者动产的，应当给予公平、合理的补偿。"
+        )
+        self.assertFalse(result.is_external)
+        self.assertEqual(result.category, "generic_mention")
+
+    def test_pure_objects_autonomy_and_repeal_stay_false(self) -> None:
+        self.assertFalse(classify_reference("颁发《民用爆炸物品安全生产许可证》").is_external)
+        self.assertFalse(classify_reference("公司章程另有规定的除外").is_external)
+        self.assertFalse(classify_reference("《中华人民共和国居民身份证条例》同时废止").is_external)
+
+    def test_compliance_review_standard_is_generic_application(self) -> None:
+        result = classify_reference("不符合法律规定的，裁定驳回申请")
+        self.assertTrue(result.is_external)
+        self.assertEqual(result.category, "generic_application")
+
+
 class Article58ExceptionScopeTests(unittest.TestCase):
     def test_scope_covers_only_first_paragraph(self) -> None:
         scope = article_58_exception_scope()
