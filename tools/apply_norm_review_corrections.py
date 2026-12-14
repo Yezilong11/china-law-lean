@@ -59,6 +59,8 @@ def main() -> None:
                 norm["span"]["quote"] = quote
             if "corrected_inherited_from" in review:
                 norm["inherited_from"] = review["corrected_inherited_from"]
+            if review.get("corrected_table") is not None:
+                norm["table"] = review["corrected_table"]
             norm["quote_sha256"] = hashlib.sha256(norm["span"]["quote"].encode("utf-8")).hexdigest()
             norm["review_status"] = "expert_corrected"
             norm["expert_review"] = {
