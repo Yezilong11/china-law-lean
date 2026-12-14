@@ -549139,6 +549139,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第114段；inventory span 1020-1031。原quote及两列单元格逐字正确，数值为总磷0.25千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "30.总磷"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 25"
+          }
+        ],
+        "cells": [
+          "30.总磷",
+          "0. 25"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549175,6 +549196,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第116段；inventory span 1032-1049。原quote及两列单元格逐字正确，数值为单质磷（以P计）0.05千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "31.单质磷（以P计）"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 05"
+          }
+        ],
+        "cells": [
+          "31.单质磷（以P计）",
+          "0. 05"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549211,6 +549253,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第118段；inventory span 1050-1069。原quote及两列单元格逐字正确，数值为有机磷农药（以P计）0.05千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "32.有机磷农药（以P计）"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 05"
+          }
+        ],
+        "cells": [
+          "32.有机磷农药（以P计）",
+          "0. 05"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549247,6 +549310,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第120段；inventory span 1070-1081。原quote及两列单元格逐字正确，数值为乐果0.05千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "33.乐果"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 05"
+          }
+        ],
+        "cells": [
+          "33.乐果",
+          "0. 05"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549283,6 +549367,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第122段；inventory span 1082-1096。原quote及两列单元格逐字正确，数值为甲基对硫磷0.05千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "34.甲基对硫磷"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 05"
+          }
+        ],
+        "cells": [
+          "34.甲基对硫磷",
+          "0. 05"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549319,6 +549424,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第124段；inventory span 1097-1110。原quote及两列单元格逐字正确，数值为马拉硫磷0.05千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "35.马拉硫磷"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 05"
+          }
+        ],
+        "cells": [
+          "35.马拉硫磷",
+          "0. 05"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549355,6 +549481,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第126段；inventory span 1111-1123。原quote及两列单元格逐字正确，数值为对硫磷0.05千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "36.对硫磷"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 05"
+          }
+        ],
+        "cells": [
+          "36.对硫磷",
+          "0. 05"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549391,6 +549538,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第128段；inventory span 1124-1148。原quote及两列单元格逐字正确，数值为五氯酚及五氯酚钠（以五氯酚计）0.25千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "37.五氯酚及五氯酚钠（以五氯酚计）"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 25"
+          }
+        ],
+        "cells": [
+          "37.五氯酚及五氯酚钠（以五氯酚计）",
+          "0. 25"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549427,6 +549595,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第130段；inventory span 1149-1162。原quote及两列单元格逐字正确，数值为三氯甲烷0.04千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "38.三氯甲烷"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 04"
+          }
+        ],
+        "cells": [
+          "38.三氯甲烷",
+          "0. 04"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549463,6 +549652,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第132段；inventory span 1163-1191。原quote及两列单元格逐字正确，数值为可吸附有机卤化物（AOX）（以Cl计）0.25千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "39.可吸附有机卤化物（AOX）（以Cl计）"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 25"
+          }
+        ],
+        "cells": [
+          "39.可吸附有机卤化物（AOX）（以Cl计）",
+          "0. 25"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549499,6 +549709,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第134段；inventory span 1192-1205。原quote及两列单元格逐字正确，数值为四氯化碳0.04千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "40.四氯化碳"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 04"
+          }
+        ],
+        "cells": [
+          "40.四氯化碳",
+          "0. 04"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549535,6 +549766,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第136段；inventory span 1206-1219。原quote及两列单元格逐字正确，数值为三氯乙烯0.04千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "41.三氯乙烯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 04"
+          }
+        ],
+        "cells": [
+          "41.三氯乙烯",
+          "0. 04"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549571,6 +549823,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第138段；inventory span 1220-1233。原quote及两列单元格逐字正确，数值为四氯乙烯0.04千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "42.四氯乙烯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 04"
+          }
+        ],
+        "cells": [
+          "42.四氯乙烯",
+          "0. 04"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549607,6 +549880,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第140段；inventory span 1234-1244。原quote及两列单元格逐字正确，数值为苯0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "43.苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "43.苯",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549643,6 +549937,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第142段；inventory span 1245-1256。原quote及两列单元格逐字正确，数值为甲苯0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "44.甲苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "44.甲苯",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549679,6 +549994,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第144段；inventory span 1257-1268。原quote及两列单元格逐字正确，数值为乙苯0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "45.乙苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "45.乙苯",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549715,6 +550051,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第146段；inventory span 1269-1283。原quote及两列单元格逐字正确，数值为邻－二甲苯0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "46.邻－二甲苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "46.邻－二甲苯",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549751,6 +550108,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第148段；inventory span 1284-1298。原quote及两列单元格逐字正确，数值为对－二甲苯0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "47.对－二甲苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "47.对－二甲苯",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549787,6 +550165,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第150段；inventory span 1299-1313。原quote及两列单元格逐字正确，数值为间－二甲苯0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "48.间－二甲苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "48.间－二甲苯",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549823,6 +550222,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第152段；inventory span 1314-1325。原quote及两列单元格逐字正确，数值为氯苯0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "49.氯苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "49.氯苯",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549859,6 +550279,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第154段；inventory span 1326-1339。原quote及两列单元格逐字正确，数值为邻二氯苯0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "50.邻二氯苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "50.邻二氯苯",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549895,6 +550336,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第156段；inventory span 1340-1353。原quote及两列单元格逐字正确，数值为对二氯苯0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "51.对二氯苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "51.对二氯苯",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549931,6 +550393,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第158段；inventory span 1354-1368。原quote及两列单元格逐字正确，数值为对硝基氯苯0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "52.对硝基氯苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "52.对硝基氯苯",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -549967,6 +550450,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第160段；inventory span 1369-1388。原quote及两列单元格逐字正确，数值为2，4－二硝基氯苯0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "53. 2，4－二硝基氯苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "53. 2，4－二硝基氯苯",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550003,6 +550507,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第162段；inventory span 1389-1400。原quote及两列单元格逐字正确，数值为苯酚0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "54.苯酚"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "54.苯酚",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550039,6 +550564,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第164段；inventory span 1401-1414。原quote及两列单元格逐字正确，数值为间－甲酚0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "55.间－甲酚"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "55.间－甲酚",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550075,6 +550621,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第166段；inventory span 1415-1432。原quote及两列单元格逐字正确，数值为2，4－二氯酚0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "56. 2，4－二氯酚"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "56. 2，4－二氯酚",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550111,6 +550678,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第168段；inventory span 1433-1452。原quote及两列单元格逐字正确，数值为2，4，6－三氯酚0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "57. 2，4，6－三氯酚"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "57. 2，4，6－三氯酚",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550147,6 +550735,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第170段；inventory span 1453-1470。原quote及两列单元格逐字正确，数值为邻苯二甲酸二丁酯0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "58.邻苯二甲酸二丁酯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "58.邻苯二甲酸二丁酯",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550183,6 +550792,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第172段；inventory span 1471-1488。原quote及两列单元格逐字正确，数值为邻苯二甲酸二辛酯0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "59.邻苯二甲酸二辛酯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "59.邻苯二甲酸二辛酯",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550219,6 +550849,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第174段；inventory span 1489-1502。原quote及两列单元格逐字正确，数值为丙烯腈0.125千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "60.丙烯腈"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 125"
+          }
+        ],
+        "cells": [
+          "60.丙烯腈",
+          "0. 125"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550255,6 +550906,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第176段；inventory span 1503-1514。原quote及两列单元格逐字正确，数值为总硒0.02千克；但table.section为空，未标识“二、第二类水污染物污染当量值”，且未继承第八条《应税污染物和当量值表》执行规则。table应设section=[“二、第二类水污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确“污染当量值”关系，conditions补回第二类水污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "二、第二类水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "61.总硒"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "61.总硒",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550284,7 +550956,7 @@
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": null,
+      "corrected_quote": "0－1，13－14",
       "corrected_inherited_from": [
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a8-p0-root-17",
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a29-p195-root-81",
@@ -550293,6 +550965,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第182段；inventory span 1560-1579。原quote中的“1.”是表内行号，不是小数；真实区间是0－1、13－14。5吨污水位于原第194段（row-166），按表列顺序与本行重建为同一行；row-166作为孤值拒绝并并入本行。table应重建为污染物/区间与污染当量值两列，section=[“三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值”]；继承第八条执行规则及pH表注口径。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污染物/区间",
+            "value": "pH值0－1、13－14"
+          },
+          {
+            "name": "污染当量值",
+            "value": "5吨污水"
+          }
+        ],
+        "cells": [
+          "pH值0－1、13－14",
+          "5吨污水"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550322,7 +551015,7 @@
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": null,
+      "corrected_quote": "1－2，12－13",
       "corrected_inherited_from": [
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a8-p0-root-17",
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a29-p195-root-81",
@@ -550331,6 +551024,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第184段；inventory span 1580-1605。原quote把第2、3个pH区间误配成“污染物/污染当量值”两列。本行保留第2区间1－2、12－13；1吨污水位于原第192段（row-165）第二值。第3区间2－3、11－12由row-165承载，不能与本行合并为一条。table应重建为污染物/区间与污染当量值两列，section=[“三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值”]；继承第八条执行规则及pH表注口径。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污染物/区间",
+            "value": "pH值1－2、12－13"
+          },
+          {
+            "name": "污染当量值",
+            "value": "1吨污水"
+          }
+        ],
+        "cells": [
+          "pH值1－2、12－13",
+          "1吨污水"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550360,7 +551074,7 @@
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": null,
+      "corrected_quote": "3－4，10－11",
       "corrected_inherited_from": [
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a8-p0-root-17",
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a29-p195-root-81",
@@ -550369,6 +551083,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第186段；inventory span 1606-1630。原quote把第4、5个pH区间误配成两列。本行保留第4区间3－4、10－11；0.25吨污水位于原第190段（row-164）第二值。第5区间4－5、9－10由row-164承载。table应重建为污染物/区间与污染当量值两列，section=[“三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值”]；继承第八条执行规则及pH表注口径。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污染物/区间",
+            "value": "pH值3－4、10－11"
+          },
+          {
+            "name": "污染当量值",
+            "value": "0.25吨污水"
+          }
+        ],
+        "cells": [
+          "pH值3－4、10－11",
+          "0.25吨污水"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550398,7 +551133,7 @@
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": null,
+      "corrected_quote": "5－6",
       "corrected_inherited_from": [
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a8-p0-root-17",
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a29-p195-root-81",
@@ -550407,6 +551142,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第188段；inventory span 1631-1645。原quote的“6.”是行号，5－6与0.06吨污水配对正确；缺table.section、pH端点口径和第八条执行规则继承。按表注，pH值5－6指大于等于5、小于6；pH值9－10指大于9、小于等于10，其余类推。table应重建为污染物/区间与污染当量值两列，section=[“三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值”]；继承第八条执行规则及pH表注口径。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污染物/区间",
+            "value": "pH值5－6"
+          },
+          {
+            "name": "污染当量值",
+            "value": "0.06吨污水"
+          }
+        ],
+        "cells": [
+          "pH值5－6",
+          "0.06吨污水"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550436,7 +551192,7 @@
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": null,
+      "corrected_quote": "4－5，9－10",
       "corrected_inherited_from": [
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a8-p0-root-17",
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a29-p195-root-81",
@@ -550445,6 +551201,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第190段；inventory span 1646-1663。原quote仅含0.125吨污水、0.25吨污水两个孤立值。按pH表列顺序，0.125吨污水对应第5区间4－5、9－10；0.25吨污水已并入row-162的3－4、10－11行，不得独立成例。table应重建为污染物/区间与污染当量值两列，section=[“三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值”]；继承第八条执行规则及pH表注口径。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污染物/区间",
+            "value": "pH值4－5、9－10"
+          },
+          {
+            "name": "污染当量值",
+            "value": "0.125吨污水"
+          }
+        ],
+        "cells": [
+          "pH值4－5、9－10",
+          "0.125吨污水"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550474,7 +551251,7 @@
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": null,
+      "corrected_quote": "2－3，11－12",
       "corrected_inherited_from": [
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a8-p0-root-17",
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a29-p195-root-81",
@@ -550483,6 +551260,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第192段；inventory span 1664-1676。原quote仅含0.5吨污水、1吨污水两个孤立值。按pH表列顺序，0.5吨污水对应第3区间2－3、11－12；1吨污水已并入row-161的1－2、12－13行。table应重建为污染物/区间与污染当量值两列，section=[“三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值”]；继承第八条执行规则及pH表注口径。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污染物/区间",
+            "value": "pH值2－3、11－12"
+          },
+          {
+            "name": "污染当量值",
+            "value": "0.5吨污水"
+          }
+        ],
+        "cells": [
+          "pH值2－3、11－12",
+          "0.5吨污水"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550519,6 +551317,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第197段；inventory span 1725-1735。原两列配对正确；缺section和第八条执行规则继承。table.section应为“三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值”，原columns/cells保留。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "2.色度"
+          },
+          {
+            "name": "污染当量值",
+            "value": "5吨水·倍"
+          }
+        ],
+        "cells": [
+          "2.色度",
+          "5吨水·倍"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550562,6 +551381,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第199段；inventory span 1736-1755。原两列配对正确，但漏掉同排放口大肠菌群数与余氯量只征收一项的表注限制；该note必须进入exceptions。root-83的conditions错抄COD备注，本行只继承其note文本，不继承该错误条件。table.section应为“三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值”，原columns/cells保留。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "3.大肠菌群数（超标）"
+          },
+          {
+            "name": "污染当量值",
+            "value": "3. 3吨污水"
+          }
+        ],
+        "cells": [
+          "3.大肠菌群数（超标）",
+          "3. 3吨污水"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550605,6 +551445,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第202段；inventory span 1772-1796。原两列配对正确，但漏掉同排放口大肠菌群数与余氯量只征收一项的表注限制；该note必须进入exceptions。root-83的conditions错抄COD备注，本行只继承其note文本，不继承该错误条件。table.section应为“三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值”，原columns/cells保留。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "三、pH值、色度、大肠菌群数、余氯量水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "4.余氯量（用氯消毒的医院废水）"
+          },
+          {
+            "name": "污染当量值",
+            "value": "3. 3吨污水"
+          }
+        ],
+        "cells": [
+          "4.余氯量（用氯消毒的医院废水）",
+          "3. 3吨污水"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550648,6 +551509,32 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第209段；inventory span 1897-1912。原quote包含禽畜养殖场、1.牛、0.1头，行内容完整；但table.section误填表头“类型/污染当量值/备注”，列名退化为列1/列2/列3，且漏掉本节适用前提和存栏规模门槛。table应设section=[“四、禽畜养殖业、小型企业和第三产业水污染物污染当量值”]，语义列为类型/子类型/污染当量值。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "generic",
+        "region": "table",
+        "section": [
+          "四、禽畜养殖业、小型企业和第三产业水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "类型",
+            "value": "禽畜养殖场"
+          },
+          {
+            "name": "子类型",
+            "value": "牛"
+          },
+          {
+            "name": "污染当量值",
+            "value": "0.1头"
+          }
+        ],
+        "cells": [
+          "禽畜养殖场",
+          "牛",
+          "0.1头"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550682,7 +551569,7 @@
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": null,
+      "corrected_quote": "2.猪\n1头",
       "corrected_inherited_from": [
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a8-p0-root-17",
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a29-p205-root-84",
@@ -550691,6 +551578,32 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第214段；inventory span 1954-1969。原quote把上一行“2.猪”的1头与“3.鸡、鸭等家禽30羽”拼成一行。正确结构必须拆为两条：猪=1头；鸡鸭等家禽=30羽。受本次一输入一输出限制，corrected_template完整保留两项并明确工程侧拆分；table.section应改为第四节，不得保留误截的section=[“2.猪”]。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "generic",
+        "region": "table",
+        "section": [
+          "四、禽畜养殖业、小型企业和第三产业水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "类型",
+            "value": "禽畜养殖场"
+          },
+          {
+            "name": "子类型",
+            "value": "猪"
+          },
+          {
+            "name": "污染当量值",
+            "value": "1头"
+          }
+        ],
+        "cells": [
+          "禽畜养殖场",
+          "猪",
+          "1头"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550720,7 +551633,7 @@
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": null,
+      "corrected_quote": "4.小型企业\n1. 8吨污水",
       "corrected_inherited_from": [
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a8-p0-root-17",
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a29-p205-root-84"
@@ -550728,6 +551641,32 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第218段；inventory span 1977-2002。原quote把上一行“4.小型企业”的1.8吨污水与“5.饮食娱乐服务业0.5吨污水”拼成一行。正确结构必须拆为两条；corrected_template完整保留两项并明确工程侧拆分。table.section应改为第四节，不得保留误截的section=[“4.小型企业”]。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "generic",
+        "region": "table",
+        "section": [
+          "四、禽畜养殖业、小型企业和第三产业水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "类型",
+            "value": "小型企业"
+          },
+          {
+            "name": "子类型",
+            "value": ""
+          },
+          {
+            "name": "污染当量值",
+            "value": "1.8吨污水"
+          }
+        ],
+        "cells": [
+          "小型企业",
+          "",
+          "1.8吨污水"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550776,6 +551715,32 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第221段；inventory span 2003-2017。原quote“6.医院/消毒/0.14床”是医院消毒按床计量的行，内容正确；但table.section错承“4.小型企业”，列名为列1/列2/列3，且漏医院病床数大于20张的备注。table应设section为第四节，语义列为类型/情形/污染当量值。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "generic",
+        "region": "table",
+        "section": [
+          "四、禽畜养殖业、小型企业和第三产业水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "类型",
+            "value": "医院"
+          },
+          {
+            "name": "子类型",
+            "value": "消毒"
+          },
+          {
+            "name": "污染当量值",
+            "value": "0.14床"
+          }
+        ],
+        "cells": [
+          "医院",
+          "消毒",
+          "0.14床"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550810,7 +551775,7 @@
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": null,
+      "corrected_quote": "2. 8吨污水",
       "corrected_inherited_from": [
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a8-p0-root-17",
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a29-p205-root-84",
@@ -550819,6 +551784,107 @@
       "confidence": "medium",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第225段；inventory span 2042-2060。原quote把“消毒2.8吨污水”和“不消毒0.07床”两个医院行拼成一行。正确结构必须拆为两条；corrected_template完整保留两项并明确工程侧拆分。table.section应为第四节，并保留医院病床数大于20张的备注。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "generic",
+        "region": "table",
+        "section": [
+          "四、禽畜养殖业、小型企业和第三产业水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "类型",
+            "value": "医院"
+          },
+          {
+            "name": "子类型",
+            "value": "消毒"
+          },
+          {
+            "name": "污染当量值",
+            "value": "2.8吨污水"
+          }
+        ],
+        "cells": [
+          "医院",
+          "消毒",
+          "2.8吨污水"
+        ]
+      },
+      "additional_norms": [
+        {
+          "id": "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a29-row-174-split1",
+          "template": {
+            "id": "tpl:external-audit-6bae366fd9f94fbf9450c48a68bfc68a:effect:未标明:general:::医院消毒0.07床",
+            "modality": "effect",
+            "actor_role": "未标明",
+            "action_key": "医院消毒0.07床",
+            "action_text": "医院消毒0.07床",
+            "consequence": "",
+            "stage": "general",
+            "priority": ""
+          },
+          "span": {
+            "document": "external-audit-6bae366fd9f94fbf9450c48a68bfc68a",
+            "article": 29,
+            "suffix": "",
+            "paragraph": 225,
+            "item": "",
+            "start": 2050,
+            "end": 2060,
+            "quote": "不消毒\n0. 07床",
+            "region": "table"
+          },
+          "applicability": {
+            "actor_role": "未标明",
+            "stage": "general",
+            "conditions": [
+              {
+                "text": "计算无法进行实际监测或者物料衡算的禽畜养殖业、小型企业和第三产业等小型排污者的水污染物污染当量数",
+                "polarity": "positive",
+                "scope": "external-audit-6bae366fd9f94fbf9450c48a68bfc68a#29/p225/root:2042-2060"
+              },
+              {
+                "text": "医院病床数大于20张",
+                "polarity": "positive",
+                "scope": "external-audit-6bae366fd9f94fbf9450c48a68bfc68a#29/p225/root:2042-2060"
+              }
+            ],
+            "exceptions": [],
+            "time_scope": "",
+            "priority": ""
+          },
+          "quote_sha256": "3c745569fdba16e1799c0634bb215fca18448f7084a1d81b1d70055f4432e634",
+          "inherited_from": [],
+          "source": "expert_split_v3",
+          "review_status": "expert_confirmed",
+          "table": {
+            "kind": "generic",
+            "region": "table",
+            "section": [
+              "四、禽畜养殖业、小型企业和第三产业水污染物污染当量值"
+            ],
+            "columns": [
+              {
+                "name": "类型",
+                "value": "医院"
+              },
+              {
+                "name": "子类型",
+                "value": "不消毒"
+              },
+              {
+                "name": "污染当量值",
+                "value": "0.07床"
+              }
+            ],
+            "cells": [
+              "医院",
+              "不消毒",
+              "0.07床"
+            ]
+          }
+        }
+      ],
       "slice": "norm-c179"
     },
     {
@@ -550858,7 +551924,7 @@
         "time_scope": "",
         "priority": ""
       },
-      "corrected_quote": null,
+      "corrected_quote": "1. 4吨污水",
       "corrected_inherited_from": [
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a8-p0-root-17",
         "external-audit-6bae366fd9f94fbf9450c48a68bfc68a-a29-p205-root-84",
@@ -550867,6 +551933,32 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第228段；inventory span 2061-2068。原quote只有孤立值1.4吨污水；依第四节医院表的连续结构，该值属于“6.医院/不消毒”行，与row-174的0.07床共同构成医院不消毒的两项计量口径。不得把1.4吨污水作为无主体孤立数值；table.section应为第四节。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "generic",
+        "region": "table",
+        "section": [
+          "四、禽畜养殖业、小型企业和第三产业水污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "类型",
+            "value": "医院"
+          },
+          {
+            "name": "子类型",
+            "value": "不消毒"
+          },
+          {
+            "name": "污染当量值",
+            "value": "1.4吨污水"
+          }
+        ],
+        "cells": [
+          "医院",
+          "不消毒",
+          "1.4吨污水"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550903,6 +551995,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第232段；inventory span 2098-2110。原quote及两列单元格逐字正确，数值为二氧化硫0.95千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "1.二氧化硫"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 95"
+          }
+        ],
+        "cells": [
+          "1.二氧化硫",
+          "0. 95"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550939,6 +552052,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第234段；inventory span 2111-2123。原quote及两列单元格逐字正确，数值为氮氧化物0.95千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "2.氮氧化物"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 95"
+          }
+        ],
+        "cells": [
+          "2.氮氧化物",
+          "0. 95"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -550975,6 +552109,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第236段；inventory span 2124-2136。原quote及两列单元格逐字正确，数值为一氧化碳16.7千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "3.一氧化碳"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "16. 7"
+          }
+        ],
+        "cells": [
+          "3.一氧化碳",
+          "16. 7"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551011,6 +552166,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第238段；inventory span 2137-2147。原quote及两列单元格逐字正确，数值为氯气0.34千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "4.氯气"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 34"
+          }
+        ],
+        "cells": [
+          "4.氯气",
+          "0. 34"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551047,6 +552223,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第240段；inventory span 2148-2160。原quote及两列单元格逐字正确，数值为氯化氢10.75千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "5.氯化氢"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "10. 75"
+          }
+        ],
+        "cells": [
+          "5.氯化氢",
+          "10. 75"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551083,6 +552280,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第242段；inventory span 2161-2172。原quote及两列单元格逐字正确，数值为氟化物0.87千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "6.氟化物"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 87"
+          }
+        ],
+        "cells": [
+          "6.氟化物",
+          "0. 87"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551119,6 +552337,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第244段；inventory span 2173-2185。原quote及两列单元格逐字正确，数值为氰化氢0.005千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "7.氰化氢"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 005"
+          }
+        ],
+        "cells": [
+          "7.氰化氢",
+          "0. 005"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551155,6 +552394,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第246段；inventory span 2186-2196。原quote及两列单元格逐字正确，数值为硫酸雾0.6千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "8.硫酸雾"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 6"
+          }
+        ],
+        "cells": [
+          "8.硫酸雾",
+          "0. 6"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551191,6 +552451,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第248段；inventory span 2197-2210。原quote及两列单元格逐字正确，数值为铬酸雾0.0007千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "9.铬酸雾"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 0007"
+          }
+        ],
+        "cells": [
+          "9.铬酸雾",
+          "0. 0007"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551227,6 +552508,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第250段；inventory span 2211-2228。原quote及两列单元格逐字正确，数值为汞及其化合物0.0001千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "10.汞及其化合物"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 0001"
+          }
+        ],
+        "cells": [
+          "10.汞及其化合物",
+          "0. 0001"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551263,6 +552565,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第252段；inventory span 2229-2239。原quote及两列单元格逐字正确，数值为一般性粉尘4千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "11.一般性粉尘"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "4"
+          }
+        ],
+        "cells": [
+          "11.一般性粉尘",
+          "4"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551299,6 +552622,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第254段；inventory span 2240-2252。原quote及两列单元格逐字正确，数值为石棉尘0.53千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "12.石棉尘"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 53"
+          }
+        ],
+        "cells": [
+          "12.石棉尘",
+          "0. 53"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551335,6 +552679,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第256段；inventory span 2253-2266。原quote及两列单元格逐字正确，数值为玻璃棉尘2.13千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "13.玻璃棉尘"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "2. 13"
+          }
+        ],
+        "cells": [
+          "13.玻璃棉尘",
+          "2. 13"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551371,6 +552736,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第258段；inventory span 2267-2279。原quote及两列单元格逐字正确，数值为碳黑尘0.59千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "14.碳黑尘"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 59"
+          }
+        ],
+        "cells": [
+          "14.碳黑尘",
+          "0. 59"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551407,6 +552793,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第260段；inventory span 2280-2295。原quote及两列单元格逐字正确，数值为铅及其化合物0.02千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "15.铅及其化合物"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 02"
+          }
+        ],
+        "cells": [
+          "15.铅及其化合物",
+          "0. 02"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551443,6 +552850,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第262段；inventory span 2296-2311。原quote及两列单元格逐字正确，数值为镉及其化合物0.03千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "16.镉及其化合物"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 03"
+          }
+        ],
+        "cells": [
+          "16.镉及其化合物",
+          "0. 03"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551479,6 +552907,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第264段；inventory span 2312-2329。原quote及两列单元格逐字正确，数值为铍及其化合物0.0004千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "17.铍及其化合物"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 0004"
+          }
+        ],
+        "cells": [
+          "17.铍及其化合物",
+          "0. 0004"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551515,6 +552964,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第266段；inventory span 2330-2345。原quote及两列单元格逐字正确，数值为镍及其化合物0.13千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "18.镍及其化合物"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 13"
+          }
+        ],
+        "cells": [
+          "18.镍及其化合物",
+          "0. 13"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551551,6 +553021,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第268段；inventory span 2346-2361。原quote及两列单元格逐字正确，数值为锡及其化合物0.27千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "19.锡及其化合物"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 27"
+          }
+        ],
+        "cells": [
+          "19.锡及其化合物",
+          "0. 27"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551587,6 +553078,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第270段；inventory span 2362-2373。原quote及两列单元格逐字正确，数值为烟尘2.18千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "20.烟尘"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "2. 18"
+          }
+        ],
+        "cells": [
+          "20.烟尘",
+          "2. 18"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551623,6 +553135,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第272段；inventory span 2374-2384。原quote及两列单元格逐字正确，数值为苯0.05千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "21.苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 05"
+          }
+        ],
+        "cells": [
+          "21.苯",
+          "0. 05"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551659,6 +553192,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第274段；inventory span 2385-2396。原quote及两列单元格逐字正确，数值为甲苯0.18千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "22.甲苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 18"
+          }
+        ],
+        "cells": [
+          "22.甲苯",
+          "0. 18"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551695,6 +553249,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第276段；inventory span 2397-2409。原quote及两列单元格逐字正确，数值为二甲苯0.27千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "23.二甲苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 27"
+          }
+        ],
+        "cells": [
+          "23.二甲苯",
+          "0. 27"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551731,6 +553306,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第278段；inventory span 2410-2429。原quote及两列单元格逐字正确，数值为苯并（a）芘0.000002千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "24.苯并（a）芘"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 000002"
+          }
+        ],
+        "cells": [
+          "24.苯并（a）芘",
+          "0. 000002"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551767,6 +553363,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第280段；inventory span 2430-2441。原quote及两列单元格逐字正确，数值为甲醛0.09千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "25.甲醛"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 09"
+          }
+        ],
+        "cells": [
+          "25.甲醛",
+          "0. 09"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551803,6 +553420,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第282段；inventory span 2442-2453。原quote及两列单元格逐字正确，数值为乙醛0.45千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "26.乙醛"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 45"
+          }
+        ],
+        "cells": [
+          "26.乙醛",
+          "0. 45"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551839,6 +553477,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第284段；inventory span 2454-2466。原quote及两列单元格逐字正确，数值为丙烯醛0.06千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "27.丙烯醛"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 06"
+          }
+        ],
+        "cells": [
+          "27.丙烯醛",
+          "0. 06"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551875,6 +553534,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第286段；inventory span 2467-2478。原quote及两列单元格逐字正确，数值为甲醇0.67千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "28.甲醇"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 67"
+          }
+        ],
+        "cells": [
+          "28.甲醇",
+          "0. 67"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551911,6 +553591,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第288段；inventory span 2479-2490。原quote及两列单元格逐字正确，数值为酚类0.35千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "29.酚类"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 35"
+          }
+        ],
+        "cells": [
+          "29.酚类",
+          "0. 35"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551947,6 +553648,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第290段；inventory span 2491-2503。原quote及两列单元格逐字正确，数值为沥青烟0.19千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "30.沥青烟"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 19"
+          }
+        ],
+        "cells": [
+          "30.沥青烟",
+          "0. 19"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -551983,6 +553705,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第292段；inventory span 2504-2516。原quote及两列单元格逐字正确，数值为苯胺类0.21千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "31.苯胺类"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 21"
+          }
+        ],
+        "cells": [
+          "31.苯胺类",
+          "0. 21"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -552019,6 +553762,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第294段；inventory span 2517-2529。原quote及两列单元格逐字正确，数值为氯苯类0.72千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "32.氯苯类"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 72"
+          }
+        ],
+        "cells": [
+          "32.氯苯类",
+          "0. 72"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -552055,6 +553819,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第296段；inventory span 2530-2542。原quote及两列单元格逐字正确，数值为硝基苯0.17千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "33.硝基苯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 17"
+          }
+        ],
+        "cells": [
+          "33.硝基苯",
+          "0. 17"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -552091,6 +553876,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第298段；inventory span 2543-2555。原quote及两列单元格逐字正确，数值为丙烯腈0.22千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "34.丙烯腈"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 22"
+          }
+        ],
+        "cells": [
+          "34.丙烯腈",
+          "0. 22"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -552127,6 +553933,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第300段；inventory span 2556-2568。原quote及两列单元格逐字正确，数值为氯乙烯0.55千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "35.氯乙烯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 55"
+          }
+        ],
+        "cells": [
+          "35.氯乙烯",
+          "0. 55"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -552163,6 +553990,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第302段；inventory span 2569-2580。原quote及两列单元格逐字正确，数值为光气0.04千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "36.光气"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 04"
+          }
+        ],
+        "cells": [
+          "36.光气",
+          "0. 04"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -552199,6 +554047,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第304段；inventory span 2581-2593。原quote及两列单元格逐字正确，数值为硫化氢0.29千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "37.硫化氢"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 29"
+          }
+        ],
+        "cells": [
+          "37.硫化氢",
+          "0. 29"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -552235,6 +554104,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第306段；inventory span 2594-2604。原quote及两列单元格逐字正确，数值为氨9.09千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "38.氨"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "9. 09"
+          }
+        ],
+        "cells": [
+          "38.氨",
+          "9. 09"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -552271,6 +554161,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第308段；inventory span 2605-2617。原quote及两列单元格逐字正确，数值为三甲胺0.32千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "39.三甲胺"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 32"
+          }
+        ],
+        "cells": [
+          "39.三甲胺",
+          "0. 32"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -552307,6 +554218,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第310段；inventory span 2618-2630。原quote及两列单元格逐字正确，数值为甲硫醇0.04千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "40.甲硫醇"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 04"
+          }
+        ],
+        "cells": [
+          "40.甲硫醇",
+          "0. 04"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -552343,6 +554275,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第312段；inventory span 2631-2643。原quote及两列单元格逐字正确，数值为甲硫醚0.28千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "41.甲硫醚"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 28"
+          }
+        ],
+        "cells": [
+          "41.甲硫醚",
+          "0. 28"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -552379,6 +554332,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第314段；inventory span 2644-2657。原quote及两列单元格逐字正确，数值为二甲二硫0.28千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "42.二甲二硫"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "0. 28"
+          }
+        ],
+        "cells": [
+          "42.二甲二硫",
+          "0. 28"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -552415,6 +554389,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第316段；inventory span 2658-2667。原quote及两列单元格逐字正确，数值为苯乙烯25千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "43.苯乙烯"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "25"
+          }
+        ],
+        "cells": [
+          "43.苯乙烯",
+          "25"
+        ]
+      },
       "slice": "norm-c179"
     },
     {
@@ -552451,6 +554446,27 @@
       "confidence": "high",
       "evidence": "data/normalized/external-audit-6bae366fd9f94fbf9450c48a68bfc68a.json 第29条第318段；inventory span 2668-2678。原quote及两列单元格逐字正确，数值为二硫化碳20千克；但table.section为空，未标识“五、大气污染物污染当量值”，且未继承第八条表执行规则。table应设section=[“五、大气污染物污染当量值”]并保留原columns/cells；action_key去除表内序号并明确污染当量值关系，conditions补回大气污染物计税语境。",
       "official_url": "https://flk.npc.gov.cn/detail?id=6bae366fd9f94fbf9450c48a68bfc68a",
+      "corrected_table": {
+        "kind": "pollution_equivalent",
+        "region": "table",
+        "section": [
+          "五、大气污染物污染当量值"
+        ],
+        "columns": [
+          {
+            "name": "污　染　物",
+            "value": "44.二硫化碳"
+          },
+          {
+            "name": "污染当量值（千克）",
+            "value": "20"
+          }
+        ],
+        "cells": [
+          "44.二硫化碳",
+          "20"
+        ]
+      },
       "slice": "norm-c179"
     },
     {

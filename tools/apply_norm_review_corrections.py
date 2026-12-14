@@ -46,9 +46,9 @@ def main() -> None:
                 norm["applicability"] = review["corrected_applicability"]
             if review.get("corrected_quote") is not None:
                 quote = review["corrected_quote"]
-                doc = normalized[norm["span"]["document"]]
+                ndoc = normalized[norm["span"]["document"]]
                 article = next(
-                    a for a in doc["articles"]
+                    a for a in ndoc["articles"]
                     if a["number"] == norm["span"]["article"] and a.get("suffix", "") == norm["span"]["suffix"]
                 )
                 start = article["text"].find(quote)
