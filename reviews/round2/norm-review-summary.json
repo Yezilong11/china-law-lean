@@ -1,17 +1,16 @@
 {
   "schema_version": 1,
-  "reviewed": 9800,
+  "reviewed": 9900,
   "expected": 26878,
-  "missing": 17078,
+  "missing": 16978,
   "by_verdict": {
-    "corrected": 8391,
-    "rejected": 1025,
-    "confirmed_correct": 380,
-    "needs_legal_review": 4
+    "corrected": 8483,
+    "rejected": 1035,
+    "confirmed_correct": 382
   },
   "by_confidence": {
-    "medium": 787,
-    "high": 9013
+    "medium": 793,
+    "high": 9107
   },
   "corrections": [
     {
@@ -269772,7 +269771,7 @@
       "norm_id": "company-law-2023-a254-p0-root-864",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:company-law-2023:penalty:公司:execution:positive:company-law-2023#254/p1/一:59-79:在法定的会计账簿以外另立会计账簿|positive:company-law-2023#254/p2/二:80-107:提供存在虚假记载或者隐瞒重要事实的财务会计报告::依照《中华人民共和国会计法》等法律、行政法规的规定受处罚",
+        "id": "tpl:company-law-2023:penalty:公司:execution:positive:company-law-2023#254/p0/root:0-58:在法定的会计账簿以外另立会计账簿，或者提供存在虚假记载或者隐瞒重要事实的财务会计报告::依照《中华人民共和国会计法》等法律、行政法规的规定受处罚",
         "modality": "penalty",
         "actor_role": "公司",
         "action_key": "依照《中华人民共和国会计法》等法律、行政法规的规定受处罚",
@@ -269786,14 +269785,9 @@
         "stage": "execution",
         "conditions": [
           {
-            "text": "在法定的会计账簿以外另立会计账簿",
+            "text": "在法定的会计账簿以外另立会计账簿，或者提供存在虚假记载或者隐瞒重要事实的财务会计报告",
             "polarity": "positive",
-            "scope": "company-law-2023#254/p1/一:59-79"
-          },
-          {
-            "text": "提供存在虚假记载或者隐瞒重要事实的财务会计报告",
-            "polarity": "positive",
-            "scope": "company-law-2023#254/p2/二:80-107"
+            "scope": "company-law-2023#254/p0/root:0-58"
           }
         ],
         "exceptions": [],
@@ -269850,7 +269844,7 @@
       "norm_id": "company-law-2023-a256-p0-root-868",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:company-law-2023:penalty:公司:execution:positive:company-law-2023#256/p0/root:0-110:公司在未清偿债务前分配公司财产|positive:company-law-2023#256/p0/root:0-110:公司在进行清算时|positive:company-law-2023#256/p0/root:0-110:公司对资产负债表或者财产清单作虚假记载|positive:company-law-2023#256/p0/root:0-110:公司隐匿财产::对公司处以隐匿财产或者未清偿债务前分配公司财产金额百分之五以上百分之十以下的罚款",
+        "id": "tpl:company-law-2023:penalty:公司:execution:positive:company-law-2023#256/p0/root:0-110:公司在进行清算时|positive:company-law-2023#256/p0/root:0-110:公司隐匿财产，公司对资产负债表或者财产清单作虚假记载，或者公司在未清偿债务前分配公司财产::对公司处以隐匿财产或者未清偿债务前分配公司财产金额百分之五以上百分之十以下的罚款",
         "modality": "penalty",
         "actor_role": "公司",
         "action_key": "对公司处以隐匿财产或者未清偿债务前分配公司财产金额百分之五以上百分之十以下的罚款",
@@ -269869,17 +269863,7 @@
             "scope": "company-law-2023#256/p0/root:0-110"
           },
           {
-            "text": "公司隐匿财产",
-            "polarity": "positive",
-            "scope": "company-law-2023#256/p0/root:0-110"
-          },
-          {
-            "text": "公司对资产负债表或者财产清单作虚假记载",
-            "polarity": "positive",
-            "scope": "company-law-2023#256/p0/root:0-110"
-          },
-          {
-            "text": "公司在未清偿债务前分配公司财产",
+            "text": "公司隐匿财产，公司对资产负债表或者财产清单作虚假记载，或者公司在未清偿债务前分配公司财产",
             "polarity": "positive",
             "scope": "company-law-2023#256/p0/root:0-110"
           }
@@ -269891,7 +269875,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized L3203（第二百五十六条）；inventory span 0-110 引文逐字一致、region=main、table={}。动作保留法定罚款计算基础；条件分列清算语境及三项违法行为，不再把全句后果抄成条件。",
+      "evidence": "normalized L3203（第二百五十六条）；inventory span 0-110 引文逐字一致、region=main、table={}。动作保留法定罚款计算基础；条件保留清算语境，三项违法行为以“或者”连接，不再把全句后果抄成条件。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8081818c9108eb018cb6922f750c07",
       "slice": "norm-c092"
     },
@@ -269899,7 +269883,7 @@
       "norm_id": "company-law-2023-a256-p0-root-869",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:company-law-2023:penalty:直接负责的主管人员和其他直接责任人员:execution:positive:company-law-2023#256/p0/root:110-145:公司在未清偿债务前分配公司财产|positive:company-law-2023#256/p0/root:110-145:公司在进行清算时|positive:company-law-2023#256/p0/root:110-145:公司对资产负债表或者财产清单作虚假记载|positive:company-law-2023#256/p0/root:110-145:公司隐匿财产::处以一万元以上十万元以下的罚款",
+        "id": "tpl:company-law-2023:penalty:直接负责的主管人员和其他直接责任人员:execution:positive:company-law-2023#256/p0/root:110-145:公司在进行清算时|positive:company-law-2023#256/p0/root:110-145:公司隐匿财产，公司对资产负债表或者财产清单作虚假记载，或者公司在未清偿债务前分配公司财产::处以一万元以上十万元以下的罚款",
         "modality": "penalty",
         "actor_role": "直接负责的主管人员和其他直接责任人员",
         "action_key": "处以一万元以上十万元以下的罚款",
@@ -269918,17 +269902,7 @@
             "scope": "company-law-2023#256/p0/root:110-145"
           },
           {
-            "text": "公司隐匿财产",
-            "polarity": "positive",
-            "scope": "company-law-2023#256/p0/root:110-145"
-          },
-          {
-            "text": "公司对资产负债表或者财产清单作虚假记载",
-            "polarity": "positive",
-            "scope": "company-law-2023#256/p0/root:110-145"
-          },
-          {
-            "text": "公司在未清偿债务前分配公司财产",
+            "text": "公司隐匿财产，公司对资产负债表或者财产清单作虚假记载，或者公司在未清偿债务前分配公司财产",
             "polarity": "positive",
             "scope": "company-law-2023#256/p0/root:110-145"
           }
@@ -269942,7 +269916,7 @@
         "company-law-2023-a256-p0-root-868"
       ],
       "confidence": "high",
-      "evidence": "normalized L3203（第二百五十六条）；inventory span 110-145 引文逐字一致、region=main、table={}。罚款对象为直接负责的主管人员和其他直接责任人员；条件继承root-868的清算违法行为。",
+      "evidence": "normalized L3203（第二百五十六条）；inventory span 110-145 引文逐字一致、region=main、table={}。罚款对象为直接负责的主管人员和其他直接责任人员；条件继承root-868的清算语境，三项违法行为保持择一关系。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8081818c9108eb018cb6922f750c07",
       "slice": "norm-c092"
     },
@@ -269950,7 +269924,7 @@
       "norm_id": "company-law-2023-a257-p0-root-870",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:company-law-2023:penalty:承担资产评估、验资或者验证的机构:execution:positive:company-law-2023#257/p0/root:0-95:承担资产评估、验资或者验证的机构提供有重大遗漏的报告|positive:company-law-2023#257/p0/root:0-95:承担资产评估、验资或者验证的机构提供虚假材料::依照《中华人民共和国资产评估法》、《中华人民共和国注册会计师法》等法律、行政法规的规定受处罚",
+        "id": "tpl:company-law-2023:penalty:承担资产评估、验资或者验证的机构:execution:positive:company-law-2023#257/p0/root:0-95:承担资产评估、验资或者验证的机构提供虚假材料，或者提供有重大遗漏的报告::依照《中华人民共和国资产评估法》、《中华人民共和国注册会计师法》等法律、行政法规的规定受处罚",
         "modality": "penalty",
         "actor_role": "承担资产评估、验资或者验证的机构",
         "action_key": "依照《中华人民共和国资产评估法》、《中华人民共和国注册会计师法》等法律、行政法规的规定受处罚",
@@ -269964,12 +269938,7 @@
         "stage": "execution",
         "conditions": [
           {
-            "text": "承担资产评估、验资或者验证的机构提供虚假材料",
-            "polarity": "positive",
-            "scope": "company-law-2023#257/p0/root:0-95"
-          },
-          {
-            "text": "承担资产评估、验资或者验证的机构提供有重大遗漏的报告",
+            "text": "承担资产评估、验资或者验证的机构提供虚假材料，或者提供有重大遗漏的报告",
             "polarity": "positive",
             "scope": "company-law-2023#257/p0/root:0-95"
           }
@@ -269981,7 +269950,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized L3215（第二百五十七条）；inventory span 0-95 引文逐字一致、region=main、table={}。本条是处罚规范，不是procedure；主体具体化为评估、验资、验证机构，条件分列两项违法行为，阶段为execution。",
+      "evidence": "normalized L3215（第二百五十七条）；inventory span 0-95 引文逐字一致、region=main、table={}。本条是处罚规范，不是procedure；主体具体化为评估、验资、验证机构，两项违法行为以“或者”连接，阶段为execution。",
       "official_url": "https://flk.npc.gov.cn/detail?id=ff8081818c9108eb018cb6922f750c07",
       "slice": "norm-c092"
     },
@@ -270034,7 +270003,7 @@
       "norm_id": "company-law-2023-a258-p0-root-872",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:company-law-2023:liability:公司登记机关负有责任的领导人员和直接责任人员:execution:positive:company-law-2023#258/p0/root:0-66:公司登记机关履行职责不当|positive:company-law-2023#258/p0/root:0-66:公司登记机关违反法律、行政法规规定未履行职责::被依法给予政务处分",
+        "id": "tpl:company-law-2023:liability:公司登记机关负有责任的领导人员和直接责任人员:execution:positive:company-law-2023#258/p0/root:0-66:公司登记机关违反法律、行政法规规定未履行职责，或者履行职责不当::被依法给予政务处分",
         "modality": "liability",
         "actor_role": "公司登记机关负有责任的领导人员和直接责任人员",
         "action_key": "被依法给予政务处分",
@@ -270048,12 +270017,7 @@
         "stage": "execution",
         "conditions": [
           {
-            "text": "公司登记机关违反法律、行政法规规定未履行职责",
-            "polarity": "positive",
-            "scope": "company-law-2023#258/p0/root:0-66"
-          },
-          {
-            "text": "公司登记机关履行职责不当",
+            "text": "公司登记机关违反法律、行政法规规定未履行职责，或者履行职责不当",
             "polarity": "positive",
             "scope": "company-law-2023#258/p0/root:0-66"
           }
@@ -270073,7 +270037,7 @@
       "norm_id": "company-law-2023-a259-p0-root-873",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:company-law-2023:permission:公司登记机关:execution:positive:company-law-2023#259/p0/root:0-133:未依法登记为有限责任公司或者股份有限公司的分公司而冒用其分公司名义|positive:company-law-2023#259/p0/root:0-133:未依法登记为有限责任公司或者股份有限公司而冒用其名义::并处十万元以下的罚款",
+        "id": "tpl:company-law-2023:permission:公司登记机关:execution:positive:company-law-2023#259/p0/root:0-133:未依法登记为有限责任公司或者股份有限公司而冒用其名义，或者未依法登记为有限责任公司或者股份有限公司的分公司而冒用其分公司名义::并处十万元以下的罚款",
         "modality": "permission",
         "actor_role": "公司登记机关",
         "action_key": "并处十万元以下的罚款",
@@ -270087,12 +270051,7 @@
         "stage": "execution",
         "conditions": [
           {
-            "text": "未依法登记为有限责任公司或者股份有限公司而冒用其名义",
-            "polarity": "positive",
-            "scope": "company-law-2023#259/p0/root:0-133"
-          },
-          {
-            "text": "未依法登记为有限责任公司或者股份有限公司的分公司而冒用其分公司名义",
+            "text": "未依法登记为有限责任公司或者股份有限公司而冒用其名义，或者未依法登记为有限责任公司或者股份有限公司的分公司而冒用其分公司名义",
             "polarity": "positive",
             "scope": "company-law-2023#259/p0/root:0-133"
           }
@@ -270112,7 +270071,7 @@
       "norm_id": "company-law-2023-a260-p0-root-874",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:company-law-2023:permission:公司登记机关:execution:positive:company-law-2023#260/p0/root:0-73:公司开业后自行停业连续六个月以上|positive:company-law-2023#260/p0/root:0-73:公司成立后无正当理由超过六个月未开业:exception:company-law-2023#260/p0/root:0-73:公司依法办理歇业:吊销营业执照",
+        "id": "tpl:company-law-2023:permission:公司登记机关:execution:positive:company-law-2023#260/p0/root:0-73:公司成立后无正当理由超过六个月未开业，或者公司开业后自行停业连续六个月以上:exception:company-law-2023#260/p0/root:0-73:公司依法办理歇业:吊销营业执照",
         "modality": "permission",
         "actor_role": "公司登记机关",
         "action_key": "吊销营业执照",
@@ -270126,12 +270085,7 @@
         "stage": "execution",
         "conditions": [
           {
-            "text": "公司成立后无正当理由超过六个月未开业",
-            "polarity": "positive",
-            "scope": "company-law-2023#260/p0/root:0-73"
-          },
-          {
-            "text": "公司开业后自行停业连续六个月以上",
+            "text": "公司成立后无正当理由超过六个月未开业，或者公司开业后自行停业连续六个月以上",
             "polarity": "positive",
             "scope": "company-law-2023#260/p0/root:0-73"
           }
@@ -273339,6 +273293,73 @@
       "slice": "norm-c093"
     },
     {
+      "norm_id": "constitution-1982-a32-p0-root-94",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-1982:duty:中华人民共和国:general:::保护在中国境内的外国人的合法权利和利益",
+        "modality": "duty",
+        "actor_role": "中华人民共和国",
+        "action_key": "保护在中国境内的外国人的合法权利和利益",
+        "action_text": "保护在中国境内的外国人的合法权利和利益",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": "中华人民共和国保护在中国境内的外国人的合法权利和利益",
+      "corrected_inherited_from": null,
+      "confidence": "high",
+      "evidence": "normalized L396（第32条）；inventory span 0-57，quote逐字一致、region=main、table={}。同一quote前句是“中华人民共和国保护外国人合法权利利益”的国家义务，后句是“在中国境内的外国人遵守法律”的守法义务，主体与规范内容不同；应拆成两条。固定100行格式下不强行合并，留待法律/建模复核。 仲裁：同句权利与义务已拆为两个规范实例；原实例承载权利/保护义务，additional_norms承载守法/履行义务。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf59eb80037",
+      "additional_norms": [
+        {
+          "id": "constitution-1982-a32-p0-root-94-split1",
+          "template": {
+            "id": "tpl:constitution-1982:duty:在中国境内的外国人:general:::遵守中华人民共和国的法律",
+            "modality": "duty",
+            "actor_role": "在中国境内的外国人",
+            "action_key": "遵守中华人民共和国的法律",
+            "action_text": "遵守中华人民共和国的法律",
+            "consequence": "",
+            "stage": "general",
+            "priority": ""
+          },
+          "span": {
+            "document": "constitution-1982",
+            "article": 32,
+            "suffix": "",
+            "paragraph": 0,
+            "item": "",
+            "start": 33,
+            "end": 56,
+            "quote": "在中国境内的外国人必须遵守中华人民共和国的法律",
+            "region": "main"
+          },
+          "applicability": {
+            "actor_role": "在中国境内的外国人",
+            "stage": "general",
+            "conditions": [],
+            "exceptions": [],
+            "time_scope": "",
+            "priority": ""
+          },
+          "quote_sha256": "8530c90a14642658620cb6d94e6edd79c0461ca4d10d045e4172300ce7353134",
+          "inherited_from": [],
+          "source": "expert_split_v3",
+          "review_status": "expert_confirmed",
+          "table": {}
+        }
+      ],
+      "slice": "norm-c093"
+    },
+    {
       "norm_id": "constitution-1982-a32-p1-root-95",
       "verdict": "corrected",
       "corrected_template": {
@@ -273422,6 +273443,73 @@
       "confidence": "high",
       "evidence": "normalized L408（第33条）；inventory span 33-52，quote逐字一致、region=main、table={}。法律面前平等是公民基本权利；other改right，actor补全“中华人民共和国”，action去主体，conditions删除整句自指。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf59eb80037",
+      "slice": "norm-c093"
+    },
+    {
+      "norm_id": "constitution-1982-a33-p2-root-98",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-1982:right:任何公民:general:::享有宪法和法律规定的权利",
+        "modality": "right",
+        "actor_role": "任何公民",
+        "action_key": "享有宪法和法律规定的权利",
+        "action_text": "享有宪法和法律规定的权利",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "任何公民",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": "任何公民享有宪法和法律规定的权利",
+      "corrected_inherited_from": null,
+      "confidence": "high",
+      "evidence": "normalized L408（第33条）；inventory span 53-87，quote逐字一致、region=main、table={}。同句前半“享有宪法和法律规定的权利”是right，后半“必须履行宪法和法律规定的义务”是duty，模态不同；应拆成两条。固定100行格式下不宜把权利降为义务条件，留待法律/建模复核。 仲裁：同句权利与义务已拆为两个规范实例；原实例承载权利/保护义务，additional_norms承载守法/履行义务。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf59eb80037",
+      "additional_norms": [
+        {
+          "id": "constitution-1982-a33-p2-root-98-split1",
+          "template": {
+            "id": "tpl:constitution-1982:duty:任何公民:general:::履行宪法和法律规定的义务",
+            "modality": "duty",
+            "actor_role": "任何公民",
+            "action_key": "履行宪法和法律规定的义务",
+            "action_text": "履行宪法和法律规定的义务",
+            "consequence": "",
+            "stage": "general",
+            "priority": ""
+          },
+          "span": {
+            "document": "constitution-1982",
+            "article": 33,
+            "suffix": "",
+            "paragraph": 0,
+            "item": "",
+            "start": 70,
+            "end": 86,
+            "quote": "同时必须履行宪法和法律规定的义务",
+            "region": "main"
+          },
+          "applicability": {
+            "actor_role": "任何公民",
+            "stage": "general",
+            "conditions": [],
+            "exceptions": [],
+            "time_scope": "",
+            "priority": ""
+          },
+          "quote_sha256": "faa48779df549485f10ad973648b5ea215145e4e0d75f1d6ba075d779eff8833",
+          "inherited_from": [],
+          "source": "expert_split_v3",
+          "review_status": "expert_confirmed",
+          "table": {}
+        }
+      ],
       "slice": "norm-c093"
     },
     {
@@ -274089,6 +274177,73 @@
       "slice": "norm-c093"
     },
     {
+      "norm_id": "constitution-1982-a42-p0-root-123",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-1982:right:中华人民共和国公民:general:::有劳动的权利",
+        "modality": "right",
+        "actor_role": "中华人民共和国公民",
+        "action_key": "有劳动的权利",
+        "action_text": "有劳动的权利",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国公民",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": "中华人民共和国公民有劳动的权利",
+      "corrected_inherited_from": null,
+      "confidence": "high",
+      "evidence": "normalized L516（第42条）；inventory span 0-25，quote逐字一致、region=main、table={}。同句“有劳动的权利”是right，“有劳动的义务”是duty，模态不同；应拆成两条。固定100行格式下不宜只保留一半，留待法律/建模复核。 仲裁：同句权利与义务已拆为两个规范实例；原实例承载权利/保护义务，additional_norms承载守法/履行义务。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf59eb80037",
+      "additional_norms": [
+        {
+          "id": "constitution-1982-a42-p0-root-123-split1",
+          "template": {
+            "id": "tpl:constitution-1982:duty:中华人民共和国公民:general:::履行劳动的义务",
+            "modality": "duty",
+            "actor_role": "中华人民共和国公民",
+            "action_key": "履行劳动的义务",
+            "action_text": "履行劳动的义务",
+            "consequence": "",
+            "stage": "general",
+            "priority": ""
+          },
+          "span": {
+            "document": "constitution-1982",
+            "article": 42,
+            "suffix": "",
+            "paragraph": 0,
+            "item": "",
+            "start": 6,
+            "end": 24,
+            "quote": "中华人民共和国公民有劳动的权利和义务",
+            "region": "main"
+          },
+          "applicability": {
+            "actor_role": "中华人民共和国公民",
+            "stage": "general",
+            "conditions": [],
+            "exceptions": [],
+            "time_scope": "",
+            "priority": ""
+          },
+          "quote_sha256": "4510436a4d1e9d55b4fc9950cf44a0b302402a864e990e00cbbc8a2b027aa627",
+          "inherited_from": [],
+          "source": "expert_split_v3",
+          "review_status": "expert_confirmed",
+          "table": {}
+        }
+      ],
+      "slice": "norm-c093"
+    },
+    {
       "norm_id": "constitution-1982-a42-p1-root-124",
       "verdict": "corrected",
       "corrected_template": {
@@ -274486,6 +274641,73 @@
       "confidence": "high",
       "evidence": "normalized L552（第45条）；inventory span 116-149，quote逐字一致、region=main、table={}。帮助主体是国家和社会，不是仅国家；other改duty，action去主体，conditions删除整句自指。",
       "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf59eb80037",
+      "slice": "norm-c093"
+    },
+    {
+      "norm_id": "constitution-1982-a46-p0-root-138",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-1982:right:中华人民共和国公民:general:::有受教育的权利",
+        "modality": "right",
+        "actor_role": "中华人民共和国公民",
+        "action_key": "有受教育的权利",
+        "action_text": "有受教育的权利",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国公民",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": "中华人民共和国公民有受教育的权利",
+      "corrected_inherited_from": null,
+      "confidence": "high",
+      "evidence": "normalized L564（第46条）；inventory span 0-26，quote逐字一致、region=main、table={}。同句“有受教育的权利”是right，“有受教育的义务”是duty，模态不同；应拆成两条。固定100行格式下不宜只保留一半，留待法律/建模复核。 仲裁：同句权利与义务已拆为两个规范实例；原实例承载权利/保护义务，additional_norms承载守法/履行义务。",
+      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf59eb80037",
+      "additional_norms": [
+        {
+          "id": "constitution-1982-a46-p0-root-138-split1",
+          "template": {
+            "id": "tpl:constitution-1982:duty:中华人民共和国公民:general:::履行受教育的义务",
+            "modality": "duty",
+            "actor_role": "中华人民共和国公民",
+            "action_key": "履行受教育的义务",
+            "action_text": "履行受教育的义务",
+            "consequence": "",
+            "stage": "general",
+            "priority": ""
+          },
+          "span": {
+            "document": "constitution-1982",
+            "article": 46,
+            "suffix": "",
+            "paragraph": 0,
+            "item": "",
+            "start": 6,
+            "end": 25,
+            "quote": "中华人民共和国公民有受教育的权利和义务",
+            "region": "main"
+          },
+          "applicability": {
+            "actor_role": "中华人民共和国公民",
+            "stage": "general",
+            "conditions": [],
+            "exceptions": [],
+            "time_scope": "",
+            "priority": ""
+          },
+          "quote_sha256": "25cbda8d42fdc096ca2a4768a41265cab67529f5e89a344dd7e6ad07e5c204e7",
+          "inherited_from": [],
+          "source": "expert_split_v3",
+          "review_status": "expert_confirmed",
+          "table": {}
+        }
+      ],
       "slice": "norm-c093"
     },
     {
@@ -285499,6 +285721,2730 @@
       "slice": "norm-c097"
     },
     {
+      "norm_id": "constitution-2018-a42-p2-root-135",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国有企业和城乡集体经济组织的劳动者:general::constitution-2018#42/p2/root:101-138:以国家主人翁的态度对待自己的劳动",
+        "modality": "duty",
+        "actor_role": "国有企业和城乡集体经济组织的劳动者",
+        "action_key": "以国家主人翁的态度对待自己的劳动",
+        "action_text": "国有企业和城乡集体经济组织的劳动者都应当以国家主人翁的态度对待自己的劳动。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国有企业和城乡集体经济组织的劳动者",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "义务主体应限定为国有企业和城乡集体经济组织的劳动者，不能泛化为所有劳动者；主体短语不是适用条件。模态、动作和一般阶段正确。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a42-p2-root-136",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国家:general::constitution-2018#42/p2/root:138-164:提倡社会主义劳动竞赛并奖励劳动模范和先进工作者",
+        "modality": "duty",
+        "actor_role": "国家",
+        "action_key": "提倡社会主义劳动竞赛并奖励劳动模范和先进工作者",
+        "action_text": "国家提倡社会主义劳动竞赛，奖励劳动模范和先进工作者。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "这是国家倡导并奖励的宪法义务，other 过泛；action_key 不应重复主体，且不得继承上一句劳动者条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a42-p2-root-137",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国家:general::constitution-2018#42/p2/root:164-177:提倡公民从事义务劳动",
+        "modality": "duty",
+        "actor_role": "国家",
+        "action_key": "提倡公民从事义务劳动",
+        "action_text": "国家提倡公民从事义务劳动。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "国家承担提倡义务劳动的规范义务，other 应改为 duty；上一句劳动者条件与本句无关。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a42-p3-root-138",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国家:general::constitution-2018#42/p3/root:178-199:对就业前的公民进行必要的劳动就业训练",
+        "modality": "duty",
+        "actor_role": "国家",
+        "action_key": "对就业前的公民进行必要的劳动就业训练",
+        "action_text": "国家对就业前的公民进行必要的劳动就业训练。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "就业前的公民",
+            "polarity": "positive",
+            "scope": "constitution-2018#42/p3/root:178-199"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "国家对就业前公民负有训练义务；整句义务被重复写入 conditions，仅保留适用对象“就业前的公民”。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a43-p0-root-139",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:right:中华人民共和国劳动者:general::constitution-2018#43/p0/root:0-23:休息",
+        "modality": "right",
+        "actor_role": "中华人民共和国劳动者",
+        "action_key": "休息",
+        "action_text": "中华人民共和国劳动者有休息的权利。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国劳动者",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "“有休息的权利”是基本权利，other 应改为 right；action_key 不得含条号和权利宣告全文，条件不应重复整句。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a43-p1-root-140",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国家:general::constitution-2018#43/p1/root:24-55:发展劳动者休息和休养的设施并规定职工的工作时间和休假制度",
+        "modality": "duty",
+        "actor_role": "国家",
+        "action_key": "发展劳动者休息和休养的设施并规定职工的工作时间和休假制度",
+        "action_text": "国家发展劳动者休息和休养的设施，规定职工的工作时间和休假制度。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "国家发展休息休养设施、规定工时和休假制度是义务性规范；动作应保留两个并列行为，整句不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a44-p0-root-141",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国家:general::constitution-2018#44/p0/root:0-40:依照法律规定实行企业事业组织的职工和国家机关工作人员的退休制度",
+        "modality": "duty",
+        "actor_role": "国家",
+        "action_key": "依照法律规定实行企业事业组织的职工和国家机关工作人员的退休制度",
+        "action_text": "国家依照法律规定实行企业事业组织的职工和国家机关工作人员的退休制度。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "“依照法律规定”是行为方式而非独立程序模态；国家实行退休制度应标 duty，action_key 去掉条号，整句不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a44-p0-root-142",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国家和社会:general::constitution-2018#44/p0/root:40-58:保障退休人员的生活",
+        "modality": "duty",
+        "actor_role": "国家和社会",
+        "action_key": "保障退休人员的生活",
+        "action_text": "退休人员的生活受到国家和社会的保障。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家和社会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "退休人员",
+            "polarity": "positive",
+            "scope": "constitution-2018#44/p0/root:40-58"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "被动保障句的义务主体是国家和社会，不是退休人员；other 应改为 duty，conditions 仅保留退休人员这一适用对象。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a45-p0-root-143",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:right:中华人民共和国公民:general::constitution-2018#45/p0/root:0-51:从国家和社会获得物质帮助",
+        "modality": "right",
+        "actor_role": "中华人民共和国公民",
+        "action_key": "从国家和社会获得物质帮助",
+        "action_text": "中华人民共和国公民在年老、疾病或者丧失劳动能力的情况下，有从国家和社会获得物质帮助的权利。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国公民",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "年老、疾病或者丧失劳动能力",
+            "polarity": "positive",
+            "scope": "constitution-2018#45/p0/root:0-51"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "这是公民取得物质帮助的基本权利，不是 other；三个法定触发事由应完整保留为择一条件，action_key 去条号。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a45-p0-root-144",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国家:general::constitution-2018#45/p0/root:51-85:发展为公民享受这些权利所需要的社会保险、社会救济和医疗卫生事业",
+        "modality": "duty",
+        "actor_role": "国家",
+        "action_key": "发展为公民享受这些权利所需要的社会保险、社会救济和医疗卫生事业",
+        "action_text": "国家发展为公民享受这些权利所需要的社会保险、社会救济和医疗卫生事业。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a45-p0-root-143"
+      ],
+      "confidence": "high",
+      "evidence": "国家负有发展相关事业的义务；“这些权利”指第45条前句物质帮助权，应通过 inherited_from 关联 root-143，而不是把整句义务当作条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a45-p1-root-145",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国家和社会:general::constitution-2018#45/p1/root:86-115:保障残废军人的生活、抚恤烈士家属、优待军人家属",
+        "modality": "duty",
+        "actor_role": "国家和社会",
+        "action_key": "保障残废军人的生活、抚恤烈士家属、优待军人家属",
+        "action_text": "国家和社会保障残废军人的生活，抚恤烈士家属，优待军人家属。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家和社会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "义务主体是“国家和社会”，不能仅标国家；三个并列保障义务应完整保留，整句不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a45-p2-root-146",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国家和社会:general::constitution-2018#45/p2/root:116-149:帮助安排盲、聋、哑和其他有残疾的公民的劳动、生活和教育",
+        "modality": "duty",
+        "actor_role": "国家和社会",
+        "action_key": "帮助安排盲、聋、哑和其他有残疾的公民的劳动、生活和教育",
+        "action_text": "国家和社会帮助安排盲、聋、哑和其他有残疾的公民的劳动、生活和教育。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家和社会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "盲、聋、哑和其他有残疾的公民",
+            "polarity": "positive",
+            "scope": "constitution-2018#45/p2/root:116-149"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "义务主体应补“社会”；适用对象为盲、聋、哑和其他有残疾的公民，不能把整句义务重复作为条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a46-p0-root-147",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:right:中华人民共和国公民:general::constitution-2018#46/p0/root:0-26:受教育并履行受教育的义务",
+        "modality": "right",
+        "actor_role": "中华人民共和国公民",
+        "action_key": "受教育并履行受教育的义务",
+        "action_text": "中华人民共和国公民有受教育的权利和义务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国公民",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "本条同时确认受教育权利和义务。单模态 schema 下以 right 为主并在 action_text 保留义务成分；工程上应拆成 right 与 duty 两条。action_key 去条号，整句权利宣告不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a46-p1-root-148",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国家:general::constitution-2018#46/p1/root:27-56:培养青年、少年、儿童在品德、智力、体质等方面全面发展",
+        "modality": "duty",
+        "actor_role": "国家",
+        "action_key": "培养青年、少年、儿童在品德、智力、体质等方面全面发展",
+        "action_text": "国家培养青年、少年、儿童在品德、智力、体质等方面全面发展。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "国家培养青少年全面发展的义务不应标 other；动作完整，conditions 不得重复整句。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a47-p0-root-149",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:right:中华人民共和国公民:general::constitution-2018#47/p0/root:0-40:进行科学研究、文学艺术创作和其他文化活动",
+        "modality": "right",
+        "actor_role": "中华人民共和国公民",
+        "action_key": "进行科学研究、文学艺术创作和其他文化活动",
+        "action_text": "中华人民共和国公民有进行科学研究、文学艺术创作和其他文化活动的自由。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国公民",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "这是公民进行科学研究、文学艺术创作和其他文化活动的自由权，other 应改为 right；去条号并清除整句条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a47-p0-root-150",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国家:general::constitution-2018#47/p0/root:40-91:对从事教育、科学、技术、文学、艺术和其他文化事业的公民的有益于人民的创造性工作给予鼓励和帮助",
+        "modality": "duty",
+        "actor_role": "国家",
+        "action_key": "对从事教育、科学、技术、文学、艺术和其他文化事业的公民的有益于人民的创造性工作给予鼓励和帮助",
+        "action_text": "国家对于从事教育、科学、技术、文学、艺术和其他文化事业的公民的有益于人民的创造性工作，给以鼓励和帮助。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "从事教育、科学、技术、文学、艺术和其他文化事业的公民的有益于人民的创造性工作",
+            "polarity": "positive",
+            "scope": "constitution-2018#47/p0/root:40-91"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "国家鼓励帮助的对象须同时满足“从事相关文化事业”和“创造性工作有益于人民”；other 应改为 duty，条件不能吞入“给以鼓励和帮助”这一动作。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a48-p0-root-151",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:right:中华人民共和国妇女:general::constitution-2018#48/p0/root:0-52:在政治、经济、文化、社会和家庭生活等各方面享有同男子平等的权利",
+        "modality": "right",
+        "actor_role": "中华人民共和国妇女",
+        "action_key": "在政治、经济、文化、社会和家庭生活等各方面享有同男子平等的权利",
+        "action_text": "中华人民共和国妇女在政治的、经济的、文化的、社会的和家庭的生活等各方面享有同男子平等的权利。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国妇女",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "妇女平等权主体明确，原未标明错误；模态应为 right，action_key 去条号，权利全文不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a48-p1-root-152",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国家:general::constitution-2018#48/p1/root:53-85:保护妇女的权利和利益、实行男女同工同酬、培养和选拔妇女干部",
+        "modality": "duty",
+        "actor_role": "国家",
+        "action_key": "保护妇女的权利和利益、实行男女同工同酬、培养和选拔妇女干部",
+        "action_text": "国家保护妇女的权利和利益，实行男女同工同酬，培养和选拔妇女干部。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "国家保护妇女权益、实行同工同酬、培养选拔妇女干部均属义务；other 过泛，三个动作须完整保留。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a49-p0-root-153",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:国家:general::constitution-2018#49/p0/root:0-24:保护婚姻、家庭、母亲和儿童",
+        "modality": "duty",
+        "actor_role": "国家",
+        "action_key": "保护婚姻、家庭、母亲和儿童",
+        "action_text": "婚姻、家庭、母亲和儿童受国家的保护。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "国家",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "被动保护句的义务主体是国家，动作是保护婚姻、家庭、母亲和儿童；other 应改为 duty，清除条号与整句条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a49-p1-root-154",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:夫妻双方:general::constitution-2018#49/p1/root:25-40:实行计划生育",
+        "modality": "duty",
+        "actor_role": "夫妻双方",
+        "action_key": "实行计划生育",
+        "action_text": "夫妻双方有实行计划生育的义务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "夫妻双方",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "义务主体是夫妻双方，不是国家；“有……义务”应标 duty，整句不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a49-p2-root-155",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:父母和成年子女:general::constitution-2018#49/p2/root:41-72:父母抚养教育未成年子女；成年子女赡养扶助父母",
+        "modality": "duty",
+        "actor_role": "父母和成年子女",
+        "action_key": "父母抚养教育未成年子女；成年子女赡养扶助父母",
+        "action_text": "父母有抚养教育未成年子女的义务，成年子女有赡养扶助父母的义务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "父母和成年子女",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "同句包含两个义务主体和两个不同对象：父母对未成年子女、成年子女对父母。原国家主体错误；本行以复合 duty 保留，工程上应拆成两条独立义务。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a49-p3-root-156",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:prohibition:未标明:general::constitution-2018#49/p3/root:73-95:破坏婚姻自由",
+        "modality": "prohibition",
+        "actor_role": "未标明",
+        "action_key": "破坏婚姻自由",
+        "action_text": "禁止破坏婚姻自由，禁止虐待老人、妇女和儿童。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "一般禁止规范未列明具体被禁止主体，不能标国家；破坏婚姻自由是完整禁止对象。上一款抚养赡养义务不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a49-p3-root-157",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:prohibition:未标明:general::constitution-2018#49/p3/root:73-95:虐待老人、妇女和儿童",
+        "modality": "prohibition",
+        "actor_role": "未标明",
+        "action_key": "虐待老人、妇女和儿童",
+        "action_text": "禁止破坏婚姻自由，禁止虐待老人、妇女和儿童。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "未标明",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "一般禁止规范未列明具体被禁止主体，不能标国家；虐待老人、妇女和儿童是完整禁止对象，且与 root-156 是同句平行禁止而非继承。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a50-p0-root-158",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:中华人民共和国:general::constitution-2018#50/p0/root:0-43:保护华侨的正当权利和利益，保护归侨和侨眷的合法权利和利益",
+        "modality": "duty",
+        "actor_role": "中华人民共和国",
+        "action_key": "保护华侨的正当权利和利益，保护归侨和侨眷的合法权利和利益",
+        "action_text": "中华人民共和国保护华侨的正当的权利和利益，保护归侨和侨眷的合法的权利和利益。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "保护主体是中华人民共和国，不是未标明；这是国家保护义务，other 应改为 duty，action_key 去条号并保留两类保护对象。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a52-p0-root-160",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:中华人民共和国公民:general::constitution-2018#52/p0/root:0-34:维护国家统一和全国各民族团结",
+        "modality": "duty",
+        "actor_role": "中华人民共和国公民",
+        "action_key": "维护国家统一和全国各民族团结",
+        "action_text": "中华人民共和国公民有维护国家统一和全国各民族团结的义务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国公民",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "“有维护……的义务”应标 duty；action_key 去条号，义务全文不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a54-p0-root-162",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:prohibition:中华人民共和国公民:general::constitution-2018#54/p0/root:0-53:危害祖国的安全、荣誉和利益",
+        "modality": "prohibition",
+        "actor_role": "中华人民共和国公民",
+        "action_key": "危害祖国的安全、荣誉和利益",
+        "action_text": "中华人民共和国公民有维护祖国的安全、荣誉和利益的义务，不得有危害祖国的安全、荣誉和利益的行为。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国公民",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "禁止模态和公民主体正确，但“有维护……的义务”是同句前一个独立义务，不是本禁止规范的条件；本行仅保留禁止危害行为，工程上应另增维护安全、荣誉和利益的 duty。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a55-p0-root-163",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:中华人民共和国每一个公民:general::constitution-2018#55/p0/root:0-34:保卫祖国、抵抗侵略",
+        "modality": "duty",
+        "actor_role": "中华人民共和国每一个公民",
+        "action_key": "保卫祖国、抵抗侵略",
+        "action_text": "保卫祖国、抵抗侵略是中华人民共和国每一个公民的神圣职责。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国每一个公民",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "“神圣职责”构成公民义务，other 应改为 duty；action_key 去条号，职责宣告不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a55-p1-root-164",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:中华人民共和国公民:general::constitution-2018#55/p1/root:35-65:依照法律服兵役和参加民兵组织",
+        "modality": "duty",
+        "actor_role": "中华人民共和国公民",
+        "action_key": "依照法律服兵役和参加民兵组织",
+        "action_text": "依照法律服兵役和参加民兵组织是中华人民共和国公民的光荣义务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国公民",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "“光荣义务”应标 duty，主体是公民而不是法律；“依照法律”是行为方式，不是程序模态，整句不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a56-p0-root-165",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:中华人民共和国公民:general::constitution-2018#56/p0/root:0-26:依照法律纳税",
+        "modality": "duty",
+        "actor_role": "中华人民共和国公民",
+        "action_key": "依照法律纳税",
+        "action_text": "中华人民共和国公民有依照法律纳税的义务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "中华人民共和国公民",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "纳税是公民法定义务，procedure 应改为 duty；action_key 去条号，conditions 不得重复义务全文。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a57-p0-root-166",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:other:全国人民代表大会:general::constitution-2018#57/p0/root:0-31:是最高国家权力机关",
+        "modality": "other",
+        "actor_role": "全国人民代表大会",
+        "action_key": "是最高国家权力机关",
+        "action_text": "中华人民共和国全国人民代表大会是最高国家权力机关。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "这是国家机构地位宣示，other 可保留；action_key 应去条号和国家全称，conditions 为空正确。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a57-p0-root-167",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:other:全国人民代表大会:general::constitution-2018#57/p0/root:31-52:常设机关是全国人民代表大会常务委员会",
+        "modality": "other",
+        "actor_role": "全国人民代表大会",
+        "action_key": "常设机关是全国人民代表大会常务委员会",
+        "action_text": "它的常设机关是全国人民代表大会常务委员会。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a57-p0-root-166"
+      ],
+      "confidence": "high",
+      "evidence": "“它”指全国人民代表大会，actor_role 应为全国人民代表大会而非常务委员会；定义性机构关系不是条件，应继承 root-166 解决指代。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a58-p0-root-168",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会和全国人民代表大会常务委员会:general::constitution-2018#58/p0/root:0-36:行使国家立法权",
+        "modality": "power",
+        "actor_role": "全国人民代表大会和全国人民代表大会常务委员会",
+        "action_key": "行使国家立法权",
+        "action_text": "全国人民代表大会和全国人民代表大会常务委员会行使国家立法权。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会和全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "这是国家立法权配置，other 应改为 power；复合主体必须完整，action_key 去条号。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a59-p0-root-169",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:definition:全国人民代表大会:general::constitution-2018#59/p0/root:0-41:由省、自治区、直辖市、特别行政区和军队选出的代表组成",
+        "modality": "definition",
+        "actor_role": "全国人民代表大会",
+        "action_key": "由省、自治区、直辖市、特别行政区和军队选出的代表组成",
+        "action_text": "全国人民代表大会由省、自治区、直辖市、特别行政区和军队选出的代表组成。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "本句定义全国人民代表大会的代表组成，宜标 definition；action_key 去条号，组成内容不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a59-p0-root-170",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:全国人民代表大会:general::constitution-2018#59/p0/root:41-58:各少数民族应当有适当名额的代表",
+        "modality": "duty",
+        "actor_role": "全国人民代表大会",
+        "action_key": "各少数民族应当有适当名额的代表",
+        "action_text": "各少数民族都应当有适当名额的代表。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a59-p0-root-169"
+      ],
+      "confidence": "medium",
+      "evidence": "这是全国人民代表大会代表组成中的少数民族名额保障要求，不能仅以“有适当名额的代表”残片作动作；主体和代表组成语境承接 root-169，故补继承。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a59-p1-root-171",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:procedure:全国人民代表大会常务委员会:general::constitution-2018#59/p1/root:59-89:主持全国人民代表大会代表的选举",
+        "modality": "procedure",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "主持全国人民代表大会代表的选举",
+        "action_text": "全国人民代表大会代表的选举由全国人民代表大会常务委员会主持。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "选举主持机关是全国人大常委会，不是全国人民代表大会；这是程序安排，action_key 应去掉宾语化整句并保留“主持”动作。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a59-p2-root-172",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会和全国人民代表大会常务委员会:general::constitution-2018#59/p2/root:90-115:规定全国人民代表大会代表名额和代表产生办法",
+        "modality": "power",
+        "actor_role": "全国人民代表大会和全国人民代表大会常务委员会",
+        "action_key": "规定全国人民代表大会代表名额和代表产生办法",
+        "action_text": "全国人民代表大会代表名额和代表产生办法由法律规定。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会和全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "“由法律规定”是立法权限配置，不是全国人大自身的组成规则；actor 不得为全国人大或法律文本，action_key 去条号并保留完整对象。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a60-p0-root-173",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:other:全国人民代表大会:general::constitution-2018#60/p0/root:0-20:每届任期五年",
+        "modality": "other",
+        "actor_role": "全国人民代表大会",
+        "action_key": "每届任期五年",
+        "action_text": "全国人民代表大会每届任期五年。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "每届五年",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "这是任期规则，other 可保留；action_key 去条号，time_scope 应明确“每届五年”。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a60-p1-root-174",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:全国人民代表大会常务委员会:general::constitution-2018#60/p1/root:21-73:完成下届全国人民代表大会代表的选举",
+        "modality": "duty",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "完成下届全国人民代表大会代表的选举",
+        "action_text": "全国人民代表大会任期届满的两个月以前，全国人民代表大会常务委员会必须完成下届全国人民代表大会代表的选举。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "全国人民代表大会任期届满",
+            "polarity": "positive",
+            "scope": "constitution-2018#60/p1/root:21-73"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "全国人民代表大会任期届满的两个月以前",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "义务主体和动作正确；conditions 不应混入主体，time_scope 不能只写“两个月”而丢失“任期届满以前”的截止方向。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a60-p1-root-175",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:permission:全国人民代表大会常务委员会:general:exception:constitution-2018#60/p1/root:73-146:推迟选举并延长本届全国人民代表大会的任期",
+        "modality": "permission",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "推迟选举并延长本届全国人民代表大会的任期",
+        "action_text": "如果遇到不能进行选举的非常情况，由全国人民代表大会常务委员会以全体组成人员的三分之二以上的多数通过，可以推迟选举，延长本届全国人民代表大会的任期。",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "如果遇到不能进行选举的非常情况",
+            "polarity": "positive",
+            "scope": "constitution-2018#60/p1/root:73-146"
+          },
+          {
+            "text": "由全国人民代表大会常务委员会以全体组成人员的三分之二以上的多数通过",
+            "polarity": "positive",
+            "scope": "constitution-2018#60/p1/root:73-146"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a60-p1-root-174"
+      ],
+      "confidence": "high",
+      "evidence": "许可主体是全国人大常委会，不是“人员”；不能选举的非常情况和三分之二多数通过均为法定前提。该规则是 root-174 正常选举期限的例外安排，应标 priority=exception 并继承正常期限规则。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a60-p1-root-176",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:全国人民代表大会常务委员会:general::constitution-2018#60/p1/root:146-178:完成下届全国人民代表大会代表的选举",
+        "modality": "duty",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "完成下届全国人民代表大会代表的选举",
+        "action_text": "在非常情况结束后一年内，必须完成下届全国人民代表大会代表的选举。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "非常情况结束",
+            "polarity": "positive",
+            "scope": "constitution-2018#60/p1/root:146-178"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "非常情况结束后一年内",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a60-p1-root-175"
+      ],
+      "confidence": "high",
+      "evidence": "义务主体承前为全国人大常委会；非常情况结束是触发条件，一年是自结束起算的期限。应继承 root-175 的非常情况语境。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a61-p0-root-177",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:procedure:全国人民代表大会和全国人民代表大会常务委员会:general::constitution-2018#61/p0/root:0-40:全国人民代表大会会议每年举行一次并由全国人民代表大会常务委员会召集",
+        "modality": "procedure",
+        "actor_role": "全国人民代表大会和全国人民代表大会常务委员会",
+        "action_key": "全国人民代表大会会议每年举行一次并由全国人民代表大会常务委员会召集",
+        "action_text": "全国人民代表大会会议每年举行一次，由全国人民代表大会常务委员会召集。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会和全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "每年一次",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "同句包含会议每年举行一次和常委会召集两个程序规则；原 other、整句动作和缺期间均不妥。本行以复合 procedure 保留，工程上可拆为会议频率与召集义务两条。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a61-p0-root-178",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:permission:全国人民代表大会常务委员会:general::constitution-2018#61/p0/root:40-100:临时召集全国人民代表大会会议",
+        "modality": "permission",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "临时召集全国人民代表大会会议",
+        "action_text": "如果全国人民代表大会常务委员会认为必要，或者有五分之一以上的全国人民代表大会代表提议，可以临时召集全国人民代表大会会议。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "如果全国人民代表大会常务委员会认为必要，或者有五分之一以上的全国人民代表大会代表提议",
+            "polarity": "positive",
+            "scope": "constitution-2018#61/p0/root:40-100"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "临时召集主体是全国人大常委会；五分之一以上代表只是提议触发条件，不是召集主体。两个触发条件为或者关系，必须保留择一语义。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a61-p1-root-179",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:procedure:全国人民代表大会:general::constitution-2018#61/p1/root:101-127:选举主席团主持会议",
+        "modality": "procedure",
+        "actor_role": "全国人民代表大会",
+        "action_key": "选举主席团主持会议",
+        "action_text": "全国人民代表大会举行会议的时候，选举主席团主持会议。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "全国人民代表大会举行会议的时候",
+            "polarity": "positive",
+            "scope": "constitution-2018#61/p1/root:101-127"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "这是会议程序安排，other 应改为 procedure；conditions 仅保留会议举行时，不得重复动作全文。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p0-root-180",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:general::constitution-2018#62/p0/root:0-21:行使本条列举的职权",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "行使本条列举的职权",
+        "action_text": "全国人民代表大会行使下列职权：",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "保留为职权列举的父规范，power 比 other 准确；action_key 去条号并不再以“下列”占位作条件。各分项继承本父规范，具体可执行内容由分项承载。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p1-一-181",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:general::constitution-2018#62/p1/一:22-30:修改宪法",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "修改宪法",
+        "action_text": "修改宪法；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "第62条总起主体是全国人民代表大会；修改宪法是其宪法权力，不是 other。去序号，conditions 不得为“下列”。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p2-二-182",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:general::constitution-2018#62/p2/二:31-42:监督宪法的实施",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "监督宪法的实施",
+        "action_text": "监督宪法的实施；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "监督宪法实施是全国人民代表大会的宪法权力；去序号，监督对象不是适用条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p3-三-183",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:general::constitution-2018#62/p3/三:43-71:制定和修改刑事、民事、国家机构的和其他的基本法律",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "制定和修改刑事、民事、国家机构的和其他的基本法律",
+        "action_text": "制定和修改刑事、民事、国家机构的和其他的基本法律；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "主体是全国人民代表大会而不是国家；这是立法权力，other 应改为 power，去序号并保留完整基本法律范围。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p4-四-184",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p4/四:72-91:选举中华人民共和国主席、副主席",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "选举中华人民共和国主席、副主席",
+        "action_text": "选举中华人民共和国主席、副主席；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "选举主体是全国人民代表大会，不是国家；这是宪法配置的人事决定权力，去序号并清除“下列”条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p5-五-185",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p5/五:92-121:决定国务院总理的人选",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "决定国务院总理的人选",
+        "action_text": "根据中华人民共和国主席的提名，决定国务院总理的人选；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "根据中华人民共和国主席的提名",
+            "polarity": "positive",
+            "scope": "constitution-2018#62/p5/五:92-121"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "决定主体是全国人民代表大会，不是国务院；主席提名是法定程序条件，动作去序号并保留决定对象。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p5-五-186",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p5/五:121-169:决定国务院副总理、国务委员、各部部长、各委员会主任、审计长、秘书长的人选",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "决定国务院副总理、国务委员、各部部长、各委员会主任、审计长、秘书长的人选",
+        "action_text": "根据国务院总理的提名，决定国务院副总理、国务委员、各部部长、各委员会主任、审计长、秘书长的人选；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "根据国务院总理的提名",
+            "polarity": "positive",
+            "scope": "constitution-2018#62/p5/五:121-169"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "决定主体是全国人民代表大会，不是国务院；总理提名是条件，动作对象完整，不得把整句作为条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p6-六-187",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p6/六:170-185:选举中央军事委员会主席",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "选举中央军事委员会主席",
+        "action_text": "选举中央军事委员会主席；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "选举主体是全国人民代表大会，不是国务院；这是宪法人事权力，去序号并清除“下列”条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p6-六-188",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p6/六:185-219:决定中央军事委员会其他组成人员的人选",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "决定中央军事委员会其他组成人员的人选",
+        "action_text": "根据中央军事委员会主席的提名，决定中央军事委员会其他组成人员的人选；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "根据中央军事委员会主席的提名",
+            "polarity": "positive",
+            "scope": "constitution-2018#62/p6/六:185-219"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "决定主体是全国人民代表大会，不是“人员”；中央军委主席提名是条件，动作去序号并保留完整对象。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p7-七-189",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p7/七:220-235:选举国家监察委员会主任",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "选举国家监察委员会主任",
+        "action_text": "选举国家监察委员会主任；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "选举主体是全国人民代表大会，不是国家；去序号并清除“下列”条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p8-八-190",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p8/八:236-250:选举最高人民法院院长",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "选举最高人民法院院长",
+        "action_text": "选举最高人民法院院长；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "选举主体是全国人民代表大会，最高人民法院只是被选举职务所在机关；去序号并清除“下列”条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p9-九-191",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p9/九:251-267:选举最高人民检察院检察长",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "选举最高人民检察院检察长",
+        "action_text": "选举最高人民检察院检察长；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "选举主体是全国人民代表大会，最高人民检察院只是被选举职务所在机关；去序号并清除“下列”条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p10-十-192",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p10/十:268-298:审查和批准国民经济和社会发展计划和计划执行情况的报告",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "审查和批准国民经济和社会发展计划和计划执行情况的报告",
+        "action_text": "审查和批准国民经济和社会发展计划和计划执行情况的报告；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "主体是全国人民代表大会而不是人民检察院；审查批准是宪法决定权力，不是 execution；去序号并清除整句条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p11-十一-193",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p11/十一:299-324:审查和批准国家的预算和预算执行情况的报告",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "审查和批准国家的预算和预算执行情况的报告",
+        "action_text": "审查和批准国家的预算和预算执行情况的报告；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "主体是全国人民代表大会而不是国家；预算审查批准是决定阶段而非执行阶段，去序号并清除整句条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p12-十二-194",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p12/十二:325-355:改变或者撤销全国人民代表大会常务委员会不适当的决定",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "改变或者撤销全国人民代表大会常务委员会不适当的决定",
+        "action_text": "改变或者撤销全国人民代表大会常务委员会不适当的决定；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "主体是全国人民代表大会，全国人大常委会是决定作出者/监督对象；这是宪法监督与决定权力，不是 procedure 或 execution。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p13-十三-195",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p13/十三:356-375:批准省、自治区和直辖市的建置",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "批准省、自治区和直辖市的建置",
+        "action_text": "批准省、自治区和直辖市的建置；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "批准主体是全国人民代表大会而不是全国人大常委会；去序号，建置对象不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p14-十四-196",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p14/十四:376-395:决定特别行政区的设立及其制度",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "决定特别行政区的设立及其制度",
+        "action_text": "决定特别行政区的设立及其制度；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "决定主体是全国人民代表大会而不是全国人大常委会；这是宪法决定权力，去序号并清除整句条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p15-十五-197",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:decision::constitution-2018#62/p15/十五:396-411:决定战争和和平的问题",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "决定战争和和平的问题",
+        "action_text": "决定战争和和平的问题；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "决定主体是全国人民代表大会而不是全国人大常委会；这是宪法决定权力，去序号并清除整句条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a62-p16-十六-198",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:general::constitution-2018#62/p16/十六:412-435:行使应当由最高国家权力机关行使的其他职权",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "行使应当由最高国家权力机关行使的其他职权",
+        "action_text": "应当由最高国家权力机关行使的其他职权。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a62-p0-root-180"
+      ],
+      "confidence": "high",
+      "evidence": "“应当由”是职权归属限定，不产生 duty；主体是全国人民代表大会而非全国人大常委会，模态应为 power，去序号。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a63-p0-root-199",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:general::constitution-2018#63/p0/root:0-150:罢免中华人民共和国主席、副主席、国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长、中央军事委员会主席和其他组成人员、国家监察委员会主任、最高人民法院院长、最高人民检察院检察长",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "罢免中华人民共和国主席、副主席、国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长、中央军事委员会主席和其他组成人员、国家监察委员会主任、最高人民法院院长、最高人民检察院检察长",
+        "action_text": "全国人民代表大会有权罢免下列人员：\n（一）中华人民共和国主席、副主席；\n（二）国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长；\n（三）中央军事委员会主席和中央军事委员会其他组成人员；\n（四）国家监察委员会主任；\n（五）最高人民法院院长；\n（六）最高人民检察院检察长。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": "第六十三条　全国人民代表大会有权罢免下列人员：\n（一）中华人民共和国主席、副主席；\n（二）国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长；\n（三）中央军事委员会主席和中央军事委员会其他组成人员；\n（四）国家监察委员会主任；\n（五）最高人民法院院长；\n（六）最高人民检察院检察长。",
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "这是全国人民代表大会的罢免权。原父实例动作仅“罢免下列人员”且以“下列”为条件，未保留完整对象；现将六项人员清单并入本规范，六个对象碎片拒绝并指向本实例。 原引文逐字准确；为正确合并/拆分，corrected_quote 调整为对应连续原文。region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a64-p0-root-206",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:procedure:全国人民代表大会:general::constitution-2018#64/p0/root:0-76:以全体代表的三分之二以上的多数通过宪法修改",
+        "modality": "procedure",
+        "actor_role": "全国人民代表大会",
+        "action_key": "以全体代表的三分之二以上的多数通过宪法修改",
+        "action_text": "宪法的修改，由全国人民代表大会常务委员会或者五分之一以上的全国人民代表大会代表提议，并由全国人民代表大会以全体代表的三分之二以上的多数通过。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "由全国人民代表大会常务委员会或者五分之一以上的全国人民代表大会代表提议",
+            "polarity": "positive",
+            "scope": "constitution-2018#64/p0/root:0-76"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "宪法修改包含提案和通过两个程序阶段。本行聚焦全国人民代表大会的三分之二多数通过程序；提议权是前置条件，不能把全国人大常委会单一化为全规范主体。提案权宜另增一条 power。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a64-p1-root-207",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:procedure:全国人民代表大会:general::constitution-2018#64/p1/root:77-105:以全体代表的过半数通过法律和其他议案",
+        "modality": "procedure",
+        "actor_role": "全国人民代表大会",
+        "action_key": "以全体代表的过半数通过法律和其他议案",
+        "action_text": "法律和其他议案由全国人民代表大会以全体代表的过半数通过。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "通过主体是全国人民代表大会，法律和其他议案是对象而不是主体；这是表决程序，other 应改为 procedure，整句不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a65-p0-root-208",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:definition:全国人民代表大会常务委员会:general::constitution-2018#65/p0/root:0-53:由委员长、副委员长若干人、秘书长和委员若干人组成",
+        "modality": "definition",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "由委员长、副委员长若干人、秘书长和委员若干人组成",
+        "action_text": "全国人民代表大会常务委员会由下列人员组成：\n委员长，\n副委员长若干人，\n秘书长，\n委员若干人。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": "第六十五条　全国人民代表大会常务委员会由下列人员组成：\n委员长，\n副委员长若干人，\n秘书长，\n委员若干人。",
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "本条定义全国人大常委会的法定组成。原父实例仅“由下列人员组成”且以“下列”为条件；现将四个组成成员片段并入一条完整 definition，成员碎片拒绝并指向本实例。 原引文逐字准确；为正确合并/拆分，corrected_quote 调整为对应连续原文。region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a65-p5-root-213",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:duty:全国人民代表大会常务委员会:general::constitution-2018#65/p5/root:54-88:组成人员中应当有适当名额的少数民族代表",
+        "modality": "duty",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "组成人员中应当有适当名额的少数民族代表",
+        "action_text": "全国人民代表大会常务委员会组成人员中，应当有适当名额的少数民族代表。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "全国人民代表大会常务委员会组成人员中",
+            "polarity": "positive",
+            "scope": "constitution-2018#65/p5/root:54-88"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "这是常委会组成中的少数民族代表名额要求；动作不能仅“有适当名额的少数民族代表”，条件不得错误继承“委员若干人”。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a65-p6-root-214",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会:general::constitution-2018#65/p6/root:89-123:选举并罢免全国人民代表大会常务委员会的组成人员",
+        "modality": "power",
+        "actor_role": "全国人民代表大会",
+        "action_key": "选举并罢免全国人民代表大会常务委员会的组成人员",
+        "action_text": "全国人民代表大会选举并有权罢免全国人民代表大会常务委员会的组成人员。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "原 right/罢免遗漏了同句“选举”权力；这是宪法配置的权力，宜用 power 并完整保留两个动作。工程上可拆为选举权与罢免权两条。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a65-p7-root-215",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:prohibition:全国人民代表大会常务委员会的组成人员:general::constitution-2018#65/p7/root:124-171:担任国家行政机关、监察机关、审判机关和检察机关的职务",
+        "modality": "prohibition",
+        "actor_role": "全国人民代表大会常务委员会的组成人员",
+        "action_key": "担任国家行政机关、监察机关、审判机关和检察机关的职务",
+        "action_text": "全国人民代表大会常务委员会的组成人员不得担任国家行政机关、监察机关、审判机关和检察机关的职务。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会的组成人员",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "被禁止主体是常委会组成人员，不是常委会机构本身；禁止职务范围完整，主体短语不应重复作为条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a66-p0-root-216",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:other:全国人民代表大会常务委员会:general::constitution-2018#66/p0/root:0-67:每届任期同全国人民代表大会每届任期相同，并行使职权至下届全国人民代表大会选出新的常务委员会为止",
+        "modality": "other",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "每届任期同全国人民代表大会每届任期相同，并行使职权至下届全国人民代表大会选出新的常务委员会为止",
+        "action_text": "全国人民代表大会常务委员会每届任期同全国人民代表大会每届任期相同，它行使职权到下届全国人民代表大会选出新的常务委员会为止。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "每届同全国人民代表大会每届任期；至下届全国人民代表大会选出新的常务委员会为止",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "这是常委会任期与职权连续规则，other 可保留；action_key 去条号，time_scope 应保留“同人大任期”和“至新常委会选出为止”两个时间维度，整句不是条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a66-p1-root-217",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:prohibition:委员长、副委员长:general::constitution-2018#66/p1/root:68-87:连续任职超过两届",
+        "modality": "prohibition",
+        "actor_role": "委员长、副委员长",
+        "action_key": "连续任职超过两届",
+        "action_text": "委员长、副委员长连续任职不得超过两届。",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "委员长、副委员长",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "连续任职",
+            "polarity": "positive",
+            "scope": "constitution-2018#66/p1/root:68-87"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "两届",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "high",
+      "evidence": "主体是委员长、副委员长，不是常委会机构；动作须保留“连续任职”，time_scope 为两届。本款独立于 root-216，不得继承其条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p0-root-218",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:general::constitution-2018#67/p0/root:0-26:行使本条列举的职权",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "行使本条列举的职权",
+        "action_text": "全国人民代表大会常务委员会行使下列职权：",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [],
+      "confidence": "medium",
+      "evidence": "保留为第67条职权列举父规范，power 比 other 准确；action_key 去条号并避免“下列”条件占位，各分项继承本父规范。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p1-一-219",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:general::constitution-2018#67/p1/一:27-43:解释宪法并监督宪法的实施",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "解释宪法并监督宪法的实施",
+        "action_text": "解释宪法，监督宪法的实施；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "解释宪法和监督宪法实施都是常委会宪法权力；去序号，监督对象不是条件。工程上可将两个权力拆开。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p2-二-220",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:general:exception:constitution-2018#67/p2/二:44-77:制定和修改除应当由全国人民代表大会制定的法律以外的其他法律",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "制定和修改除应当由全国人民代表大会制定的法律以外的其他法律",
+        "action_text": "制定和修改除应当由全国人民代表大会制定的法律以外的其他法律；",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [
+          {
+            "text": "应当由全国人民代表大会制定的法律",
+            "polarity": "exception",
+            "scope": "constitution-2018#67/p2/二:44-77"
+          }
+        ],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "“除……以外”限定常委会立法权范围，不是 duty；动作必须完整，全国人大制定的法律应进入 exceptions 而非残片条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p3-三-221",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:general:exception:constitution-2018#67/p3/三:78-136:在全国人民代表大会闭会期间对全国人民代表大会制定的法律进行部分补充和修改",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "在全国人民代表大会闭会期间对全国人民代表大会制定的法律进行部分补充和修改",
+        "action_text": "在全国人民代表大会闭会期间，对全国人民代表大会制定的法律进行部分补充和修改，但是不得同该法律的基本原则相抵触；",
+        "consequence": "",
+        "stage": "general",
+        "priority": "exception"
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "在全国人民代表大会闭会期间",
+            "polarity": "positive",
+            "scope": "constitution-2018#67/p3/三:78-136"
+          }
+        ],
+        "exceptions": [
+          {
+            "text": "不得同该法律的基本原则相抵触",
+            "polarity": "exception",
+            "scope": "constitution-2018#67/p3/三:78-136"
+          }
+        ],
+        "time_scope": "",
+        "priority": "exception"
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "主规则是常委会在人大闭会期间的部分补充修改权，不是以法律为主体的 prohibition；闭会期间是条件，不得抵触基本原则是但书限制，应入 exceptions。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p4-四-222",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:general::constitution-2018#67/p4/四:137-145:解释法律",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "解释法律",
+        "action_text": "解释法律；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "解释法律主体是常委会，不是法律文本；模态应为 power，去序号并清除“下列”条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p5-五-223",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:decision::constitution-2018#67/p5/五:146-202:审查和批准国民经济和社会发展计划、国家预算在执行过程中所必须作的部分调整方案",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "审查和批准国民经济和社会发展计划、国家预算在执行过程中所必须作的部分调整方案",
+        "action_text": "在全国人民代表大会闭会期间，审查和批准国民经济和社会发展计划、国家预算在执行过程中所必须作的部分调整方案；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "在全国人民代表大会闭会期间",
+            "polarity": "positive",
+            "scope": "constitution-2018#67/p5/五:146-202"
+          },
+          {
+            "text": "国民经济和社会发展计划、国家预算在执行过程中",
+            "polarity": "positive",
+            "scope": "constitution-2018#67/p5/五:146-202"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "主体是常委会而不是国家；“所必须作的”触发的是“部分调整方案”，不能截成“作的部分调整方案”。审查批准属于决定阶段，闭会期间和执行过程为条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p6-六-224",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:general::constitution-2018#67/p6/六:203-246:监督国务院、中央军事委员会、国家监察委员会、最高人民法院和最高人民检察院的工作",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "监督国务院、中央军事委员会、国家监察委员会、最高人民法院和最高人民检察院的工作",
+        "action_text": "监督国务院、中央军事委员会、国家监察委员会、最高人民法院和最高人民检察院的工作；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "监督主体是常委会，国务院等只是监督对象；这是宪法监督权力，不是 execution，去序号并清除整句条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p7-七-225",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:general::constitution-2018#67/p7/七:247-279:撤销国务院制定的同宪法、法律相抵触的行政法规、决定和命令",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "撤销国务院制定的同宪法、法律相抵触的行政法规、决定和命令",
+        "action_text": "撤销国务院制定的同宪法、法律相抵触的行政法规、决定和命令；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "国务院制定的同宪法、法律相抵触",
+            "polarity": "positive",
+            "scope": "constitution-2018#67/p7/七:247-279"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "撤销主体是常委会而不是国务院；这是宪法监督权力，对象与抵触标准构成适用条件，去序号。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p8-八-226",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:general::constitution-2018#67/p8/八:280-327:撤销省、自治区、直辖市国家权力机关制定的同宪法、法律和行政法规相抵触的地方性法规和决议",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "撤销省、自治区、直辖市国家权力机关制定的同宪法、法律和行政法规相抵触的地方性法规和决议",
+        "action_text": "撤销省、自治区、直辖市国家权力机关制定的同宪法、法律和行政法规相抵触的地方性法规和决议；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [
+          {
+            "text": "省、自治区、直辖市国家权力机关制定的同宪法、法律和行政法规相抵触",
+            "polarity": "positive",
+            "scope": "constitution-2018#67/p8/八:280-327"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "撤销主体是常委会而不是国家；适用对象及抵触标准应保留为条件，去序号。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p9-九-227",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:decision::constitution-2018#67/p9/九:328-378:决定部长、委员会主任、审计长、秘书长的人选",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "决定部长、委员会主任、审计长、秘书长的人选",
+        "action_text": "在全国人民代表大会闭会期间，根据国务院总理的提名，决定部长、委员会主任、审计长、秘书长的人选；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "在全国人民代表大会闭会期间",
+            "polarity": "positive",
+            "scope": "constitution-2018#67/p9/九:328-378"
+          },
+          {
+            "text": "根据国务院总理的提名",
+            "polarity": "positive",
+            "scope": "constitution-2018#67/p9/九:328-378"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "决定主体是常委会而不是全国人民代表大会；闭会期间和总理提名是两项条件，去序号并保留完整人事对象。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p10-十-228",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:decision::constitution-2018#67/p10/十:379-430:决定中央军事委员会其他组成人员的人选",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "决定中央军事委员会其他组成人员的人选",
+        "action_text": "在全国人民代表大会闭会期间，根据中央军事委员会主席的提名，决定中央军事委员会其他组成人员的人选；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "在全国人民代表大会闭会期间",
+            "polarity": "positive",
+            "scope": "constitution-2018#67/p10/十:379-430"
+          },
+          {
+            "text": "根据中央军事委员会主席的提名",
+            "polarity": "positive",
+            "scope": "constitution-2018#67/p10/十:379-430"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "决定主体是常委会而不是全国人民代表大会；闭会期间和中央军委主席提名是条件，去序号并保留完整对象。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p11-十一-229",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:decision::constitution-2018#67/p11/十一:431-466:任免国家监察委员会副主任、委员",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "任免国家监察委员会副主任、委员",
+        "action_text": "根据国家监察委员会主任的提请，任免国家监察委员会副主任、委员；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "根据国家监察委员会主任的提请",
+            "polarity": "positive",
+            "scope": "constitution-2018#67/p11/十一:431-466"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "任免主体是常委会而不是国家；监察委员会主任提请是程序条件，去序号并保留任免对象。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p12-十二-230",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:decision::constitution-2018#67/p12/十二:467-516:任免最高人民法院副院长、审判员、审判委员会委员和军事法院院长",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "任免最高人民法院副院长、审判员、审判委员会委员和军事法院院长",
+        "action_text": "根据最高人民法院院长的提请，任免最高人民法院副院长、审判员、审判委员会委员和军事法院院长；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "根据最高人民法院院长的提请",
+            "polarity": "positive",
+            "scope": "constitution-2018#67/p12/十二:467-516"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "任免主体是常委会而不是人民法院；最高人民法院院长提请是条件，去序号并保留完整任免范围。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p13-十三-231",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:decision::constitution-2018#67/p13/十三:517-571:任免最高人民检察院副检察长、检察员、检察委员会委员和军事检察院检察长",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "任免最高人民检察院副检察长、检察员、检察委员会委员和军事检察院检察长",
+        "action_text": "根据最高人民检察院检察长的提请，任免最高人民检察院副检察长、检察员、检察委员会委员和军事检察院检察长",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "decision",
+        "conditions": [
+          {
+            "text": "根据最高人民检察院检察长的提请",
+            "polarity": "positive",
+            "scope": "constitution-2018#67/p13/十三:517-571"
+          }
+        ],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": "（十三）根据最高人民检察院检察长的提请，任免最高人民检察院副检察长、检察员、检察委员会委员和军事检察院检察长",
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "本项含两个独立权力。本行收窄为“任免”规则，保留最高人民检察院检察长提请条件；原文后半“并且批准省、自治区、直辖市的人民检察院检察长的任免”应新增一条 power，且不受该提请条件限制。 原引文逐字准确；为正确合并/拆分，corrected_quote 调整为对应连续原文。region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p14-十四-232",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:decision::constitution-2018#67/p14/十四:599-615:决定驻外全权代表的任免",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "决定驻外全权代表的任免",
+        "action_text": "决定驻外全权代表的任免；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "决定主体是常委会而不是人民检察院；这是驻外代表任免决定权，去序号并清除整句条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p15-十五-233",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:decision::constitution-2018#67/p15/十五:616-642:决定同外国缔结的条约和重要协定的批准和废除",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "决定同外国缔结的条约和重要协定的批准和废除",
+        "action_text": "决定同外国缔结的条约和重要协定的批准和废除；",
+        "consequence": "",
+        "stage": "decision",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "decision",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "决定主体是常委会而不是人民检察院；这是条约和重要协定批准、废除决定权，去序号并清除整句条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a67-p16-十六-234",
+      "verdict": "corrected",
+      "corrected_template": {
+        "id": "tpl:constitution-2018:power:全国人民代表大会常务委员会:general::constitution-2018#67/p16/十六:643-671:规定军人和外交人员的衔级制度和其他专门衔级制度",
+        "modality": "power",
+        "actor_role": "全国人民代表大会常务委员会",
+        "action_key": "规定军人和外交人员的衔级制度和其他专门衔级制度",
+        "action_text": "规定军人和外交人员的衔级制度和其他专门衔级制度；",
+        "consequence": "",
+        "stage": "general",
+        "priority": ""
+      },
+      "corrected_applicability": {
+        "actor_role": "全国人民代表大会常务委员会",
+        "stage": "general",
+        "conditions": [],
+        "exceptions": [],
+        "time_scope": "",
+        "priority": ""
+      },
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a67-p0-root-218"
+      ],
+      "confidence": "high",
+      "evidence": "规定主体是常委会而不是“人员”；这是宪法配置的规范制定权力，other 应改为 power，去序号并清除整句条件。 原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
       "norm_id": "constitution-2018-a67-p17-十七-235",
       "verdict": "corrected",
       "corrected_template": {
@@ -285937,11 +288883,11 @@
       "norm_id": "constitution-2018-a72-p0-root-250",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:constitution-2018:right:全国人民代表大会代表和全国人民代表大会常务委员会组成人员:general:positive:constitution-2018#72/p0/root:0-83:依照法律规定的程序:::依照法律规定的程序分别提出属于全国人民代表大会和全国人民代表大会常务委员会职权范围内的议案",
+        "id": "tpl:constitution-2018:right:全国人民代表大会代表和全国人民代表大会常务委员会组成人员:general:positive:constitution-2018#72/p0/root:0-83:依照法律规定的程序:::分别提出属于全国人民代表大会和全国人民代表大会常务委员会职权范围内的议案",
         "modality": "right",
         "actor_role": "全国人民代表大会代表和全国人民代表大会常务委员会组成人员",
-        "action_key": "依照法律规定的程序分别提出属于全国人民代表大会和全国人民代表大会常务委员会职权范围内的议案",
-        "action_text": "依照法律规定的程序分别提出属于全国人民代表大会和全国人民代表大会常务委员会职权范围内的议案",
+        "action_key": "分别提出属于全国人民代表大会和全国人民代表大会常务委员会职权范围内的议案",
+        "action_text": "分别提出属于全国人民代表大会和全国人民代表大会常务委员会职权范围内的议案",
         "consequence": "",
         "stage": "general",
         "priority": ""
@@ -285959,7 +288905,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized L891（第72条）；inventory span 0-83，原quote逐字一致、region=main、table={}。权利主体包括人大代表和常委会组成人员，不是全国人大机关；法律程序条件补回，动作删除条号。",
+      "evidence": "normalized L891（第72条）；inventory span 0-83，原quote逐字一致、region=main、table={}。权利主体包括人大代表和常委会组成人员，不是全国人大机关；法律程序条件补回，动作删除条号和程序前缀。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AE%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
       "slice": "norm-c099"
     },
@@ -286058,11 +289004,11 @@
       "norm_id": "constitution-2018-a75-p0-root-254",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:constitution-2018:effect:全国人民代表大会代表:general:positive:constitution-2018#75/p0/root:0-44::::在全国人民代表大会各种会议上的发言和表决",
+        "id": "tpl:constitution-2018:effect:全国人民代表大会代表:general:positive:constitution-2018#75/p0/root:0-44::::在全国人民代表大会各种会议上发言和表决",
         "modality": "effect",
         "actor_role": "全国人民代表大会代表",
-        "action_key": "在全国人民代表大会各种会议上的发言和表决",
-        "action_text": "在全国人民代表大会各种会议上的发言和表决",
+        "action_key": "在全国人民代表大会各种会议上发言和表决",
+        "action_text": "在全国人民代表大会各种会议上发言和表决",
         "consequence": "不受法律追究",
         "stage": "general",
         "priority": ""
@@ -286078,7 +289024,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "medium",
-      "evidence": "normalized L930（第75条）；inventory span 0-44，原quote逐字一致、region=main、table={}。发言表决免责是法律效果，不是liability；主体为人大代表，动作删除条号，免责结果放入consequence，删除整句自指条件。",
+      "evidence": "normalized L930（第75条）；inventory span 0-44，原quote逐字一致、region=main、table={}。发言表决免责是法律效果，不是liability；主体为人大代表，动作删除条号并改为动词表达，免责结果放入consequence，删除整句自指条件。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AE%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
       "slice": "norm-c099"
     },
@@ -286170,11 +289116,11 @@
       "norm_id": "constitution-2018-a77-p0-root-258",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:constitution-2018:right:原选举单位:general:positive:constitution-2018#77/p0/root:26-53:依照法律规定的程序:::依照法律规定的程序罢免本单位选出的代表",
+        "id": "tpl:constitution-2018:right:原选举单位:general:positive:constitution-2018#77/p0/root:26-53:依照法律规定的程序:::罢免本单位选出的代表",
         "modality": "right",
         "actor_role": "原选举单位",
-        "action_key": "依照法律规定的程序罢免本单位选出的代表",
-        "action_text": "依照法律规定的程序罢免本单位选出的代表",
+        "action_key": "罢免本单位选出的代表",
+        "action_text": "罢免本单位选出的代表",
         "consequence": "",
         "stage": "general",
         "priority": ""
@@ -286192,7 +289138,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized L956（第77条）；inventory span 26-53，原quote逐字一致、region=main、table={}。罢免权主体是原选举单位，不是全国人大；法律程序作为条件，删除错抄的监督关系条件。",
+      "evidence": "normalized L956（第77条）；inventory span 26-53，原quote逐字一致、region=main、table={}。罢免权主体是原选举单位，不是全国人大；法律程序作为条件并从动作前缀移出，删除错抄的监督关系条件。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AE%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
       "slice": "norm-c099"
     },
@@ -286284,11 +289230,11 @@
       "norm_id": "constitution-2018-a80-p0-root-263",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:constitution-2018:power:中华人民共和国主席:general:positive:constitution-2018#80/p0/root:0-128:根据全国人民代表大会的决定和全国人民代表大会常务委员会的决定:::根据全国人民代表大会的决定和全国人民代表大会常务委员会的决定，公布法律，任免国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长，授予国家的勋章和荣誉称号，发布特赦令，宣布进入紧急状态，宣布战争状态，发布动员令",
+        "id": "tpl:constitution-2018:power:中华人民共和国主席:general:positive:constitution-2018#80/p0/root:0-128:根据全国人民代表大会的决定和全国人民代表大会常务委员会的决定:::公布法律，任免国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长，授予国家的勋章和荣誉称号，发布特赦令，宣布进入紧急状态，宣布战争状态，发布动员令",
         "modality": "power",
         "actor_role": "中华人民共和国主席",
-        "action_key": "根据全国人民代表大会的决定和全国人民代表大会常务委员会的决定，公布法律，任免国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长，授予国家的勋章和荣誉称号，发布特赦令，宣布进入紧急状态，宣布战争状态，发布动员令",
-        "action_text": "根据全国人民代表大会的决定和全国人民代表大会常务委员会的决定，公布法律，任免国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长，授予国家的勋章和荣誉称号，发布特赦令，宣布进入紧急状态，宣布战争状态，发布动员令",
+        "action_key": "公布法律，任免国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长，授予国家的勋章和荣誉称号，发布特赦令，宣布进入紧急状态，宣布战争状态，发布动员令",
+        "action_text": "公布法律，任免国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长，授予国家的勋章和荣誉称号，发布特赦令，宣布进入紧急状态，宣布战争状态，发布动员令",
         "consequence": "",
         "stage": "general",
         "priority": ""
@@ -286306,7 +289252,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "medium",
-      "evidence": "normalized L995（第80条）；inventory span 0-128，原quote逐字一致、region=main、table={}。主体是中华人民共和国主席，不是全国人大；决定前提单列，动作删除条号。本行保全公布、任免、授勋、特赦、紧急状态、战争状态、动员七项职权，工程上应拆分为七条。",
+      "evidence": "normalized L995（第80条）；inventory span 0-128，原quote逐字一致、region=main、table={}。主体是中华人民共和国主席，不是全国人大；决定前提单列并从动作前缀移出，动作删除条号。本行保全公布、任免、授勋、特赦、紧急状态、战争状态、动员七项职权，工程上应拆分为七条。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AE%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
       "slice": "norm-c099"
     },
@@ -287357,11 +290303,11 @@
       "norm_id": "constitution-2018-a89-p17-十七-308",
       "verdict": "corrected",
       "corrected_template": {
-        "id": "tpl:constitution-2018:power:国务院:execution:positive:constitution-2018#89/p17/十七:563-599:依照法律规定:::审定行政机构的编制，依照法律规定任免、培训、考核和奖惩行政人员",
+        "id": "tpl:constitution-2018:power:国务院:execution:positive:constitution-2018#89/p17/十七:563-599:依照法律规定:::审定行政机构的编制，任免、培训、考核和奖惩行政人员",
         "modality": "power",
         "actor_role": "国务院",
-        "action_key": "审定行政机构的编制，依照法律规定任免、培训、考核和奖惩行政人员",
-        "action_text": "审定行政机构的编制，依照法律规定任免、培训、考核和奖惩行政人员",
+        "action_key": "审定行政机构的编制，任免、培训、考核和奖惩行政人员",
+        "action_text": "审定行政机构的编制，任免、培训、考核和奖惩行政人员",
         "consequence": "",
         "stage": "execution",
         "priority": ""
@@ -287379,7 +290325,7 @@
       "corrected_quote": null,
       "corrected_inherited_from": [],
       "confidence": "high",
-      "evidence": "normalized L1112（第89条）；inventory span 563-599，原quote逐字一致、region=main、table={}。主体是国务院，不是机构；动作删除序号“十七”和整句自指条件，法律规定限定制任免培训考核奖惩，阶段为行政执行。",
+      "evidence": "normalized L1112（第89条）；inventory span 563-599，原quote逐字一致、region=main、table={}。主体是国务院，不是机构；动作删除序号“十七”和整句自指条件，法律规定限定制任免培训考核奖惩并从动作移出，阶段为行政执行。",
       "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AE%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
       "slice": "norm-c099"
     },
@@ -299955,6 +302901,146 @@
       "slice": "norm-c097"
     },
     {
+      "norm_id": "constitution-2018-a63-p1-一-200",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a63-p0-root-199"
+      ],
+      "confidence": "high",
+      "evidence": "第63条第（一）项仅列罢免对象“中华人民共和国主席、副主席”，没有独立动作或模态；应并入 root-199 的完整罢免权规范。 合并目标：constitution-2018-a63-p0-root-199。原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a63-p2-二-201",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a63-p0-root-199"
+      ],
+      "confidence": "high",
+      "evidence": "第63条第（二）项仅列国务院有关人员的罢免对象；原 actor=国务院 亦错误。应并入 root-199，由全国人民代表大会作为罢免权主体。 合并目标：constitution-2018-a63-p0-root-199。原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a63-p3-三-202",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a63-p0-root-199"
+      ],
+      "confidence": "high",
+      "evidence": "第63条第（三）项仅列中央军事委员会主席和其他组成人员的罢免对象，不能独立成规范；并入 root-199。 合并目标：constitution-2018-a63-p0-root-199。原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a63-p4-四-203",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a63-p0-root-199"
+      ],
+      "confidence": "high",
+      "evidence": "第63条第（四）项仅列国家监察委员会主任的罢免对象，不能独立成规范；并入 root-199。 合并目标：constitution-2018-a63-p0-root-199。原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a63-p5-五-204",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a63-p0-root-199"
+      ],
+      "confidence": "high",
+      "evidence": "第63条第（五）项仅列最高人民法院院长的罢免对象，不能独立成规范；并入 root-199。 合并目标：constitution-2018-a63-p0-root-199。原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a63-p6-六-205",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a63-p0-root-199"
+      ],
+      "confidence": "high",
+      "evidence": "第63条第（六）项仅列最高人民检察院检察长的罢免对象，不能独立成规范；并入 root-199。 合并目标：constitution-2018-a63-p0-root-199。原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a65-p1-root-209",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a65-p0-root-208"
+      ],
+      "confidence": "high",
+      "evidence": "“委员长，”仅是组成清单成员，缺少规范谓语，不能独立成规范；并入 root-208 的常委会组成定义。 合并目标：constitution-2018-a65-p0-root-208。原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a65-p2-root-210",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a65-p0-root-208"
+      ],
+      "confidence": "high",
+      "evidence": "“副委员长若干人，”仅是组成清单成员，不能独立成规范；并入 root-208。 合并目标：constitution-2018-a65-p0-root-208。原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a65-p3-root-211",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a65-p0-root-208"
+      ],
+      "confidence": "high",
+      "evidence": "“秘书长，”仅是组成清单成员，且原条件错误继承“副委员长若干人”；并入 root-208。 合并目标：constitution-2018-a65-p0-root-208。原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
+      "norm_id": "constitution-2018-a65-p4-root-212",
+      "verdict": "rejected",
+      "corrected_template": null,
+      "corrected_applicability": null,
+      "corrected_quote": null,
+      "corrected_inherited_from": [
+        "constitution-2018-a65-p0-root-208"
+      ],
+      "confidence": "high",
+      "evidence": "“委员若干人。”仅是组成清单成员，不能独立成规范；并入 root-208。 合并目标：constitution-2018-a65-p0-root-208。原引文逐字准确，region=main、table={} 正确。",
+      "official_url": "https://flk.npc.gov.cn/detail?title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%AE%AA%E6%B3%95%EF%BC%882018%E5%B9%B4%E4%BF%AE%E6%AD%A3%E6%96%87%E6%9C%AC%EF%BC%89&id=2c909fdd678bf17901678bf5a483004b",
+      "slice": "norm-c098"
+    },
+    {
       "norm_id": "constitution-2018-a86-p1-root-275",
       "verdict": "rejected",
       "corrected_template": null,
@@ -300087,55 +303173,6 @@
       "slice": "norm-c099"
     }
   ],
-  "needs_legal_review": [
-    {
-      "norm_id": "constitution-1982-a32-p0-root-94",
-      "verdict": "needs_legal_review",
-      "corrected_template": null,
-      "corrected_applicability": null,
-      "corrected_quote": null,
-      "corrected_inherited_from": null,
-      "confidence": "high",
-      "evidence": "normalized L396（第32条）；inventory span 0-57，quote逐字一致、region=main、table={}。同一quote前句是“中华人民共和国保护外国人合法权利利益”的国家义务，后句是“在中国境内的外国人遵守法律”的守法义务，主体与规范内容不同；应拆成两条。固定100行格式下不强行合并，留待法律/建模复核。",
-      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf59eb80037",
-      "slice": "norm-c093"
-    },
-    {
-      "norm_id": "constitution-1982-a33-p2-root-98",
-      "verdict": "needs_legal_review",
-      "corrected_template": null,
-      "corrected_applicability": null,
-      "corrected_quote": null,
-      "corrected_inherited_from": null,
-      "confidence": "high",
-      "evidence": "normalized L408（第33条）；inventory span 53-87，quote逐字一致、region=main、table={}。同句前半“享有宪法和法律规定的权利”是right，后半“必须履行宪法和法律规定的义务”是duty，模态不同；应拆成两条。固定100行格式下不宜把权利降为义务条件，留待法律/建模复核。",
-      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf59eb80037",
-      "slice": "norm-c093"
-    },
-    {
-      "norm_id": "constitution-1982-a42-p0-root-123",
-      "verdict": "needs_legal_review",
-      "corrected_template": null,
-      "corrected_applicability": null,
-      "corrected_quote": null,
-      "corrected_inherited_from": null,
-      "confidence": "high",
-      "evidence": "normalized L516（第42条）；inventory span 0-25，quote逐字一致、region=main、table={}。同句“有劳动的权利”是right，“有劳动的义务”是duty，模态不同；应拆成两条。固定100行格式下不宜只保留一半，留待法律/建模复核。",
-      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf59eb80037",
-      "slice": "norm-c093"
-    },
-    {
-      "norm_id": "constitution-1982-a46-p0-root-138",
-      "verdict": "needs_legal_review",
-      "corrected_template": null,
-      "corrected_applicability": null,
-      "corrected_quote": null,
-      "corrected_inherited_from": null,
-      "confidence": "high",
-      "evidence": "normalized L564（第46条）；inventory span 0-26，quote逐字一致、region=main、table={}。同句“有受教育的权利”是right，“有受教育的义务”是duty，模态不同；应拆成两条。固定100行格式下不宜只保留一半，留待法律/建模复核。",
-      "official_url": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf59eb80037",
-      "slice": "norm-c093"
-    }
-  ],
+  "needs_legal_review": [],
   "errors": []
 }

@@ -27,8 +27,10 @@ def main() -> None:
     rejected = {row["norm_id"]: row for row in summary.get("rejected", [])}
     changed = []
     removed = []
+    added = []
     for doc in inventory["documents"]:
         kept = []
+        extras = []
         for norm in doc["norms"]:
             norm_id = norm["id"]
             if norm_id in rejected:
@@ -66,14 +68,18 @@ def main() -> None:
             }
             changed.append(norm_id)
             kept.append(norm)
-        doc["norms"] = kept
+            extras.extend(review.get("additional_norms", []))
+        doc["norms"] = kept + extras
+        added.extend(extra["id"] for extra in extras)
     report = {
         "schema_version": 1,
         "applied": args.apply,
         "corrected": len(changed),
         "rejected": len(removed),
+        "added": len(added),
         "corrected_ids": changed,
         "rejected_ids": removed,
+        "added_ids": added,
     }
     OUT.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     if args.apply:

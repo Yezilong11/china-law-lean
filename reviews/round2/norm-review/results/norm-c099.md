@@ -57,20 +57,20 @@
 | 13 | `constitution-2018-a70-p1-root-247` | constitution-2018 / 70 | corrected | high | power / 各专门委员会 / 研究、审议和拟订有关议案 / general |
 | 14 | `constitution-2018-a71-p0-root-248` | constitution-2018 / 71 | corrected | medium | permission / 全国人民代表大会和全国人民代表大会常务委员会 / 组织关于特定问题的调查委员会，并且根据调查委员会的报告作出相应的决议 / investigation |
 | 15 | `constitution-2018-a71-p1-root-249` | constitution-2018 / 71 | corrected | high | duty / 一切有关的国家机关、社会团体和公民 / 向调查委员会提供必要的材料 / investigation |
-| 16 | `constitution-2018-a72-p0-root-250` | constitution-2018 / 72 | corrected | high | right / 全国人民代表大会代表和全国人民代表大会常务委员会组成人员 / 依照法律规定的程序分别提出属于全国人民代表大会和全国人民代表大会常务委员会职权范围内的议案 / general |
+| 16 | `constitution-2018-a72-p0-root-250` | constitution-2018 / 72 | corrected | high | right / 全国人民代表大会代表和全国人民代表大会常务委员会组成人员 / 分别提出属于全国人民代表大会和全国人民代表大会常务委员会职权范围内的议案 / general |
 | 17 | `constitution-2018-a73-p0-root-251` | constitution-2018 / 73 | corrected | high | right / 全国人民代表大会代表和全国人民代表大会常务委员会组成人员 / 提出对国务院或者国务院各部、各委员会的质询案 / general |
 | 18 | `constitution-2018-a73-p0-root-252` | constitution-2018 / 73 | corrected | high | duty / 受质询的机关 / 负责答复 / general |
 | 19 | `constitution-2018-a74-p0-root-253` | constitution-2018 / 74 | corrected | medium | effect / 全国人民代表大会代表 / 不受逮捕或者刑事审判 / general |
-| 20 | `constitution-2018-a75-p0-root-254` | constitution-2018 / 75 | corrected | medium | effect / 全国人民代表大会代表 / 在全国人民代表大会各种会议上的发言和表决 / general |
+| 20 | `constitution-2018-a75-p0-root-254` | constitution-2018 / 75 | corrected | medium | effect / 全国人民代表大会代表 / 在全国人民代表大会各种会议上发言和表决 / general |
 | 21 | `constitution-2018-a76-p0-root-255` | constitution-2018 / 76 | corrected | high | duty / 全国人民代表大会代表 / 模范地遵守宪法和法律，保守国家秘密，并且在自己参加的生产、工作和社会活动中协助宪法和法律的实施 / general |
 | 22 | `constitution-2018-a76-p1-root-256` | constitution-2018 / 76 | corrected | high | duty / 全国人民代表大会代表 / 同原选举单位和人民保持密切的联系，听取和反映人民的意见和要求，努力为人民服务 / general |
 | 23 | `constitution-2018-a77-p0-root-257` | constitution-2018 / 77 | corrected | high | other / 全国人民代表大会代表 / 受原选举单位的监督 / general |
-| 24 | `constitution-2018-a77-p0-root-258` | constitution-2018 / 77 | corrected | high | right / 原选举单位 / 依照法律规定的程序罢免本单位选出的代表 / general |
+| 24 | `constitution-2018-a77-p0-root-258` | constitution-2018 / 77 | corrected | high | right / 原选举单位 / 罢免本单位选出的代表 / general |
 | 25 | `constitution-2018-a78-p0-root-259` | constitution-2018 / 78 | corrected | high | other / 全国人民代表大会和全国人民代表大会常务委员会 / 组织和工作程序由法律规定 / general |
 | 26 | `constitution-2018-a79-p0-root-260` | constitution-2018 / 79 | corrected | high | power / 全国人民代表大会 / 选举中华人民共和国主席、副主席 / decision |
 | 27 | `constitution-2018-a79-p1-root-261` | constitution-2018 / 79 | confirmed_correct | high | 第79条第二款的permission/公民/被选为国家主席副主席及年满45周岁、有选举权和被选举权条件均正确；quote准确，无需修正。 |
 | 28 | `constitution-2018-a79-p2-root-262` | constitution-2018 / 79 | corrected | high | other / 中华人民共和国主席、副主席 / 每届任期同全国人民代表大会每届任期相同 / general；time_scope=每届任期同全国人民代表大会每届任期相同 |
-| 29 | `constitution-2018-a80-p0-root-263` | constitution-2018 / 80 | corrected | medium | power / 中华人民共和国主席 / 根据全国人民代表大会的决定和全国人民代表大会常务委员会的决定，公布法律，任免国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长，授予国家的勋章和荣誉称号，发布特赦令，宣布进入紧急状态，宣布战争状态，发布动员令 / general |
+| 29 | `constitution-2018-a80-p0-root-263` | constitution-2018 / 80 | corrected | medium | power / 中华人民共和国主席 / 公布法律，任免国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长，授予国家的勋章和荣誉称号，发布特赦令，宣布进入紧急状态，宣布战争状态，发布动员令 / general |
 | 30 | `constitution-2018-a81-p0-root-264` | constitution-2018 / 81 | corrected | high | power / 中华人民共和国主席 / 代表中华人民共和国，进行国事活动，接受外国使节 / general |
 | 31 | `constitution-2018-a81-p0-root-265` | constitution-2018 / 81 | corrected | high | power / 中华人民共和国主席 / 派遣和召回驻外全权代表，批准和废除同外国缔结的条约和重要协定 / general |
 | 32 | `constitution-2018-a82-p0-root-266` | constitution-2018 / 82 | corrected | high | duty / 中华人民共和国副主席 / 协助主席工作 / general |
@@ -115,7 +115,7 @@
 | 71 | `constitution-2018-a89-p14-十四-305` | constitution-2018 / 89 | corrected | high | power / 国务院 / 改变或者撤销地方各级国家行政机关的决定和命令 / decision |
 | 72 | `constitution-2018-a89-p15-十五-306` | constitution-2018 / 89 | corrected | high | power / 国务院 / 批准省、自治区、直辖市的区域划分，批准自治州、县、自治县、市的建置和区域划分 / decision |
 | 73 | `constitution-2018-a89-p16-十六-307` | constitution-2018 / 89 | corrected | high | power / 国务院 / 决定省、自治区、直辖市的范围内部分地区进入紧急状态 / decision |
-| 74 | `constitution-2018-a89-p17-十七-308` | constitution-2018 / 89 | corrected | high | power / 国务院 / 审定行政机构的编制，依照法律规定任免、培训、考核和奖惩行政人员 / execution |
+| 74 | `constitution-2018-a89-p17-十七-308` | constitution-2018 / 89 | corrected | high | power / 国务院 / 审定行政机构的编制，任免、培训、考核和奖惩行政人员 / execution |
 | 75 | `constitution-2018-a89-p18-十八-309` | constitution-2018 / 89 | corrected | high | power / 国务院 / 行使其他职权 / general |
 | 76 | `constitution-2018-a90-p0-root-310` | constitution-2018 / 90 | corrected | high | power / 国务院各部部长、各委员会主任 / 负责本部门的工作 / general |
 | 77 | `constitution-2018-a90-p0-root-311` | constitution-2018 / 90 | corrected | high | power / 国务院各部部长、各委员会主任 / 召集和主持部务会议或者委员会会议、委务会议，讨论决定本部门工作的重大问题 / decision |
@@ -142,4 +142,3 @@
 | 98 | `constitution-2018-a97-p0-root-332` | constitution-2018 / 97 | corrected | high | power / 选民 / 直接选举县、不设区的市、市辖区、乡、民族乡、镇的人民代表大会代表 / decision |
 | 99 | `constitution-2018-a97-p1-root-333` | constitution-2018 / 97 | corrected | high | other / 地方各级人民代表大会 / 代表名额和代表产生办法由法律规定 / general |
 | 100 | `constitution-2018-a98-p0-root-334` | constitution-2018 / 98 | corrected | high | other / 地方各级人民代表大会 / 每届任期五年 / general；time_scope=每届任期五年 |
-
