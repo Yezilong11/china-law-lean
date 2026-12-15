@@ -46,8 +46,10 @@ def main() -> None:
         doc = json.loads(path.read_text(encoding="utf-8"))
         normalized[doc["id"]] = doc
     corrections = {row["norm_id"]: row for row in summary.get("corrections", [])}
+    confirmed = {row["norm_id"]: row for row in summary.get("confirmed_correct", [])}
     rejected = {row["norm_id"]: row for row in summary.get("rejected", [])}
     changed = []
+    confirmed_ids = []
     removed = []
     added = []
     for doc in inventory["documents"]:
@@ -58,6 +60,15 @@ def main() -> None:
             if norm_id in rejected:
                 removed.append(norm_id)
                 continue
+            if norm_id in confirmed:
+                review = confirmed[norm_id]
+                confirmed_ids.append(norm_id)
+                norm["review_status"] = "expert_confirmed"
+                norm["expert_review"] = {
+                    "confidence": review.get("confidence"),
+                    "evidence": review.get("evidence"),
+                    "official_url": review.get("official_url"),
+                }
             review = corrections.get(norm_id)
             if not review:
                 kept.append(norm)
@@ -99,9 +110,11 @@ def main() -> None:
         "schema_version": 1,
         "applied": args.apply,
         "corrected": len(changed),
+        "confirmed": len(confirmed_ids),
         "rejected": len(removed),
         "added": len(added),
         "corrected_ids": changed,
+        "confirmed_ids": confirmed_ids,
         "rejected_ids": removed,
         "added_ids": added,
     }

@@ -53,7 +53,7 @@
 - 规范 Lean 模块：107；
 - 规范 Lean 定理：644。
 
-规范条目保留主体、行为、条件、例外、后果、引用、金额、期限、开放概念和原文哈希。自动抽取结果全部标记为 `pending`，不会被视为已确认法律解释。
+规范条目保留主体、行为、条件、例外、后果、引用、金额、期限、开放概念和原文哈希。原始自动抽取结果标记为 `pending`；全量复核后，24,009 条标记为 `expert_corrected`，826 条标记为 `expert_confirmed`（含 815 条确认正确及 11 条新增拆分实例）。这些状态表示复核流程已完成，不等于法律意见。
 
 报告：[`data/reports/norm-audit.md`](data/reports/norm-audit.md)
 
@@ -92,6 +92,8 @@
 v3 的主要改进是：外部引用分类、模板键纳入主体/条件/阶段、附表附件规范恢复与行重建、动作残片过滤、条件互斥与例外作用域、复合主体和责任触发条件修正。Step-5 法律专家已裁决第58条例外仅限第一款，两个 major 语义缺陷已修复并通过16条断言。
 
 全量规范复核已覆盖 **26,878/26,878** 个原始实例：24,003 条修正、2,060 条拒绝、815 条确认正确，并新增17条拆分实例；最终库存保留24,835条规范。复核结果、证据和官方来源见 [`reviews/round2/norm-review-summary.json`](reviews/round2/norm-review-summary.json) 与 [`reviews/round2/norm-review/results/`](reviews/round2/norm-review/results/)。
+
+> **审计结论说明**：本轮发现并修复的是抽取器、语义建模器和审计器的设计缺陷，包括主体/模态误判、条件与例外作用域错误、清单碎片、表格行重建及重复/冲突判定规则；未发现官方法律文本本身存在内容错误。结构审计通过不代表法律解释在客观上绝对正确。
 
 报告：[`data/reports/semantic-audit.md`](data/reports/semantic-audit.md)
 

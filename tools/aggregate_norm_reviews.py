@@ -47,12 +47,13 @@ def main() -> None:
         "by_verdict": dict(Counter(r.get("verdict") for r in by_id.values())),
         "by_confidence": dict(Counter(r.get("confidence") for r in by_id.values())),
         "corrections": [r for r in by_id.values() if r.get("verdict") == "corrected"],
+        "confirmed_correct": [r for r in by_id.values() if r.get("verdict") == "confirmed_correct"],
         "rejected": [r for r in by_id.values() if r.get("verdict") == "rejected"],
         "needs_legal_review": [r for r in by_id.values() if r.get("verdict") == "needs_legal_review"],
         "errors": errors,
     }
     OUT.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(json.dumps({k: v for k, v in summary.items() if k not in {"corrections", "rejected", "needs_legal_review"}}, ensure_ascii=False, indent=2))
+    print(json.dumps({k: v for k, v in summary.items() if k not in {"corrections", "confirmed_correct", "rejected", "needs_legal_review"}}, ensure_ascii=False, indent=2))
     if errors:
         raise SystemExit(1)
 
