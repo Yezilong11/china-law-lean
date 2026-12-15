@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "document": "administrative-punishment-law-2021",
+  "formalizations": [
+    {
+      "theorem": "ChinaLawFormal.Studies.AdministrativePunishment.unclear_facts_block_decision",
+      "source_articles": [40],
+      "assumptions": [
+        "ordinary procedure only; summary procedure is excluded",
+        "factsClear is an abstract Boolean input supplied by a case model"
+      ],
+      "review_status": "prototype"
+    },
+    {
+      "theorem": "ChinaLawFormal.Studies.AdministrativePunishment.insufficient_evidence_block_decision",
+      "source_articles": [40],
+      "assumptions": [
+        "ordinary procedure only; summary procedure is excluded",
+        "evidenceSufficient is an abstract Boolean input supplied by a case model"
+      ],
+      "review_status": "prototype"
+    },
+    {
+      "theorem": "ChinaLawFormal.Studies.AdministrativePunishment.decide_requires_notice",
+      "source_articles": [44, 62],
+      "assumptions": [
+        "noticeGiven records the modelled notice precondition, not every statutory content item"
+      ],
+      "review_status": "prototype"
+    },
+    {
+      "theorem": "ChinaLawFormal.Studies.AdministrativePunishment.decide_requires_statement_or_waiver",
+      "source_articles": [45, 62],
+      "assumptions": [
+        "defenseWaived represents an explicit lawful waiver under article 62"
+      ],
+      "review_status": "prototype"
+    },
+    {
+      "theorem": "ChinaLawFormal.Studies.AdministrativePunishment.decide_requires_requested_hearing",
+      "source_articles": [63, 65],
+      "assumptions": [
+        "hearingRequired and hearingRequested are abstract inputs; statutory hearing thresholds are not decided here"
+      ],
+      "review_status": "prototype"
+    },
+    {
+      "theorem": "ChinaLawFormal.Studies.AdministrativePunishment.decide_requires_legal_review",
+      "source_articles": [58],
+      "assumptions": [
+        "legalReviewRequired is an abstract input; article 58 categories are not decided here"
+      ],
+      "review_status": "prototype"
+    },
+    {
+      "theorem": "ChinaLawFormal.Studies.AdministrativePunishment.serve_requires_decision",
+      "source_articles": [61],
+      "assumptions": [
+        "the theorem models only the sequence decision-before-service, not service methods or deadlines"
+      ],
+      "review_status": "prototype"
+    },
+    {
+      "theorem": "ChinaLawFormal.Studies.AdministrativePunishment.payment_requires_service",
+      "source_articles": [67],
+      "assumptions": [
+        "the theorem models only the sequence service-before-payment for ordinary fine payment"
+      ],
+      "review_status": "prototype"
+    },
+    {
+      "theorem": "ChinaLawFormal.Studies.AdministrativePunishment.no_decision_without_investigation",
+      "source_articles": [54],
+      "assumptions": [
+        "investigated is an abstract input; the theorem does not assess investigation quality"
+      ],
+      "review_status": "prototype"
+    },
+    {
+      "theorem": "ChinaLawFormal.Studies.AdministrativePunishment.hearing_request_deadline_is_five_days",
+      "source_articles": [64],
+      "assumptions": [
+        "the prototype encodes the numeric deadline directly and does not model date arithmetic"
+      ],
+      "review_status": "prototype"
+    }
+  ]
+}

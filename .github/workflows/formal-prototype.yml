@@ -1,0 +1,19 @@
+name: formal-prototype
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  proof-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: leanprover/lean4-action@v1
+      - name: Check proof contract
+        run: python tools/check_formal_prototype.py
+      - name: Build formal prototype
+        run: lake build ChinaLawFormal

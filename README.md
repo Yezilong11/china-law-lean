@@ -4,6 +4,29 @@
 
 本项目把官方法律 DOCX 转换为可复现的结构化数据，检查条文编号、交叉引用、生效日期和版本变迁，并生成由 Lean 内核检查的定理。它目前是一个**带证明证书的法律 linter**，不是自动判案系统。
 
+## 最小形式化原型（新主线）
+
+新主线位于 [`formal/`](formal/README.md)，只信任 Lean 定义、定理和内核证明。旧语义库存和自动抽取器保留为法律 NLP 研究资料，不作为形式化证明基础。
+
+当前原型：
+
+- 《行政处罚法》10 条显式 Lean 定理；
+- 11 个来源条文及 SHA-256 登记；
+- 13 条定理—来源关联；
+- 3 个合成场景检查；
+- 0 个 `sorry`、`admit`、`native_decide` 或额外 `axiom`；
+- `lake build ChinaLawFormal` 通过。
+
+复现：
+
+```bash
+python tools/generate_formal_source_registry.py
+python tools/check_formal_prototype.py
+lake build ChinaLawFormal
+```
+
+结论与边界见 [`reviews/formal-prototype.md`](reviews/formal-prototype.md)。
+
 ## 当前结果
 
 在 2026-12-11 的官方数据快照上：

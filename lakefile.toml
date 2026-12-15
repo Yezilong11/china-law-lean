@@ -1,6 +1,10 @@
 name = "china-law-lean"
 version = "0.1.0"
-defaultTargets = ["ChinaLaw"]
+defaultTargets = ["ChinaLawFormal"]
+
+[[lean_lib]]
+name = "ChinaLawFormal"
+srcDir = "formal"
 
 [[lean_lib]]
 name = "ChinaLaw"
